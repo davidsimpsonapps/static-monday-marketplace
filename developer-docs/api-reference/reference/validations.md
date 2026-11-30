@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-09-06T08:36:53.000Z
+updatedAt: 2026-11-24T14:01:28.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -25,6 +25,7 @@ Starting with API version `2026-07`, you can also create **validation rules** th
 
 ## Get validations
 
+* **Required scope: `boards:read`** (enforced from API version `2027-04`; earlier versions are not affected)
 * Requires permission to edit column settings on the board
 * :construction: Only available for **Pro and Enterprise** accounts
 * Returns an object containing metadata about required field columns and validation rules
@@ -100,6 +101,7 @@ query {
 
 # Mutations
 
+* **Required scope: `boards:write`** (enforced from API version `2027-04`; earlier versions are not affected). Applies to every mutation on this page.
 * :construction: Only available for **Pro and Enterprise** accounts
 
 ## Add required column
