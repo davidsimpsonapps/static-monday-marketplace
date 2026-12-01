@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-11-20T08:41:43.000Z
+updatedAt: 2026-11-26T15:48:59.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -101,6 +101,41 @@ query {
 
 ***
 
+## `notetaker.settings`
+
+Retrieve the current user's Notetaker setup: access, calendar connection and auto-join settings. Call it first when a user asks to set up Notetaker or have it join their meetings, and act on `status`. **Only available in versions `2027-01` and later.**
+
+It answers even when the user has no access, with `reason` saying why. This holds only when `settings` is queried on its own: other fields in the same request are permission-checked and return a 403 for users without access. It returns `null` when the feature is not enabled for the account. Reading never creates settings.
+
+```graphql GraphQL
+query {
+  notetaker {
+    settings {
+      status
+      has_access
+      reason
+      calendar_connected
+      setup_url
+      instructions
+      auto_join {
+        self_hosted
+        invited
+        locked {
+          self_hosted
+          invited
+        }
+      }
+    }
+  }
+}
+```
+
+### Returns
+
+[`NotetakerSettings`](https://developer.monday.com/api-reference/reference/notetaker-other-types#notetakersettings) — the first unmet setup step in `status`, with `instructions` saying what to do next.
+
+***
+
 ## Fields on `Meeting`
 
 | Field                | Type                                                                                                                  | Description                                                                                                                                                                                                                                                                                                                                                                         |
@@ -166,3 +201,45 @@ query {
 `TalkingPoint` objects under `topics` expose **`content` only** — they do **not** include a `start_time` field (confirmed via API testing).
 
 For field-level details on nested types, see [Other types](https://developer.monday.com/api-reference/reference/notetaker-other-types).
+
+***
+
+# Mutations
+
+* **Required scope: `me:write`**
+
+## `update_notetaker_auto_join_settings`
+
+Update which meetings Notetaker joins automatically for the current user. Omitted arguments are left unchanged. The `instructions` field on [`notetaker.settings`](https://developer.monday.com/api-reference/reference/notetaker#notetakersettings) says when to call this mutation and with which arguments. **Only available in versions `2027-01` and later.**
+
+Returns [`NotetakerAutoJoinSettings`](https://developer.monday.com/api-reference/reference/notetaker-other-types#notetakerautojoinsettings), the user's effective settings after account-level locks are applied.
+
+```graphql GraphQL
+mutation {
+  update_notetaker_auto_join_settings(self_hosted: ALL, invited: EXTERNAL) {
+    self_hosted
+    invited
+    locked {
+      self_hosted
+      invited
+    }
+  }
+}
+```
+
+### Arguments
+
+| Argument      | Type                                                                                                                        | Description                                                               |
+| :------------ | :-------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------ |
+| `self_hosted` | [`NotetakerAutoJoinMode`](https://developer.monday.com/api-reference/reference/notetaker-other-types#notetakerautojoinmode) | Which meetings the user hosts that Notetaker joins automatically.         |
+| `invited`     | [`NotetakerAutoJoinMode`](https://developer.monday.com/api-reference/reference/notetaker-other-types#notetakerautojoinmode) | Which meetings the user is invited to that Notetaker joins automatically. |
+
+### Errors
+
+| Error                                                                                                        | Description                                                                                             |
+| :----------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------ |
+| `AUTO_JOIN_FIELD_LOCKED`                                                                                     | An account admin locked a requested setting to a different value. `extensions.field` names the setting. |
+| `NOTETAKER_SETTINGS_DISABLED`                                                                                | The feature is off for the account.                                                                     |
+| `403` with `reason` `notetaker-not-allowed-per-scope`, `account-blocked`, `user-blocked` or `ai-not-allowed` | The user has no Notetaker access.                                                                       |
+
+The setting is saved even when the user or account is out of AI credits.

@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-10-21T07:23:08.000Z
+updatedAt: 2026-12-01T12:27:23.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -65,9 +65,9 @@ Repeat this step for each AI client.
 
 An admin of the AI client turns on EMA for the monday.com connector (`https://mcp.monday.com/mcp`). Follow the client's own guide:
 
-| AI client                          | Guide                                                                                                                                                          | monday.com notes                                                                                                            |
-| :--------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------------------------------------- |
-| Claude (Team and Enterprise plans) | [Authorize MCP connectors for your entire organization](https://support.claude.com/en/articles/15537633-authorize-mcp-connectors-for-your-entire-organization) | Set up **Managed authorization** on the monday.com connector. On the **Scopes** step, select all monday.com scopes or none. |
+| AI client                          | Guide                                                                                                                                              | monday.com notes                                                                                                   |
+| :--------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------- |
+| Claude (Team and Enterprise plans) | [Auto-connect your organization's apps to Claude](https://support.claude.com/en/articles/15537633-auto-connect-your-organization-s-apps-to-claude) | Set up **Auto-connect** on the monday.com connector. On the **Scopes** step, select all monday.com scopes or none. |
 
 Members covered by your Okta assignments can then use monday.com in the AI client after they sign in with SSO. They don't need to connect it themselves.
 

@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-11-04T14:05:10.000Z
+updatedAt: 2026-11-29T10:21:21.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -220,12 +220,14 @@ An object containing the table view setting's configuration.
 
 The column visibility and display order configuration.
 
-| Field                        | Type                                                                                                                         | Description                                |
-| :--------------------------- | :--------------------------------------------------------------------------------------------------------------------------- | :----------------------------------------- |
-| column\_order                | `[String!]`                                                                                                                  | The order of the columns.                  |
-| column\_properties           | [`[ColumnPropertyInput!]`](https://developer.monday.com/api-reference/reference/board-views-other-types#columnpropertyinput) | The columns' configuration.                |
-| floating\_columns\_count     | `Int`                                                                                                                        | The number of floating columns to display. |
-| subitems\_column\_properties | [`[ColumnPropertyInput!]`](https://developer.monday.com/api-reference/reference/board-views-other-types#columnpropertyinput) | The subitem columns' configuration.        |
+| Field                         | Type                                                                                                                         | Description                                                                                            |
+| :---------------------------- | :--------------------------------------------------------------------------------------------------------------------------- | :----------------------------------------------------------------------------------------------------- |
+| column\_order                 | `[String!]`                                                                                                                  | The order of the columns.                                                                              |
+| column\_properties            | [`[ColumnPropertyInput!]`](https://developer.monday.com/api-reference/reference/board-views-other-types#columnpropertyinput) | The columns' configuration.                                                                            |
+| floating\_columns\_count      | `Int`                                                                                                                        | The number of floating columns to display.                                                             |
+| floating\_sub\_columns\_count | `Int`                                                                                                                        | The number of floating subitem columns to display. **Only available in versions `2027-01` and later.** |
+| subitems\_column\_order       | `[String!]`                                                                                                                  | The order of the subitem columns. **Only available in versions `2027-01` and later.**                  |
+| subitems\_column\_properties  | [`[ColumnPropertyInput!]`](https://developer.monday.com/api-reference/reference/board-views-other-types#columnpropertyinput) | The subitem columns' configuration.                                                                    |
 
 ### ColumnPropertyInput
 

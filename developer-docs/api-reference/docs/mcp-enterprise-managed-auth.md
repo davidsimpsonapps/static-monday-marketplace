@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-11-10T12:44:53.000Z
+updatedAt: 2026-12-01T15:26:56.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -17,10 +17,10 @@ EMA changes how a connection is approved, not what it can do. Every tool call ru
 
 The assertion is signed by one of two identity sources:
 
-| Identity source      | Signed by                                                                                           | AI clients | Setup guide                                                                                  |
-| :------------------- | :-------------------------------------------------------------------------------------------------- | :--------- | :------------------------------------------------------------------------------------------- |
-| Claude-issued (beta) | Claude, under an Issuer URL unique to your Claude organization. No identity provider or SSO needed. | Claude     | [Set up enterprise-managed authorization for Claude](https://developer.monday.com/api-reference/docs/mcp-enterprise-managed-auth-claude) |
-| Okta                 | Your Okta org, through the Okta app that runs your monday.com SSO                                   | Claude     | [Set up enterprise managed auth with Okta](https://developer.monday.com/api-reference/docs/mcp-enterprise-managed-auth-okta)             |
+| Identity source | Signed by                                                                                           | AI clients | Setup guide                                                                      |
+| :-------------- | :-------------------------------------------------------------------------------------------------- | :--------- | :------------------------------------------------------------------------------- |
+| Claude-issued   | Claude, under an Issuer URL unique to your Claude organization. No identity provider or SSO needed. | Claude     | [Set up Claude auto-connect](https://developer.monday.com/api-reference/docs/mcp-claude-auto-connect)                        |
+| Okta            | Your Okta org, through the Okta app that runs your monday.com SSO                                   | Claude     | [Set up enterprise managed auth with Okta](https://developer.monday.com/api-reference/docs/mcp-enterprise-managed-auth-okta) |
 
 Other identity providers and AI clients aren't supported yet.
 
@@ -43,7 +43,7 @@ There is nothing to turn on in monday.com. monday.com accepts an assertion only 
 | **Plan**      | Enterprise                                                                                                                                                                                           | Enterprise                                                                                                                                                                                                                                                                            |
 | **Account**   | The member's email domain is claimed and verified under **Administration** > **Security** > **Domains**                                                                                              | [SAML single sign-on](https://support.monday.com/hc/en-us/articles/360000460605-SAML-Single-Sign-on-SSO-) through Okta, with the SSO connection active                                                                                                                                |
 | **Members**   | An active user in the account who accepted their invitation, with the same email as their Claude account. Viewers connect with read-only access; agent, API, service and portal users can't connect. | An active member or admin (not a viewer) who accepted their invitation and signed in to monday.com through SSO at least once. The first SSO sign-in links the member's monday.com user to their IdP user. Members created through SCIM are linked only after their first SSO sign-in. |
-| **AI client** | Claude Team or Enterprise plan, for an organization that doesn't sign in to Claude through Okta                                                                                                      | A client that supports EMA with Okta                                                                                                                                                                                                                                                  |
+| **AI client** | Claude Team or Enterprise plan                                                                                                                                                                       | A client that supports EMA with Okta                                                                                                                                                                                                                                                  |
 
 # Values for your setup
 
@@ -60,10 +60,10 @@ Okta setups use all these values. Claude-issued setups don't set the issuer or t
 
 # Turn it off
 
-* **For everyone:** turn off EMA for the monday.com connector in your AI client. For Claude-issued, you can also turn off **Enterprise-managed authorization for Claude** in monday.com. For Okta, you can also remove the connection between the AI client and monday.com in Okta.
+* **For everyone:** turn off EMA for the monday.com connector in your AI client. For Claude-issued, you can also turn off **Claude auto-connect** in monday.com. For Okta, you can also remove the connection between the AI client and monday.com in Okta.
 * **For one member:** for Claude-issued, remove the member from your Claude organization or deactivate them in monday.com. For Okta, unassign the member from the monday.com app or the AI client in Okta.
 
-These changes stop new connections within a few minutes. Turning off **Enterprise-managed authorization for Claude** in monday.com also ends existing connections within a few minutes. Otherwise, an access token that monday.com already issued stays valid until it expires, up to 24 hours.
+These changes stop new connections within a few minutes. Turning off **Claude auto-connect** in monday.com also ends existing connections within a few minutes. Otherwise, an access token that monday.com already issued stays valid until it expires, up to 24 hours.
 
 ***
 
@@ -71,7 +71,7 @@ These changes stop new connections within a few minutes. Turning off **Enterpris
 
 When monday.com rejects a connection, the error description usually says what to fix.
 
-* **Claude-issued:** see [Troubleshooting](https://developer.monday.com/api-reference/docs/mcp-enterprise-managed-auth-claude#troubleshooting) in the Claude setup guide.
+* **Claude-issued:** see [Troubleshooting](https://developer.monday.com/api-reference/docs/mcp-claude-auto-connect#troubleshooting) in the Claude setup guide.
 * **Okta:** these errors need more context:
 
 | Error description                                                                 | What to do                                                                                                                                                                                                                                               |
@@ -84,7 +84,7 @@ When monday.com rejects a connection, the error description usually says what to
 
 **Related resources:**
 
-* [Set up enterprise-managed authorization for Claude](https://developer.monday.com/api-reference/docs/mcp-enterprise-managed-auth-claude)
+* [Set up Claude auto-connect](https://developer.monday.com/api-reference/docs/mcp-claude-auto-connect)
 * [Set up enterprise managed auth with Okta](https://developer.monday.com/api-reference/docs/mcp-enterprise-managed-auth-okta)
 * [Integrate with the monday MCP server](https://developer.monday.com/api-reference/docs/integrate-with-monday-mcp)
 * [Compatible MCP clients](https://developer.monday.com/api-reference/docs/compatible-mcp-clients)
