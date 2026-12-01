@@ -1,7 +1,473 @@
 {
   "description": "Apps removed from, or archived out of, the monday.com marketplace. 'archived' means the app is still present in marketplace.json but has no categories (matches appsWithoutCategories in .eleventy.js); 'removed' means it disappeared from marketplace.json entirely. Each entry keeps the last known full app JSON, and the last known full JSON for its vendor, from the day the change was detected (for removals, that's the day before it disappeared).",
-  "processedThrough": "2026-11-30",
+  "processedThrough": "2026-12-01",
   "events": [
+    {
+      "id": 10000201,
+      "app_id": 10062548,
+      "name": "Priority Pro",
+      "type": "removed",
+      "date": "2026-12-01",
+      "installs": 783,
+      "app": {
+        "id": 10000201,
+        "marketplace_developer_id": 10000100,
+        "app_id": 10062548,
+        "app_type": "app",
+        "security_info": {},
+        "gallery_assets": [
+          {
+            "url": "https://dapulse-res.cloudinary.com/video/upload/v1684770625/monday-apps-marketplace/Priority%20Pro/Priority_Pro_Marketplace_Video_2.mp4",
+            "type": "video"
+          },
+          {
+            "url": "https://dapulse-res.cloudinary.com/image/upload/v1683110167/monday-apps-marketplace/Priority%20Pro/Gallery_image_1_9.png"
+          },
+          {
+            "url": "https://dapulse-res.cloudinary.com/image/upload/v1683110168/monday-apps-marketplace/Priority%20Pro/Gallery_image_2_8.png"
+          },
+          {
+            "url": "https://dapulse-res.cloudinary.com/image/upload/v1683110165/monday-apps-marketplace/Priority%20Pro/Gallery_image_3_9.png"
+          }
+        ],
+        "description": "<p>Have you ever wondered which tasks you should prioritise and focus on? Which activities will provide the most value towards your goals, and which should you review, postpone or delegate? Wonder no more - Priority Pro will show you the way!</p><p><br></p><p>Priority Pro is a customisable strategic decision matrix that helps users identify which tasks to prioritise.</p><p>It's easy to get started and comes with these great features:</p><p><br></p><p><strong>🧲 Drag and drop interface</strong></p><p>The highly visual and interactive UI lets users drag and drop items straight onto the matrix view.</p><p><br></p><p><strong>🤖 Automatic value score calculation</strong></p><p>When you place an item on the matrix board, it automatically assigns the item a value score and updates it on monday's Main Table.</p><p><br></p><p><strong>⚙️ Customisation options</strong></p><p>Customise the look and feel of the matrix board, plus the board titles and axis names, to match your needs.</p><p><br></p><p><strong>⚡️ Create new items on the matrix board</strong></p><p>Priority Pro automatically fetches your items from the Main Table. Because users can edit existing items and create new ones directly on the matrix board, there's no need to switch back and forth between Board view and Table view.</p><p><br></p><p><strong>📆&nbsp;Book a demo call today&nbsp;📆</strong></p><p>Click&nbsp;<a href=\"https://calendly.com/abrown-kolekti/customer\" rel=\"noopener noreferrer\" target=\"_blank\">this link</a>&nbsp;to book a time for a demo of Priority Pro.</p><p><br></p><p><strong>💡 Got some feedback for us or a new feature idea?</strong></p><p>Submit your feedback&nbsp;<a href=\"https://monday-apps-by-kolekti.nolt.io/\" rel=\"noopener noreferrer\" target=\"_blank\">here.</a></p>",
+        "short_description": "Prioritise and visualise important work more efficiently using a Priority Matrix on monday",
+        "thumbnail_url": "https://dapulse-res.cloudinary.com/image/upload/v1683110164/monday-apps-marketplace/Priority%20Pro/Easyway_592X348_1.png",
+        "logo_url": "https://dapulse-res.cloudinary.com/image/upload/v1683110178/monday-apps-marketplace/Priority%20Pro/Priority_pro_full_logo_Black.png",
+        "feedback_url": "https://the-adaptavist-group-support.atlassian.net/servicedesk/customer/portal/28/group/40",
+        "privacy_policy_url": "https://www.kolekti.com/privacy-policy",
+        "featured": false,
+        "name": "Priority Pro",
+        "how_to_use_url": "https://docs.adaptavist.com/display/PP/.Get+Started+vCurrent",
+        "external_pricing_url": null,
+        "keywords": "priority chart,project prioritization matrix,priority quadrant,action priority matrix, importance vs. urgency,project matrix,prioritization matrix,priority matrix",
+        "compliance_answers": [],
+        "created_at": "2023-05-03T10:42:31.000Z",
+        "updated_at": "2025-12-02T20:25:20.000Z",
+        "automation_app_id": null,
+        "marketplace_category_ids": [],
+        "pinned_for_categories_ids": [],
+        "featured_for_categories_ids": [],
+        "pricing_data": "14 days trial",
+        "label": null,
+        "app_values": [
+          "Easier resource management"
+        ],
+        "security": false,
+        "display_in_template_store": false,
+        "acquisition_source": "Touch",
+        "is_connector": false,
+        "show_connections": null,
+        "terms_of_service_url": " https://www.kolekti.com/kolekti-eula",
+        "available_for_tiers": [],
+        "available_for_products": [],
+        "google_analytics_tag_id": null,
+        "is_solution": false,
+        "cta_override": null,
+        "app_scope_str": "boards:read,boards:write,users:read,account:read",
+        "app_client_id": "bfa1a4650d1d2a21749f909562fb4889",
+        "app_color": {
+          "hsl": {
+            "h": 186.3934426229508,
+            "s": 1,
+            "l": 0.23921568627450981,
+            "a": 1
+          },
+          "hex": "#006d7a",
+          "rgb": {
+            "r": 0,
+            "g": 109,
+            "b": 122,
+            "a": 1
+          },
+          "hsv": {
+            "h": 186.3934426229508,
+            "s": 1,
+            "v": 0.47843137254901963,
+            "a": 1
+          },
+          "oldHue": 180,
+          "source": "rgb"
+        },
+        "plans": [
+          {
+            "id": "10062548-1-plan_0_2_monthly",
+            "appPlanId": "plan_0_2_monthly",
+            "name": "Up to 2 seats",
+            "versionId": 1,
+            "isTrial": false,
+            "prices": {
+              "type": "seat_based",
+              "monthly": 0,
+              "yearly": 0,
+              "maxSeats": 2
+            },
+            "versionState": "live",
+            "appId": 10062548,
+            "description": "Small teams up to 2 users can use Priority pro for free! Get started today.",
+            "extraData": {
+              "bullets": [],
+              "monthlyFee": 0,
+              "yearlyFee": 0,
+              "maxSeats": 2
+            },
+            "isFree": true,
+            "isRecommended": false,
+            "currency": "USD"
+          },
+          {
+            "id": "10062548-1-plan_3_5_monthly",
+            "appPlanId": "plan_3_5_monthly",
+            "name": "Up to 5 seats",
+            "versionId": 1,
+            "isTrial": false,
+            "prices": {
+              "type": "seat_based",
+              "monthly": 8,
+              "yearly": 6,
+              "maxSeats": 5
+            },
+            "versionState": "live",
+            "appId": 10062548,
+            "description": "Includes a 14 day free trial. Access all Priority Pro features. Or purchase an annual license for a 20% discount.",
+            "extraData": {
+              "bullets": [],
+              "monthlyFee": 8,
+              "yearlyFee": 6,
+              "maxSeats": 5
+            },
+            "isFree": false,
+            "isRecommended": false,
+            "currency": "USD"
+          },
+          {
+            "id": "10062548-1-plan_6_10_monthly",
+            "appPlanId": "plan_6_10_monthly",
+            "name": "Up to 10 seats",
+            "versionId": 1,
+            "isTrial": false,
+            "prices": {
+              "type": "seat_based",
+              "monthly": 15,
+              "yearly": 12,
+              "maxSeats": 10
+            },
+            "versionState": "live",
+            "appId": 10062548,
+            "description": "Includes a 14 day free trial. Access all Priority Pro features. Or purchase an annual license for a 20% discount.",
+            "extraData": {
+              "bullets": [],
+              "monthlyFee": 15,
+              "yearlyFee": 12,
+              "maxSeats": 10
+            },
+            "isFree": false,
+            "isRecommended": false,
+            "currency": "USD"
+          },
+          {
+            "id": "10062548-1-plan_11_15_monthly",
+            "appPlanId": "plan_11_15_monthly",
+            "name": "Up to 15 seats",
+            "versionId": 1,
+            "isTrial": false,
+            "prices": {
+              "type": "seat_based",
+              "monthly": 20,
+              "yearly": 16,
+              "maxSeats": 15
+            },
+            "versionState": "live",
+            "appId": 10062548,
+            "description": "Includes a 14 day free trial. Access all Priority Pro features. Or purchase an annual license for a 20% discount.",
+            "extraData": {
+              "bullets": [],
+              "monthlyFee": 20,
+              "yearlyFee": 16,
+              "maxSeats": 15
+            },
+            "isFree": false,
+            "isRecommended": false,
+            "currency": "USD"
+          },
+          {
+            "id": "10062548-1-plan_16_20_monthly",
+            "appPlanId": "plan_16_20_monthly",
+            "name": "Up to 20 seats",
+            "versionId": 1,
+            "isTrial": false,
+            "prices": {
+              "type": "seat_based",
+              "monthly": 25,
+              "yearly": 20,
+              "maxSeats": 20
+            },
+            "versionState": "live",
+            "appId": 10062548,
+            "description": "Includes a 14 day free trial. Access all Priority Pro features. Or purchase an annual license for a 20% discount.",
+            "extraData": {
+              "bullets": [],
+              "monthlyFee": 25,
+              "yearlyFee": 20,
+              "maxSeats": 20
+            },
+            "isFree": false,
+            "isRecommended": false,
+            "currency": "USD"
+          },
+          {
+            "id": "10062548-1-plan_21_30_monthly",
+            "appPlanId": "plan_21_30_monthly",
+            "name": "Up to 30 seats",
+            "versionId": 1,
+            "isTrial": false,
+            "prices": {
+              "type": "seat_based",
+              "monthly": 35,
+              "yearly": 28,
+              "maxSeats": 30
+            },
+            "versionState": "live",
+            "appId": 10062548,
+            "description": "Includes a 14 day free trial. Access all Priority Pro features. Or purchase an annual license for a 20% discount.",
+            "extraData": {
+              "bullets": [],
+              "monthlyFee": 35,
+              "yearlyFee": 28,
+              "maxSeats": 30
+            },
+            "isFree": false,
+            "isRecommended": false,
+            "currency": "USD"
+          },
+          {
+            "id": "10062548-1-plan_31_50_monthly",
+            "appPlanId": "plan_31_50_monthly",
+            "name": "Up to 50 seats",
+            "versionId": 1,
+            "isTrial": false,
+            "prices": {
+              "type": "seat_based",
+              "monthly": 55,
+              "yearly": 44,
+              "maxSeats": 50
+            },
+            "versionState": "live",
+            "appId": 10062548,
+            "description": "Includes a 14 day free trial. Access all Priority Pro features. Or purchase an annual license for a 20% discount.",
+            "extraData": {
+              "bullets": [],
+              "monthlyFee": 55,
+              "yearlyFee": 44,
+              "maxSeats": 50
+            },
+            "isFree": false,
+            "isRecommended": false,
+            "currency": "USD"
+          },
+          {
+            "id": "10062548-1-plan_51_100_monthly",
+            "appPlanId": "plan_51_100_monthly",
+            "name": "Up to 100 seats",
+            "versionId": 1,
+            "isTrial": false,
+            "prices": {
+              "type": "seat_based",
+              "monthly": 80,
+              "yearly": 64,
+              "maxSeats": 100
+            },
+            "versionState": "live",
+            "appId": 10062548,
+            "description": "Includes a 14 day free trial. Access all Priority Pro features. Or purchase an annual license for a 20% discount.",
+            "extraData": {
+              "bullets": [],
+              "monthlyFee": 80,
+              "yearlyFee": 64,
+              "maxSeats": 100
+            },
+            "isFree": false,
+            "isRecommended": false,
+            "currency": "USD"
+          },
+          {
+            "id": "10062548-1-plan_unlimited_monthly",
+            "appPlanId": "plan_unlimited_monthly",
+            "name": "Unlimited Seats",
+            "versionId": 1,
+            "isTrial": true,
+            "prices": {
+              "type": "seat_based",
+              "monthly": 250,
+              "yearly": 200,
+              "maxSeats": 1000000
+            },
+            "versionState": "live",
+            "appId": 10062548,
+            "description": "Includes a 14 day free trial. Access all Priority Pro features. Or purchase an annual license for a 20% discount.",
+            "extraData": {
+              "bullets": [],
+              "monthlyFee": 250,
+              "yearlyFee": 200,
+              "maxSeats": 1000000
+            },
+            "isFree": false,
+            "isRecommended": false,
+            "currency": "USD"
+          }
+        ],
+        "app_live_version": {
+          "updated_at": "2025-03-06T17:54:16.997Z",
+          "id": 10619689
+        },
+        "pricing_model": null,
+        "monetization": {
+          "monetizationType": "monday",
+          "hasFreePlan": true,
+          "hasPaidPlan": true,
+          "hasTrialPlan": true
+        },
+        "badges_data": {
+          "security": false,
+          "app_values": [
+            "Easier resource management"
+          ],
+          "pricing_data": "14 days trial",
+          "acquisition_source": "Touch",
+          "display_in_template_store": false
+        },
+        "data": {
+          "is_solution": false,
+          "is_connector": false,
+          "available_for_tiers": [],
+          "terms_of_service_url": " https://www.kolekti.com/kolekti-eula",
+          "available_for_products": [],
+          "google_analytics_tag_id": null
+        },
+        "display": null
+      },
+      "vendor": {
+        "id": 10000100,
+        "name": "Kolekti (part of The Adaptavist Group)",
+        "logo_url": "https://dapulse-res.cloudinary.com/image/upload/v1683110163/monday-apps-marketplace/Priority%20Pro/Kolekti_favicon_2_192x192.png",
+        "email": "https://the-adaptavist-group-support.atlassian.net/servicedesk/customer/portal/28/group/40",
+        "website": "https://www.kolekti.com/",
+        "partners_program": 4,
+        "created_at": "2023-05-03T10:38:38.000Z",
+        "installs": 783
+      }
+    },
+    {
+      "id": 10001286,
+      "app_id": 11885759,
+      "name": "Board Undo",
+      "type": "removed",
+      "date": "2026-12-01",
+      "installs": 3,
+      "app": {
+        "id": 10001286,
+        "marketplace_developer_id": 100000280,
+        "app_id": 11885759,
+        "app_type": "app",
+        "security_info": {},
+        "gallery_assets": [
+          {
+            "url": "https://cdn.monday.com/marketplace/10001286/10001286_2026_9_8_7_48_38_o00xp4l.mp4",
+            "type": "video"
+          },
+          {
+            "url": "https://cdn.monday.com/marketplace/10001286/10001286_2026_9_8_7_48_44_9adewfv.png",
+            "type": "image"
+          },
+          {
+            "url": "https://cdn.monday.com/marketplace/10001286/10001286_2026_9_8_7_48_47_qt5qeua.png",
+            "type": "image"
+          },
+          {
+            "url": "https://cdn.monday.com/marketplace/10001286/10001286_2026_9_8_7_48_49_ry7w4px.png",
+            "type": "image"
+          }
+        ],
+        "description": "<p><strong>Board Undo</strong> reverts what an automation, an integration, an AI agent or a bulk edit just did to your board, all at once. It is for teams whose boards are changed by more than people, and who need a clean way back when something goes wrong.</p><p><br></p><p><strong>What you get</strong></p><p><br></p><ul><li><br></li><li>Every recent change on the board in one list: column values, renames and new items, filtered by time window (15 minutes to 24 hours) and by person.</li><li><br></li><li>Pick the changes to revert, or describe them in plain language, for example \"the status changes the automation made after 2pm\", and let monday AI tick them for you.</li><li><br></li><li>Undo the whole selection in one click. Every revert runs with your own monday permissions and appears in the activity log under your name.</li><li><br></li><li>An AI summary explains what happened in the window, so you can see a misfire before you fix it.</li><li><br></li></ul><p><br></p><p><strong>Safe by design</strong></p><p><br></p><ul><li><br></li><li>Nothing is ever deleted: items created by mistake are archived, which monday lets you restore.</li><li><br></li><li>Column types that can't be restored exactly are skipped, never guessed.</li><li><br></li><li>AI only selects or summarizes. Nothing is undone without your click.</li><li><br></li><li>The same change can't be undone twice.</li><li><br></li></ul><p><br></p><p><strong>Examples</strong></p><p><br></p><ul><li><br></li><li>An automation set 60 items to Done by mistake: pick the window, tick its changes, click Undo selected.</li><li><br></li><li>An AI agent renamed items overnight: filter to its changes and revert the renames.</li><li><br></li><li>A bulk edit cleared a numbers column: put every value back in one click.</li><li><br></li></ul><p><br></p><p><strong>AI models</strong></p><p>Board Undo's AI features use monday AI through monday's run_prompt API (the MONDAY_STANDARD model, which monday currently maps to Anthropic Claude Sonnet 4.6), with your account's own AI credits. If AI isn't available, the summary and selection fall back to standard versions.</p><p><br></p><p><strong>Privacy</strong></p><p>Board Undo runs entirely on monday code and in your browser with your own monday session. It stores no personal data and sends nothing outside monday.</p><p><br></p><p>Questions? Email luke@buildsbyluke.com. I reply within 24 hours.</p>",
+        "short_description": "The AI-assisted undo button monday.com is missing.",
+        "thumbnail_url": "https://cdn.monday.com/marketplace/10001286/10001286_2026_9_8_7_37_1_e4cztgth.png",
+        "logo_url": "https://cdn.monday.com/marketplace/10001286/10001286_2026_9_8_7_37_9_ge3s8n1.png",
+        "feedback_url": "luke@buildsbyluke.com",
+        "privacy_policy_url": "https://buildsbyluke.com/privacy",
+        "featured": false,
+        "name": "Board Undo",
+        "how_to_use_url": "https://buildsbyluke.com/apps/board-undo/how-to-use/",
+        "external_pricing_url": null,
+        "keywords": "recovery,activity log,history,bulk edit,mistake,restore,rollback,AI, revert,undo",
+        "compliance_answers": [],
+        "created_at": "2026-10-08T07:34:51.000Z",
+        "updated_at": "2026-10-08T07:48:51.000Z",
+        "automation_app_id": null,
+        "marketplace_category_ids": [],
+        "pinned_for_categories_ids": [],
+        "featured_for_categories_ids": [],
+        "pricing_data": null,
+        "label": null,
+        "app_values": [
+          "Everyday tasks"
+        ],
+        "security": false,
+        "display_in_template_store": false,
+        "acquisition_source": "No touch",
+        "is_connector": false,
+        "show_connections": false,
+        "terms_of_service_url": "https://buildsbyluke.com/terms",
+        "available_for_tiers": [],
+        "available_for_products": [],
+        "google_analytics_tag_id": null,
+        "is_solution": false,
+        "cta_override": null,
+        "app_scope_str": "boards:read,boards:write,ai:consume",
+        "app_client_id": "52fd4f75df59f2ed744a94ae9eef4ade",
+        "app_color": "#401694",
+        "plans": null,
+        "app_live_version": {
+          "updated_at": "2026-10-09T00:53:08.093Z",
+          "id": 18674740
+        },
+        "pricing_model": null,
+        "monetization": {
+          "monetizationType": "none",
+          "hasFreePlan": false,
+          "hasPaidPlan": false,
+          "hasTrialPlan": false
+        },
+        "badges_data": {
+          "security": false,
+          "app_values": [
+            "Everyday tasks"
+          ],
+          "acquisition_source": "No touch",
+          "display_in_template_store": false
+        },
+        "data": {
+          "is_solution": false,
+          "cta_override": null,
+          "is_connector": false,
+          "show_connections": false,
+          "available_for_tiers": [],
+          "terms_of_service_url": "https://buildsbyluke.com/terms",
+          "available_for_products": [],
+          "google_analytics_tag_id": null
+        },
+        "display": null
+      },
+      "vendor": {
+        "id": 100000280,
+        "name": "Luke Wismer",
+        "logo_url": "https://cdn.monday.com/marketplace/developer_logo/2026_9_8_7_37_39_nq9lahv.png",
+        "email": "luke@buildsbyluke.com",
+        "website": "https://buildsbyluke.com",
+        "partners_program": 0,
+        "created_at": "2026-10-08T07:21:10.000Z",
+        "installs": 3
+      }
+    },
     {
       "id": 10000159,
       "app_id": 10051788,
