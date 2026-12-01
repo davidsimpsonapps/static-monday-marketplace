@@ -25,6 +25,10 @@
 const fs = require("fs");
 const path = require("path");
 const L = require("./lib");
+// OPENCORPORATES_API_TOKEN can live in the gitignored .env file.
+try {
+  process.loadEnvFile(path.join(__dirname, "../../.env"));
+} catch {}
 const { lookup, openCorporatesAvailable, ADAPTERS, OpenCorporatesRateLimited, RegisterRateLimited } = require("./registers");
 
 const args = process.argv.slice(2);
@@ -249,7 +253,11 @@ function apply(e, { registrations, home, people }) {
     .slice(0, LIMIT);
   let ocQueue = OC ? oc : [];
   if (ocQueue.length && !(await openCorporatesAvailable())) {
-    console.log("OpenCorporates is rate-limiting us (HTTP 429) right now; skipping it this run. Try again in a couple of hours.");
+    console.log(
+      process.env.OPENCORPORATES_API_TOKEN
+        ? "The OpenCorporates API is refusing requests (bad token, quota used up, or rate limit); skipping it this run. Run with DEBUG_REGISTERS=1 for details."
+        : "OpenCorporates is blocking anonymous requests (HTTP 429 rate limit or 403 bot check); skipping it this run. Set OPENCORPORATES_API_TOKEN in .env to use the API instead.",
+    );
     ocQueue = [];
   }
   const queue = [...(DIRECT ? direct : []), ...ocQueue];

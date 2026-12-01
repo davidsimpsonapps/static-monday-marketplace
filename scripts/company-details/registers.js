@@ -614,10 +614,89 @@ async function ocGet(url) {
   return res.text();
 }
 
+// With OPENCORPORATES_API_TOKEN set (env or .env), the JSON API is used
+// instead of scraping the website, which now sits behind a bot check.
+const OC_API = "https://api.opencorporates.com/v0.4";
+const ocToken = () => process.env.OPENCORPORATES_API_TOKEN || null;
+let ocJurisdictions = null;
+async function ocApi(pathAndQuery) {
+  const wait = 1000 - (Date.now() - lastOC);
+  if (wait > 0) await sleep(wait);
+  lastOC = Date.now();
+  const url = `${OC_API}${pathAndQuery}${pathAndQuery.includes("?") ? "&" : "?"}api_token=${encodeURIComponent(ocToken())}`;
+  const shown = url.replace(/api_token=[^&]+/, "api_token=…");
+  const res = await fetch(url, { headers: { "User-Agent": UA, Accept: "application/json" }, signal: AbortSignal.timeout(30000) });
+  if (res.status === 401) throw new Error(`OpenCorporates API rejected the token (401) on ${shown}`);
+  if (res.status === 403 || res.status === 429) throw new OpenCorporatesRateLimited(`OpenCorporates API quota or rate limit (${res.status}) on ${shown}`);
+  if (!res.ok) throw new Error(`${res.status} ${shown}`);
+  return res.json();
+}
+async function jurisdictionName(code) {
+  if (!ocJurisdictions) {
+    ocJurisdictions = new Map();
+    try {
+      const data = await ocApi("/jurisdictions");
+      for (const { jurisdiction: j } of data.results.jurisdictions) ocJurisdictions.set(j.code, j.full_name || j.name);
+    } catch (err) {
+      if (err instanceof OpenCorporatesRateLimited) throw err;
+    }
+  }
+  return ocJurisdictions.get(code) || code.toUpperCase();
+}
+
+async function opencorporatesApi(cc, name, { details = true, onlyNames = null, maxDetails = 8 } = {}) {
+  const data = await ocApi(`/companies/search?q=${encodeURIComponent(name)}&country_code=${cc.toLowerCase()}&per_page=30`);
+  const companies = (data.results?.companies || [])
+    .map(({ company }) => company)
+    // home registrations first, so they get the detail lookups
+    .sort((a, b) => (a.branch === "F") - (b.branch === "F"));
+  const out = [];
+  let fetched = 0;
+  for (const co of companies) {
+    const jName = await jurisdictionName(co.jurisdiction_code);
+    const rec = {
+      register: `OpenCorporates (${jName})`,
+      sourceType: "opencorporates",
+      id: co.company_number,
+      label: `${jName} company no. ${co.company_number} (OpenCorporates)`,
+      jurisdiction: co.jurisdiction_code,
+      jurisdictionName: jName,
+      name: T(co.name),
+      url: co.opencorporates_url || `https://opencorporates.com/companies/${co.jurisdiction_code}/${encodeURIComponent(co.company_number)}`,
+      kind: co.branch === "F" ? "foreign" : "domestic",
+      status: co.current_status || (co.inactive === true ? "Inactive" : co.inactive === false ? "Active" : null),
+      companyType: co.company_type || null,
+      address: co.registered_address_in_full ? T(co.registered_address_in_full) : null,
+      people: [],
+    };
+    if (details && fetched < maxDetails && (!onlyNames || onlyNames(rec.name))) {
+      fetched++;
+      const full = (await ocApi(`/companies/${co.jurisdiction_code}/${encodeURIComponent(co.company_number)}`)).results?.company || {};
+      rec.status = full.current_status || rec.status;
+      rec.companyType = full.company_type || rec.companyType;
+      rec.address = full.registered_address_in_full ? T(full.registered_address_in_full) : rec.address;
+      rec.agent = full.agent_name || null;
+      rec.agentAddress = full.agent_address || null;
+      rec.people = (full.officers || [])
+        .map(({ officer }) => officer)
+        .filter((o) => !o.inactive && !o.end_date && !/agent|secretary/i.test(o.position || ""))
+        .map((o) => ({ name: T(o.name), role: o.position || null }));
+      if (full.home_company?.opencorporates_url) {
+        rec.kind = "foreign";
+        rec.homeCompanyUrl = full.home_company.opencorporates_url;
+      }
+    }
+    out.push(rec);
+  }
+  return out;
+}
+
 // details: fetch each hit's page (status, company type, agent, address,
 // branch/home relationship). onlyNames: only fetch details for hits whose
 // name passes this predicate (saves requests).
-async function opencorporates(cc, name, { details = true, onlyNames = null, maxDetails = 8 } = {}) {
+async function opencorporates(cc, name, opts = {}) {
+  if (ocToken()) return opencorporatesApi(cc, name, opts);
+  const { details = true, onlyNames = null, maxDetails = 8 } = opts;
   const c = cc.toLowerCase();
   const url =
     c === "us"
@@ -690,11 +769,16 @@ async function lookup(countryCode, name, opts = {}) {
 // One cheap request to see whether OpenCorporates is currently blocking us.
 async function openCorporatesAvailable() {
   try {
+    if (ocToken()) {
+      await ocApi("/companies/search?q=opencorporates&per_page=1");
+      return true;
+    }
     // the homepage isn't rate-limited, only search is, so probe a search
     const res = await fetch("https://opencorporates.com/companies?q=opencorporates", { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(15000) });
     lastOC = Date.now();
-    return res.status !== 429;
-  } catch {
+    return res.ok; // 429 = rate limit, 403 = "Verify your browser" bot check
+  } catch (err) {
+    if (process.env.DEBUG_REGISTERS) console.error(err);
     return false;
   }
 }
@@ -702,6 +786,9 @@ async function openCorporatesAvailable() {
 module.exports = { lookup, opencorporates, openCorporatesAvailable, ADAPTERS, OpenCorporatesRateLimited, RegisterRateLimited };
 
 if (require.main === module) {
+  try {
+    process.loadEnvFile(require("path").join(__dirname, "../../.env"));
+  } catch {}
   const [cc, ...rest] = process.argv.slice(2);
   const idx = rest.indexOf("--id");
   const id = idx > -1 ? rest[idx + 1] : undefined;

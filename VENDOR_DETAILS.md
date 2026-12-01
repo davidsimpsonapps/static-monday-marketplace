@@ -401,9 +401,13 @@ and record confirmed links with `--write`:
 Run `node scripts/company-details/register-sync.js` regularly (e.g. weekly).
 Each run checks every not-yet-checked company in countries with their own
 register, plus the next 10 biggest companies elsewhere via OpenCorporates.
-OpenCorporates blocks anonymous clients after a few dozen requests (HTTP
-429); the script stops cleanly when that happens and simply continues
-with the remaining companies next time. Entries are re-checked after
+OpenCorporates blocks anonymous clients: after a few dozen requests (HTTP
+429), and since November 2026 with a "Verify your browser" bot check (HTTP
+403) on every search. Put an API token in the gitignored `.env` file as
+`OPENCORPORATES_API_TOKEN=…` and the script uses the OpenCorporates API
+instead, which also returns officers. Without a token, or when the API
+quota runs out, the script stops cleanly and continues with the remaining
+companies next time. Entries are re-checked after
 `--recheck-days` (default 365).
 
 ## 3. Spot-check existing entries
