@@ -292,6 +292,9 @@ module.exports = async function (eleventyConfig) {
         "PL",
         "PK",
         "IN",
+        "SG",
+        "LV",
+        "DK",
       ]);
       const deadStatus =
         /dissolved|inactive|deleted|struck|withdrawn|forfeit|revoked|terminated|liquidat|closed|removed|ceased/i;

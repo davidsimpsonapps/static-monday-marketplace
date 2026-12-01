@@ -14,8 +14,9 @@
 // Registers with directors: GB (Companies House), FR (annuaire-entreprises),
 // NO (Brønnøysund), CZ (ARES), SK (RPO), BE (KBO), IN (MCA data via Falconebiz), BR (CNPJ via BrasilAPI, needs the CNPJ).
 // Registers without directors: IL (Registrar of Companies, data.gov.il),
-// NL (KvK), DE (Unternehmensregister), FI (PRH), PL (KRS, by number), PK (SECP), EE (e-Äriregister), CH (Zefix), AU (ABN Lookup), and OpenCorporates for
-// everything else (US states, CA, SG, ...; officers there
+// NL (KvK), DE (Unternehmensregister), FI (PRH), PL (KRS, by number), PK (SECP), EE (e-Äriregister), CH (Zefix), AU (ABN Lookup), SG (ACRA, data.gov.sg),
+// LV (Uzņēmumu reģistrs, data.gov.lv), DK (CVR via cvrapi.dk), and OpenCorporates for
+// everything else (US states, CA, HK, ...; officers there
 // need a login, but the registered agent is shown for US companies).
 // Be gentle: OpenCorporates is rate-limited, so calls are spaced out.
 
@@ -119,6 +120,100 @@ async function ee(name) {
     address: [r.legal_address, r.zip_code].filter(Boolean).join(", "),
     people: [],
   }));
+}
+
+// Singapore: ACRA's corporate entities, published on data.gov.sg as a
+// collection of 27 datasets, each searchable via CKAN. data.gov.sg throttles
+// bursts, so requests are spaced out (get() retries on 429).
+let sgDatasets = null;
+async function sg(name, { id } = {}) {
+  if (!sgDatasets) {
+    const meta = await (await get("https://api-production.data.gov.sg/v2/public/api/collections/2/metadata")).json();
+    sgDatasets = meta.data.collectionMetadata.childDatasets;
+  }
+  // q rejects punctuation and matches any one word, so drop the legal form
+  // and keep only hits whose name contains every remaining word
+  const words = name
+    .replace(/[^\p{L}\p{N}\s]/gu, " ")
+    .replace(/\b(pte|ltd|limited|private|llp|lp|inc|corp|singapore)\b/gi, " ")
+    .trim()
+    .split(/\s+/)
+    .filter(Boolean);
+  if (!id && !words.length) return [];
+  const COMMON = /^(solutions?|technolog(y|ies)|software|consult(ing|ants?)|services?|group|digital|labs?|apps?|global|systems?|holdings?|international|asia|pacific|tech|ventures?|partners?|enterprises?|trading|the|and)$/i;
+  const distinctive = words.filter((w) => !COMMON.test(w));
+  const longest = [...(distinctive.length ? distinctive : words)].sort((a, b) => b.length - a.length)[0];
+  const query = id ? `filters=${encodeURIComponent(JSON.stringify({ uen: id }))}` : `q=${encodeURIComponent(longest)}`;
+  const out = [];
+  for (const ds of sgDatasets) {
+    await sleep(1500);
+    const d = await (await get(`https://data.gov.sg/api/action/datastore_search?resource_id=${ds}&${query}&limit=50`)).json();
+    for (const r of d.result?.records || []) {
+      const upper = (r.entity_name || "").toUpperCase();
+      if (!id && !words.every((w) => upper.includes(w.toUpperCase()))) continue;
+      const unit = r.level_no && r.unit_no ? `#${r.level_no}-${r.unit_no}` : null;
+      out.push({
+        register: "ACRA (Accounting and Corporate Regulatory Authority, Singapore)",
+        sourceType: "business-register",
+        id: r.uen,
+        label: `Singapore UEN ${r.uen}`,
+        name: T(r.entity_name),
+        status: r.entity_status_description || null,
+        companyType: r.company_type_description || r.entity_type_description || null,
+        url: `https://data.gov.sg/datasets/${ds}/view`,
+        address:
+          [[r.block, r.street_name].filter(Boolean).join(" "), unit, r.building_name, r.postal_code && `Singapore ${r.postal_code}`]
+            .filter((x) => x && x !== "na")
+            .join(", ") || null,
+        people: [],
+      });
+    }
+    if (id && out.length) break;
+  }
+  return out.slice(0, 5);
+}
+
+// Latvia: Uzņēmumu reģistrs (Register of Enterprises) open data on data.gov.lv.
+const LV_RESOURCE = "25e80bf3-f107-4ab4-89ef-251b5b9374e9";
+async function lv(name, { id } = {}) {
+  const query = id ? `filters=${encodeURIComponent(JSON.stringify({ regcode: Number(id) }))}` : `q=${encodeURIComponent(name)}`;
+  const d = await (await get(`https://data.gov.lv/dati/api/3/action/datastore_search?resource_id=${LV_RESOURCE}&${query}&limit=5`)).json();
+  return (d.result?.records || []).map((r) => ({
+    register: "Uzņēmumu reģistrs (Register of Enterprises of Latvia)",
+    sourceType: "business-register",
+    id: String(r.regcode),
+    label: `Latvian registration no. ${r.regcode}`,
+    name: T(r.name),
+    status: r.terminated ? `Terminated ${String(r.terminated).slice(0, 10)}` : (r.closed || "").trim() ? "Closed" : "Registered",
+    companyType: r.type_text || null,
+    url: `https://data.gov.lv/dati/dataset/uz/resource/${LV_RESOURCE}?filters=regcode%3A${r.regcode}`,
+    address: [r.address, r.index && `LV-${r.index}`].filter(Boolean).join(", ") || null,
+    people: [],
+  }));
+}
+
+// Denmark: CVR (Central Business Register) via cvrapi.dk, which returns the
+// single best match. Free use is capped at about 50 lookups a day.
+async function dk(name, { id } = {}) {
+  const q = id ? `vat=${encodeURIComponent(id)}` : `search=${encodeURIComponent(name)}`;
+  const res = await fetch(`https://cvrapi.dk/api?${q}&country=dk`, { headers: { "User-Agent": "static-monday-marketplace register check" }, signal: AbortSignal.timeout(30000) });
+  if (res.status === 429 || res.status === 403) throw new RegisterRateLimited(`cvrapi.dk daily limit reached (${res.status})`);
+  const r = await res.json();
+  if (r.error || !r.vat) return [];
+  return [
+    {
+      register: "CVR (Danish Central Business Register)",
+      sourceType: "business-register",
+      id: String(r.vat),
+      label: `Danish CVR no. ${r.vat}`,
+      name: T(r.name),
+      status: r.enddate ? `Ceased ${r.enddate}` : r.creditbankrupt ? "Bankrupt" : "Active",
+      companyType: r.companydesc || null,
+      url: `https://datacvr.virk.dk/enhed/virksomhed/${r.vat}`,
+      address: [r.address, [r.zipcode, r.city].filter(Boolean).join(" ")].filter(Boolean).join(", ") || null,
+      people: [],
+    },
+  ];
 }
 
 async function no(name) {
@@ -679,7 +774,7 @@ async function opencorporates(cc, name, { details = true, onlyNames = null, maxD
   return out;
 }
 
-const ADAPTERS = { GB: gb, FR: fr, IL: il, EE: ee, NO: no, NL: nl, DE: de, CZ: cz, SK: sk, FI: fi, BE: be, PL: pl, PK: pk, IN: inMca, CH: chZefix, AU: au, BR: br };
+const ADAPTERS = { GB: gb, FR: fr, IL: il, EE: ee, NO: no, SG: sg, LV: lv, DK: dk, NL: nl, DE: de, CZ: cz, SK: sk, FI: fi, BE: be, PL: pl, PK: pk, IN: inMca, CH: chZefix, AU: au, BR: br };
 
 async function lookup(countryCode, name, opts = {}) {
   const cc = (countryCode || "").toUpperCase();

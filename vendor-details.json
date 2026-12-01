@@ -4162,7 +4162,20 @@
       "countryCode": "LV"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "Uzņēmumu reģistrs (Register of Enterprises of Latvia)",
+        "jurisdiction": "Uzņēmumu reģistrs (Register of Enterprises of Latvia)",
+        "kind": "domestic",
+        "id": "40103398174",
+        "name": "SIA eazyBI",
+        "companyType": "Sabiedrība ar ierobežotu atbildību",
+        "status": "Registered",
+        "registeredAgent": null,
+        "registeredAddress": "Jūrmala, Aveņu iela 7 k-1, LV-2008",
+        "url": "https://data.gov.lv/dati/dataset/uz/resource/25e80bf3-f107-4ab4-89ef-251b5b9374e9?filters=regcode%3A40103398174"
+      }
+    ],
     "sources": [
       {
         "type": "about",
@@ -4172,12 +4185,18 @@
         "type": "vat",
         "url": null,
         "id": "LV40103398174"
+      },
+      {
+        "type": "business-register",
+        "url": "https://data.gov.lv/dati/dataset/uz/resource/25e80bf3-f107-4ab4-89ef-251b5b9374e9?filters=regcode%3A40103398174",
+        "id": "40103398174",
+        "label": "Latvian registration no. 40103398174"
       }
     ],
     "locationFlag": null,
     "notes": "VAT LV40103398174.",
-    "lastVerified": "2026-09-30",
-    "registrationsCheckedAt": null
+    "lastVerified": "2026-12-01",
+    "registrationsCheckedAt": "2026-12-01"
   },
   {
     "vendorId": 10000080,
@@ -13688,7 +13707,20 @@
         "countryCode": "US"
       }
     ],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "ACRA (Accounting and Corporate Regulatory Authority, Singapore)",
+        "jurisdiction": "ACRA (Accounting and Corporate Regulatory Authority, Singapore)",
+        "kind": "domestic",
+        "id": "202309523W",
+        "name": "KRISPCALL PTE. LTD.",
+        "companyType": "Exempt Private Company Limited by Shares",
+        "status": "Live Company",
+        "registeredAgent": null,
+        "registeredAddress": "20 CECIL STREET, #05-03, PLUS, Singapore 049705",
+        "url": "https://data.gov.sg/datasets/d_5573b0db0575db32190a2ad27919a7aa/view"
+      }
+    ],
     "sources": [
       {
         "type": "about",
@@ -13697,12 +13729,18 @@
       {
         "type": "contact",
         "url": "https://krispcall.com/contact-us/"
+      },
+      {
+        "type": "business-register",
+        "url": "https://data.gov.sg/datasets/d_5573b0db0575db32190a2ad27919a7aa/view",
+        "id": "202309523W",
+        "label": "Singapore UEN 202309523W"
       }
     ],
     "locationFlag": "offshore-moved",
     "notes": "Offshore company with a US address: KrispCall presents itself as US-based, but its US company, KrispCall Communications Inc., uses 8 The Green, STE A, Dover, DE, a registered-agent mailbox, and the company is based in Singapore (KrispCall Pte. Ltd., 20 Cecil Street). Co-founders and co-CEOs Dinesh Silwal and Dr. Rajendra Dangol.",
-    "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "lastVerified": "2026-12-01",
+    "registrationsCheckedAt": "2026-12-01"
   },
   {
     "vendorId": 10000039,
@@ -14349,7 +14387,20 @@
       "countryCode": "SG"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "ACRA (Accounting and Corporate Regulatory Authority, Singapore)",
+        "jurisdiction": "ACRA (Accounting and Corporate Regulatory Authority, Singapore)",
+        "kind": "domestic",
+        "id": "201723827M",
+        "name": "RIGHTCLIQ SOLUTIONS (SINGAPORE) PTE. LTD.",
+        "companyType": "Exempt Private Company Limited by Shares",
+        "status": "Live Company",
+        "registeredAgent": null,
+        "registeredAddress": "7 BISHAN STREET 15, #05-09, SKY HABITAT, Singapore 573908",
+        "url": "https://data.gov.sg/datasets/d_2b8c54b2a490d2fa36b925289e5d9572/view"
+      }
+    ],
     "sources": [
       {
         "type": "legal",
@@ -14358,12 +14409,18 @@
       {
         "type": "about",
         "url": "https://proofeasy.io/new-about-us/"
+      },
+      {
+        "type": "business-register",
+        "url": "https://data.gov.sg/datasets/d_2b8c54b2a490d2fa36b925289e5d9572/view",
+        "id": "201723827M",
+        "label": "Singapore UEN 201723827M"
       }
     ],
     "locationFlag": null,
     "notes": "Product: ProofEasy.",
-    "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "lastVerified": "2026-12-01",
+    "registrationsCheckedAt": "2026-12-01"
   },
   {
     "vendorId": 10000280,
@@ -15284,17 +15341,36 @@
       "countryCode": "DK"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "CVR (Danish Central Business Register)",
+        "jurisdiction": "CVR (Danish Central Business Register)",
+        "kind": "domestic",
+        "id": "40326820",
+        "name": "EnableN-Consulting ApS",
+        "companyType": "Anpartsselskab",
+        "status": "Active",
+        "registeredAgent": null,
+        "registeredAddress": "Måløv Byvej 229, 2760 Måløv",
+        "url": "https://datacvr.virk.dk/enhed/virksomhed/40326820"
+      }
+    ],
     "sources": [
       {
         "type": "website",
         "url": "https://www.enablen.no/"
+      },
+      {
+        "type": "business-register",
+        "url": "https://datacvr.virk.dk/enhed/virksomhed/40326820",
+        "id": "40326820",
+        "label": "Danish CVR no. 40326820"
       }
     ],
     "locationFlag": null,
     "notes": "Copied from the linked monday.com partner entry (EnableN Consulting ApS); added because the vendor is linked to a partner.",
-    "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": null
+    "lastVerified": "2026-12-01",
+    "registrationsCheckedAt": "2026-12-01"
   },
   {
     "vendorId": 100000111,
