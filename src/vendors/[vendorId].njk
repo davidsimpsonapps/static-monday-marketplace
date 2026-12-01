@@ -118,8 +118,10 @@ eleventyComputed:
                     Website
                   </a>
                 {% endif %}
-                {% if vendor.email %}
-                  • <a href="{{ vendor.email if vendor.email.startsWith('http') else 'mailto:' ~ (vendor.email | trim) }}" class="text-blue-600 hover:text-blue-800">Support</a>
+                {% set topApp = (marketplace | filterByVendor(vendor.id) | sortByInstalls(installs))[0] %}
+                {% set support = ((topApp.feedback_url if topApp and topApp.feedback_url else vendor.email) or '') | trim %}
+                {% if support %}
+                  • <a href="{{ support if support.startsWith('http') else 'mailto:' ~ support }}" class="text-blue-600 hover:text-blue-800"{% if support.startsWith('http') %} target="_blank" rel="nofollow noreferrer noopener"{% endif %}>Support</a>
                 {% endif %}
               </p>
 
