@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-09-06T08:36:14.000Z
+updatedAt: 2026-11-24T16:16:45.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -114,6 +114,8 @@ query {
 </Table>
 
 # Mutations
+
+**Required scope: `boards:write`**
 
 ## Update mute board settings
 
