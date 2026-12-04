@@ -5815,10 +5815,6 @@
       {
         "contactName": "Nicole Short",
         "contactTitle": "Co-founder & COO"
-      },
-      {
-        "contactName": "Duncan Moore",
-        "contactTitle": null
       }
     ],
     "address": {
@@ -5880,7 +5876,7 @@
       }
     ],
     "locationFlag": null,
-    "notes": "City inferred from the street (Melbourne CBD). The three co-founders are named on the about page. Duncan Moore is only known from the monday.com partner profile email (duncan.moore@gro3.com); he is not named on the site and his role is not stated.",
+    "notes": "City inferred from the street (Melbourne CBD). The three co-founders are named on the about page.",
     "lastVerified": "2026-12-04",
     "registrationsCheckedAt": "2026-10-06"
   },
