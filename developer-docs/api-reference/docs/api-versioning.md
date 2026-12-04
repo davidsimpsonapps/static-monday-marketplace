@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-11-26T18:32:06.000Z
+updatedAt: 2026-12-03T09:36:37.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -66,6 +66,10 @@ The `API-Version` header is required on every API request. Pin the version you b
 Today, a call without the header still runs and gets the default version. This is being removed: calls without the `API-Version` header will be rejected in the future with an `API_VERSION_REQUIRED` error (HTTP `400`). The date will be announced.
 
 Pass a version name such as `2026-10`, or `current` to explicitly use the newest current version. A missing header or a version string that is not valid will be rejected.
+
+<Callout icon="🚧" theme="warn">
+  **`current` changes every quarter.** `API-Version: current` is not a fixed version. Every quarter, when a new version becomes the default, calls that send `current` move to it automatically. New versions can contain breaking changes, so a flow that works today can break on the next release without any change on your side. For production apps and integrations, pin a dated version such as `2026-10` and move to a newer one when you are ready.
+</Callout>
 
 ```curl cURL
 curl --location --request POST 'https://api.monday.com/v2' \

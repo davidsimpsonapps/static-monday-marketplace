@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-09-06T08:34:23.000Z
+updatedAt: 2026-11-25T11:49:16.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -88,7 +88,7 @@ query {
 
 Runs an **AI-powered** search across the knowledge base: it returns an LLM-generated answer plus the underlying source snippets.
 
-* **Required scope: `docs:read`**
+* **Required scope: `ai:consume`**
 * Returns [`KnowledgeBaseAnswer`](https://developer.monday.com/api-reference/reference/articles-other-types#knowledgebaseanswer)
 * Can only be queried at the root; can't be nested inside another field
 

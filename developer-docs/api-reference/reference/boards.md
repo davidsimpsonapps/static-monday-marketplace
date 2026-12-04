@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-11-19T16:36:56.000Z
+updatedAt: 2026-12-01T13:48:50.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -937,6 +937,7 @@ Moved to its own tab — see [Get export job status](https://developer.monday.co
   **Only available in API versions [`2027-01`](https://developer.monday.com/api-reference/docs/release-notes#2027-01) and later**
 </Callout>
 
+* **Required scope: `boards:read`**
 * Returns the dependency cycles found on a board as a [`BoardDependencyCyclesResult`](https://developer.monday.com/api-reference/reference/boards-other-types#boarddependencycyclesresult)
 * A cycle is a chain of items that depend on each other in a loop, so no item in the chain can be scheduled first
 * An empty `cycles` list means the board was checked and has no cycles

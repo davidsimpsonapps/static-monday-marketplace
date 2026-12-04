@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-10-30T11:35:24.000Z
+updatedAt: 2026-12-01T13:48:50.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -21,6 +21,7 @@ To read or update the dependency column value of an item, see the [dependency co
 
 ## Get board dependencies
 
+* **Required scope: `boards:read`**
 * Returns the dependency predecessors of the items on a board, one page at a time
 * Each item includes its predecessor edges with the dependency type and lag
 
@@ -60,6 +61,7 @@ For more about this type, see [`BoardDependencies`](https://developer.monday.com
 
 ## Get item dependency
 
+* **Required scope: `boards:read`**
 * Returns all the dependency predecessors of a specific item
 * Each predecessor edge includes the dependency type and lag
 
