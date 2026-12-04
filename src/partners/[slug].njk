@@ -313,7 +313,7 @@ eleventyComputed:
 
 
       {% set relatedVendor = { label: "Marketplace vendor", href: "/vendors/" ~ linkedVendors[0].id ~ "/", text: linkedVendors[0].name } if linkedVendors.length else null %}
-      {{ companyDetails(partnerSite if (partnerSite and (partnerSite.legalName or partnerSite.contactName or partnerSite.address.countryCode)) else null, partnerSite.url if partnerSite else null, partnerSite.email if partnerSite else null, "Company details have not been researched for this partner yet.", relatedVendor) }}
+      {{ companyDetails(partnerSite if (partnerSite and (partnerSite.legalName or partnerSite.contactName or partnerSite.address.countryCode)) else null, partnerSite.url if partnerSite else null, partnerSite.email if partnerSite else null, "Company details have not been researched for this partner yet.", relatedVendor, { name: partner.name, url: site.url ~ page.url }) }}
 
       <!-- Debug output -->
       <div class="py-8 text-sm w-full">

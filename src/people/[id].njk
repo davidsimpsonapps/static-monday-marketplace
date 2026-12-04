@@ -72,7 +72,7 @@ eleventyComputed:
           <div class="flex flex-col sm:flex-row sm:items-start gap-6">
 
             {% if person.imageUrl %}
-              <img src="{{ person.imageUrl }}" alt="{{ person.name }} logo" class="w-24 h-24 md:w-48 md:h-48 rounded sm:rounded-lg object-cover">
+              <img src="{{ person.imageUrl }}" alt="{{ person.name }} logo" class="w-24 h-24 md:w-48 md:h-48 rounded sm:rounded-lg object-contain">
             {% else %}
               <div class="w-12 h-12 sm:w-24 sm:h-24 rounded sm:rounded-lg"></div>
             {% endif %}

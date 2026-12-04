@@ -8,8 +8,10 @@
   emptyNote  – text shown when there is no details entry
   related    – optional {label, href, text} cross-link to the matching
                vendor/partner page
+  listing    – {name, url} of this vendor/partner page, for the
+               "Details need correcting?" email link
 #}
-{% macro companyDetails(details, website, email, emptyNote, related) %}
+{% macro companyDetails(details, website, email, emptyNote, related, listing) %}
   {% set detailsAddress = details.address | addressLines if details else [] %}
   <div class="my-8"></div>
   <div>
@@ -125,6 +127,13 @@
     </dl>
     {% if not details and emptyNote %}
       <p class="text-xs text-gray-500 mt-2">{{ emptyNote }}</p>
+    {% endif %}
+    {% if listing %}
+      {% set correctionSubject = "Company details correction: " ~ listing.name %}
+      {% set correctionBody = "Hi David,\n\nThe company details for " ~ listing.name ~ " need correcting:\n" ~ listing.url ~ "#company\n\nWhat should change:\n\n" %}
+      <p class="text-sm mt-4">
+        <a href="mailto:hello+apps-for-monday.com@dsapps.dev?subject={{ correctionSubject | urlencode }}&amp;body={{ correctionBody | urlencode }}" class="text-blue-600 hover:text-blue-800" data-details-correction>Details need correcting?</a>
+      </p>
     {% endif %}
   </div>
 {% endmacro %}

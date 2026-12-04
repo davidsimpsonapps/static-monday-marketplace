@@ -245,7 +245,7 @@ eleventyComputed:
 
 
       {% set relatedPartner = { label: "monday.com partner", href: "/partners/" ~ linkedPartners[0].slug ~ "/", text: linkedPartners[0].name } if linkedPartners.length else null %}
-      {{ companyDetails(details, vendor.website, vendor.email, "Company name and address are collected for partner vendors and for other vendors with more than 100 installs.", relatedPartner) }}
+      {{ companyDetails(details, vendor.website, vendor.email, "Company name and address are collected for partner vendors and for other vendors with more than 100 installs.", relatedPartner, { name: vendor.name, url: site.url ~ page.url }) }}
 
       <div class="my-8"></div>
       <div>
