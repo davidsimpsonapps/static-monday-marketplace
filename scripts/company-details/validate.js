@@ -45,6 +45,16 @@ function checkEntry(where, e) {
       if (!isStrOrNull(c?.contactTitle ?? null)) err(where, `alternativeContacts[${i}].contactTitle must be a string or null`);
     });
 
+  if (e.phones !== undefined) {
+    if (!Array.isArray(e.phones)) err(where, "phones must be an array");
+    else
+      e.phones.forEach((p, i) => {
+        if (typeof p?.number !== "string" || !/^\+\d[\d ]{5,}$/.test(p.number))
+          err(where, `phones[${i}].number must be in international format, e.g. "+61 2 5120 0101"`);
+        if (!isStrOrNull(p?.label ?? null)) err(where, `phones[${i}].label must be a string or null`);
+      });
+  }
+
   if (!Array.isArray(e.registrations)) err(where, "registrations must be an array");
   else
     e.registrations.forEach((r, i) => {

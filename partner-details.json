@@ -796,8 +796,8 @@
     "isMicrosoftPartner": true,
     "vendorIds": [],
     "legalName": "Cartagon AX Cloud, S.L.",
-    "contactName": "José Antonio Esteban",
-    "contactTitle": "CEO",
+    "contactName": null,
+    "contactTitle": null,
     "alternativeContacts": [],
     "address": {
       "street": "Calle Urano, 50",
@@ -831,8 +831,8 @@
       }
     ],
     "locationFlag": null,
-    "notes": null,
-    "lastVerified": "2026-10-06",
+    "notes": "No people are published. José Antonio Esteban, previously listed as CEO, is the CEO of IronIA, a client quoted in a testimonial on the homepage.",
+    "lastVerified": "2026-12-04",
     "registrationsCheckedAt": "2026-10-06"
   },
   {
@@ -2875,10 +2875,6 @@
       {
         "contactName": "Allison Prell",
         "contactTitle": "Director of Delivery"
-      },
-      {
-        "contactName": "Mike Vinson",
-        "contactTitle": "Director of Sales"
       }
     ],
     "address": {
@@ -2907,8 +2903,8 @@
       }
     ],
     "locationFlag": null,
-    "notes": "No address published. Country self-reported on the monday.com partner profile.",
-    "lastVerified": "2026-10-06",
+    "notes": "No address published. Country self-reported on the monday.com partner profile. Mike Vinson, previously listed as Director of Sales, is from Riley Smith Group, a client quoted in a testimonial on the homepage.",
+    "lastVerified": "2026-12-04",
     "registrationsCheckedAt": "2026-10-06"
   },
   {
@@ -5809,9 +5805,22 @@
     "isMicrosoftPartner": false,
     "vendorIds": [],
     "legalName": "GRO3 PTY LTD",
-    "contactName": "Duncan Moore",
-    "contactTitle": null,
-    "alternativeContacts": [],
+    "contactName": "Stewart Bairstow",
+    "contactTitle": "Co-founder & CEO",
+    "alternativeContacts": [
+      {
+        "contactName": "Graham Hawkins",
+        "contactTitle": "Co-founder & Head of Growth"
+      },
+      {
+        "contactName": "Nicole Short",
+        "contactTitle": "Co-founder & COO"
+      },
+      {
+        "contactName": "Duncan Moore",
+        "contactTitle": null
+      }
+    ],
     "address": {
       "street": "3 Albert Coates Lane",
       "city": "Melbourne",
@@ -5851,6 +5860,10 @@
         "url": "https://gro3.com/"
       },
       {
+        "type": "about",
+        "url": "https://gro3.com/about"
+      },
+      {
         "type": "contact",
         "url": "https://gro3.com/contact-us"
       },
@@ -5867,8 +5880,8 @@
       }
     ],
     "locationFlag": null,
-    "notes": "City inferred from the street (Melbourne CBD). Contact name from the profile email duncan.moore@gro3.com.",
-    "lastVerified": "2026-10-06",
+    "notes": "City inferred from the street (Melbourne CBD). The three co-founders are named on the about page. Duncan Moore is only known from the monday.com partner profile email (duncan.moore@gro3.com); he is not named on the site and his role is not stated.",
+    "lastVerified": "2026-12-04",
     "registrationsCheckedAt": "2026-10-06"
   },
   {
@@ -8273,20 +8286,21 @@
     "isMicrosoftPartner": false,
     "vendorIds": [],
     "legalName": "INAYAH CONSULTING PTY LTD",
-    "contactName": "Ahmed Malik",
-    "contactTitle": "Founder",
-    "alternativeContacts": [
+    "contactName": "Paul Bharti",
+    "contactTitle": "Director",
+    "alternativeContacts": [],
+    "phones": [
       {
-        "contactName": "Paul",
-        "contactTitle": "Director & Solution Consultant"
+        "number": "+61 485 005 101",
+        "label": "Mobile"
       },
       {
-        "contactName": "Emily Chen",
-        "contactTitle": "CEO"
+        "number": "+61 2 5120 0101",
+        "label": "Office"
       }
     ],
     "address": {
-      "street": "L36, Gateway, 1 Macquarie Place",
+      "street": "Level 24, 300 Barangaroo Avenue, Barangaroo",
       "city": "Sydney",
       "region": "NSW",
       "postalCode": "2000",
@@ -8334,8 +8348,8 @@
       }
     ],
     "locationFlag": null,
-    "notes": null,
-    "lastVerified": "2026-10-06",
+    "notes": "Contact, address and phone numbers confirmed by Paul Bharti, Director, by email in December 2026. The site names him as Principal Consultant and Director.",
+    "lastVerified": "2026-12-04",
     "registrationsCheckedAt": "2026-10-06"
   },
   {

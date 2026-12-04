@@ -38,6 +38,14 @@
           {% endfor %}
         </dd>
       {% endif %}
+      {% if details and details.phones and details.phones.length %}
+        <dt class="text-gray-500">Phone</dt>
+        <dd>
+          {% for phone in details.phones %}
+            <div><a href="tel:{{ phone.number | replace(' ', '') }}" class="text-blue-600 hover:text-blue-800">{{ phone.number }}</a>{% if phone.label %} <span class="text-gray-600">({{ phone.label }})</span>{% endif %}</div>
+          {% endfor %}
+        </dd>
+      {% endif %}
       <dt class="text-gray-500">Address</dt>
       <dd>
         {% if detailsAddress.length %}

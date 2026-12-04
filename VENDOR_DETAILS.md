@@ -81,6 +81,8 @@ Both files share the company-details fields. Keep this field order.
   "alternativeContacts": [
     { "contactName": "Markus Müller", "contactTitle": "Managing Director" },
   ],
+  // optional; only numbers the company publishes or asks us to list
+  "phones": [{ "number": "+49 711 1234567", "label": "Office" }],
   "address": {
     // registered office / HQ; fill only what's confirmed
     "street": "Hagbergstrasse 11",
