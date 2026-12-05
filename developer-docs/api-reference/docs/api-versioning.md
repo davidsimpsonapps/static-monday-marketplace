@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-12-03T09:36:37.000Z
+updatedAt: 2026-12-04T15:51:26.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -173,8 +173,6 @@ Version names are not semantic but instead refer to the year and month in which 
 
 | Version name  | RC                 | Current (default)      | Maintenance        | Deprecated            |
 | :------------ | :----------------- | :--------------------- | :----------------- | :-------------------- |
-| `2024-10`     | July 1st, 2024     | October 1st, 2024      | January 15th, 2025 | February 15th, 2026   |
-| `2025-01`     | October 1st, 2024  | January 15th, 2025     | April 1st, 2025    | February 15th, 2026   |
 | `2025-04`     | January 15th, 2025 | April 1st, 2025        | July 1st, 2025     | *Not yet announced\** |
 | `2025-07`     | April 1st, 2025    | July 1st, 2025         | October 1st, 2025  | *Not yet announced\** |
 | `2025-10`     | July 1st, 2025     | October 1st, 2025      | January 15th, 2026 | *Not yet announced\** |
@@ -183,6 +181,7 @@ Version names are not semantic but instead refer to the year and month in which 
 | `2026-07`     | April 1st, 2026    | July 1st, 2026         | October 1st, 2026  | *Not yet announced\** |
 | **`2026-10`** | July 1st, 2026     | **October 26th, 2026** | January 15th, 2027 | *Not yet announced\** |
 | `2027-01`     | October 1st, 2026  | January 15th, 2027     | April 1st, 2027    | *Not yet announced\** |
+| `2027-04`     | October 26th, 2026 | April 1st, 2027        | July 1st, 2027     | *Not yet announced\** |
 
 *\*Each version deprecation will be announced at least six months in advance!*
 
@@ -265,7 +264,7 @@ API versioning differs across the board, so frequently used terms may mean somet
 | Unstable     | Indicates that a version cannot reliably be used in production. Addresses both breaking and non-breaking changes.                                                                                 |
 | Deprecated   | Indicates that a version is no longer supported. Any calls made to a deprecated version will use the *Maintenance version.*                                                                       |
 | Version name | The version's unique identifier (e.g., `2023-10`). The version name is required in your calls.                                                                                                    |
-| Version type | The type of version:`release-candidate`, `current`, or `maintenance`.                                                                                                                             |
+| Version type | The type of version:`release_candidate`, `current`, or `maintenance`.                                                                                                                             |
 
 # Troubleshooting
 

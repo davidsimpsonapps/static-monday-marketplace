@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-11-23T08:37:08.000Z
+updatedAt: 2026-12-01T14:10:24.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -1107,3 +1107,53 @@ const response = await mondayApiClient.request(query, variables);
 | :-------- | :---- | :---------------------------------------------------- |
 | board\_id | `ID!` | The board's unique identifier.                        |
 | view\_id  | `ID!` | The unique identifier of the deleted view to restore. |
+
+## Update view restriction type
+
+* **Required scope: `boards:read`**
+
+Sets who can see or customize a board view. Returns an object with a `changed` field.
+
+<Callout icon="🚧" theme="warn">
+  **Only available in API versions `2027-01` and later**
+</Callout>
+
+```graphql GraphQL
+mutation {
+  update_view_restriction_type(
+    board_id: 1234567890
+    view_id: 54321
+    rule_type: SEE
+    restriction_type: ONLY_ME
+  ) {
+    changed
+  }
+}
+```
+```json JSON
+{
+  "data": {
+    "update_view_restriction_type": {
+      "changed": true
+    }
+  },
+  "extensions": {
+    "request_id": "YOUR_REQUEST_ID"
+  }
+}
+```
+
+### Arguments
+
+| Argument          | Type                   | Description                                                                                                                                                                                                                          |
+| :---------------- | :--------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| board\_id         | `ID!`                  | The unique identifier of the board the view belongs to.                                                                                                                                                                              |
+| view\_id          | `ID!`                  | The view's unique identifier.                                                                                                                                                                                                        |
+| rule\_type        | `ViewRuleType!`        | Which rule to change: who can see, or who can customize, the view.<br />Supported values: `SEE` (who can see the view) and `CUSTOMIZE` (who can customize the view).                                                                 |
+| restriction\_type | `ViewRestrictionType!` | Who the rule applies to.<br />Supported values: `EVERYONE` (everyone with access to the board, the default), `ONLY_ME` (only the view creator) and `SPECIFIC_MEMBERS` (the selected members, users and teams, and the view creator). |
+
+### Fields
+
+| Field   | Type      | Description                                                                                      |
+| :------ | :-------- | :----------------------------------------------------------------------------------------------- |
+| changed | `Boolean` | Whether the restriction type was changed. Returns `false` if it already had the requested value. |
