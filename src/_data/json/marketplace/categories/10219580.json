@@ -4100,6 +4100,14 @@
     {
       "date": "2026-12-04",
       "marketplace_category_ids": []
+    },
+    {
+      "date": "2026-12-05",
+      "marketplace_category_ids": [
+        13,
+        7,
+        4
+      ]
     }
   ]
 }
