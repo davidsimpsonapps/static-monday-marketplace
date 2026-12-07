@@ -1,0 +1,452 @@
+---
+layout: base.njk
+title: "How concentrated is the monday.com marketplace?"
+description: "An independent analysis of how monday.com marketplace installs are shared between vendors: the share held by the largest developers, the long tail of small vendors, former vendors, partner tiers and who is growing."
+permalink: /ecosystem/marketplace/
+---
+{% set m = marketplaceConcentration %}
+{% set s = m.summary %}
+{% set accent = "#5559df" %}
+
+{# A single horizontal bar, sized as a percentage of its column. #}
+{% macro bar(value, max, label) %}
+  <div class="flex items-center gap-2" title="{{ label }}">
+    <div class="flex-1 bg-gray-100 rounded-sm h-2 min-w-[4rem]">
+      <div class="h-2 rounded-r" style="width: {{ (100 * value / max) if max else 0 }}%; background: {{ accent }};"></div>
+    </div>
+    <span class="tabular-nums text-right w-12">{{ value | percent }}%</span>
+  </div>
+{% endmacro %}
+
+  <div class="breadcrumb">
+    <span>
+      <a href="/" title="Home">
+        <svg viewBox="0 0 20 20" fill="currentColor" width="14" height="14" class="breadcrumbIcon_d94850cf8c"><path d="M9.56992 2.1408C9.82591 1.95307 10.1741 1.95307 10.4301 2.1408L17.7028 7.47413C17.8896 7.61113 18 7.82894 18 8.06061V16.7879C18 17.1895 17.6744 17.5152 17.2727 17.5152H11.9394C11.5377 17.5152 11.2121 17.1895 11.2121 16.7879V13.1515H8.78788V16.7879C8.78788 17.1895 8.46227 17.5152 8.06061 17.5152H2.72727C2.32561 17.5152 2 17.1895 2 16.7879V8.06061C2 7.82894 2.11037 7.61113 2.29719 7.47413L9.56992 2.1408ZM3.45455 8.42914V16.0606H7.33333V12.4242C7.33333 12.0226 7.65894 11.697 8.06061 11.697H11.9394C12.3411 11.697 12.6667 12.0226 12.6667 12.4242V16.0606H16.5455V8.42914L10 3.62914L3.45455 8.42914Z" fill="currentColor" fill-rule="evenodd" clip-rule="evenodd"></path></svg>
+      </a>
+    </span>
+    <span>
+      <svg viewBox="0 0 20 20" fill="currentColor" width="14" height="14" class="separatorIcon_3a648a2555" aria-hidden="true"><path d="M13.5303 9.46967L13 10L13.5303 10.5303C13.8232 10.2374 13.8232 9.76256 13.5303 9.46967ZM11.9393 10L5.46967 16.4697C5.17678 16.7626 5.17678 17.2374 5.46967 17.5303C5.76256 17.8232 6.23744 17.8232 6.53033 17.5303L13.5303 10.5303L13 10L13.5303 9.46967L6.53033 2.46967C6.23744 2.17678 5.76256 2.17678 5.46967 2.46967C5.17678 2.76256 5.17678 3.23744 5.46967 3.53033L11.9393 10Z" fill="currentColor" fill-rule="evenodd" clip-rule="evenodd"></path></svg>
+    </span>
+    <span>
+      <a href="/vendors/">Vendors</a>
+    </span>
+    <span>
+      <svg viewBox="0 0 20 20" fill="currentColor" width="14" height="14" class="separatorIcon_3a648a2555" aria-hidden="true"><path d="M13.5303 9.46967L13 10L13.5303 10.5303C13.8232 10.2374 13.8232 9.76256 13.5303 9.46967ZM11.9393 10L5.46967 16.4697C5.17678 16.7626 5.17678 17.2374 5.46967 17.5303C5.76256 17.8232 6.23744 17.8232 6.53033 17.5303L13.5303 10.5303L13 10L13.5303 9.46967L6.53033 2.46967C6.23744 2.17678 5.76256 2.17678 5.46967 2.46967C5.17678 2.76256 5.17678 3.23744 5.46967 3.53033L11.9393 10Z" fill="currentColor" fill-rule="evenodd" clip-rule="evenodd"></path></svg>
+    </span>
+    <span>
+      <a href="/ecosystem/marketplace/">Marketplace concentration</a>
+    </span>
+  </div>
+
+{% if not m %}
+  <p>The marketplace analysis could not be built from today's data.</p>
+{% else %}
+<div class="max-w-screen-md">
+
+  <h1 class="text-lg md:text-2xl font-semibold">How concentrated is the monday.com marketplace?</h1>
+
+  <p>
+    Is the monday.com marketplace dominated by a handful of established developers, or is there a healthy long tail of smaller businesses?
+    This page measures how the marketplace's <b>{{ s.totalInstalls | numberFormat }}</b> installs are shared between its
+    <b>{{ s.vendors | numberFormat }}</b> vendors, including <a href="/vendors/">former vendors</a> whose apps are all delisted.
+  </p>
+  <p class="text-sm text-gray-600">
+    Installs show how many monday.com accounts have an app installed. They measure reach, not revenue or customer value.
+    Figures are recalculated every time the site is built, from monday.com's data as of {{ m.historyTo | formatDate }}.
+    See <a href="#method">how this is calculated</a>.
+  </p>
+
+  {# ---------------------------------------------------------------- #}
+  <h2 id="headlines">At a glance</h2>
+
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-3 my-4 not-prose">
+    <div class="border border-gray-200 rounded-lg p-3">
+      <div class="text-2xl font-semibold tabular-nums">{{ s.top10 | percent }}%</div>
+      <div class="text-sm text-gray-600">of installs belong to the 10 largest vendors</div>
+    </div>
+    <div class="border border-gray-200 rounded-lg p-3">
+      <div class="text-2xl font-semibold tabular-nums">{{ s.vendorsFor50 }}</div>
+      <div class="text-sm text-gray-600">vendors account for half of all installs</div>
+    </div>
+    <div class="border border-gray-200 rounded-lg p-3">
+      <div class="text-2xl font-semibold tabular-nums">{{ s.longTailVendors }}</div>
+      <div class="text-sm text-gray-600">vendors have fewer than {{ m.thresholds.longTailInstalls }} installs</div>
+    </div>
+    <div class="border border-gray-200 rounded-lg p-3">
+      <div class="text-2xl font-semibold tabular-nums">{{ s.multiEstablishedVendors }}</div>
+      <div class="text-sm text-gray-600">vendors have two or more listed apps with {{ m.thresholds.establishedAppInstalls | numberFormat }}+ installs</div>
+    </div>
+  </div>
+
+  <ul>
+    <li>The largest vendor holds {{ s.top1 | percent }}% of installs, the top 5 hold {{ s.top5 | percent }}% and the top 20 hold {{ s.top20 | percent }}%.</li>
+    <li>{{ s.vendorsFor80 }} vendors account for 80% of installs and {{ s.vendorsFor90 }} for 90%. The other {{ s.vendors - s.vendorsFor90 }} share the remaining 10%.</li>
+    <li>The median vendor has {{ s.medianInstalls | numberFormat }} installs; the mean is {{ s.meanInstalls | numberFormat }}, pulled up by the largest vendors.</li>
+    <li>{{ s.formerVendors }} of the {{ s.vendors }} vendors ({{ (100 * s.formerVendors / s.vendors) | percent }}%) no longer have any listed apps. Their apps still hold {{ s.formerInstallShare | percent }}% of installs.</li>
+    <li>{{ s.anyEstablishedVendors }} vendors have at least one listed app with {{ m.thresholds.establishedAppInstalls | numberFormat }} or more installs.</li>
+  </ul>
+
+  {# ---------------------------------------------------------------- #}
+  <h2 id="concentration">How installs are shared</h2>
+
+  <p>
+    The curve shows the share of installs (up) held by the smallest vendors (across).
+    If every vendor had the same number of installs it would follow the dashed diagonal.
+    The further it sags below the diagonal, the more installs are concentrated in a few vendors.
+  </p>
+
+  <figure class="not-prose my-4">
+    <div class="flex gap-2">
+      <div class="text-xs text-gray-600 [writing-mode:vertical-rl] rotate-180 text-center">Share of installs</div>
+      <div class="flex-1">
+        <svg viewBox="-1 -1 102 102" class="w-full max-w-sm aspect-square block" role="img"
+             aria-label="Lorenz curve of installs by vendor. Gini coefficient {{ s.gini | round(2) }}.">
+          {% for g in [25, 50, 75] %}
+            <line x1="0" x2="100" y1="{{ 100 - g }}" y2="{{ 100 - g }}" stroke="#e5e7eb" stroke-width="0.4" />
+            <line y1="0" y2="100" x1="{{ g }}" x2="{{ g }}" stroke="#e5e7eb" stroke-width="0.4" />
+          {% endfor %}
+          <rect x="0" y="0" width="100" height="100" fill="none" stroke="#d1d5db" stroke-width="0.4" />
+          <line x1="0" y1="100" x2="100" y2="0" stroke="#9ca3af" stroke-width="0.5" stroke-dasharray="2 2" />
+          <polyline fill="none" stroke="{{ accent }}" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linejoin="round"
+                    points="{% for p in m.lorenz %}{{ p.x | round(2) }},{{ (100 - p.y) | round(2) }} {% endfor %}" />
+          {% for p in m.lorenz %}{% if loop.index0 % 10 == 0 or loop.last %}
+            <circle cx="{{ p.x | round(2) }}" cy="{{ (100 - p.y) | round(2) }}" r="3" fill="transparent">
+              <title>The smallest {{ p.x | round(0) }}% of vendors hold {{ p.y | percent }}% of installs</title>
+            </circle>
+          {% endif %}{% endfor %}
+        </svg>
+        <div class="flex justify-between max-w-sm text-xs text-gray-600 mt-1"><span>0%</span><span>Share of vendors, smallest first</span><span>100%</span></div>
+      </div>
+    </div>
+    <figcaption class="text-xs text-gray-600 mt-2">Gini coefficient {{ s.gini | round(2) }} (0 = installs shared equally, 1 = one vendor has them all).</figcaption>
+  </figure>
+
+  <div class="overflow-x-auto my-4">
+    <table class="text-sm w-full border-collapse">
+      <thead>
+        <tr class="border-b border-gray-300 text-left">
+          <th class="py-2 pr-4 font-semibold">Vendors, by installs</th>
+          <th class="py-2 font-semibold">Share of all installs</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for b in m.rankBands %}
+          <tr class="border-b border-gray-200">
+            <td class="py-2 pr-4 whitespace-nowrap">{{ b.label }}</td>
+            <td class="py-2">{{ bar(b.share, 100, b.label + ": " + (b.share | percent) + "% of installs") }}</td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+
+  <p>
+    The Herfindahl–Hirschman Index, which competition authorities use to measure market concentration, is <b>{{ s.hhi | round(0) }}</b> on a 0–10,000 scale.
+    Below 1,500 is normally treated as unconcentrated and above 2,500 as highly concentrated, which puts the marketplace as a whole
+    {% if s.hhi < 1500 %}in the unconcentrated range{% elif s.hhi <= 2500 %}in the moderately concentrated range{% else %}in the highly concentrated range{% endif %}.
+    Individual categories may look very different.
+  </p>
+
+  {# ---------------------------------------------------------------- #}
+  <h2 id="trend">Is it becoming more or less concentrated?</h2>
+
+  {% set t0 = m.trend[0] %}
+  {% set tN = m.trend | last %}
+  {% set W = 600 %}{% set H = 200 %}{% set yMax = m.trendTop10Max %}
+  {% set n = m.trend | length %}
+
+  <p>
+    Share of installs held by the 10 largest vendors at the start of each month, since daily tracking began on {{ m.historyFrom | formatDate }}.
+    It went from {{ t0.top10 | percent }}% on {{ t0.date | formatDate }} to {{ tN.top10 | percent }}% on {{ tN.date | formatDate }},
+    while the number of vendors with installs went from {{ t0.vendors }} to {{ tN.vendors }}.
+  </p>
+
+  <figure class="not-prose my-4">
+    <svg viewBox="-40 -10 {{ W + 50 }} {{ H + 40 }}" class="w-full block" role="img"
+         aria-label="Line chart: top 10 vendors' share of installs from {{ t0.top10 | percent }}% to {{ tN.top10 | percent }}%">
+      {% for g in range(0, yMax + 1, 10) %}
+        <line x1="0" x2="{{ W }}" y1="{{ H - H * g / yMax }}" y2="{{ H - H * g / yMax }}" stroke="#e5e7eb" stroke-width="1" />
+        <text x="-8" y="{{ H - H * g / yMax + 4 }}" text-anchor="end" font-size="11" fill="#6b7280">{{ g }}%</text>
+      {% endfor %}
+      <polyline fill="none" stroke="{{ accent }}" stroke-width="2" stroke-linejoin="round"
+                points="{% for t in m.trend %}{{ (W * loop.index0 / (n - 1)) | round(1) }},{{ (H - H * t.top10 / yMax) | round(1) }} {% endfor %}" />
+      {% for t in m.trend %}
+        {% set x = (W * loop.index0 / (n - 1)) | round(1) %}
+        {% set y = (H - H * t.top10 / yMax) | round(1) %}
+        {% if loop.first or loop.last %}
+          <circle cx="{{ x }}" cy="{{ y }}" r="4" fill="{{ accent }}" stroke="#fff" stroke-width="2" />
+          <text x="{{ x }}" y="{{ y - 10 }}" text-anchor="{{ 'start' if loop.first else 'end' }}" font-size="12" fill="#111827">{{ t.top10 | percent }}%</text>
+        {% endif %}
+        {% if loop.first or loop.last or t.date.slice(5, 7) == "01" or t.date.slice(5, 7) == "07" %}
+          <text x="{{ x }}" y="{{ H + 18 }}" text-anchor="{{ 'start' if loop.first else ('end' if loop.last else 'middle') }}" font-size="11" fill="#6b7280">{{ t.date.slice(0, 7) }}</text>
+        {% endif %}
+        <rect x="{{ x - W / (2 * (n - 1)) }}" y="0" width="{{ W / (n - 1) }}" height="{{ H }}" fill="transparent">
+          <title>{{ t.date | formatDate }}: top 10 hold {{ t.top10 | percent }}%, top 20 hold {{ t.top20 | percent }}%, {{ t.vendors }} vendors with installs</title>
+        </rect>
+      {% endfor %}
+    </svg>
+    <figcaption class="text-xs text-gray-600 mt-1">Top 10 vendors' share of installs. Hover for the monthly figures.</figcaption>
+  </figure>
+
+  <details class="my-4">
+    <summary class="cursor-pointer text-sm">Monthly figures</summary>
+    <div class="overflow-x-auto">
+      <table class="text-sm w-full border-collapse">
+        <thead>
+          <tr class="border-b border-gray-300 text-left">
+            <th class="py-2 pr-4 font-semibold">Date</th>
+            <th class="py-2 pr-4 font-semibold text-right">Vendors with installs</th>
+            <th class="py-2 pr-4 font-semibold text-right">Total installs</th>
+            <th class="py-2 pr-4 font-semibold text-right">Top 10 share</th>
+            <th class="py-2 pr-4 font-semibold text-right">Top 20 share</th>
+            <th class="py-2 font-semibold text-right">Gini</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for t in m.trend %}
+            <tr class="border-b border-gray-200 tabular-nums">
+              <td class="py-1 pr-4 whitespace-nowrap">{{ t.date | formatDate }}</td>
+              <td class="py-1 pr-4 text-right">{{ t.vendors }}</td>
+              <td class="py-1 pr-4 text-right">{{ t.total | numberFormat }}</td>
+              <td class="py-1 pr-4 text-right">{{ t.top10 | percent }}%</td>
+              <td class="py-1 pr-4 text-right">{{ t.top20 | percent }}%</td>
+              <td class="py-1 text-right">{{ t.gini | round(2) }}</td>
+            </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </details>
+
+  <p class="text-sm text-gray-600">
+    The two measures can move in opposite directions. The top 10's share falls when installs spread out among established vendors;
+    the Gini coefficient rises when many new vendors arrive with very few installs. Read together, they separate "the leaders are losing ground" from "the long tail is getting longer".
+  </p>
+
+  {# ---------------------------------------------------------------- #}
+  <h2 id="size">Vendors by size</h2>
+
+  <p>How many vendors fall into each install band, and what share of all installs that band holds.</p>
+
+  <div class="overflow-x-auto my-4">
+    <table class="text-sm w-full border-collapse">
+      <thead>
+        <tr class="border-b border-gray-300 text-left">
+          <th class="py-2 pr-4 font-semibold">Installs</th>
+          <th class="py-2 pr-4 font-semibold text-right">Vendors</th>
+          <th class="py-2 pr-4 font-semibold w-1/3">Share of vendors</th>
+          <th class="py-2 font-semibold w-1/3">Share of installs</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for b in m.installBands %}
+          <tr class="border-b border-gray-200">
+            <td class="py-2 pr-4 whitespace-nowrap">{{ b.label }}</td>
+            <td class="py-2 pr-4 text-right tabular-nums">{{ b.vendors }}</td>
+            <td class="py-2 pr-4">{{ bar(b.vendorShare, 100, b.vendors + " vendors") }}</td>
+            <td class="py-2">{{ bar(b.installShare, 100, (b.installs | numberFormat) + " installs") }}</td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+
+  {# ---------------------------------------------------------------- #}
+  <h2 id="portfolio">Product portfolios</h2>
+
+  <p>
+    Vendors grouped by how many apps they currently have listed. A vendor whose apps are all delisted appears as a former vendor;
+    its installs are those still recorded against its delisted apps.
+  </p>
+
+  <div class="overflow-x-auto my-4">
+    <table class="text-sm w-full border-collapse">
+      <thead>
+        <tr class="border-b border-gray-300 text-left">
+          <th class="py-2 pr-4 font-semibold">Listed apps</th>
+          <th class="py-2 pr-4 font-semibold text-right">Vendors</th>
+          <th class="py-2 pr-4 font-semibold w-1/3">Share of vendors</th>
+          <th class="py-2 font-semibold w-1/3">Share of installs</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for b in m.appCountBands %}
+          <tr class="border-b border-gray-200">
+            <td class="py-2 pr-4 whitespace-nowrap">{{ b.label }}</td>
+            <td class="py-2 pr-4 text-right tabular-nums">{{ b.vendors }}</td>
+            <td class="py-2 pr-4">{{ bar(b.vendorShare, 100, b.vendors + " vendors") }}</td>
+            <td class="py-2">{{ bar(b.installShare, 100, (b.installs | numberFormat) + " installs") }}</td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+
+  {# ---------------------------------------------------------------- #}
+  <h2 id="tiers">Marketplace partner tiers</h2>
+
+  <p>
+    monday.com ranks some vendors as Bronze to Platinum marketplace partners. Tier reflects monday.com's own programme criteria, not install count alone.
+  </p>
+
+  <div class="overflow-x-auto my-4">
+    <table class="text-sm w-full border-collapse">
+      <thead>
+        <tr class="border-b border-gray-300 text-left">
+          <th class="py-2 pr-4 font-semibold">Tier</th>
+          <th class="py-2 pr-4 font-semibold text-right">Vendors</th>
+          <th class="py-2 pr-4 font-semibold text-right">Median installs</th>
+          <th class="py-2 font-semibold w-1/3">Share of installs</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for t in m.tiers %}
+          <tr class="border-b border-gray-200">
+            <td class="py-2 pr-4 whitespace-nowrap">{{ t.label }}</td>
+            <td class="py-2 pr-4 text-right tabular-nums">{{ t.vendors }}</td>
+            <td class="py-2 pr-4 text-right tabular-nums">{{ t.medianInstalls | numberFormat }}</td>
+            <td class="py-2">{{ bar(t.installShare, 100, (t.installs | numberFormat) + " installs") }}</td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+
+  {# ---------------------------------------------------------------- #}
+  <h2 id="cohorts">Vendors by year they joined</h2>
+
+  <p>
+    Grouped by the year each vendor account was created on the marketplace. Older vendors have had longer to build installs,
+    so compare medians within a year rather than across years.
+  </p>
+
+  <div class="overflow-x-auto my-4">
+    <table class="text-sm w-full border-collapse">
+      <thead>
+        <tr class="border-b border-gray-300 text-left">
+          <th class="py-2 pr-4 font-semibold">Joined</th>
+          <th class="py-2 pr-4 font-semibold text-right">Vendors</th>
+          <th class="py-2 pr-4 font-semibold text-right">Still listed</th>
+          <th class="py-2 pr-4 font-semibold text-right">Former</th>
+          <th class="py-2 pr-4 font-semibold text-right">Median installs</th>
+          <th class="py-2 font-semibold w-1/4">Share of installs</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for c in m.cohorts %}
+          <tr class="border-b border-gray-200">
+            <td class="py-2 pr-4">{{ c.year }}</td>
+            <td class="py-2 pr-4 text-right tabular-nums">{{ c.vendors }}</td>
+            <td class="py-2 pr-4 text-right tabular-nums">{{ c.active }}</td>
+            <td class="py-2 pr-4 text-right tabular-nums">{{ c.former }} <span class="text-gray-500">({{ (100 * c.former / c.vendors) | round(0) }}%)</span></td>
+            <td class="py-2 pr-4 text-right tabular-nums">{{ c.medianInstalls | numberFormat }}</td>
+            <td class="py-2">{{ bar(c.installShare, 100, (c.installs | numberFormat) + " installs") }}</td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+
+  {# ---------------------------------------------------------------- #}
+  <h2 id="momentum">Who is growing</h2>
+
+  {% set mo = m.momentum365 or m.momentum90 %}
+  {% set moLabel = "12 months" if m.momentum365 else "90 days" %}
+  <p>
+    Net change in installs over the last {{ moLabel }} ({{ (m.date365 or m.date90) | formatDate }} to {{ m.historyTo | formatDate }}).
+    Installs are net of uninstalls, so a vendor can shrink.
+  </p>
+
+  <ul>
+    <li>The marketplace gained a net {{ mo.netChange | numberFormat }} installs.</li>
+    <li>{{ mo.growing }} vendors grew, {{ mo.flat }} were unchanged and {{ mo.shrinking }} shrank.</li>
+    <li>The 10 fastest-growing vendors took {{ mo.top10GrowthShare | percent }}% of all growth, compared with the {{ s.top10 | percent }}% of installs the 10 largest hold.
+      {% set gap = mo.top10GrowthShare - s.top10 %}
+      {% if gap > 2 %}Growth is more concentrated than installs.{% elif gap < -2 %}Growth is less concentrated than installs.{% else %}Growth is about as concentrated as installs.{% endif %}</li>
+    {% if m.momentum365 %}
+      <li>Over the last 90 days: net {{ m.momentum90.netChange | numberFormat }} installs; {{ m.momentum90.growing }} vendors grew and {{ m.momentum90.shrinking }} shrank.</li>
+    {% endif %}
+  </ul>
+
+  <div class="overflow-x-auto my-4">
+    <table class="text-sm w-full border-collapse">
+      <thead>
+        <tr class="border-b border-gray-300 text-left">
+          <th class="py-2 pr-4 font-semibold">Fastest-growing vendors, {{ moLabel }}</th>
+          <th class="py-2 pr-4 font-semibold text-right">Net change</th>
+          <th class="py-2 font-semibold text-right">Installs now</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for v in mo.topGrowers %}
+          <tr class="border-b border-gray-200">
+            <td class="py-2 pr-4"><a href="/vendors/{{ v.id }}/">{{ v.name }}</a></td>
+            <td class="py-2 pr-4 text-right tabular-nums">+{{ v.change | numberFormat }}</td>
+            <td class="py-2 text-right tabular-nums">{{ v.installs | numberFormat }}</td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+
+  {# ---------------------------------------------------------------- #}
+  <h2 id="largest">The 20 largest vendors</h2>
+
+  <div class="overflow-x-auto my-4">
+    <table class="text-sm w-full border-collapse">
+      <thead>
+        <tr class="border-b border-gray-300 text-left">
+          <th class="py-2 pr-2 font-semibold text-right">#</th>
+          <th class="py-2 pr-4 font-semibold">Vendor</th>
+          <th class="py-2 pr-4 font-semibold text-right">Listed apps</th>
+          <th class="py-2 pr-4 font-semibold text-right">Installs</th>
+          <th class="py-2 pr-4 font-semibold text-right">Share</th>
+          <th class="py-2 pr-4 font-semibold text-right">Cumulative</th>
+          <th class="py-2 font-semibold text-right">{{ moLabel }}</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for v in m.topVendors %}
+          {% set ch = v.change365 if m.momentum365 else v.change90 %}
+          <tr class="border-b border-gray-200 tabular-nums">
+            <td class="py-2 pr-2 text-right">{{ v.rank }}</td>
+            <td class="py-2 pr-4"><a href="/vendors/{{ v.id }}/">{{ v.name }}</a>{% if v.tier %} <span class="text-xs text-gray-500">{{ v.tierName }}</span>{% endif %}</td>
+            <td class="py-2 pr-4 text-right">{{ v.listedApps }}</td>
+            <td class="py-2 pr-4 text-right">{{ v.installs | numberFormat }}</td>
+            <td class="py-2 pr-4 text-right">{{ v.share | percent }}%</td>
+            <td class="py-2 pr-4 text-right">{{ v.cumulativeShare | percent }}%</td>
+            <td class="py-2 text-right">{{ "+" if ch > 0 }}{{ ch | numberFormat }}</td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+
+  {# ---------------------------------------------------------------- #}
+  <h2 id="data">Download the data</h2>
+
+  <ul>
+    <li><a href="/ecosystem/marketplace-vendors.csv">Vendors (CSV)</a>: one row per vendor, with installs, apps, tier, join date and net change.</li>
+    <li><a href="/ecosystem/marketplace.json">Full analysis (JSON)</a>: every figure on this page, plus the per-vendor rows.</li>
+  </ul>
+
+  {# ---------------------------------------------------------------- #}
+  <h2 id="method">How this is calculated</h2>
+
+  <ul>
+    <li><b>Vendors:</b> every vendor in monday.com's public marketplace feed with at least one install, the same list as the <a href="/vendors/">vendors page</a>. A small number of vendors are excluded from this site.</li>
+    <li><b>Installs:</b> the install count monday.com publishes for each vendor. Install counts are net of uninstalls and are a measure of reach. They don't show revenue, paid seats or usage.</li>
+    <li><b>Former vendor:</b> a vendor all of whose apps are delisted (no longer in any marketplace category). Their installs stay in the totals because those accounts still have the apps installed.</li>
+    <li><b>Listed app:</b> an app that appears in at least one marketplace category. An app counts as <b>established</b> for the portfolio figures if it has {{ m.thresholds.establishedAppInstalls | numberFormat }} or more installs.</li>
+    <li><b>Trend and growth:</b> worked out from the daily install count of every app, recorded by this site since {{ m.historyFrom | formatDate }}, and attributed to each app's current vendor. An app that changed hands counts towards its current owner throughout.</li>
+    <li><b>Join year:</b> the date monday.com records for the vendor account, which may be earlier than its first published app.</li>
+    <li><b>Concentration measures:</b> the share of the top N vendors, the <a href="https://en.wikipedia.org/wiki/Gini_coefficient" target="_blank" rel="noopener">Gini coefficient</a> and the <a href="https://en.wikipedia.org/wiki/Herfindahl%E2%80%93Hirschman_index" target="_blank" rel="noopener">Herfindahl–Hirschman Index</a>, all calculated across the whole marketplace. Concentration within a single category can be much higher.</li>
+    <li><b>Groups:</b> each marketplace vendor account is counted separately. Brands that belong to the same company group are not yet combined, so the share held by the largest businesses may be understated.</li>
+  </ul>
+
+  <p class="text-sm text-gray-600">
+    This site is not affiliated with monday.com. It is run by <a href="/vendors/10000034/">David Simpson Apps</a>, which is itself a marketplace vendor and appears in these figures.
+  </p>
+
+</div>
+{% endif %}

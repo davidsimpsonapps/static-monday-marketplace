@@ -1,0 +1,9 @@
+---
+permalink: /ecosystem/marketplace-vendors.csv
+eleventyExcludeFromCollections: true
+---
+{%- set m = marketplaceConcentration -%}
+rank,vendor_id,name,tier,joined,installs,share_pct,cumulative_share_pct,listed_apps,delisted_apps,established_apps,former_vendor,net_change_90d,net_change_365d
+{% for v in m.vendors -%}
+{{ v.rank }},{{ v.id }},"{{ v.name | replace('"', '""') | safe }}",{{ v.tierName }},{{ v.createdAt }},{{ v.installs }},{{ v.share | round(3) }},{{ v.cumulativeShare | round(3) }},{{ v.listedApps }},{{ v.delistedApps }},{{ v.establishedApps }},{{ v.former }},{{ v.change90 }},{{ v.change365 if v.change365 !== null }}
+{% endfor -%}

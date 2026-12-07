@@ -406,6 +406,12 @@ module.exports = async function (eleventyConfig) {
     return parseInt(num).toLocaleString();
   });
 
+  // A percentage to a fixed number of decimal places (35.7, 39.0), so figures
+  // side by side line up.
+  eleventyConfig.addFilter("percent", function (num, digits = 1) {
+    return Number.isFinite(Number(num)) ? Number(num).toFixed(digits) : "–";
+  });
+
   // Ratings need formatting as some of the data is dirty
   eleventyConfig.addFilter("formatRating", function (num) {
     num = parseFloat(num);
