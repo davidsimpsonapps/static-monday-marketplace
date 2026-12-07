@@ -1,0 +1,319 @@
+---
+layout: base.njk
+title: "How we verify companies"
+description: "The methodology behind the Company Details on vendor and partner pages: which official registers are searched in each country, how trading names are matched to legal entities, how registered-agent addresses and offshore companies are flagged, and how to request a correction."
+permalink: /about/company-verification/
+registers:
+  - { cc: "AU", country: "Australia", name: "ABN Lookup (Australian Business Register)", url: "https://abr.business.gov.au/", gives: "ABN, entity name, status, state and postcode" }
+  - { cc: "BE", country: "Belgium", name: "KBO/BCE Crossroads Bank for Enterprises", url: "https://kbopub.economie.fgov.be/kbopub/zoeknummerform.html", gives: "Enterprise number, registered seat, legal form, directors" }
+  - { cc: "BR", country: "Brazil", name: "Receita Federal CNPJ (via BrasilAPI)", url: "https://brasilapi.com.br/", gives: "CNPJ, status, address, partners (needs the CNPJ, usually from the site footer)" }
+  - { cc: "CZ", country: "Czech Republic", name: "ARES", url: "https://ares.gov.cz/", gives: "IČO, address, directors" }
+  - { cc: "DK", country: "Denmark", name: "CVR Central Business Register (via cvrapi.dk)", url: "https://datacvr.virk.dk/", gives: "CVR number, company form, status, address" }
+  - { cc: "EE", country: "Estonia", name: "e-Business Register (e-Äriregister)", url: "https://ariregister.rik.ee/eng", gives: "Registry code, legal address" }
+  - { cc: "FI", country: "Finland", name: "PRH / YTJ Finnish Trade Register", url: "https://tietopalvelu.ytj.fi/", gives: "Business ID, address, company form" }
+  - { cc: "FR", country: "France", name: "Annuaire des Entreprises (SIREN)", url: "https://annuaire-entreprises.data.gouv.fr/", gives: "SIREN, status, registered office, directors" }
+  - { cc: "DE", country: "Germany", name: "Unternehmensregister", url: "https://www.unternehmensregister.de/en", gives: "Legal name, seat, register court and HRB/HRA number, EUID, former names" }
+  - { cc: "IN", country: "India", name: "MCA company master data (via the Falconebiz mirror)", url: "https://www.mca.gov.in/", gives: "CIN/LLPIN, status, Registrar of Companies, incorporation date, registered address, directors" }
+  - { cc: "IL", country: "Israel", name: "Israeli Registrar of Companies (data.gov.il)", url: "https://data.gov.il/dataset/ica_companies", gives: "Company number, status, registered address" }
+  - { cc: "LV", country: "Latvia", name: "Register of Enterprises (Uzņēmumu reģistrs) open data", url: "https://data.gov.lv/dati/eng/dataset/uz", gives: "Registration number, legal form, status, legal address" }
+  - { cc: "NL", country: "Netherlands", name: "KvK Dutch Business Register", url: "https://www.kvk.nl/en/search/", gives: "KvK number, legal form, visiting address, trade names" }
+  - { cc: "NO", country: "Norway", name: "Brønnøysund Register Centre", url: "https://www.brreg.no/", gives: "Organisation number, address, roles (directors)" }
+  - { cc: "PK", country: "Pakistan", name: "SECP company name search", url: "https://eservices.secp.gov.pk/eServices/NameSearch.jsp", gives: "Registration number and date, status, registry office" }
+  - { cc: "PL", country: "Poland", name: "KRS National Court Register", url: "https://ekrs.ms.gov.pl/", gives: "KRS number, status, registered address (looked up by KRS number only)" }
+  - { cc: "SG", country: "Singapore", name: "ACRA corporate entities (data.gov.sg)", url: "https://data.gov.sg/collections/2/view", gives: "UEN, status, company type, registered address" }
+  - { cc: "SK", country: "Slovakia", name: "RPO Register of Legal Entities and the ORSR Business Register", url: "https://www.orsr.sk/", gives: "IČO, address, register entry, managing directors" }
+  - { cc: "CH", country: "Switzerland", name: "Zefix", url: "https://www.zefix.ch/en/search/entity/welcome", gives: "UID, seat, link to the cantonal register excerpt" }
+  - { cc: "GB", country: "United Kingdom", name: "Companies House", url: "https://find-and-update.company-information.service.gov.uk/", gives: "Company number, status, registered office, officers and persons with significant control, with their country of residence and nationality" }
+---
+
+{% set s = companyVerificationStats %}
+ 
+  <div class="breadcrumb">
+    <span>
+      <a href="/" title="Home">
+        <svg viewBox="0 0 20 20" fill="currentColor" width="14" height="14" class="breadcrumbIcon_d94850cf8c"><path d="M9.56992 2.1408C9.82591 1.95307 10.1741 1.95307 10.4301 2.1408L17.7028 7.47413C17.8896 7.61113 18 7.82894 18 8.06061V16.7879C18 17.1895 17.6744 17.5152 17.2727 17.5152H11.9394C11.5377 17.5152 11.2121 17.1895 11.2121 16.7879V13.1515H8.78788V16.7879C8.78788 17.1895 8.46227 17.5152 8.06061 17.5152H2.72727C2.32561 17.5152 2 17.1895 2 16.7879V8.06061C2 7.82894 2.11037 7.61113 2.29719 7.47413L9.56992 2.1408ZM3.45455 8.42914V16.0606H7.33333V12.4242C7.33333 12.0226 7.65894 11.697 8.06061 11.697H11.9394C12.3411 11.697 12.6667 12.0226 12.6667 12.4242V16.0606H16.5455V8.42914L10 3.62914L3.45455 8.42914Z" fill="currentColor" fill-rule="evenodd" clip-rule="evenodd"></path></svg>
+      </a>
+    </span>
+    <span>
+      <svg viewBox="0 0 20 20" fill="currentColor" width="14" height="14" class="separatorIcon_3a648a2555" aria-hidden="true"><path d="M13.5303 9.46967L13 10L13.5303 10.5303C13.8232 10.2374 13.8232 9.76256 13.5303 9.46967ZM11.9393 10L5.46967 16.4697C5.17678 16.7626 5.17678 17.2374 5.46967 17.5303C5.76256 17.8232 6.23744 17.8232 6.53033 17.5303L13.5303 10.5303L13 10L13.5303 9.46967L6.53033 2.46967C6.23744 2.17678 5.76256 2.17678 5.46967 2.46967C5.17678 2.76256 5.17678 3.23744 5.46967 3.53033L11.9393 10Z" fill="currentColor" fill-rule="evenodd" clip-rule="evenodd"></path></svg>
+    </span>
+    <span>
+      <a href="/about/">About</a>
+    </span>
+    <span>
+      <svg viewBox="0 0 20 20" fill="currentColor" width="14" height="14" class="separatorIcon_3a648a2555" aria-hidden="true"><path d="M13.5303 9.46967L13 10L13.5303 10.5303C13.8232 10.2374 13.8232 9.76256 13.5303 9.46967ZM11.9393 10L5.46967 16.4697C5.17678 16.7626 5.17678 17.2374 5.46967 17.5303C5.76256 17.8232 6.23744 17.8232 6.53033 17.5303L13.5303 10.5303L13 10L13.5303 9.46967L6.53033 2.46967C6.23744 2.17678 5.76256 2.17678 5.46967 2.46967C5.17678 2.76256 5.17678 3.23744 5.46967 3.53033L11.9393 10Z" fill="currentColor" fill-rule="evenodd" clip-rule="evenodd"></path></svg>
+    </span>
+    <span>
+      <a href="/about/company-verification/">Company verification</a>
+    </span>
+  </div>
+
+<div class="max-w-screen-md">
+
+  <h1 class="text-lg md:text-2xl font-semibold">How we verify companies</h1>
+
+  <p>
+    Every <a href="/vendors/">vendor</a> and <a href="/partners/">partner</a> page has a <b>Company Details</b> section:
+    the legal entity behind the listing, where it is based, who runs it and where each fact came from.
+    Some listings also carry a warning badge when a company presents itself as based in one country but appears to be based in another.
+    This page explains how that information is collected, what it does and doesn't prove, and how to get it corrected.
+  </p>
+
+  <p>
+    This site is not affiliated with monday.com. The company details are our own research, collected from public sources
+    with scripts and AI-assisted web research. They can be wrong or out of date: companies move, rename and change directors.
+    Treat them as a starting point for your own due diligence, not as a legal or credit check.
+  </p>
+
+  <h2 id="scope">What is covered</h2>
+
+  <ul>
+    <li><b>Partners:</b> every company in the monday.com partner directory, at every tier.</li>
+    <li><b>Vendors:</b> every marketplace vendor in the monday.com partner program (Bronze to Platinum), every other vendor with more than 100 installs, and any vendor that is also a partner.</li>
+  </ul>
+
+  <div class="overflow-x-auto my-4">
+    <table class="text-sm w-full border-collapse">
+      <thead>
+        <tr class="border-b border-gray-300 text-left">
+          <th class="py-2 pr-4 font-semibold"></th>
+          <th class="py-2 pr-4 font-semibold text-right">Vendors</th>
+          <th class="py-2 font-semibold text-right">Partners</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="border-b border-gray-200"><td class="py-2 pr-4">Researched</td><td class="py-2 pr-4 text-right">{{ s.vendors.total }}</td><td class="py-2 text-right">{{ s.partners.total }}</td></tr>
+        <tr class="border-b border-gray-200"><td class="py-2 pr-4">Country established</td><td class="py-2 pr-4 text-right">{{ s.vendors.withCountry }}</td><td class="py-2 text-right">{{ s.partners.withCountry }}</td></tr>
+        <tr class="border-b border-gray-200"><td class="py-2 pr-4">Street address published</td><td class="py-2 pr-4 text-right">{{ s.vendors.withStreet }}</td><td class="py-2 text-right">{{ s.partners.withStreet }}</td></tr>
+        <tr class="border-b border-gray-200"><td class="py-2 pr-4">Checked against company registers</td><td class="py-2 pr-4 text-right">{{ s.vendors.registerChecked }}</td><td class="py-2 text-right">{{ s.partners.registerChecked }}</td></tr>
+        <tr class="border-b border-gray-200"><td class="py-2 pr-4">Live registration found</td><td class="py-2 pr-4 text-right">{{ s.vendors.registered }}</td><td class="py-2 text-right">{{ s.partners.registered }}</td></tr>
+        <tr class="border-b border-gray-200"><td class="py-2 pr-4 pl-4 text-gray-600">of which in a national register</td><td class="py-2 pr-4 text-right text-gray-600">{{ s.vendors.registeredOfficial }}</td><td class="py-2 text-right text-gray-600">{{ s.partners.registeredOfficial }}</td></tr>
+        <tr class="border-b border-gray-200"><td class="py-2 pr-4">Checked, no matching registration found</td><td class="py-2 pr-4 text-right">{{ s.vendors.checkedNoMatch }}</td><td class="py-2 text-right">{{ s.partners.checkedNoMatch }}</td></tr>
+        <tr><td class="py-2 pr-4">Last researched</td><td class="py-2 pr-4 text-right whitespace-nowrap">{{ s.vendors.oldestVerified | formatDate }} – {{ s.vendors.newestVerified | formatDate }}</td><td class="py-2 text-right whitespace-nowrap">{{ s.partners.oldestVerified | formatDate }} – {{ s.partners.newestVerified | formatDate }}</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="text-xs text-gray-500">These figures are recalculated every time the site is built.</p>
+
+  <h2 id="process">The research process</h2>
+
+  <p>Each company goes through the same steps, in this order. Each step usually fills in more than the one before.</p>
+
+  <ol>
+    <li><b>The monday.com listing.</b> Partner profiles give a self-reported country and a list of staff with job titles. Vendor listings give a website and a support email. These are claims, not evidence, and are checked in the steps that follow.</li>
+    <li><b>The company's own website.</b> We read the imprint, legal notice, privacy policy, terms, about and contact pages. These usually name the legal entity, its registered office and sometimes a company number. German, Austrian and Swiss companies must publish an imprint; Polish companies must publish their KRS number.</li>
+    <li><b>Official company registers</b> for the country the company appears to be in (see <a href="#registers">the registers searched</a>). Registered name, number, status, registered office and, where published, directors are recorded.</li>
+    <li><b>Secondary sources:</b> LinkedIn company and founder profiles, D-U-N-S, Crunchbase, press coverage, and the same developer's listings on other marketplaces (Atlassian, Shopify).</li>
+    <li><b>Domain registration (WHOIS)</b> only as a last resort for a country, ignoring privacy services whose own address appears as the registrant.</li>
+  </ol>
+
+  <h2 id="registers">Registers searched, by country</h2>
+
+  <p>
+    Companies in these countries are looked up directly in the country's own register, or in an official open-data copy of it.
+    Every register record we use is linked from the company's page as a numbered source, with the company number.
+  </p>
+
+  <div class="overflow-x-auto my-4">
+    <table class="text-sm w-full border-collapse">
+      <thead>
+        <tr class="border-b border-gray-300 text-left">
+          <th class="py-2 pr-4 font-semibold">Country</th>
+          <th class="py-2 pr-4 font-semibold">Register</th>
+          <th class="py-2 font-semibold">What it gives us</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for r in registers %}
+          <tr class="border-b border-gray-200 align-top">
+            <td class="py-2 pr-4 whitespace-nowrap">{{ r.country }}</td>
+            <td class="py-2 pr-4"><a href="{{ r.url }}" target="_blank" rel="nofollow noreferrer noopener">{{ r.name }}</a></td>
+            <td class="py-2 text-gray-700">{{ r.gives }}</td>
+          </tr>
+        {% endfor %}
+        <tr class="align-top">
+          <td class="py-2 pr-4">Everywhere else</td>
+          <td class="py-2 pr-4"><a href="https://opencorporates.com/" target="_blank" rel="nofollow noreferrer noopener">OpenCorporates</a></td>
+          <td class="py-2 text-gray-700">An aggregator of official registers, used for the United States (searched across every state), Canada (federal and provincial), Hong Kong, Sweden, New Zealand, Japan and the rest. For US companies it also shows the registered agent, which matters for the <a href="#addresses">address checks</a>.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>
+    Registrations found through OpenCorporates are labelled as such on the page, so you can tell them apart from a direct register lookup.
+    A company's register check is repeated once it is more than a year old.
+  </p>
+
+  <h2 id="matching">Matching a trading name to a legal entity</h2>
+
+  <p>
+    Most companies trade under a brand that differs from their registered name. A register record is only accepted as the company's own when one of these holds:
+  </p>
+
+  <ul>
+    <li>the company number or tax ID is published on the company's own website or legal pages, and the register record has that number; or</li>
+    <li>the registered name is an <b>exact</b> match for the legal name given on the company's website, or for its brand name, ignoring only punctuation, accents and legal-form words (Ltd, GmbH, LLC, Sp. z o.o., Pty and so on); or</li>
+    <li>the register lists the brand as one of the company's registered trade names.</li>
+  </ul>
+
+  <p>
+    Close or partial matches are never accepted automatically. When several companies share a name (for example "Codex Group International" and "Codex Solutions International"),
+    or a US company is registered in more than one state, the lookup stops and the match is decided by hand from other evidence, such as the registered address or the directors.
+    A brand that belongs to a group is recorded against the group company, with an explanation in the notes.
+  </p>
+
+  <h2 id="verified">What counts as a verified company</h2>
+
+  <p>The Company Details section shows one of three outcomes:</p>
+
+  <ul>
+    <li><b>Registered.</b> At least one live registration matched as described above. The page shows the register, company number, legal form, status and registered address, linked to the register.</li>
+    <li><b>No matching registration found.</b> The registers for the company's country were searched and nothing matched. The page shows the date of the check.</li>
+    <li><b>Not yet checked.</b> No register search has been run, usually because the country is only covered through OpenCorporates and is waiting in the queue, or because the country is unknown.</li>
+  </ul>
+
+  <p>
+    <b>Not finding a registration does not prove that a business is unregistered.</b> Common reasons for a genuine company not to match:
+  </p>
+
+  <ul>
+    <li>it trades under a name that differs from its registered name, and doesn't publish the registered name;</li>
+    <li>it operates as a sole trader, freelancer or partnership, which many countries don't record in a searchable company register (German GbRs, for example);</li>
+    <li>the listing belongs to a regional office or brand of a group registered elsewhere;</li>
+    <li>it is registered in a different country from the one it appears to be in;</li>
+    <li>the register itself has gaps: recent renames, names held only in local script, or registers that can only be searched by number.</li>
+  </ul>
+
+  <h3 id="confidence" class="mt-8 mb-4 font-semibold">How much weight to give each fact</h3>
+
+  <p>Each fact on a company's page comes with numbered source links. The type of source tells you how much it can be relied on:</p>
+
+  <div class="overflow-x-auto my-4">
+    <table class="text-sm w-full border-collapse">
+      <thead>
+        <tr class="border-b border-gray-300 text-left">
+          <th class="py-2 pr-4 font-semibold">Confidence</th>
+          <th class="py-2 font-semibold">Evidence</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="border-b border-gray-200 align-top"><td class="py-2 pr-4 font-medium">High</td><td class="py-2">A live record in a national company register, matched by company number or exact name; or details confirmed in writing by the company itself, which the notes say.</td></tr>
+        <tr class="border-b border-gray-200 align-top"><td class="py-2 pr-4 font-medium">Good</td><td class="py-2">A record found through OpenCorporates; or the legal entity and registered office named in the company's own imprint or legal pages.</td></tr>
+        <tr class="border-b border-gray-200 align-top"><td class="py-2 pr-4 font-medium">Moderate</td><td class="py-2">About and team pages, LinkedIn profiles, press coverage, other marketplace listings, and the self-reported country on the monday.com partner profile.</td></tr>
+        <tr class="align-top"><td class="py-2 pr-4 font-medium">Low</td><td class="py-2">A country inferred indirectly, in this order of reliability: a governing-law clause in the terms, the legal form (OÜ, Pty Ltd, Sp. z o.o.…), phone country codes, a country-code domain, and the WHOIS registrant. The notes always say when a country was inferred this way.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>
+    A country is never inferred from a person's name. Names quoted in client testimonials are not used as company contacts.
+    Each page shows when the company was last researched and, separately, when its registers were last checked.
+  </p>
+
+  <h2 id="addresses">Registered-agent addresses and virtual offices</h2>
+
+  <p>
+    Many companies, especially non-US developers with a US company, publish only the address of a registered agent or a mail-forwarding service.
+    These addresses are shared by thousands of unrelated companies and say nothing about where the team works. We look out for:
+  </p>
+
+  <ul>
+    <li>US registered-agent addresses, such as 30 N Gould St, Sheridan, WY; 1007 N Orange St and 2810 N Church St, Wilmington, DE; 8 The Green, Dover, DE; and 2105 Vista Oeste NW, Albuquerque, NM;</li>
+    <li>private mailbox (PMB) numbers and suites in the five-figure range;</li>
+    <li>UK registered-office services, such as 128 City Road, London EC1V and 71–75 Shelton Street, London WC2H, and accountants' or law firms' addresses shared by many companies;</li>
+    <li>the registered agent named in US state registers. A company registered in Wyoming, Delaware or New Mexico with a commercial registered agent and no other presence is a strong signal for the offshore check below.</li>
+  </ul>
+
+  <p>
+    A registered-agent address on its own is <b>not</b> treated as a warning sign. Plenty of genuine local companies use one, so it is recorded in the notes without a badge.
+    The exception is a small list of addresses so heavily used by shell companies that any company giving one gets a red badge. At present that list is just 30 N Gould St, Sheridan, WY.
+  </p>
+
+  <h2 id="offshore">How overseas operations are inferred</h2>
+
+  <p>
+    Every company with a US or UK address is checked for signs that the team is actually based elsewhere. The evidence we look for:
+  </p>
+
+  <ul>
+    <li>officers and persons with significant control at Companies House whose country of residence or nationality is elsewhere;</li>
+    <li>a foreign parent or operating company named in the legal pages or terms;</li>
+    <li>phone numbers with a non-US or non-UK country code;</li>
+    <li>offices or team members listed abroad on the company's own site;</li>
+    <li>founders' LinkedIn locations;</li>
+    <li>the same developer's listings on other marketplaces;</li>
+    <li>a search of the registers in the country the evidence points to (for example India, Pakistan or Ukraine).</li>
+  </ul>
+
+  <p>
+    A <b>foreign group's genuine local subsidiary</b> (say, an Israeli company's UK limited company) is noted but not flagged.
+    A <b>local shell for a company run entirely elsewhere</b> is flagged.
+  </p>
+
+  <h3 class="mt-8 mb-4 font-semibold">The badges</h3>
+
+  <ul>
+    <li>
+      <b class="text-red-700">Red badge:</b> the company presents itself as based in one country but the evidence shows it is based in another.
+      The page names both countries, and the published address is moved to where the company is really based, with the presented address kept under "Other Addresses".
+      Currently {{ s.vendors.offshoreMoved }} vendors and {{ s.partners.offshoreMoved }} partners.
+      A red badge is also shown for a company giving a high-risk address (above), and for a <b>Gold or Platinum</b> company that has no live registration in the national register of its country
+      and publishes no street address. That last rule only applies in countries whose registers we search directly, and not to regional offices of a group registered elsewhere.
+    </li>
+    <li>
+      <b class="text-orange-600">Orange badge:</b> there are signs the company is based elsewhere, but the evidence isn't conclusive. The page quotes the reason.
+      Currently {{ s.vendors.possibleOffshore }} vendors and {{ s.partners.possibleOffshore }} {{ "partner" if s.partners.possibleOffshore == 1 else "partners" }}.
+    </li>
+  </ul>
+
+  <p>
+    A badge is a statement about where a company appears to operate from, based on public evidence. It is not an allegation of wrongdoing:
+    many companies have good reasons for a US or UK entity. It matters to buyers because data protection, contracts, support hours and legal recourse depend on where a supplier actually is.
+  </p>
+
+  <h2 id="evidence">Evidence links and dates</h2>
+
+  <ul>
+    <li><b>Sources:</b> every page or register record a fact came from is listed as a numbered link at the bottom of the Company Details section. Hover over a number to see what kind of source it is.</li>
+    <li><b>Registrations:</b> each one shows the register, company number, legal form, status and registered address, linked to the register entry where the register allows linking.</li>
+    <li><b>Notes:</b> explain anything not obvious from the sources, in particular how a country was inferred and which fields are low-confidence.</li>
+    <li><b>Dates:</b> each page shows when the company was last researched and when its registers were last checked.</li>
+  </ul>
+
+  <h2 id="review">Keeping it up to date</h2>
+
+  <ul>
+    <li>A regular report lists vendors and partners that are new to the marketplace or partner directory, or whose tier has changed, so they can be researched.</li>
+    <li>Register checks are repeated once they are more than a year old.</li>
+    <li>Every few months a sample of entries is re-researched, starting with Gold and Platinum companies and those with an orange badge or low-confidence notes.</li>
+    <li>Corrections from companies are applied as described below.</li>
+  </ul>
+
+  <h2 id="corrections">Corrections and appeals</h2>
+
+  <p>
+    Every Company Details section ends with a <b>Details need correcting?</b> link that opens an email to us, already addressed with the company name and a link to the listing.
+    You can also <a href="mailto:hello+apps-for-monday.com@dsapps.dev?subject=Company%20details%20correction">email us directly</a>.
+  </p>
+
+  <p>To get a correction made quickly, include whichever of these apply:</p>
+
+  <ul>
+    <li>the registered company name and number, and the country of registration;</li>
+    <li>the correct trading or registered address;</li>
+    <li>the correct contact name and title;</li>
+    <li>for a badge: evidence of where the company is based and operates from, such as a register entry, an office address, or the location of the directors and team.</li>
+  </ul>
+
+  <p>
+    We check what you send against the registers and your own website, then update the listing. Details confirmed by the company itself are recorded in the notes with the date.
+    Badges are removed or changed when the evidence supports it, not on request alone. If a correction is refused, we'll tell you why and what evidence would change it.
+  </p>
+
+  <p class="text-sm text-gray-600 mt-8">
+    The full working method, including the scripts that run the register lookups, is in the site's
+    <a href="https://github.com/davidsimpsonapps/static-monday-marketplace/blob/master/VENDOR_DETAILS.md" target="_blank" rel="noopener">public source code</a>.
+  </p>
+
+</div>

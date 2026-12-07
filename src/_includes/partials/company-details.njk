@@ -77,7 +77,7 @@
             <div>
               <a href="{{ reg.url }}" target="_blank" rel="nofollow noreferer noopener" class="text-blue-600 hover:text-blue-800">{{ reg.jurisdiction }}</a>
               <span class="text-gray-600">({{ 'home' if reg.kind == 'domestic' else 'foreign registration' }})</span>
-              {% if reg.id %}· no. {{ reg.id }}{% endif %}{% if reg.companyType %} · {{ reg.companyType }}{% endif %}{% if reg.status %} · {{ reg.status }}{% endif %}
+              {% if reg.id %}· no. {{ reg.id }}{% endif %}{% if reg.companyType %} · {{ reg.companyType }}{% endif %}{% if reg.status %} · {{ reg.status }}{% endif %}{% if reg.register and reg.register.startsWith("OpenCorporates") %} · <span class="text-gray-600">via OpenCorporates</span>{% endif %}
               {% if reg.registeredAgent %}<br><span class="text-gray-600 text-xs">Registered agent: {{ reg.registeredAgent }}</span>{% endif %}
               {% if reg.registeredAddress %}<br><span class="text-gray-600 text-xs">Registered address: {{ reg.registeredAddress }}</span>{% endif %}
             </div>
@@ -85,7 +85,7 @@
         </dd>
       {% elif details and details.registrationsCheckedAt %}
         <dt class="text-gray-500">Registrations</dt>
-        <dd class="text-gray-600">No matching registration found in official company registers (checked {{ details.registrationsCheckedAt | formatDate }})</dd>
+        <dd class="text-gray-600">No matching registration found in official company registers (checked {{ details.registrationsCheckedAt | formatDate }}). This does not prove the business is unregistered: it may trade under a different legal name, as a sole trader, or through a parent company. <a href="/about/company-verification/#verified" class="text-blue-600 hover:text-blue-800">How we check</a></dd>
       {% endif %}
       {% if website %}
         <dt class="text-gray-500">Website</dt>
@@ -111,6 +111,11 @@
         <dd>{{ details.notes }}</dd>
       {% endif %}
       
+      {% if details and details.lastVerified %}
+        <dt class="text-gray-500">Last researched</dt>
+        <dd>{{ details.lastVerified | formatDate }}</dd>
+      {% endif %}
+
       {% if details and details.sources and details.sources.length %}
         <dt class="text-gray-500">Sources</dt>
         <dd>
@@ -133,6 +138,8 @@
       {% set correctionBody = "Hi David,\n\nThe company details for " ~ listing.name ~ " need correcting:\n" ~ listing.url ~ "#company\n\nWhat should change:\n\n" %}
       <p class="text-sm mt-4">
         <a href="mailto:hello+apps-for-monday.com@dsapps.dev?subject={{ correctionSubject | urlencode }}&amp;body={{ correctionBody | urlencode }}" class="text-blue-600 hover:text-blue-800" data-details-correction>Details need correcting?</a>
+        <span class="text-gray-400 mx-1">·</span>
+        <a href="/about/company-verification/" class="text-blue-600 hover:text-blue-800">How we verify companies</a>
       </p>
     {% endif %}
   </div>
