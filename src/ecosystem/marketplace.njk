@@ -28,7 +28,7 @@ permalink: /ecosystem/marketplace/
       <svg viewBox="0 0 20 20" fill="currentColor" width="14" height="14" class="separatorIcon_3a648a2555" aria-hidden="true"><path d="M13.5303 9.46967L13 10L13.5303 10.5303C13.8232 10.2374 13.8232 9.76256 13.5303 9.46967ZM11.9393 10L5.46967 16.4697C5.17678 16.7626 5.17678 17.2374 5.46967 17.5303C5.76256 17.8232 6.23744 17.8232 6.53033 17.5303L13.5303 10.5303L13 10L13.5303 9.46967L6.53033 2.46967C6.23744 2.17678 5.76256 2.17678 5.46967 2.46967C5.17678 2.76256 5.17678 3.23744 5.46967 3.53033L11.9393 10Z" fill="currentColor" fill-rule="evenodd" clip-rule="evenodd"></path></svg>
     </span>
     <span>
-      <a href="/vendors/">Vendors</a>
+      <a href="/ecosystem/">Ecosystem</a>
     </span>
     <span>
       <svg viewBox="0 0 20 20" fill="currentColor" width="14" height="14" class="separatorIcon_3a648a2555" aria-hidden="true"><path d="M13.5303 9.46967L13 10L13.5303 10.5303C13.8232 10.2374 13.8232 9.76256 13.5303 9.46967ZM11.9393 10L5.46967 16.4697C5.17678 16.7626 5.17678 17.2374 5.46967 17.5303C5.76256 17.8232 6.23744 17.8232 6.53033 17.5303L13.5303 10.5303L13 10L13.5303 9.46967L6.53033 2.46967C6.23744 2.17678 5.76256 2.17678 5.46967 2.46967C5.17678 2.76256 5.17678 3.23744 5.46967 3.53033L11.9393 10Z" fill="currentColor" fill-rule="evenodd" clip-rule="evenodd"></path></svg>
@@ -38,14 +38,16 @@ permalink: /ecosystem/marketplace/
     </span>
   </div>
 
+{% include "partials/ecosystem-header.njk" %}
+
 {% if not m %}
   <p>The marketplace analysis could not be built from today's data.</p>
 {% else %}
-<div class="max-w-screen-md">
+<div class="max-w-3xl eco-page">
 
-  <h1 class="text-lg md:text-2xl font-semibold">How concentrated is the monday.com marketplace?</h1>
+  <h2 class="eco-lead text-2xl sm:text-4xl font-bold tracking-tight leading-tight text-gray-900 mt-0 mb-4">How concentrated is the monday.com marketplace?</h2>
 
-  <p>
+  <p class="text-lg leading-relaxed text-gray-600">
     Is the monday.com marketplace dominated by a handful of established developers, or is there a healthy long tail of smaller businesses?
     This page measures how the marketplace's <b>{{ s.totalInstalls | numberFormat }}</b> installs are shared between its
     <b>{{ s.vendors | numberFormat }}</b> vendors, including <a href="/vendors/">former vendors</a> whose apps are all delisted.
@@ -60,21 +62,21 @@ permalink: /ecosystem/marketplace/
   <h2 id="headlines">At a glance</h2>
 
   <div class="grid grid-cols-2 md:grid-cols-4 gap-3 my-4 not-prose">
-    <div class="border border-gray-200 rounded-lg p-3">
-      <div class="text-2xl font-semibold tabular-nums">{{ s.top10 | percent }}%</div>
-      <div class="text-sm text-gray-600">of installs belong to the 10 largest vendors</div>
+    <div class="rounded-2xl border border-blue-100 bg-gradient-to-br from-blue-50 via-white to-white p-4 sm:p-5">
+      <div class="text-3xl sm:text-4xl font-bold tracking-tight text-gray-900 tabular-nums">{{ s.top10 | percent }}%</div>
+      <div class="text-sm leading-snug text-gray-600 mt-1">of installs belong to the 10 largest vendors</div>
     </div>
-    <div class="border border-gray-200 rounded-lg p-3">
-      <div class="text-2xl font-semibold tabular-nums">{{ s.vendorsFor50 }}</div>
-      <div class="text-sm text-gray-600">vendors account for half of all installs</div>
+    <div class="rounded-2xl border border-blue-100 bg-gradient-to-br from-blue-50 via-white to-white p-4 sm:p-5">
+      <div class="text-3xl sm:text-4xl font-bold tracking-tight text-gray-900 tabular-nums">{{ s.vendorsFor50 }}</div>
+      <div class="text-sm leading-snug text-gray-600 mt-1">vendors account for half of all installs</div>
     </div>
-    <div class="border border-gray-200 rounded-lg p-3">
-      <div class="text-2xl font-semibold tabular-nums">{{ s.longTailVendors }}</div>
-      <div class="text-sm text-gray-600">vendors have fewer than {{ m.thresholds.longTailInstalls }} installs</div>
+    <div class="rounded-2xl border border-blue-100 bg-gradient-to-br from-blue-50 via-white to-white p-4 sm:p-5">
+      <div class="text-3xl sm:text-4xl font-bold tracking-tight text-gray-900 tabular-nums">{{ s.longTailVendors }}</div>
+      <div class="text-sm leading-snug text-gray-600 mt-1">vendors have fewer than {{ m.thresholds.longTailInstalls }} installs</div>
     </div>
-    <div class="border border-gray-200 rounded-lg p-3">
-      <div class="text-2xl font-semibold tabular-nums">{{ s.multiEstablishedVendors }}</div>
-      <div class="text-sm text-gray-600">vendors have two or more listed apps with {{ m.thresholds.establishedAppInstalls | numberFormat }}+ installs</div>
+    <div class="rounded-2xl border border-blue-100 bg-gradient-to-br from-blue-50 via-white to-white p-4 sm:p-5">
+      <div class="text-3xl sm:text-4xl font-bold tracking-tight text-gray-900 tabular-nums">{{ s.multiEstablishedVendors }}</div>
+      <div class="text-sm leading-snug text-gray-600 mt-1">vendors have two or more listed apps with {{ m.thresholds.establishedAppInstalls | numberFormat }}+ installs</div>
     </div>
   </div>
 
@@ -95,10 +97,10 @@ permalink: /ecosystem/marketplace/
     The further it sags below the diagonal, the more installs are concentrated in a few vendors.
   </p>
 
-  <figure class="not-prose my-4">
-    <div class="flex gap-2">
+  <figure class="not-prose my-6">
+    <div class="flex justify-center gap-2">
       <div class="text-xs text-gray-600 [writing-mode:vertical-rl] rotate-180 text-center">Share of installs</div>
-      <div class="flex-1">
+      <div class="w-full max-w-sm">
         <svg viewBox="-1 -1 102 102" class="w-full max-w-sm aspect-square block" role="img"
              aria-label="Lorenz curve of installs by vendor. Gini coefficient {{ s.gini | round(2) }}.">
           {% for g in [25, 50, 75] %}
@@ -118,7 +120,7 @@ permalink: /ecosystem/marketplace/
         <div class="flex justify-between max-w-sm text-xs text-gray-600 mt-1"><span>0%</span><span>Share of vendors, smallest first</span><span>100%</span></div>
       </div>
     </div>
-    <figcaption class="text-xs text-gray-600 mt-2">Gini coefficient {{ s.gini | round(2) }} (0 = installs shared equally, 1 = one vendor has them all).</figcaption>
+    <figcaption class="text-xs text-gray-600 mt-2 text-center">Gini coefficient {{ s.gini | round(2) }} (0 = installs shared equally, 1 = one vendor has them all).</figcaption>
   </figure>
 
   <div class="overflow-x-auto my-4">

@@ -31,14 +31,16 @@ permalink: /ecosystem/
     </span>
   </div>
 
+{% include "partials/ecosystem-header.njk" %}
+
 {% if not e %}
   <p>The ecosystem analysis could not be built from today's data.</p>
 {% else %}
-<div class="max-w-screen-md">
+<div class="max-w-3xl eco-page">
 
-  <h1 class="text-lg md:text-2xl font-semibold">Who makes up the monday.com ecosystem?</h1>
+  <h2 class="eco-lead text-2xl sm:text-4xl font-bold tracking-tight leading-tight text-gray-900 mt-0 mb-4">Who makes up the monday.com ecosystem?</h2>
 
-  <p>
+  <p class="text-lg leading-relaxed text-gray-600">
     monday.com lists <b>{{ e.listings.partners }}</b> partners in its <a href="/partners/">partner directory</a> and
     <b>{{ e.listings.vendors }}</b> vendors with installed apps in its <a href="/vendors/">marketplace</a>.
     Some businesses appear in both, and some appear more than once in one of them, with regional listings or several vendor accounts.
@@ -51,21 +53,21 @@ permalink: /ecosystem/
   <h2 id="headlines">At a glance</h2>
 
   <div class="grid grid-cols-2 md:grid-cols-4 gap-3 my-4 not-prose">
-    <div class="border border-gray-200 rounded-lg p-3">
-      <div class="text-2xl font-semibold tabular-nums">{{ s.businesses }}</div>
-      <div class="text-sm text-gray-600">businesses behind {{ e.listings.total }} listings</div>
+    <div class="rounded-2xl border border-blue-100 bg-gradient-to-br from-blue-50 via-white to-white p-4 sm:p-5">
+      <div class="text-3xl sm:text-4xl font-bold tracking-tight text-gray-900 tabular-nums">{{ s.businesses }}</div>
+      <div class="text-sm leading-snug text-gray-600 mt-1">businesses behind {{ e.listings.total }} listings</div>
     </div>
-    <div class="border border-gray-200 rounded-lg p-3">
-      <div class="text-2xl font-semibold tabular-nums">{{ s.both }}</div>
-      <div class="text-sm text-gray-600">are both monday.com partners and app developers</div>
+    <div class="rounded-2xl border border-blue-100 bg-gradient-to-br from-blue-50 via-white to-white p-4 sm:p-5">
+      <div class="text-3xl sm:text-4xl font-bold tracking-tight text-gray-900 tabular-nums">{{ s.both }}</div>
+      <div class="text-sm leading-snug text-gray-600 mt-1">are both monday.com partners and app developers</div>
     </div>
-    <div class="border border-gray-200 rounded-lg p-3">
-      <div class="text-2xl font-semibold tabular-nums">{{ s.partnersAlsoPublishingShare | percent }}%</div>
-      <div class="text-sm text-gray-600">of partner businesses also publish marketplace apps</div>
+    <div class="rounded-2xl border border-blue-100 bg-gradient-to-br from-blue-50 via-white to-white p-4 sm:p-5">
+      <div class="text-3xl sm:text-4xl font-bold tracking-tight text-gray-900 tabular-nums">{{ s.partnersAlsoPublishingShare | percent }}%</div>
+      <div class="text-sm leading-snug text-gray-600 mt-1">of partner businesses also publish marketplace apps</div>
     </div>
-    <div class="border border-gray-200 rounded-lg p-3">
-      <div class="text-2xl font-semibold tabular-nums">{{ s.bothInstallShare | percent }}%</div>
-      <div class="text-sm text-gray-600">of marketplace installs belong to businesses that are also partners</div>
+    <div class="rounded-2xl border border-blue-100 bg-gradient-to-br from-blue-50 via-white to-white p-4 sm:p-5">
+      <div class="text-3xl sm:text-4xl font-bold tracking-tight text-gray-900 tabular-nums">{{ s.bothInstallShare | percent }}%</div>
+      <div class="text-sm leading-snug text-gray-600 mt-1">of marketplace installs belong to businesses that are also partners</div>
     </div>
   </div>
 
@@ -87,7 +89,7 @@ permalink: /ecosystem/
     <div class="flex flex-wrap gap-2 mb-2 text-sm" role="group" aria-label="Location shown on the map">
       {% for key, view in e.geography %}
         <button type="button" data-map-view="{{ key }}" aria-pressed="false"
-                class="border border-gray-300 rounded-full px-3 py-1">{{ view.label }} <span class="opacity-70">({{ view.located }})</span></button>
+                class="inline-flex items-center gap-1 rounded-full border border-gray-200 bg-white px-3 py-1.5 text-gray-700 transition hover:border-gray-400 hover:text-gray-900">{{ view.label }} <span class="opacity-70">({{ view.located }})</span></button>
       {% endfor %}
     </div>
     <div data-map-canvas></div>
@@ -201,9 +203,9 @@ permalink: /ecosystem/
 
   <p>Businesses that are both monday.com partners and marketplace app developers, by marketplace installs.</p>
 
-  <div class="overflow-x-auto my-4">
+  <div class="overflow-x-auto max-h-96 overflow-y-auto border-b border-gray-200 my-4">
     <table class="text-sm w-full border-collapse">
-      <thead>
+      <thead class="sticky top-0 bg-white">
         <tr class="border-b border-gray-300 text-left">
           <th class="py-2 pr-4 font-semibold">Business</th>
           <th class="py-2 pr-4 font-semibold">Partner listings</th>
@@ -241,7 +243,7 @@ permalink: /ecosystem/
         <tr class="border-b border-gray-200"><td class="py-2 pr-4">Researched</td><td class="py-2 text-right tabular-nums">{{ e.coverage.researched }}</td></tr>
         {% for r in e.coverage.registrationStatuses %}
           <tr class="border-b border-gray-200">
-            <td class="py-2 pr-4 {{ 'pl-4 text-gray-600' if r.status != 'not-researched' }}">
+            <td class="py-2 pr-4 {{ 'pl-6 text-gray-600' if r.status != 'not-researched' }}">
               {% if r.status == "registered" %}of which a live company registration was found
               {% elif r.status == "no-match" %}of which registers were searched without a match
               {% elif r.status == "not-checked" %}of which registers are not yet searched

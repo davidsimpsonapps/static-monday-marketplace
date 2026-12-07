@@ -452,6 +452,24 @@ nav.tabs a.font-bold {
   @apply font-semibold border-b-2 border-brand-dark-blue;
 }
 
+/* /ecosystem/ pages: section headings in the style of the Daily day
+   dividers - a small uppercase label followed by a hairline rule. */
+.eco-page h2:not(.eco-lead) {
+  @apply flex items-center gap-4 text-sm font-semibold uppercase tracking-wider text-gray-500 mt-14 mb-4;
+}
+.eco-page h2:not(.eco-lead)::after {
+  content: "";
+  @apply h-px flex-1 bg-gray-200;
+}
+/* Keep figures off the table edges and scrollbars. Zero specificity
+   (:where), so a padding class on a cell, such as an indent, still wins. */
+:where(.eco-page th:first-child, .eco-page td:first-child) {
+  @apply pl-2;
+}
+:where(.eco-page th:last-child, .eco-page td:last-child) {
+  @apply pr-2;
+}
+
 /* CSS-only horizontal shadow-scrolling effect  */
 .horizontal-scrollbox,
 nav.tabs {

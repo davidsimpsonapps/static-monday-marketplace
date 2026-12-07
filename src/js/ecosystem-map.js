@@ -98,8 +98,12 @@
     root.querySelectorAll("[data-map-view]").forEach((button) => {
       const active = button.dataset.mapView === viewKey;
       button.setAttribute("aria-pressed", String(active));
+      // Same chip style as the Daily topic filter: filled when active.
       button.classList.toggle("bg-gray-900", active);
+      button.classList.toggle("border-gray-900", active);
       button.classList.toggle("text-white", active);
+      button.classList.toggle("bg-white", !active);
+      button.classList.toggle("text-gray-700", !active);
     });
     document.querySelectorAll("[data-map-table]").forEach((table) => {
       table.hidden = table.dataset.mapTable !== viewKey;

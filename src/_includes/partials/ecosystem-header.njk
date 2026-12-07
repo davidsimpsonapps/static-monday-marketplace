@@ -1,0 +1,22 @@
+{# Header for the /ecosystem/ pages, in the style of the Daily pages: a big
+   title, a short intro, and the section tabs as pill chips. #}
+{% set ecoTabs = [
+  { url: "/ecosystem/", label: "Overview" },
+  { url: "/ecosystem/marketplace/", label: "Marketplace concentration" }
+] %}
+{% set chip = "inline-flex items-center gap-2 rounded-full border px-3 py-1.5 text-sm no-underline transition" %}
+{% set chipIdle = "border-gray-200 bg-white text-gray-700 hover:border-gray-400 hover:text-gray-900" %}
+{% set chipActive = "border-gray-900 bg-gray-900 text-white hover:text-white" %}
+<header class="max-w-3xl mb-10">
+  <h1 class="text-3xl sm:text-5xl font-bold tracking-tight text-gray-900 mt-0 mb-3">Ecosystem</h1>
+  <p class="max-w-2xl text-base sm:text-lg leading-relaxed text-gray-600 my-0 py-0">
+    An independent look at the businesses behind monday.com's partner directory and app marketplace:
+    who they are, where they are, and how the marketplace is shared between them.
+  </p>
+  <nav class="flex flex-wrap gap-2 mt-6" aria-label="Ecosystem pages">
+    {% for tab in ecoTabs %}
+      <a class="{{ chip }} {{ chipActive if page.url == tab.url else chipIdle }}" href="{{ tab.url }}"
+         {% if page.url == tab.url %}aria-current="page"{% endif %}>{{ tab.label }}</a>
+    {% endfor %}
+  </nav>
+</header>
