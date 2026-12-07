@@ -3853,6 +3853,46 @@
     "registrationsCheckedAt": "2026-10-06"
   },
   {
+    "id": "022b83c5-e2f2-43fa-89b0-96dc7ad0aac6",
+    "slug": "luminix",
+    "name": "Luminix",
+    "tier": "Bronze",
+    "url": null,
+    "email": null,
+    "isMicrosoftPartner": false,
+    "vendorIds": [],
+    "legalName": null,
+    "contactName": "Elad Barkay",
+    "contactTitle": "Founder & CEO",
+    "alternativeContacts": [],
+    "address": {
+      "street": null,
+      "city": null,
+      "region": null,
+      "postalCode": null,
+      "country": "Israel",
+      "countryCode": "IL"
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "marketplace",
+        "url": "https://monday.com/gotopartners/directory/luminix",
+        "label": "monday.com partner profile"
+      },
+      {
+        "type": "other",
+        "url": "https://community.monday.com/monday-pulse/post/excited-to-join-the-monday-com-community-6KvNrF0YgaRh8J7",
+        "label": "monday.com community post by Elad Barkay"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "Small consultancy (company size 5 on the partner profile), partner since 2026. Founder & CEO Elad Barkay is named on the partner profile and introduces himself as CEO of Luminix, based in Israel, in a monday.com community post. No website: the profile gives a placeholder (example.com), luminix.co is a parked domain and luminix.co.il is an unrelated Israeli AI-video studio. No company named Luminix is in the Israeli Registrar of Companies; it may trade as a sole proprietorship (osek), which the register does not cover.",
+    "lastVerified": "2026-12-07",
+    "registrationsCheckedAt": "2026-12-07"
+  },
+  {
     "id": "d9cde900-7386-4ad8-bd9b-1b964d4ffd30",
     "slug": "lydia-agopian",
     "name": "Workflow Magic",
