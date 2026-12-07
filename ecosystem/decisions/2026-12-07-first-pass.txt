@@ -1,0 +1,103 @@
+# First pass of ecosystem/review.md, 2026-12-07.
+# Applied with: node scripts/ecosystem/companies.js batch ecosystem/decisions/2026-12-07-first-pass.txt
+#
+# Rules used: regional listings and subsidiaries of one brand are one company,
+# even with different company numbers; distinct brands with separate legal
+# entities under common ownership are a group; listings sharing a legal entity
+# are one company. Undecided items are listed at the end.
+
+# ---- Possible matches: regional listings of one brand
+merge p:fruition-apac p:fruition-us p:fruition-uk --name "Fruition" --note "regional listings: same website fruitionservices.io and contact"
+merge p:cloud-concept p:cloud-concept-pty-ltd --note "South African arm of Cloud Concept (Dubai): same website and contact"
+merge p:nortrez-brazil p:nortrez-mexico --name "Nortrez" --note "regional listings: same website nortrez.com"
+merge p:ergoman-greece-ltd p:ergoman-communication-gmbh --name "Ergoman" --note "regional companies of one brand: same website ergoman.net"
+merge p:hiberus p:hiberus-spain --name "Hiberus" --note "regional listings: same website hiberus.com"
+merge p:omni-factors p:omni-factors-me --name "Omni Factors" --note "regional listings: same website omnifactors.com"
+merge p:incentro-africa p:incentro-spain p:incentro-indonesia --name "Incentro" --note "regional listings: same website incentro.com"
+merge p:seidor-chile p:seidor-spain p:seidor-france p:seidor-mexico --name "SEIDOR" --note "regional listings: same website seidor.com"
+
+# ---- Possible matches: a partner or vendor and its own second account
+merge p:adaptive-pace v:100000289 --note "same website adaptivepace.com and brand"
+merge p:ignition-consulting-group v:100000294 --note "same website ignitioncg.com.au and brand"
+merge p:ellis-partner v:100000291 --note "same website ellis-partners.com; legal name ELLIS PARTNERS"
+merge v:10000015 v:100000182 --name "Engini" --note "two vendor accounts, same website engini.ai"
+merge v:10000136 v:10000141 --name "Railsware Products Studio" --note "same legal entity: TitanApps and Coupler.io are both Railsware Products Studio LLC products"
+
+# ---- Moveo Group: boost (Boost by Moveo), Moveo HLS and the Moveo Group account are distinct businesses in one group
+group moveo-group p:boost-il v:10000056 v:10000005 --name "Moveo Group" --note "Boost by Moveo and Moveo HLS are Moveo Group companies (research notes; shared contact Eyal Makover)"
+
+# ---- DocuSign: the app is built and supported by Boost, but published by DocuSign
+reject p:boost-uk v:10000024 --note "DocuSign's own vendor account; Boost builds and supports the app under contract (apps@moveoboost.com)"
+
+# ---- Existing links: one company (same registration, or same legal name and website)
+confirm p:access-lab
+confirm p:achievan
+confirm p:adaptavist --note "Adaptavist, Adaptavist Spain, Upscale and ScriptRunner all trade as Adaptavist Group Ltd (06878779)"
+confirm p:axanexa
+confirm p:blinno
+confirm p:boost-il --note "boost UK, IL and US are regional companies of Boost by Moveo; Boost Apps is Boost Moveo Ltd"
+confirm p:capabilitysource
+confirm p:mitchell-mclaughlin --note "CarbonWeb and CarbonWeb LATAM trade as Carbon Web Print LLC; CarbonApps is CarbonWeb Apps, LLC, same brand and website carbonweb.co"
+confirm p:cloudcache-consulting-pvt-ltd
+confirm p:rehan-abdul-qayyum
+confirm p:copperhill-consulting
+confirm p:cxlabs
+confirm p:demicon --note "tmnxt is DEMICON GmbH, HRB 725118"
+confirm p:deviniti
+confirm p:eligeo-business-solutions
+confirm p:empyra-us --note "Empyra US and India are one business; appserve.ai is a division of Empyra (same Ohio registration)"
+confirm p:enablen-consulting-aps
+confirm p:ified-sph
+confirm p:inet-process
+confirm p:inteli-k
+confirm p:intelligent-studios
+confirm p:kpmg-israel
+confirm p:lanum
+confirm p:mediapost-martech
+confirm p:naveed-choudhury
+confirm p:mohamad-jahar
+confirm p:mutherboard
+confirm p:omnidea
+confirm p:omnitas-consulting --note "Omnitas Sweden and UK are regional companies of one brand; vendor is Omnitas Consulting AB"
+confirm p:polishedgeek --note "same LLC on both listings"
+confirm p:quirk
+confirm p:solo-network
+confirm p:synolia --note "same SIREN 452487416"
+confirm p:the-automation-partner
+confirm p:michael-wagner
+confirm p:transfunnel-consulting
+confirm p:tryve
+confirm p:unitask
+confirm p:alex-robinson --note "upstream, upstream Apps and Luxie Tech share one legal entity: Jack Taylor Group Pty Ltd, ABN 39 159 555 889"
+confirm p:eddy-azoulay --note "WME Solutions and BeeLabX are the same company (research notes)"
+confirm p:work-perfect
+confirm p:lydia-agopian --note "same LLC on both listings (Monday Magic LLC trading as Workflow Magic)"
+confirm p:workiflow --note "Workiflow US and South Africa are regional companies of one brand"
+confirm p:worktables
+confirm p:xebia --note "Xebia Netherlands, DACH and Belgium are regional companies of one brand"
+confirm p:meytal-peleg
+
+# ---- Existing links: distinct brands, so split and group
+split v:10
+group cloud-concept p:cloud-concept v:10 --name "Cloud Concept" --note "Cloud Concept built the DocuGen app and the vendor was linked to it in the research; DocuGen, Inc. is a separate Delaware company"
+split v:10000070
+group the-obo-group p:orangedot-obo v:10000070 --name "The OBO Group" --note "OrangeDot (OutboundOps, LLC) is part of The OBO Group, which publishes Hubday as vendor OBO"
+
+# ---- Enterprise / technology companies among vendor-only businesses
+# Judged from general knowledge of each company's size (several hundred or more employees, or publicly listed), not yet sourced.
+enterprise miro yes --reason "large collaboration software company"
+enterprise docusign-inc yes --reason "publicly listed software company"
+enterprise jotform yes --reason "large online forms software company"
+enterprise appfire yes --reason "large app developer for Atlassian and other platforms"
+enterprise hootsuite-inc yes --reason "large social media software company"
+enterprise pandadoc-inc yes --reason "large document software company"
+enterprise typeform yes --reason "large online forms software company"
+enterprise pipedrive yes --reason "large CRM software company"
+enterprise tempo-software yes --reason "large time-tracking software company"
+enterprise aircall-io yes --reason "large cloud telephony company"
+enterprise david-simpson-apps no --reason "independent app developer (the site owner)"
+
+# ---- Left undecided (needs evidence of ownership)
+# Capable (v:100000063) / resolution (v:10000163): resolution's founders are directors of Capable Works Limited; directors alone don't show common ownership. Check the persons with significant control at Companies House (14563835).
+# demicon (p:demicon) / Noliam AG (p:noliam-ag): Dmitry Rasin is the contact for both; the relationship between the companies isn't established.
+# The other 44 large vendor-only businesses: no enterprise decision yet.

@@ -1,0 +1,7786 @@
+[
+  {
+    "id": "100-shapes-ltd",
+    "name": "100 Shapes Ltd.",
+    "partnerIds": [],
+    "vendorIds": [
+      5
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "10thirtylabs",
+    "name": "10thirtyLabs",
+    "partnerIds": [
+      "e2963d88-cb77-44a3-8c68-99d9a1dfff5d"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "123x",
+    "name": "123X",
+    "partnerIds": [],
+    "vendorIds": [
+      10000172
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "24-luna-by-one-productivity-group-gmbh",
+    "name": "24 Luna by One Productivity Group GmbH",
+    "partnerIds": [
+      "b6e5cf4f-53f6-47a5-9733-6bf97bf070ad"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "42nd",
+    "name": "42nd",
+    "partnerIds": [],
+    "vendorIds": [
+      10000031
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "67-labs-mokksh-bhat",
+    "name": "67 Labs (Mokksh Bhat)",
+    "partnerIds": [],
+    "vendorIds": [
+      100000269
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "67-talents",
+    "name": "67 talents",
+    "partnerIds": [],
+    "vendorIds": [
+      100000069
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "a-a-figueiredo-ltda",
+    "name": "A.A.Figueiredo Ltda.",
+    "partnerIds": [
+      "b41edbc9-fa04-4e9a-b5a5-804643310009"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "a-players",
+    "name": "A-Players",
+    "partnerIds": [
+      "e5084e17-63bc-496c-ac02-b8697c139e7e"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "ability-ops",
+    "name": "Ability Ops",
+    "partnerIds": [
+      "bc79f313-9624-4359-90a7-d275207c6097"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "abra-it",
+    "name": "Abra-it",
+    "partnerIds": [
+      "1e4c795c-1c0f-40c5-9c58-efdf185688d6"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "access-lab",
+    "name": "Access Lab",
+    "partnerIds": [
+      "bc1bc116-0acb-4018-aabb-6cfa92f9bb50"
+    ],
+    "vendorIds": [
+      100000005
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "linked in vendor-details.json / partner-details.json"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "achievan",
+    "name": "Achievan",
+    "partnerIds": [
+      "8f50e2b5-03a0-4b58-a099-4fba07d533f9"
+    ],
+    "vendorIds": [
+      100000066
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "linked in vendor-details.json / partner-details.json"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "acorn-globus",
+    "name": "Acorn Globus",
+    "partnerIds": [],
+    "vendorIds": [
+      100000284
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "actonic-products-gmbh",
+    "name": "Actonic Products GmbH",
+    "partnerIds": [],
+    "vendorIds": [
+      10000277
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "adaca",
+    "name": "Adaca",
+    "partnerIds": [],
+    "vendorIds": [
+      100000055
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "adaptavist",
+    "name": "Adaptavist",
+    "partnerIds": [
+      "231d4d25-a5d0-43bd-9ec0-ba830e70c9d1",
+      "24e7e1ee-dafd-4e76-b569-7e5911b7ea4c"
+    ],
+    "vendorIds": [
+      10000174,
+      10000154
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "linked in vendor-details.json / partner-details.json",
+      "2026-12-07 confirmed: Adaptavist, Adaptavist Spain, Upscale and ScriptRunner all trade as Adaptavist Group Ltd (06878779)"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "adaptive-pace",
+    "name": "Adaptive Pace",
+    "partnerIds": [
+      "7e8209cb-8acf-4c73-97b8-939bb31c0dda"
+    ],
+    "vendorIds": [
+      100000289
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "2026-12-07 merged: same website adaptivepace.com and brand"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "adf-tech",
+    "name": "ADF TECH",
+    "partnerIds": [],
+    "vendorIds": [
+      28
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "advaiya-solutions",
+    "name": "Advaiya Solutions",
+    "partnerIds": [
+      "05cfda6e-d97b-4391-b93f-3c6fca8dd278"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "aelbox-ltd",
+    "name": "AELBOX Ltd.",
+    "partnerIds": [],
+    "vendorIds": [
+      100000031
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "aety",
+    "name": "Aety",
+    "partnerIds": [
+      "3604454d-5460-48b3-969f-4b135f790089"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "agat-software-development-ltd",
+    "name": "AGAT Software Development LTD",
+    "partnerIds": [],
+    "vendorIds": [
+      10000071
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "agence-gro",
+    "name": "Agence Gro",
+    "partnerIds": [
+      "57d322d3-244e-4968-bc96-a402b4449518"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "agile-soft-systems-inc",
+    "name": "Agile Soft Systems Inc.",
+    "partnerIds": [],
+    "vendorIds": [
+      100000046
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "agilizeiq",
+    "name": "AgilizeIQ",
+    "partnerIds": [],
+    "vendorIds": [
+      100000106
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "aircall-io",
+    "name": "Aircall.io",
+    "partnerIds": [],
+    "vendorIds": [
+      100000001
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null,
+    "enterprise": true,
+    "enterpriseReason": "large cloud telephony company"
+  },
+  {
+    "id": "aisly-apps",
+    "name": "Aisly Apps",
+    "partnerIds": [],
+    "vendorIds": [
+      100000254
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "aivery-labs-pty-ltd",
+    "name": "AIVERY LABS PTY LTD",
+    "partnerIds": [],
+    "vendorIds": [
+      100000286
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "ajit-singh",
+    "name": "Ajit Singh",
+    "partnerIds": [],
+    "vendorIds": [
+      10000247
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "alejandro-yanes",
+    "name": "Alejandro Yanes",
+    "partnerIds": [],
+    "vendorIds": [
+      10000187
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "aleksei-kolpakov",
+    "name": "Aleksei Kolpakov",
+    "partnerIds": [],
+    "vendorIds": [
+      100000139
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "alest",
+    "name": "Alest",
+    "partnerIds": [
+      "eafcf1a7-cc1c-4ea7-84a3-1d5a4881e7ba"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "alicorn-hub",
+    "name": "Alicorn Hub",
+    "partnerIds": [],
+    "vendorIds": [
+      100000259
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "alison-ai",
+    "name": "Alison.Ai",
+    "partnerIds": [],
+    "vendorIds": [
+      10000248
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "alldayit-ltd",
+    "name": "AllDayIT Ltd.",
+    "partnerIds": [],
+    "vendorIds": [
+      10000285
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "alloy",
+    "name": "Alloy",
+    "partnerIds": [],
+    "vendorIds": [
+      100000120
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "allready",
+    "name": "AllReady",
+    "partnerIds": [
+      "77cba23c-b145-4936-b8d5-77c0cd84da68"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "alteas-ai",
+    "name": "Alteas ai",
+    "partnerIds": [],
+    "vendorIds": [
+      100000090
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "amoeboids-technologies-pvt-ltd",
+    "name": "Amoeboids Technologies Pvt Ltd",
+    "partnerIds": [],
+    "vendorIds": [
+      10000153
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "anchor",
+    "name": "Anchor",
+    "partnerIds": [],
+    "vendorIds": [
+      100000067
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "antlerwing",
+    "name": "AntlerWing",
+    "partnerIds": [
+      "359ff8bb-f710-4267-93cf-9435f8acd6f0"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "aparak",
+    "name": "Aparak",
+    "partnerIds": [],
+    "vendorIds": [
+      33
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "apexio",
+    "name": "Apexio",
+    "partnerIds": [],
+    "vendorIds": [
+      100000183
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "apmd-soft",
+    "name": "APMD SOFT",
+    "partnerIds": [],
+    "vendorIds": [
+      10000155
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "app-bay-industry-office-pty-ltd",
+    "name": "App Bay (Industry Office Pty Ltd)",
+    "partnerIds": [],
+    "vendorIds": [
+      10000251
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "appd",
+    "name": "Appd",
+    "partnerIds": [],
+    "vendorIds": [
+      10000213
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "appfire",
+    "name": "Appfire",
+    "partnerIds": [],
+    "vendorIds": [
+      10000098
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null,
+    "enterprise": true,
+    "enterpriseReason": "large app developer for Atlassian and other platforms"
+  },
+  {
+    "id": "appfox",
+    "name": "AppFox",
+    "partnerIds": [],
+    "vendorIds": [
+      10000004
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "appgami",
+    "name": "Appgami",
+    "partnerIds": [],
+    "vendorIds": [
+      32
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "appknitters",
+    "name": "AppKnitters",
+    "partnerIds": [],
+    "vendorIds": [
+      10000138
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "apprely-technologies-llp",
+    "name": "Apprely Technologies LLP",
+    "partnerIds": [],
+    "vendorIds": [
+      10000148
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "apps-shark",
+    "name": "Apps Shark",
+    "partnerIds": [],
+    "vendorIds": [
+      10000083
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "appsolution",
+    "name": "appSolution",
+    "partnerIds": [],
+    "vendorIds": [
+      10000107
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "appstorm",
+    "name": "Appstorm",
+    "partnerIds": [],
+    "vendorIds": [
+      10000186
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "appstronauts",
+    "name": "appstronauts",
+    "partnerIds": [],
+    "vendorIds": [
+      10000254
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "appvibe",
+    "name": "Appvibe",
+    "partnerIds": [],
+    "vendorIds": [
+      10000102
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "arcpulse-labs",
+    "name": "Arcpulse Labs",
+    "partnerIds": [],
+    "vendorIds": [
+      100000220
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "arkitech-llc",
+    "name": "ArkiTech LLC",
+    "partnerIds": [],
+    "vendorIds": [
+      10000219
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "arseniy-polyak",
+    "name": "Arseniy Polyak",
+    "partnerIds": [],
+    "vendorIds": [
+      100000128
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "artmonger",
+    "name": "Artmonger",
+    "partnerIds": [],
+    "vendorIds": [
+      100000062
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "artwork-flow",
+    "name": "Artwork Flow",
+    "partnerIds": [],
+    "vendorIds": [
+      10000167
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "asal-tech",
+    "name": "Asal Tech",
+    "partnerIds": [],
+    "vendorIds": [
+      10000105
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "ascensio-system-sia",
+    "name": "Ascensio System SIA",
+    "partnerIds": [],
+    "vendorIds": [
+      100000068
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "asplund-software-ab",
+    "name": "Asplund Software AB",
+    "partnerIds": [],
+    "vendorIds": [
+      100000131
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "astro-digital-ltd",
+    "name": "Astro Digital Ltd",
+    "partnerIds": [],
+    "vendorIds": [
+      100000242
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "atlas-authority-llc",
+    "name": "Atlas Authority, LLC",
+    "partnerIds": [],
+    "vendorIds": [
+      47
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "atlassian",
+    "name": "Atlassian",
+    "partnerIds": [],
+    "vendorIds": [
+      100000025
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "atomic-apps",
+    "name": "Atomic Apps",
+    "partnerIds": [],
+    "vendorIds": [
+      10000245
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "audiocodes-ltd",
+    "name": "AudioCodes ltd",
+    "partnerIds": [],
+    "vendorIds": [
+      100000231
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "automagical-work",
+    "name": "automagical.work",
+    "partnerIds": [],
+    "vendorIds": [
+      10000204
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "automazing-llc",
+    "name": "Automazing LLC",
+    "partnerIds": [],
+    "vendorIds": [
+      100000190
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "avisi-apps",
+    "name": "Avisi Apps",
+    "partnerIds": [],
+    "vendorIds": [
+      45
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "axa-nexa",
+    "name": "axa·nexa",
+    "partnerIds": [
+      "3e02edf8-d4ad-4c4a-b5db-e9e04279c9ed"
+    ],
+    "vendorIds": [
+      10000131
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "linked in vendor-details.json / partner-details.json"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "axis",
+    "name": "Axis",
+    "partnerIds": [
+      "026ecf3b-4b95-4372-bf9e-b5f193949369"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "axxun",
+    "name": "Axxun",
+    "partnerIds": [
+      "8d068c2d-5e84-4334-a61b-44a615fe8c77"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "b3-software",
+    "name": "B3 Software",
+    "partnerIds": [],
+    "vendorIds": [
+      100000107
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "bam-apps",
+    "name": "BAM Apps",
+    "partnerIds": [],
+    "vendorIds": [
+      100000174
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "barefoot-australia-pty-ltd",
+    "name": "Barefoot Australia Pty Ltd",
+    "partnerIds": [],
+    "vendorIds": [
+      13
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "bargain-technologies-pvt-ltd",
+    "name": "Bargain Technologies Pvt. Ltd.",
+    "partnerIds": [],
+    "vendorIds": [
+      10000006
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "baruzo-tech",
+    "name": "Baruzo Tech",
+    "partnerIds": [],
+    "vendorIds": [
+      10000122
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "beautiful-ai",
+    "name": "Beautiful.ai",
+    "partnerIds": [],
+    "vendorIds": [
+      10000013
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "beenait",
+    "name": "beenaIT",
+    "partnerIds": [],
+    "vendorIds": [
+      100000248
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "beerd-van-de-streek",
+    "name": "Beerd van de Streek",
+    "partnerIds": [],
+    "vendorIds": [
+      41
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "billy-kovalsky",
+    "name": "Billy Kovalsky",
+    "partnerIds": [],
+    "vendorIds": [
+      100000224
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "binatica",
+    "name": "Binatica",
+    "partnerIds": [],
+    "vendorIds": [
+      10000130
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "bison-layer",
+    "name": "Bison Layer",
+    "partnerIds": [],
+    "vendorIds": [
+      100000133
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "bit2bit-americas",
+    "name": "bit2bit Americas",
+    "partnerIds": [
+      "49a773a5-1be7-4ff0-97f6-4e864defb264"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "bitskout-ou",
+    "name": "Bitskout OÜ",
+    "partnerIds": [],
+    "vendorIds": [
+      46
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "blinno",
+    "name": "Blinno",
+    "partnerIds": [
+      "c579cf25-d8de-4962-a6a0-0e66ed6fb1c7"
+    ],
+    "vendorIds": [
+      10000088
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "linked in vendor-details.json / partner-details.json"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "boja-consulting-ab",
+    "name": "Boja Consulting AB",
+    "partnerIds": [],
+    "vendorIds": [
+      10000118
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "bonfire-apps-llc",
+    "name": "Bonfire Apps LLC",
+    "partnerIds": [],
+    "vendorIds": [
+      10000197
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "boost-plugins-inc",
+    "name": "Boost Plugins Inc.",
+    "partnerIds": [],
+    "vendorIds": [
+      100000039
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "boost-uk",
+    "name": "boost UK",
+    "partnerIds": [
+      "d09a92f8-be52-4d30-bcc9-68b7f87c12a5",
+      "73969265-8430-4648-bf58-8a32f25b34e4",
+      "0f45b1b8-ab48-4227-bc7c-56f498d0cabe"
+    ],
+    "vendorIds": [
+      10000023
+    ],
+    "groupId": "moveo-group",
+    "matchEvidence": [
+      "linked in vendor-details.json / partner-details.json",
+      "2026-12-07 confirmed: boost UK, IL and US are regional companies of Boost by Moveo; Boost Apps is Boost Moveo Ltd"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "borgware-ab",
+    "name": "Borgware AB",
+    "partnerIds": [],
+    "vendorIds": [
+      100000124
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "box-hill-digital",
+    "name": "Box Hill Digital",
+    "partnerIds": [],
+    "vendorIds": [
+      100000013
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "bridge-bot-ai",
+    "name": "Bridge Bot AI",
+    "partnerIds": [],
+    "vendorIds": [
+      100000086
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "broken-build",
+    "name": "Broken Build",
+    "partnerIds": [],
+    "vendorIds": [
+      10000173
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "build-it",
+    "name": "Build-it",
+    "partnerIds": [],
+    "vendorIds": [
+      100000044
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "bulltehead-lifestyle-pvt-ltd",
+    "name": "Bulltehead lifestyle pvt. ltd.",
+    "partnerIds": [],
+    "vendorIds": [
+      100000211
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "bustbrain-labs-corp",
+    "name": "BustBrain Labs, Corp",
+    "partnerIds": [],
+    "vendorIds": [
+      100000238
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "bytefight-software-corp",
+    "name": "Bytefight Software Corp.",
+    "partnerIds": [],
+    "vendorIds": [
+      100000020
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "caby-apps",
+    "name": "Caby Apps",
+    "partnerIds": [],
+    "vendorIds": [
+      10000272
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "cadit-singapore",
+    "name": "CADIT Singapore",
+    "partnerIds": [
+      "619e22b6-23f3-4c5b-94b8-76b526eb244b"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "caleidos",
+    "name": "Caleidos",
+    "partnerIds": [],
+    "vendorIds": [
+      100000116
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "caller-technologies-inc",
+    "name": "Caller Technologies, Inc.",
+    "partnerIds": [],
+    "vendorIds": [
+      100000060
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "canary-apps-llc",
+    "name": "Canary Apps LLC",
+    "partnerIds": [],
+    "vendorIds": [
+      10000117
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "canto-inc",
+    "name": "Canto, Inc.",
+    "partnerIds": [],
+    "vendorIds": [
+      10000078
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "canva",
+    "name": "Canva",
+    "partnerIds": [],
+    "vendorIds": [
+      10000147
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "capabilitysource",
+    "name": "CapabilitySource",
+    "partnerIds": [
+      "e7831dae-c76a-492f-a5f2-42c14148c93d"
+    ],
+    "vendorIds": [
+      10000084
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "linked in vendor-details.json / partner-details.json"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "capable",
+    "name": "Capable",
+    "partnerIds": [],
+    "vendorIds": [
+      100000063
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "capable-koala-llc",
+    "name": "Capable Koala LLC",
+    "partnerIds": [],
+    "vendorIds": [
+      10000142
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "carbonweb",
+    "name": "CarbonWeb",
+    "partnerIds": [
+      "1838394b-a6bb-4936-867a-8fe917a79a9f",
+      "55c7e2e3-be39-4946-ac7e-17d9d520fc61"
+    ],
+    "vendorIds": [
+      58
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "linked in vendor-details.json / partner-details.json",
+      "2026-12-07 confirmed: CarbonWeb and CarbonWeb LATAM trade as Carbon Web Print LLC; CarbonApps is CarbonWeb Apps, LLC, same brand and website carbonweb.co"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "cartagon",
+    "name": "Cartagon",
+    "partnerIds": [
+      "18670242-437d-409f-9c5e-13a809e70280"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "catapult-labs-llc",
+    "name": "Catapult Labs, LLC",
+    "partnerIds": [],
+    "vendorIds": [
+      56
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "catchapp",
+    "name": "CatchApp ",
+    "partnerIds": [],
+    "vendorIds": [
+      100000002
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "cazi-media",
+    "name": "Cazi Media",
+    "partnerIds": [],
+    "vendorIds": [
+      100000274
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "cedergold",
+    "name": "Cedergold",
+    "partnerIds": [],
+    "vendorIds": [
+      10000109
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "celeris",
+    "name": "Celeris",
+    "partnerIds": [],
+    "vendorIds": [
+      100000074
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "centilio",
+    "name": "Centilio",
+    "partnerIds": [],
+    "vendorIds": [
+      10000169
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "centworks",
+    "name": "centworks",
+    "partnerIds": [],
+    "vendorIds": [
+      100000188
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "chad-enterprises-inc",
+    "name": "Chad Enterprises Inc.",
+    "partnerIds": [],
+    "vendorIds": [
+      100000219
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "change-consulting-pty-ltd",
+    "name": "Change Consulting Pty Ltd",
+    "partnerIds": [],
+    "vendorIds": [
+      10000211
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "change1t",
+    "name": "Change1t",
+    "partnerIds": [],
+    "vendorIds": [
+      10000140
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "chassis-technologies-inc-llc",
+    "name": "Chassis Technologies Inc LLC",
+    "partnerIds": [],
+    "vendorIds": [
+      10000121
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "checkmarks",
+    "name": "Checkmarks",
+    "partnerIds": [],
+    "vendorIds": [
+      100000135
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "cinapsys",
+    "name": "Cinapsys",
+    "partnerIds": [
+      "7b5b300a-31be-461f-acbd-cf21ff817620"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "circleback-ai-inc",
+    "name": "Circleback AI, Inc.",
+    "partnerIds": [],
+    "vendorIds": [
+      10000238
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "clauma",
+    "name": "CLAUMA",
+    "partnerIds": [
+      "d6d5ddd1-cee3-4782-b870-f0f96cf0e18f"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "clawdia-ai-ltd",
+    "name": "Clawdia AI LTD",
+    "partnerIds": [],
+    "vendorIds": [
+      10000106
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "clever-extensions-opc-private-ltd",
+    "name": "Clever Extensions (OPC) Private Ltd",
+    "partnerIds": [],
+    "vendorIds": [
+      10000230
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "click-on-ltd",
+    "name": "Click On Ltd.",
+    "partnerIds": [],
+    "vendorIds": [
+      10000053
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "closer-innovation-labs",
+    "name": "CLOSER INNOVATION LABS",
+    "partnerIds": [],
+    "vendorIds": [
+      10000108
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "cloud-analogy-crm-specialist-limited",
+    "name": "Cloud Analogy CRM Specialist Limited",
+    "partnerIds": [],
+    "vendorIds": [
+      10000229
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "cloud-buro",
+    "name": "Cloud Buro",
+    "partnerIds": [
+      "b1ba3816-5181-432c-b056-9d4a5275e4b5"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "cloud-concept",
+    "name": "Cloud Concept",
+    "partnerIds": [
+      "aa848b93-7648-4610-a195-3b35a36f9e49",
+      "47799713-4779-4ba5-82a7-8581b2b5148a"
+    ],
+    "vendorIds": [],
+    "groupId": "cloud-concept",
+    "matchEvidence": [
+      "linked in vendor-details.json / partner-details.json",
+      "2026-12-07 merged: South African arm of Cloud Concept (Dubai): same website and contact"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "cloud-fans",
+    "name": "Cloud Fans",
+    "partnerIds": [],
+    "vendorIds": [
+      10000094
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "cloudcache-consulting-pvt-ltd",
+    "name": "CloudCache Consulting Pvt Ltd",
+    "partnerIds": [
+      "11c61ec8-ebeb-4166-8d01-da24df107537"
+    ],
+    "vendorIds": [
+      100000193
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "linked in vendor-details.json / partner-details.json"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "cloudstride-doo",
+    "name": "Cloudstride DOO",
+    "partnerIds": [],
+    "vendorIds": [
+      10000267
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "cloudtalk",
+    "name": "CloudTalk",
+    "partnerIds": [],
+    "vendorIds": [
+      100000216
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "cloudvandana",
+    "name": "CloudVandana",
+    "partnerIds": [],
+    "vendorIds": [
+      10000273
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "code-pirates-syndicate",
+    "name": "Code Pirates Syndicate",
+    "partnerIds": [],
+    "vendorIds": [
+      10000203
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "codeforme",
+    "name": "CodeForMe",
+    "partnerIds": [],
+    "vendorIds": [
+      100000050
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "coderipple-tech-ltd",
+    "name": "CODERIPPLE TECH LTD",
+    "partnerIds": [],
+    "vendorIds": [
+      100000215
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "codestack-consulting-limited",
+    "name": "Codestack Consulting Limited",
+    "partnerIds": [],
+    "vendorIds": [
+      100000205
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "codex-solutions-international",
+    "name": "Codex Solutions International",
+    "partnerIds": [
+      "65967756-dc5d-402d-a8e6-04a04e431bc4"
+    ],
+    "vendorIds": [
+      100000197
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "linked in vendor-details.json / partner-details.json"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "cogni-bridge",
+    "name": "Cogni-Bridge",
+    "partnerIds": [],
+    "vendorIds": [
+      10000224
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "collabsoft",
+    "name": "Collabsoft",
+    "partnerIds": [],
+    "vendorIds": [
+      10000019
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "commpeak",
+    "name": "CommPeak",
+    "partnerIds": [],
+    "vendorIds": [
+      10000165
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "communitas-labs-inc",
+    "name": "Communitas Labs Inc",
+    "partnerIds": [],
+    "vendorIds": [
+      100000141
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "configcat-kft",
+    "name": "ConfigCat Kft.",
+    "partnerIds": [],
+    "vendorIds": [
+      10000041
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "constant-in-nothing",
+    "name": "Constant in Nothing",
+    "partnerIds": [],
+    "vendorIds": [
+      100000023
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "controlhippo",
+    "name": "ControlHippo",
+    "partnerIds": [],
+    "vendorIds": [
+      10000194
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "copperhill",
+    "name": "CopperHill",
+    "partnerIds": [
+      "ebd28261-2d3b-4e98-b563-f00a4fc73fd5"
+    ],
+    "vendorIds": [
+      100000100
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "linked in vendor-details.json / partner-details.json"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "crazy-ant-labs-llc",
+    "name": "Crazy Ant Labs LLC",
+    "partnerIds": [],
+    "vendorIds": [
+      10000139
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "creativas",
+    "name": "Creativas",
+    "partnerIds": [],
+    "vendorIds": [
+      10000095
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "creative-bits-llc",
+    "name": "Creative Bits LLC",
+    "partnerIds": [],
+    "vendorIds": [
+      10000232
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "crunchbase",
+    "name": "Crunchbase",
+    "partnerIds": [],
+    "vendorIds": [
+      10000171
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "currency-converter-pro",
+    "name": "Currency Converter Pro",
+    "partnerIds": [],
+    "vendorIds": [
+      10000111
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "cxlabs",
+    "name": "CXLABS",
+    "partnerIds": [
+      "1c62d1df-1188-4acf-8feb-bd8108e3817b"
+    ],
+    "vendorIds": [
+      10000207
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "linked in vendor-details.json / partner-details.json"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "data-importer",
+    "name": "Data Importer",
+    "partnerIds": [],
+    "vendorIds": [
+      10000237
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "datanexify",
+    "name": "DataNexify",
+    "partnerIds": [],
+    "vendorIds": [
+      10000242
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "datumai",
+    "name": "DatumAI",
+    "partnerIds": [],
+    "vendorIds": [
+      10000074
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "david-simpson-apps",
+    "name": "David Simpson Apps",
+    "partnerIds": [],
+    "vendorIds": [
+      10000034
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null,
+    "enterprise": false,
+    "enterpriseReason": "independent app developer (the site owner)"
+  },
+  {
+    "id": "decadis-ag",
+    "name": "Decadis AG",
+    "partnerIds": [],
+    "vendorIds": [
+      10000145
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "decipad",
+    "name": "Decipad",
+    "partnerIds": [],
+    "vendorIds": [
+      10000160
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "deiser",
+    "name": "Deiser",
+    "partnerIds": [],
+    "vendorIds": [
+      100000057
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "demicon",
+    "name": "demicon",
+    "partnerIds": [
+      "b2fe3545-207e-48d2-be62-0cd5acd6a42b"
+    ],
+    "vendorIds": [
+      40
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "linked in vendor-details.json / partner-details.json",
+      "2026-12-07 confirmed: tmnxt is DEMICON GmbH, HRB 725118"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "desantorsa-sa-de-cv",
+    "name": "DESANTORSA SA de CV",
+    "partnerIds": [],
+    "vendorIds": [
+      10000077
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "devart",
+    "name": "Devart",
+    "partnerIds": [],
+    "vendorIds": [
+      10000000
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "deview-studios",
+    "name": "Deview Studios",
+    "partnerIds": [],
+    "vendorIds": [
+      10000202
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "deviniti",
+    "name": "Deviniti",
+    "partnerIds": [
+      "564dffba-699d-43e0-9697-536a7e26e5b2"
+    ],
+    "vendorIds": [
+      34
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "linked in vendor-details.json / partner-details.json"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "devloggic-sas",
+    "name": "Devloggic SAS",
+    "partnerIds": [],
+    "vendorIds": [
+      100000171
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "devops-integration",
+    "name": "DevOps Integration",
+    "partnerIds": [],
+    "vendorIds": [
+      100000024
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "devoteam",
+    "name": "Devoteam",
+    "partnerIds": [
+      "3cb2aa16-af9f-40a3-af95-cd3ed3456672"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "devsamurai",
+    "name": "DevSamurai",
+    "partnerIds": [],
+    "vendorIds": [
+      10000116
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "diffsense-pro",
+    "name": "DiffSense Pro",
+    "partnerIds": [],
+    "vendorIds": [
+      100000043
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "digitalflow-co-ltd",
+    "name": "DIGITALFLOW CO. LTD",
+    "partnerIds": [],
+    "vendorIds": [
+      100000265
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "do-async",
+    "name": "Do Async",
+    "partnerIds": [],
+    "vendorIds": [
+      10000058
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "docugen-inc",
+    "name": "DocuGen, Inc.",
+    "partnerIds": [],
+    "vendorIds": [
+      10
+    ],
+    "groupId": "cloud-concept",
+    "matchEvidence": [
+      "2026-12-07 split from cloud-concept"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "docusign-inc",
+    "name": "DocuSign, inc.",
+    "partnerIds": [],
+    "vendorIds": [
+      10000024
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null,
+    "enterprise": true,
+    "enterpriseReason": "publicly listed software company"
+  },
+  {
+    "id": "donorsearch",
+    "name": "DonorSearch",
+    "partnerIds": [],
+    "vendorIds": [
+      10000050
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "dragonsoft-dynamic-technology",
+    "name": "Dragonsoft Dynamic Technology",
+    "partnerIds": [
+      "c40cd9ae-e424-4b5b-87a1-81e7974e3efd"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "draw-io-ltd",
+    "name": "draw.io Ltd",
+    "partnerIds": [],
+    "vendorIds": [
+      100000295
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "dss-inc",
+    "name": "DSS, INC.",
+    "partnerIds": [],
+    "vendorIds": [
+      10000097
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "ease-solutions-pte-ltd",
+    "name": "Ease Solutions Pte Ltd",
+    "partnerIds": [
+      "39702dee-9de4-4ceb-820d-ca4016f00ed6"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "easyapps",
+    "name": "Easyapps",
+    "partnerIds": [],
+    "vendorIds": [
+      7
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "easysend",
+    "name": "EasySend",
+    "partnerIds": [],
+    "vendorIds": [
+      100000098
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "eazybi",
+    "name": "eazyBI",
+    "partnerIds": [],
+    "vendorIds": [
+      10000081
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "edgedefence-ltd",
+    "name": "EdgeDefence LTD",
+    "partnerIds": [],
+    "vendorIds": [
+      10000046
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "eightif-solutions",
+    "name": "EightIf Solutions",
+    "partnerIds": [],
+    "vendorIds": [
+      10000210
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "einden-sas",
+    "name": "Einden SAS",
+    "partnerIds": [],
+    "vendorIds": [
+      10000275
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "elasticday",
+    "name": "ElasticDay",
+    "partnerIds": [],
+    "vendorIds": [
+      10000032
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "elephatech",
+    "name": "ElephaTech",
+    "partnerIds": [],
+    "vendorIds": [
+      100000179
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "elevate-operations",
+    "name": "Elevate Operations",
+    "partnerIds": [
+      "617587eb-dac7-432d-9892-9f59696a449c"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "eligeo-ai",
+    "name": "eligeo ai",
+    "partnerIds": [
+      "d95d171a-ef1e-4c62-bb24-4ff38e9dc2d9"
+    ],
+    "vendorIds": [
+      31
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "linked in vendor-details.json / partner-details.json"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "elixapps",
+    "name": "ElixApps",
+    "partnerIds": [],
+    "vendorIds": [
+      100000239
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "ellis-partner",
+    "name": "Ellis Partner",
+    "partnerIds": [
+      "ca5c3a1f-1a0f-4117-9a5b-b8fc56a3ceb5"
+    ],
+    "vendorIds": [
+      100000291
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "2026-12-07 merged: same website ellis-partners.com; legal name ELLIS PARTNERS"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "embedin",
+    "name": "EmbedIn",
+    "partnerIds": [],
+    "vendorIds": [
+      10000278
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "empyra-com-inc",
+    "name": "Empyra.com, Inc.",
+    "partnerIds": [
+      "709f6933-e6fa-4ff7-af61-9a091f7c20b8",
+      "1f863b5d-c759-4c72-9c05-ed125b561a1d"
+    ],
+    "vendorIds": [
+      10000184
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "linked in vendor-details.json / partner-details.json",
+      "2026-12-07 confirmed: Empyra US and India are one business; appserve.ai is a division of Empyra (same Ohio registration)"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "enablen-consulting-aps",
+    "name": "EnableN Consulting ApS",
+    "partnerIds": [
+      "b175ed44-470a-4ef1-af7e-40a274280560"
+    ],
+    "vendorIds": [
+      100000115
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "linked in vendor-details.json / partner-details.json"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "engini-ai-ltd",
+    "name": "Engini",
+    "partnerIds": [],
+    "vendorIds": [
+      10000015,
+      100000182
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "2026-12-07 merged: two vendor accounts, same website engini.ai"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "enreap",
+    "name": "Enreap",
+    "partnerIds": [
+      "6c9485fc-f04e-4f75-9db4-55130b5a42ae"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "entlix-limited",
+    "name": "Entlix limited",
+    "partnerIds": [
+      "98ec6f51-4b58-435d-b583-ee2e3b36d6c2"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "entrypoint",
+    "name": "entrypoint",
+    "partnerIds": [
+      "349212ff-53fe-4f80-bf2d-67255dd9cedb"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "eobyte",
+    "name": "Eobyte",
+    "partnerIds": [],
+    "vendorIds": [
+      10000205
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "epic-cloud",
+    "name": "Epic Cloud",
+    "partnerIds": [
+      "dd04ef5d-dd27-4af1-9546-0af7d35db915"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "ergoman-greece-sa",
+    "name": "Ergoman",
+    "partnerIds": [
+      "7868f792-7d4b-462d-b73f-12fed1a7c022",
+      "5ec60bbf-f8b5-47e6-a58e-16553546195f"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [
+      "2026-12-07 merged: regional companies of one brand: same website ergoman.net"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "es-tee-mate-company-limited",
+    "name": "ES TEE MATE COMPANY LIMITED",
+    "partnerIds": [],
+    "vendorIds": [
+      100000159
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "escalate-partners-llc",
+    "name": "Escalate Partners LLC",
+    "partnerIds": [
+      "52b03c3b-03c4-4937-a54b-24098d3c9d77"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "espresso-software",
+    "name": "Espresso Software",
+    "partnerIds": [],
+    "vendorIds": [
+      10000252
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "ethanolle",
+    "name": "Ethanolle",
+    "partnerIds": [
+      "e92f4556-0c3c-4137-813c-cc30c2bfac16"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "eudizital",
+    "name": "Eudizital",
+    "partnerIds": [],
+    "vendorIds": [
+      10000276
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "eurotas",
+    "name": "Eurotas",
+    "partnerIds": [],
+    "vendorIds": [
+      10000065
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "evatro",
+    "name": "Evatro",
+    "partnerIds": [],
+    "vendorIds": [
+      10000060
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "evero",
+    "name": "Evero",
+    "partnerIds": [
+      "f41cbc1d-9501-4342-91f9-3fd742d34b55"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "evolu-software-gmbh",
+    "name": "evolu software GmbH",
+    "partnerIds": [],
+    "vendorIds": [
+      10000128
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "excellent-team",
+    "name": "Excellent Team",
+    "partnerIds": [],
+    "vendorIds": [
+      15
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "exponenciel-inc",
+    "name": "Exponenciel Inc.",
+    "partnerIds": [],
+    "vendorIds": [
+      10000134
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "express-integrations",
+    "name": "Express Integrations",
+    "partnerIds": [],
+    "vendorIds": [
+      10000086
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "faktoora",
+    "name": "Faktoora",
+    "partnerIds": [],
+    "vendorIds": [
+      10000227
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "fantasy-media-ltd",
+    "name": "Fantasy Media LTD",
+    "partnerIds": [],
+    "vendorIds": [
+      10000126
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "farport-software-s-r-l",
+    "name": "Farport Software S.r.l.",
+    "partnerIds": [
+      "e1a1a686-8885-4b33-883c-6b1b71775dd4"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "figment-technologies-limited",
+    "name": "Figment Technologies Limited",
+    "partnerIds": [],
+    "vendorIds": [
+      100000011
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "filestage-gmbh",
+    "name": "Filestage GmbH",
+    "partnerIds": [],
+    "vendorIds": [
+      10000125
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "fillfaster",
+    "name": "FillFaster",
+    "partnerIds": [],
+    "vendorIds": [
+      10000177
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "flowtech-apps-llc",
+    "name": "Flowtech Apps LLC",
+    "partnerIds": [],
+    "vendorIds": [
+      100000038
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "fluid-apps",
+    "name": "Fluid Apps",
+    "partnerIds": [],
+    "vendorIds": [
+      100000037
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "flusss",
+    "name": "FLUSSS",
+    "partnerIds": [],
+    "vendorIds": [
+      100000173
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "formito",
+    "name": "Formito",
+    "partnerIds": [],
+    "vendorIds": [
+      35
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "fortimus",
+    "name": "Fortimus",
+    "partnerIds": [],
+    "vendorIds": [
+      100000034
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "fractional-ops-global-inc",
+    "name": "Fractional Ops Global Inc.",
+    "partnerIds": [],
+    "vendorIds": [
+      100000278
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "freshworks",
+    "name": "Freshworks",
+    "partnerIds": [],
+    "vendorIds": [
+      49
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "fruition-apac",
+    "name": "Fruition",
+    "partnerIds": [
+      "a30470c3-554a-44ed-8401-2c7b37514414",
+      "16290fb6-4637-41d5-a7f3-5bd9e0ccd31e",
+      "6df41033-7fa1-485f-b2f8-0026d64d8886"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [
+      "2026-12-07 merged: regional listings: same website fruitionservices.io and contact"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "fullcrm",
+    "name": "Fullcrm",
+    "partnerIds": [
+      "33364fb7-cfd0-4fe7-acfc-46202e3d0b4c"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "gaco",
+    "name": "GACO",
+    "partnerIds": [
+      "71515371-78d6-482c-a746-b99e02b7a07e"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "gapps",
+    "name": "Gapps",
+    "partnerIds": [
+      "4923749f-9974-4dae-8a68-327d714a972c"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "gaprise-inc",
+    "name": "GAPRISE INC.",
+    "partnerIds": [
+      "f9d6e2a4-fa0f-49b0-a996-4b95a2e24ab1"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "gb-advisors",
+    "name": "GB Advisors",
+    "partnerIds": [
+      "8ca39684-dd1a-47b5-b5a2-853b9ad1c53b"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "gden-quick-tools",
+    "name": "Gden Quick Tools",
+    "partnerIds": [],
+    "vendorIds": [
+      100000154
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "get-efficient",
+    "name": "Get Efficient",
+    "partnerIds": [
+      "e4119592-af93-432a-ac6c-714fcd0a0e8d"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "get-report-llc",
+    "name": "Get Report LLC",
+    "partnerIds": [],
+    "vendorIds": [
+      10000104
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "getparallax",
+    "name": "getparallax",
+    "partnerIds": [],
+    "vendorIds": [
+      100000042
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "giki-technologies",
+    "name": "GIKI Technologies",
+    "partnerIds": [],
+    "vendorIds": [
+      10000201
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "gilpen-studio",
+    "name": "gilpen studio",
+    "partnerIds": [],
+    "vendorIds": [
+      100000056
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "givebutter",
+    "name": "Givebutter",
+    "partnerIds": [],
+    "vendorIds": [
+      10000091
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "glances",
+    "name": "Glances",
+    "partnerIds": [],
+    "vendorIds": [
+      25
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "google",
+    "name": "Google",
+    "partnerIds": [],
+    "vendorIds": [
+      100000152
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "gopomelo",
+    "name": "GoPomelo",
+    "partnerIds": [
+      "7ab87c33-0aa9-4af8-92ad-af42137c07ba"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "gorilla-apps",
+    "name": "Gorilla Apps",
+    "partnerIds": [],
+    "vendorIds": [
+      10000114
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "gorilla-services",
+    "name": "Gorilla Services",
+    "partnerIds": [
+      "024675e0-a5be-4aef-8275-3cf4a6abcbdc"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "green-llamas",
+    "name": "Green Llamas",
+    "partnerIds": [
+      "49695e06-a663-45fc-a4c7-86915a0d595c"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "grey-bottle",
+    "name": "Grey Bottle",
+    "partnerIds": [],
+    "vendorIds": [
+      10000264
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "gro3",
+    "name": "GRO3",
+    "partnerIds": [
+      "3adefdc3-c514-4d0e-9f25-64a45a381f3f"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "growstars-ashi-harel",
+    "name": "Growstars - Ashi Harel",
+    "partnerIds": [],
+    "vendorIds": [
+      10000008
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "gtm-utility",
+    "name": "GTM Utility",
+    "partnerIds": [],
+    "vendorIds": [
+      100000104
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "guerilla-360",
+    "name": "Guerilla 360",
+    "partnerIds": [
+      "57d8518a-92e2-4fb2-8383-e62d685eecb9"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "h-and-co",
+    "name": "H&CO",
+    "partnerIds": [
+      "8da0f44f-a16e-4805-af41-5317ec781b08"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "harmony-it-inc",
+    "name": "Harmony IT, Inc.",
+    "partnerIds": [],
+    "vendorIds": [
+      100000273
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "harry-ayre",
+    "name": "Harry Ayre",
+    "partnerIds": [],
+    "vendorIds": [
+      100000249
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "hellotracks-llc",
+    "name": "Hellotracks LLC",
+    "partnerIds": [],
+    "vendorIds": [
+      100000246
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "herocoders",
+    "name": "HeroCoders",
+    "partnerIds": [],
+    "vendorIds": [
+      10000112
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "herzum-north-america-inc",
+    "name": "Herzum North America, Inc.",
+    "partnerIds": [],
+    "vendorIds": [
+      10000049
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "heymarket",
+    "name": "Heymarket",
+    "partnerIds": [],
+    "vendorIds": [
+      100000281
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "hiberus-mexico",
+    "name": "Hiberus",
+    "partnerIds": [
+      "6fdc27b2-fec4-43b0-943b-cbf6f94b856a",
+      "68e5151d-ef36-42b6-ad5c-3e0b7d6ee6c4"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [
+      "2026-12-07 merged: regional listings: same website hiberus.com"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "hidai-bar-mor",
+    "name": "Hidai Bar-Mor",
+    "partnerIds": [],
+    "vendorIds": [
+      100000149
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "high-end-software",
+    "name": "High End Software",
+    "partnerIds": [],
+    "vendorIds": [
+      10000244
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "hivo",
+    "name": "HIVO",
+    "partnerIds": [],
+    "vendorIds": [
+      10000115
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "hls-s-r-o",
+    "name": "HLS s.r.o.",
+    "partnerIds": [],
+    "vendorIds": [
+      37
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "holistic-data-solutions-sl",
+    "name": "Holistic Data Solutions, SL",
+    "partnerIds": [],
+    "vendorIds": [
+      100000138
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "hootsuite-inc",
+    "name": "Hootsuite Inc.",
+    "partnerIds": [],
+    "vendorIds": [
+      10000007
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null,
+    "enterprise": true,
+    "enterpriseReason": "large social media software company"
+  },
+  {
+    "id": "hubert-konieczny",
+    "name": "Hubert Konieczny",
+    "partnerIds": [],
+    "vendorIds": [
+      100000097
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "humanity-link-b-v",
+    "name": "Humanity Link B.V.",
+    "partnerIds": [],
+    "vendorIds": [
+      100000292
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "huware",
+    "name": "Huware",
+    "partnerIds": [
+      "50266c20-6079-480e-8279-bdb15f48b93d"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "i4-asia-incorporated",
+    "name": "i4 Asia Incorporated",
+    "partnerIds": [
+      "7ba6f835-6e8c-4821-bc9d-8e09644e6024"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "identifyou-technologies-opc-pvt-ltd",
+    "name": "IdentifYou Technologies (OPC) Pvt Ltd",
+    "partnerIds": [],
+    "vendorIds": [
+      10000101
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "ified-sph",
+    "name": "Ified (SPH)",
+    "partnerIds": [
+      "8788c9d5-47e5-4216-9fdc-001dc07f8913"
+    ],
+    "vendorIds": [
+      100000111
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "linked in vendor-details.json / partner-details.json"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "ignition-consulting-group",
+    "name": "Ignition Consulting Group",
+    "partnerIds": [
+      "2309c7b0-887c-4b2f-ada6-4862def819c0"
+    ],
+    "vendorIds": [
+      100000294
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "2026-12-07 merged: same website ignitioncg.com.au and brand"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "ikona",
+    "name": "IKONA",
+    "partnerIds": [
+      "c5f359d0-ca75-4a9b-82b1-dcce232235d9"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "ilegra",
+    "name": "ilegra",
+    "partnerIds": [
+      "23173c3b-a2e8-4c15-8f20-4eddce37b2ec"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "imejis-io",
+    "name": "Imejis.io",
+    "partnerIds": [],
+    "vendorIds": [
+      100000007
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "imirt-work",
+    "name": "IMIRT.work",
+    "partnerIds": [],
+    "vendorIds": [
+      100000202
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "impresoft-engage",
+    "name": "Impresoft Engage",
+    "partnerIds": [
+      "4acd2b4c-d5d6-4216-a68e-0a59b013aded"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "inayah-consulting",
+    "name": "Inayah Consulting",
+    "partnerIds": [
+      "5edc6aef-2b38-42d5-b84d-2da2f9c52243"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "incentro-africa",
+    "name": "Incentro",
+    "partnerIds": [
+      "f21c6c80-552f-48af-9909-dbbde9f4ac9f",
+      "49d752be-fbab-4fc6-9db3-df5d7230ed05",
+      "53c1e074-115f-46c8-99c3-6809125c6db0"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [
+      "2026-12-07 merged: regional listings: same website incentro.com"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "inception-software-llp",
+    "name": "Inception Software LLP",
+    "partnerIds": [],
+    "vendorIds": [
+      100000059
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "inco-soluciones",
+    "name": "Inco Soluciones",
+    "partnerIds": [
+      "f829e556-27dd-4b7c-a1af-8ab7cc63ec66"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "indx-ltd",
+    "name": "INDX Ltd.",
+    "partnerIds": [],
+    "vendorIds": [
+      100000061
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "inet-process",
+    "name": "iNet Process",
+    "partnerIds": [
+      "80c95b30-a445-4efd-a066-0997c5de40e4"
+    ],
+    "vendorIds": [
+      10000036
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "linked in vendor-details.json / partner-details.json"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "initech-software-services-ltd",
+    "name": "Initech Software Services Ltd",
+    "partnerIds": [],
+    "vendorIds": [
+      10000159
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "inovus-technologies",
+    "name": "Inovus Technologies",
+    "partnerIds": [
+      "bb0091ad-1d94-49b9-b3e8-88c0aecd9675"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "inqubyte-llc",
+    "name": "InQubyte LLC",
+    "partnerIds": [],
+    "vendorIds": [
+      10000195
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "inteli-k",
+    "name": "Inteli-K",
+    "partnerIds": [
+      "d2b1e3df-a72e-4b3e-8cba-5a2c63500e79"
+    ],
+    "vendorIds": [
+      10000261
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "linked in vendor-details.json / partner-details.json"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "intellibot-trading-pty-ltd",
+    "name": "Intellibot Trading Pty Ltd",
+    "partnerIds": [],
+    "vendorIds": [
+      10000113
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "intelligent-studios",
+    "name": "Intelligent Studios",
+    "partnerIds": [
+      "d1c12786-ad59-4ae4-bdd8-1c876a9244d5"
+    ],
+    "vendorIds": [
+      10000256
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "linked in vendor-details.json / partner-details.json"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "interacti-digital-llc",
+    "name": " Interacti Digital LLC",
+    "partnerIds": [],
+    "vendorIds": [
+      100000096
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "ip-telecom-bulgaria-ltd",
+    "name": "IP Telecom Bulgaria LTD",
+    "partnerIds": [],
+    "vendorIds": [
+      100000088
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "iready-taiwan-and-hong-kong",
+    "name": "iReady Taiwan & Hong Kong",
+    "partnerIds": [
+      "5da12dbc-0a48-45f3-94f8-7e1721079e8b"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "ittes-it-bv",
+    "name": "Ittes It bv",
+    "partnerIds": [],
+    "vendorIds": [
+      100000010
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "itti-con-company-limited",
+    "name": "ITTI CON Company Limited",
+    "partnerIds": [
+      "82d327f7-26bb-4a11-b76f-94098fc81020"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "iulian-andrei-oana",
+    "name": "Iulian-Andrei Oana",
+    "partnerIds": [],
+    "vendorIds": [
+      100000176
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "izeno",
+    "name": "iZeno",
+    "partnerIds": [
+      "87ea1f46-d934-4633-b682-87ea172a9408"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "j-money-apps",
+    "name": "J Money Apps",
+    "partnerIds": [],
+    "vendorIds": [
+      10000144
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "jackadder-international",
+    "name": "Jackadder International",
+    "partnerIds": [
+      "f15a1e41-9b5f-415d-9acb-bc208103c1be"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "jelisoft",
+    "name": "Jelisoft",
+    "partnerIds": [],
+    "vendorIds": [
+      100000054
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "jetpack-apps",
+    "name": "Jetpack Apps",
+    "partnerIds": [],
+    "vendorIds": [
+      42
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "jotform",
+    "name": "Jotform",
+    "partnerIds": [],
+    "vendorIds": [
+      27
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null,
+    "enterprise": true,
+    "enterpriseReason": "large online forms software company"
+  },
+  {
+    "id": "kainabinoids-gmbh",
+    "name": "Kainabinoids GmbH",
+    "partnerIds": [],
+    "vendorIds": [
+      100000244
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "kale-smart-sc",
+    "name": "Kale Smart SC",
+    "partnerIds": [
+      "1cb0dbf6-7169-4bbc-a1f3-10adcf32a343"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "karolina-gartman",
+    "name": "Karolina Gartman",
+    "partnerIds": [],
+    "vendorIds": [
+      100000296
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "keem-apps",
+    "name": "Keem Apps",
+    "partnerIds": [],
+    "vendorIds": [
+      10000067
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "kick-consulting",
+    "name": "Kick Consulting",
+    "partnerIds": [
+      "c4fa2dfe-4a29-4740-97b4-af410cbf1103"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "kilomray",
+    "name": "Kilomray",
+    "partnerIds": [],
+    "vendorIds": [
+      10000235
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "kindaa",
+    "name": "Kindaa",
+    "partnerIds": [
+      "a37ba3ee-253b-4708-b642-764237a091c9"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "kindra-ai",
+    "name": "Kindra AI",
+    "partnerIds": [],
+    "vendorIds": [
+      100000083
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "kintogroup-llc",
+    "name": "KintoGroup LLC",
+    "partnerIds": [],
+    "vendorIds": [
+      100000230
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "kite-llc",
+    "name": "KITE LLC",
+    "partnerIds": [
+      "c0071a8a-332f-4a1e-9a57-0aed97018a04"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "kobo",
+    "name": "Kobo",
+    "partnerIds": [],
+    "vendorIds": [
+      10000124
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "kolaai",
+    "name": "Kolaai",
+    "partnerIds": [],
+    "vendorIds": [
+      57
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "kolme-group",
+    "name": "Kolme Group",
+    "partnerIds": [
+      "77e76a78-c399-4f81-96b1-42540e166a4d"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "kpmg-israel",
+    "name": "KPMG Israel",
+    "partnerIds": [
+      "158b0042-3499-41d1-8529-145fb4cb606a"
+    ],
+    "vendorIds": [
+      100000000
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "linked in vendor-details.json / partner-details.json"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "krishna-sumanth-tummalacharla",
+    "name": "Krishna Sumanth Tummalacharla",
+    "partnerIds": [],
+    "vendorIds": [
+      26
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "krispcall-pte-ltd",
+    "name": "KrispCall Pte. Ltd.",
+    "partnerIds": [],
+    "vendorIds": [
+      10000250
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "kryl-solutions-llc",
+    "name": "Kryl Solutions, LLC",
+    "partnerIds": [],
+    "vendorIds": [
+      100000064
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "kulaone",
+    "name": "Kulaone",
+    "partnerIds": [],
+    "vendorIds": [
+      10000082
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "la-confianza-technologies-llc",
+    "name": "La Confianza Technologies LLC",
+    "partnerIds": [],
+    "vendorIds": [
+      100000287
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "lanceops",
+    "name": "Lanceops",
+    "partnerIds": [],
+    "vendorIds": [
+      100000144
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "lanum",
+    "name": "Lanum",
+    "partnerIds": [
+      "7172a50e-470d-46b4-bd12-754a8e98047b"
+    ],
+    "vendorIds": [
+      10000099
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "linked in vendor-details.json / partner-details.json"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "launchengine",
+    "name": "LaunchEngine",
+    "partnerIds": [],
+    "vendorIds": [
+      100000180
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "leanylabs-ou",
+    "name": "LeanyLabs OÜ",
+    "partnerIds": [],
+    "vendorIds": [
+      10000055
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "leno-apps",
+    "name": "Leno Apps",
+    "partnerIds": [],
+    "vendorIds": [
+      100000113
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "leon-gael-llc",
+    "name": "Leon Gael LLC",
+    "partnerIds": [],
+    "vendorIds": [
+      100000153
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "lightning-apps",
+    "name": "Lightning Apps",
+    "partnerIds": [],
+    "vendorIds": [
+      10000274
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "linktech",
+    "name": "Linktech",
+    "partnerIds": [
+      "51b679f3-b971-4262-bcc4-9d9dea122b35"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "lmtify",
+    "name": "lmtify",
+    "partnerIds": [],
+    "vendorIds": [
+      100000229
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "logodesignguru-com-inc",
+    "name": "LogoDesignGuru.com Inc",
+    "partnerIds": [],
+    "vendorIds": [
+      100000112
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "loomilab",
+    "name": "Loomilab",
+    "partnerIds": [],
+    "vendorIds": [
+      100000036
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "loomroad",
+    "name": "LoomRoad",
+    "partnerIds": [],
+    "vendorIds": [
+      100000195
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "lovely-solutions-llc",
+    "name": "Lovely Solutions, LLC",
+    "partnerIds": [],
+    "vendorIds": [
+      10000179
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "lucas-reygrobellet",
+    "name": "Lucas REYGROBELLET",
+    "partnerIds": [],
+    "vendorIds": [
+      100000266
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "lumin",
+    "name": "Lumin",
+    "partnerIds": [],
+    "vendorIds": [
+      10000243
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "luminix",
+    "name": "Luminix",
+    "partnerIds": [
+      "022b83c5-e2f2-43fa-89b0-96dc7ad0aac6"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "luo-xiaodong",
+    "name": "LUO XIAODONG",
+    "partnerIds": [],
+    "vendorIds": [
+      100000233
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "lupapps",
+    "name": "LupApps",
+    "partnerIds": [],
+    "vendorIds": [
+      10000228
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "lusha-systems-ltd",
+    "name": "Lusha Systems Ltd.",
+    "partnerIds": [],
+    "vendorIds": [
+      100000114
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "m-e-sommers-inc",
+    "name": "M.E. Sommers Inc.",
+    "partnerIds": [],
+    "vendorIds": [
+      10000181
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "m-solutions",
+    "name": "M Solutions",
+    "partnerIds": [],
+    "vendorIds": [
+      100000293
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "maciej-wojtas",
+    "name": "MACIEJ WOJTAS",
+    "partnerIds": [],
+    "vendorIds": [
+      100000014
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "mage-software",
+    "name": "Mage Software",
+    "partnerIds": [],
+    "vendorIds": [
+      100000082
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "magic-apps",
+    "name": "Magic Apps",
+    "partnerIds": [],
+    "vendorIds": [
+      100000232
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "magic-button-labs",
+    "name": "Magic Button Labs",
+    "partnerIds": [
+      "6dbfb470-b028-483b-b418-90b82b469c28"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "magnificode-ltd",
+    "name": "MagnifiCode LTD",
+    "partnerIds": [],
+    "vendorIds": [
+      10000168
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "maileon",
+    "name": "Maileon",
+    "partnerIds": [],
+    "vendorIds": [
+      100000226
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "mailowl",
+    "name": "MailOwl",
+    "partnerIds": [],
+    "vendorIds": [
+      100000119
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "make-com",
+    "name": "make.com",
+    "partnerIds": [],
+    "vendorIds": [
+      100000018
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "makeitflow",
+    "name": "MAKEITFLOW",
+    "partnerIds": [
+      "170bd8ab-e494-4a38-ac5a-862af11ebdc3"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "makeitsimple",
+    "name": "MakeITSimple",
+    "partnerIds": [
+      "886ddec7-da6f-47a6-b3e2-e476f278eee7"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "manisha-ghosh",
+    "name": "Manisha Ghosh",
+    "partnerIds": [],
+    "vendorIds": [
+      10000220
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "maple-apps",
+    "name": "Maple Apps",
+    "partnerIds": [],
+    "vendorIds": [
+      100000234
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "mapsly-llc",
+    "name": "Mapsly LLC",
+    "partnerIds": [],
+    "vendorIds": [
+      100000143
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "marcus-stockel",
+    "name": "Marcus Stöckel",
+    "partnerIds": [],
+    "vendorIds": [
+      10000009
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "marketforge",
+    "name": "MarketForge",
+    "partnerIds": [],
+    "vendorIds": [
+      100000040
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "master-concept",
+    "name": "Master Concept",
+    "partnerIds": [],
+    "vendorIds": [
+      10000033
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "matchflow-llc",
+    "name": "MatchFlow, LLC",
+    "partnerIds": [],
+    "vendorIds": [
+      100000227
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "matrix-devops",
+    "name": "matrix DevOps ",
+    "partnerIds": [
+      "dccd86fc-ad76-44f7-91f0-4e12e2068a8d"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "maxim-lutsan",
+    "name": "Maxim Lutsan",
+    "partnerIds": [],
+    "vendorIds": [
+      100000166
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "mb-8-kamuolys",
+    "name": "MB 8 Kamuolys",
+    "partnerIds": [],
+    "vendorIds": [
+      100000101
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "mb-onro-technologies",
+    "name": "MB Onro Technologies",
+    "partnerIds": [],
+    "vendorIds": [
+      100000285
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "mediaposte-martech",
+    "name": "MediaPoste Martech",
+    "partnerIds": [
+      "723c448f-4fb6-407a-9869-23af15277851"
+    ],
+    "vendorIds": [
+      10000164
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "linked in vendor-details.json / partner-details.json"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "mediavalet",
+    "name": "MediaValet",
+    "partnerIds": [],
+    "vendorIds": [
+      10000014
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "meta-lean",
+    "name": "Meta Lean",
+    "partnerIds": [
+      "794625c9-19b7-4216-96a1-33e7f23bf8b0"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "michael-eddins",
+    "name": "Michael Eddins",
+    "partnerIds": [],
+    "vendorIds": [
+      100000268
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "micro-ocean-technologies-sdn-bhd",
+    "name": "Micro Ocean Technologies Sdn Bhd",
+    "partnerIds": [],
+    "vendorIds": [
+      10000030
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "micronova",
+    "name": "MicroNova",
+    "partnerIds": [
+      "636ab73f-f5ed-4f30-8fa6-fa385d75c629"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "miidas-consultoria",
+    "name": "MIIDAS Consultoria",
+    "partnerIds": [
+      "2e25a96a-d545-4520-aa4e-925a785aa5ea"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "mikada",
+    "name": "Mikada",
+    "partnerIds": [],
+    "vendorIds": [
+      10000103
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "mikhail-vasser",
+    "name": "Mikhail Vasser",
+    "partnerIds": [],
+    "vendorIds": [
+      100000099
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "mind-pollution-llc",
+    "name": "Mind Pollution, LLC",
+    "partnerIds": [],
+    "vendorIds": [
+      10000225
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "miniorange",
+    "name": "miniOrange",
+    "partnerIds": [],
+    "vendorIds": [
+      10000080
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "mint-consulting-australia",
+    "name": "Mint Consulting Australia",
+    "partnerIds": [
+      "0d5560be-a7cb-4c64-ae50-e71224b03664"
+    ],
+    "vendorIds": [
+      10000233
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "linked in vendor-details.json / partner-details.json"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "miro",
+    "name": "Miro",
+    "partnerIds": [],
+    "vendorIds": [
+      20
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null,
+    "enterprise": true,
+    "enterpriseReason": "large collaboration software company"
+  },
+  {
+    "id": "mobisafe-technologies",
+    "name": "MobiSafe Technologies",
+    "partnerIds": [],
+    "vendorIds": [
+      55
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "momentum-apps",
+    "name": "Momentum apps",
+    "partnerIds": [],
+    "vendorIds": [
+      10000196
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "moneylogz-limited",
+    "name": "Moneylogz Limited",
+    "partnerIds": [],
+    "vendorIds": [
+      10000026
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "monkapps",
+    "name": "monkApps",
+    "partnerIds": [],
+    "vendorIds": [
+      100000012
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "montera",
+    "name": "Montera",
+    "partnerIds": [],
+    "vendorIds": [
+      100000103
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "montools",
+    "name": "Montools",
+    "partnerIds": [],
+    "vendorIds": [
+      100000041
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "moonapps",
+    "name": "MoonApps",
+    "partnerIds": [],
+    "vendorIds": [
+      100000145
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "moreapp-forms",
+    "name": "MoreApp Forms",
+    "partnerIds": [],
+    "vendorIds": [
+      10000215
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "morosystems-s-r-o",
+    "name": "MoroSystems, s.r.o.",
+    "partnerIds": [],
+    "vendorIds": [
+      10000198
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "motii",
+    "name": "Motii",
+    "partnerIds": [
+      "faa56f8e-b331-47a9-a7f3-8091f1dec0d2"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "move-work-forward",
+    "name": "Move Work Forward",
+    "partnerIds": [],
+    "vendorIds": [
+      10000089
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "moveo-group",
+    "name": "Moveo Group",
+    "partnerIds": [],
+    "vendorIds": [
+      10000056
+    ],
+    "groupId": "moveo-group",
+    "matchEvidence": [],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "moveo-hls-ltd",
+    "name": "Moveo HLS LTD",
+    "partnerIds": [],
+    "vendorIds": [
+      10000005
+    ],
+    "groupId": "moveo-group",
+    "matchEvidence": [],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "msquare-automation",
+    "name": "Msquare Automation",
+    "partnerIds": [
+      "f13b3d26-99c5-4f03-bacc-71e8a6135020"
+    ],
+    "vendorIds": [
+      10000283
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "linked in vendor-details.json / partner-details.json"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "muhre-software-solutions",
+    "name": "Muhre Software Solutions",
+    "partnerIds": [],
+    "vendorIds": [
+      10000223
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "mustard-seed-systems-corp",
+    "name": "Mustard Seed Systems Corp.",
+    "partnerIds": [
+      "fcab2d70-b395-4279-8824-30b447bf0a71"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "mutherboard",
+    "name": "Mutherboard",
+    "partnerIds": [
+      "721a355c-03c8-4a7f-a298-bf3d2d97a8ce"
+    ],
+    "vendorIds": [
+      10000270
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "linked in vendor-details.json / partner-details.json"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "mydeveloper",
+    "name": "MyDeveloper",
+    "partnerIds": [],
+    "vendorIds": [
+      100000212
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "myndbend",
+    "name": "Myndbend",
+    "partnerIds": [],
+    "vendorIds": [
+      43
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "nanocorp-ag",
+    "name": "Nanocorp AG",
+    "partnerIds": [],
+    "vendorIds": [
+      10000079
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "nc-solutions",
+    "name": "NC Solutions",
+    "partnerIds": [
+      "9c07552e-192f-457e-bd89-c87c4ae4188e"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "nexergenlabs",
+    "name": "Nexergenlabs",
+    "partnerIds": [],
+    "vendorIds": [
+      100000250
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "nfapps",
+    "name": "NFapps",
+    "partnerIds": [],
+    "vendorIds": [
+      100000208
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "nichcraft",
+    "name": "Nichcraft",
+    "partnerIds": [],
+    "vendorIds": [
+      100000210
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "nicholas-millward",
+    "name": "Nicholas Millward",
+    "partnerIds": [],
+    "vendorIds": [
+      100000206
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "ninja-media",
+    "name": "Ninja media",
+    "partnerIds": [],
+    "vendorIds": [
+      100000270
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "noca-ai",
+    "name": "noca ai",
+    "partnerIds": [],
+    "vendorIds": [
+      100000052
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "noliam-ag",
+    "name": "Noliam AG",
+    "partnerIds": [
+      "a0f554a1-0aae-40d8-9970-5e318002b261"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "nortrez-brasil",
+    "name": "Nortrez",
+    "partnerIds": [
+      "22aa0f1b-1410-430f-881a-7fb5f8d57a0c",
+      "da84513d-6ac9-4e78-b690-f3410fc045b4"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [
+      "2026-12-07 merged: regional listings: same website nortrez.com"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "nosparetime-ab",
+    "name": "NoSpareTime AB",
+    "partnerIds": [],
+    "vendorIds": [
+      100000155
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "novus-consulting",
+    "name": "Novus Consulting",
+    "partnerIds": [
+      "87adfee4-b0fa-44d8-b1cf-d4d382dafdd3"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "oac-analytics-ag",
+    "name": "OAC Analytics AG",
+    "partnerIds": [
+      "0802959d-6e1d-408a-835b-f996c85554c7"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "objectives-board-ltd",
+    "name": "Objectives Board Ltd.",
+    "partnerIds": [],
+    "vendorIds": [
+      100000028
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "obo",
+    "name": "OBO",
+    "partnerIds": [],
+    "vendorIds": [
+      10000070
+    ],
+    "groupId": "the-obo-group",
+    "matchEvidence": [
+      "2026-12-07 split from orangedot"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "oculus-inc",
+    "name": "Oculus Inc.",
+    "partnerIds": [],
+    "vendorIds": [
+      10000284
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "okapya-software-solutions",
+    "name": "Okapya Software Solutions",
+    "partnerIds": [],
+    "vendorIds": [
+      10000087
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "oluwatobi-adeyinka",
+    "name": "Oluwatobi Adeyinka",
+    "partnerIds": [],
+    "vendorIds": [
+      100000089
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "omni-factors",
+    "name": "Omni Factors",
+    "partnerIds": [
+      "dcb3f4a5-beff-4542-a580-54b5859c003a",
+      "ec6fec7c-2ab2-460a-a002-86eb2847ed2c"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [
+      "2026-12-07 merged: regional listings: same website omnifactors.com"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "omnidea",
+    "name": "Omnidea",
+    "partnerIds": [
+      "58d49bd9-6e08-4200-9ceb-e3d2a8ac0893"
+    ],
+    "vendorIds": [
+      6
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "linked in vendor-details.json / partner-details.json"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "omnitas-consulting",
+    "name": "Omnitas Consulting",
+    "partnerIds": [
+      "88d6b78f-912a-432d-b71b-68ffe8b2a4c0",
+      "1b2eb48d-bfdd-4bdc-99f2-08236fdb33e2"
+    ],
+    "vendorIds": [
+      36
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "linked in vendor-details.json / partner-details.json",
+      "2026-12-07 confirmed: Omnitas Sweden and UK are regional companies of one brand; vendor is Omnitas Consulting AB"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "one-twodo",
+    "name": "One twodo",
+    "partnerIds": [
+      "532b3dbe-3d7a-4b8e-beed-b02e21080ea6"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "onoff-telecom",
+    "name": "Onoff Telecom",
+    "partnerIds": [],
+    "vendorIds": [
+      10000146
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "oomol",
+    "name": "OOMOL",
+    "partnerIds": [],
+    "vendorIds": [
+      100000256
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "open-source-consulting-inc",
+    "name": "Open Source Consulting Inc.",
+    "partnerIds": [
+      "f6af4686-be15-468e-ad3c-8c78691fde82"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "openlm",
+    "name": "OpenLM",
+    "partnerIds": [],
+    "vendorIds": [
+      100000035
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "oppolis-software-limited",
+    "name": "Oppolis Software Limited",
+    "partnerIds": [],
+    "vendorIds": [
+      10000192
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "opro-co-ltd",
+    "name": "OPRO Co., Ltd.",
+    "partnerIds": [],
+    "vendorIds": [
+      10000129
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "ops42",
+    "name": "ops42 ",
+    "partnerIds": [],
+    "vendorIds": [
+      10000180
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "opsters",
+    "name": "Opsters",
+    "partnerIds": [
+      "8a7c001c-be9a-4da0-a86a-275a410127d3"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "optimizory-technologies-private-limited",
+    "name": "Optimizory Technologies Private Limited",
+    "partnerIds": [],
+    "vendorIds": [
+      10000151
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "orangedot",
+    "name": "OrangeDot",
+    "partnerIds": [
+      "eadb95a6-41fd-4c4d-8792-db8b9ee31c26"
+    ],
+    "vendorIds": [],
+    "groupId": "the-obo-group",
+    "matchEvidence": [
+      "linked in vendor-details.json / partner-details.json"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "org-dev-group",
+    "name": "Org Dev Group",
+    "partnerIds": [
+      "b550bfe2-52a1-45c0-a08f-6f0fcde38688"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "orkesta",
+    "name": "orkesta",
+    "partnerIds": [
+      "ae01ba2c-bbf5-47bd-a155-6a979e005cdf"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "osnetic-corp",
+    "name": "Osnetic Corp",
+    "partnerIds": [],
+    "vendorIds": [
+      100000105
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "ost-consulting",
+    "name": "OST Consulting",
+    "partnerIds": [],
+    "vendorIds": [
+      100000078
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "otomo-solutions",
+    "name": "Otomo Solutions",
+    "partnerIds": [],
+    "vendorIds": [
+      100000075
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "outgrow",
+    "name": "Outgrow",
+    "partnerIds": [],
+    "vendorIds": [
+      100000087
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "pageproof",
+    "name": "PageProof",
+    "partnerIds": [],
+    "vendorIds": [
+      39
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "pagos-inc",
+    "name": "Pagos, Inc.",
+    "partnerIds": [],
+    "vendorIds": [
+      50
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "pandadoc-inc",
+    "name": "PandaDoc Inc.",
+    "partnerIds": [],
+    "vendorIds": [
+      51
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null,
+    "enterprise": true,
+    "enterpriseReason": "large document software company"
+  },
+  {
+    "id": "pangolin-labs-ltd",
+    "name": "Pangolin Labs LTD",
+    "partnerIds": [],
+    "vendorIds": [
+      19
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "partner-it",
+    "name": "Partner IT",
+    "partnerIds": [
+      "a44cf233-f0d7-4a2f-a0b8-bf5882b07d87"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "pera-people-science-b-v",
+    "name": "Pera People Science B.V.",
+    "partnerIds": [],
+    "vendorIds": [
+      100000271
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "perforce-software",
+    "name": "Perforce Software",
+    "partnerIds": [],
+    "vendorIds": [
+      10000017
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "permitnerd",
+    "name": "PermitNerd",
+    "partnerIds": [],
+    "vendorIds": [
+      100000150
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "phoenix-phos",
+    "name": "Phoenix Phos",
+    "partnerIds": [
+      "9baf5f32-45c1-4640-820f-85fb6663ec30"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "pickapps",
+    "name": "PickApps",
+    "partnerIds": [],
+    "vendorIds": [
+      10000188
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "pioneera",
+    "name": "Pioneera",
+    "partnerIds": [],
+    "vendorIds": [
+      10000127
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "pipedrive",
+    "name": "Pipedrive",
+    "partnerIds": [],
+    "vendorIds": [
+      10000010
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null,
+    "enterprise": true,
+    "enterpriseReason": "large CRM software company"
+  },
+  {
+    "id": "piric-group-doo",
+    "name": "Piric Group doo",
+    "partnerIds": [],
+    "vendorIds": [
+      10000157
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "pixel-cheetah",
+    "name": "Pixel Cheetah",
+    "partnerIds": [],
+    "vendorIds": [
+      100000092
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "plentive",
+    "name": "Plentive",
+    "partnerIds": [],
+    "vendorIds": [
+      10000263
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "plugin-genie-llc",
+    "name": "Plugin Genie LLC",
+    "partnerIds": [],
+    "vendorIds": [
+      10000120
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "pluginpro",
+    "name": "PluginPro",
+    "partnerIds": [],
+    "vendorIds": [
+      100000251
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "plugio",
+    "name": "Plugio",
+    "partnerIds": [],
+    "vendorIds": [
+      100000204
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "polished-geek",
+    "name": "Polished Geek",
+    "partnerIds": [
+      "643cf228-253f-47be-9c0a-873e01cf3eb0"
+    ],
+    "vendorIds": [
+      30
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "linked in vendor-details.json / partner-details.json",
+      "2026-12-07 confirmed: same LLC on both listings"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "prabu-software",
+    "name": "Prabu Software",
+    "partnerIds": [],
+    "vendorIds": [
+      100000127
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "prashant-kumar-lifedesign",
+    "name": "Prashant Kumar (Lifedesign)",
+    "partnerIds": [],
+    "vendorIds": [
+      100000247
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "presago",
+    "name": "Presago",
+    "partnerIds": [],
+    "vendorIds": [
+      10000047
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "prismattic-llc",
+    "name": "Prismattic LLC",
+    "partnerIds": [],
+    "vendorIds": [
+      10000246
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "pro-backup-bv",
+    "name": "Pro Backup BV",
+    "partnerIds": [],
+    "vendorIds": [
+      10000027
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "process-technologies-s-a",
+    "name": "Process Technologies S.A.",
+    "partnerIds": [
+      "479bfd05-92ec-4f85-b48d-92c365d52208"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "prodactive-software",
+    "name": "Prodactive Software",
+    "partnerIds": [],
+    "vendorIds": [
+      100000240
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "productivity-tools",
+    "name": "Productivity Tools",
+    "partnerIds": [
+      "f0abc6e8-35fe-44e0-929d-325753ea358b"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "project-addons",
+    "name": "Project Addons",
+    "partnerIds": [],
+    "vendorIds": [
+      10000212
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "proof-engineering",
+    "name": "Proof Engineering",
+    "partnerIds": [],
+    "vendorIds": [
+      100000160
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "prospero",
+    "name": "Prospero",
+    "partnerIds": [],
+    "vendorIds": [
+      10000119
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "protiviti-member-firm-peru-s-a-c",
+    "name": "Protiviti Member Firm Peru S.A.C.",
+    "partnerIds": [],
+    "vendorIds": [
+      10000039
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "proto-it-consultants",
+    "name": "Proto IT Consultants",
+    "partnerIds": [
+      "402f1ac4-b046-4a26-9a65-50e876dd62e1"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "provident-crm",
+    "name": "Provident CRM",
+    "partnerIds": [
+      "0f1dd31a-ece9-44bc-a608-f2a22e820c02"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "pth-ai-inc",
+    "name": "Pth AI, Inc.",
+    "partnerIds": [],
+    "vendorIds": [
+      10000156
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "puffly-app",
+    "name": "Puffly App",
+    "partnerIds": [],
+    "vendorIds": [
+      100000223
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "purple-plum-consulting",
+    "name": "Purple Plum Consulting",
+    "partnerIds": [
+      "1fa5eda4-f81f-4a1a-99b8-c5f50137686b"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "purple-rhapsody-tech",
+    "name": "Purple Rhapsody Tech",
+    "partnerIds": [],
+    "vendorIds": [
+      10000035
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "purple-software-playground",
+    "name": "PURPLE - Software Playground",
+    "partnerIds": [],
+    "vendorIds": [
+      10000003
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "px2b",
+    "name": "PX2B",
+    "partnerIds": [
+      "bafd0c17-05cc-484e-9bab-8711de6b2f14"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "qbeeq",
+    "name": "QBeeQ",
+    "partnerIds": [],
+    "vendorIds": [
+      10000282
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "quantum-rabbit",
+    "name": "Quantum Rabbit",
+    "partnerIds": [],
+    "vendorIds": [
+      10000262
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "quatrodois",
+    "name": "quatrodois",
+    "partnerIds": [
+      "973c5bd0-b79c-479e-b47e-c89401634ea6"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "quickley-inc",
+    "name": "Quickley Inc",
+    "partnerIds": [],
+    "vendorIds": [
+      100000003
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "quinsy-ug-haftungsbeschrankt",
+    "name": "Quinsy UG (haftungsbeschränkt)",
+    "partnerIds": [],
+    "vendorIds": [
+      100000276
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "quirk",
+    "name": "Quirk",
+    "partnerIds": [
+      "396b5f1a-28ea-49f0-ad7a-c08982016fe0"
+    ],
+    "vendorIds": [
+      10000266
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "linked in vendor-details.json / partner-details.json"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "quizell",
+    "name": "Quizell",
+    "partnerIds": [],
+    "vendorIds": [
+      10000255
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "rasilstar",
+    "name": " RasilStar",
+    "partnerIds": [],
+    "vendorIds": [
+      10000096
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "rayatt-australia-pty-ltd",
+    "name": "RAYATT Australia Pty. Ltd.",
+    "partnerIds": [],
+    "vendorIds": [
+      10000025
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "re-focus",
+    "name": "RE.FOCUS",
+    "partnerIds": [],
+    "vendorIds": [
+      100000170
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "redk-crm-solutions-spain",
+    "name": "redk CRM Solutions Spain",
+    "partnerIds": [
+      "931f0cff-95e8-4ac3-b174-1f1aeb3bb0d0"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "redpepper-apps",
+    "name": "Redpepper Apps",
+    "partnerIds": [],
+    "vendorIds": [
+      100000228
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "reinwok",
+    "name": "Reinwok",
+    "partnerIds": [],
+    "vendorIds": [
+      100000168
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "repaid",
+    "name": "Repaid",
+    "partnerIds": [],
+    "vendorIds": [
+      100000264
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "reqfields",
+    "name": "Reqfields",
+    "partnerIds": [],
+    "vendorIds": [
+      10000166
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "resolution-gmbh",
+    "name": "Resolution GmbH",
+    "partnerIds": [],
+    "vendorIds": [
+      10000163
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "revapps-incorporated",
+    "name": "RevApps Incorporated",
+    "partnerIds": [],
+    "vendorIds": [
+      10000222
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "rewind-software-inc",
+    "name": "Rewind Software Inc.",
+    "partnerIds": [],
+    "vendorIds": [
+      100000048
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "rewire-solutions",
+    "name": "Rewire Solutions",
+    "partnerIds": [
+      "dd25965f-cdfe-41f4-9d73-09074731e616"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "rightbound",
+    "name": "RightBound",
+    "partnerIds": [],
+    "vendorIds": [
+      10000241
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "rightcliq-solutions-singapore-pte-ltd",
+    "name": "RightCliQ Solutions (Singapore) PTE LTD",
+    "partnerIds": [],
+    "vendorIds": [
+      10000029
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "rikkei-digital",
+    "name": "Rikkei Digital",
+    "partnerIds": [
+      "a94666f3-f2fc-452e-9f71-92d7b4a0800e"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "roba-solutions",
+    "name": "Roba Solutions",
+    "partnerIds": [],
+    "vendorIds": [
+      100000021
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "rocketapps",
+    "name": "RocketApps",
+    "partnerIds": [],
+    "vendorIds": [
+      100000130
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "rolai-llc",
+    "name": "Rolai, LLC",
+    "partnerIds": [],
+    "vendorIds": [
+      100000118
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "rota-da-gestao",
+    "name": "Rota da Gestão",
+    "partnerIds": [
+      "bd6477bc-cc39-40ab-90ed-089a757a8db2"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "run-wise-apps",
+    "name": "Run Wise Apps",
+    "partnerIds": [],
+    "vendorIds": [
+      100000126
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "rvdh-interim-management-b-v",
+    "name": "RVDH Interim Management B.V.",
+    "partnerIds": [],
+    "vendorIds": [
+      100000282
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "rvs-softek",
+    "name": "RVS Softek",
+    "partnerIds": [],
+    "vendorIds": [
+      100000129
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "saas-labs",
+    "name": "SaaS Labs",
+    "partnerIds": [],
+    "vendorIds": [
+      10000093
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "saasjet",
+    "name": "SaaSJet",
+    "partnerIds": [],
+    "vendorIds": [
+      10000054
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "saastrail-venture-studio-llp",
+    "name": "SaaSTrail Venture Studio LLP",
+    "partnerIds": [],
+    "vendorIds": [
+      100000070
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "sagapeak-software-llc",
+    "name": "SagaPeak Software LLC",
+    "partnerIds": [],
+    "vendorIds": [
+      100000146
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "satisfaction-drivers",
+    "name": "Satisfaction Drivers",
+    "partnerIds": [],
+    "vendorIds": [
+      100000026
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "scoop-analytics-inc",
+    "name": "Scoop Analytics, Inc.",
+    "partnerIds": [],
+    "vendorIds": [
+      100000019
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "screenful",
+    "name": "Screenful",
+    "partnerIds": [],
+    "vendorIds": [
+      16
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "scritt",
+    "name": "Scritt",
+    "partnerIds": [],
+    "vendorIds": [
+      100000158
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "seibert-media",
+    "name": "Seibert Media",
+    "partnerIds": [],
+    "vendorIds": [
+      10000185
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "seidor-chile",
+    "name": "SEIDOR",
+    "partnerIds": [
+      "fb4528f3-15a2-4273-a42c-a7e5e39bb051",
+      "9e604807-0033-48bc-ad57-203cb81c4545",
+      "a7f0436b-89a0-47a2-8418-d63c4de7ec59",
+      "a973cc66-1217-448a-998c-18bf0c4d9dc6"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [
+      "2026-12-07 merged: regional listings: same website seidor.com"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "semrush",
+    "name": "Semrush",
+    "partnerIds": [],
+    "vendorIds": [
+      10000002
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "seperi-ltd",
+    "name": "Seperi Ltd",
+    "partnerIds": [],
+    "vendorIds": [
+      10000143
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "serandibsoft",
+    "name": "Serandibsoft",
+    "partnerIds": [],
+    "vendorIds": [
+      17
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "set",
+    "name": "set",
+    "partnerIds": [],
+    "vendorIds": [
+      10000150
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "setup-solution",
+    "name": "Setup Solution",
+    "partnerIds": [],
+    "vendorIds": [
+      10000161
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "sezo-studios-llc",
+    "name": "Sezo Studios LLC",
+    "partnerIds": [],
+    "vendorIds": [
+      100000047
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "sgtlab",
+    "name": "SGTLab",
+    "partnerIds": [],
+    "vendorIds": [
+      10000269
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "shadebridge-software",
+    "name": "Shadebridge Software",
+    "partnerIds": [],
+    "vendorIds": [
+      10000249
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "sharply",
+    "name": "Sharply",
+    "partnerIds": [],
+    "vendorIds": [
+      10000286
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "sheltielabs",
+    "name": "SheltieLabs",
+    "partnerIds": [],
+    "vendorIds": [
+      100000081
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "shortday",
+    "name": "ShortDay",
+    "partnerIds": [],
+    "vendorIds": [
+      10000182
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "shubhcoder-ventures",
+    "name": "ShubhCoder Ventures",
+    "partnerIds": [],
+    "vendorIds": [
+      100000033
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "sia-ok-web",
+    "name": "SIA OK WEB",
+    "partnerIds": [],
+    "vendorIds": [
+      100000221
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "signotec-gmbh",
+    "name": "signotec GmbH",
+    "partnerIds": [],
+    "vendorIds": [
+      100000117
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "signtaper-technologies-fzco",
+    "name": "Signtaper Technologies FZCO",
+    "partnerIds": [],
+    "vendorIds": [
+      10000178
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "silfenworks",
+    "name": "Silfenworks",
+    "partnerIds": [],
+    "vendorIds": [
+      100000167
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "simple-apps-llc",
+    "name": "Simple Apps LLC",
+    "partnerIds": [],
+    "vendorIds": [
+      100000157
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "simpleday",
+    "name": "Simpleday",
+    "partnerIds": [
+      "1043a9dc-7d2a-4ec8-8970-f40bec48559b"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "simplifica-biz",
+    "name": "simplifica.biz",
+    "partnerIds": [
+      "8ad5ae27-4cd1-4ac1-a1c9-18a4eaa0bd08"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "simplified-workflows",
+    "name": "Simplified Workflows",
+    "partnerIds": [],
+    "vendorIds": [
+      10000075
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "singers-apps",
+    "name": "Singers Apps",
+    "partnerIds": [],
+    "vendorIds": [
+      100000279
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "skiply",
+    "name": "Skiply",
+    "partnerIds": [],
+    "vendorIds": [
+      12
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "skv-group",
+    "name": "SKV Group",
+    "partnerIds": [],
+    "vendorIds": [
+      10000193
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "slg-limited",
+    "name": "SLG Limited",
+    "partnerIds": [],
+    "vendorIds": [
+      100000184
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "sms-and-drip-for-twilio",
+    "name": "SMS & Drip for Twilio",
+    "partnerIds": [],
+    "vendorIds": [
+      100000165
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "sng-technologies-ltd",
+    "name": "SNG Technologies Ltd.",
+    "partnerIds": [],
+    "vendorIds": [
+      24
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "socialzmanager",
+    "name": "socialzmanager",
+    "partnerIds": [],
+    "vendorIds": [
+      10000236
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "societe-lingway",
+    "name": "Société Lingway",
+    "partnerIds": [],
+    "vendorIds": [
+      100000161
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "soldevelo",
+    "name": "SolDevelo",
+    "partnerIds": [],
+    "vendorIds": [
+      10000260
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "solisana",
+    "name": "Solisana",
+    "partnerIds": [],
+    "vendorIds": [
+      100000009
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "solo-network",
+    "name": "Solo Network",
+    "partnerIds": [
+      "fa90c2bb-99cf-42a1-a8a7-097d8f7f085d"
+    ],
+    "vendorIds": [
+      100000125
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "linked in vendor-details.json / partner-details.json"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "sorobu",
+    "name": "Sorobu",
+    "partnerIds": [],
+    "vendorIds": [
+      100000196
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "sparkmind-solutions",
+    "name": "SparkMind Solutions",
+    "partnerIds": [],
+    "vendorIds": [
+      10000068
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "spicytab",
+    "name": "SpicyTab",
+    "partnerIds": [],
+    "vendorIds": [
+      10000021
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "spot-nik",
+    "name": "Spot-nik",
+    "partnerIds": [],
+    "vendorIds": [
+      48
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "spritle-softwares",
+    "name": "Spritle Softwares",
+    "partnerIds": [],
+    "vendorIds": [
+      10000257
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "squadhub",
+    "name": "SquadHub",
+    "partnerIds": [
+      "7e778e68-d9ed-4ee4-b296-505b9b1a1680"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "stackfully",
+    "name": "Stackfully",
+    "partnerIds": [],
+    "vendorIds": [
+      100000051
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "stargate-apps",
+    "name": "Stargate Apps",
+    "partnerIds": [],
+    "vendorIds": [
+      100000121
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "stiltsoft-europe-ou",
+    "name": "Stiltsoft Europe OÜ",
+    "partnerIds": [],
+    "vendorIds": [
+      10000090
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "storydoc-technologies-ltd",
+    "name": "Storydoc Technologies Ltd.",
+    "partnerIds": [],
+    "vendorIds": [
+      100000277
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "str-desk",
+    "name": "STR Desk",
+    "partnerIds": [],
+    "vendorIds": [
+      100000178
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "straviont",
+    "name": "Straviont",
+    "partnerIds": [
+      "0e1a7081-f8aa-428a-96b4-68811c9b55d7"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "strivelabs-ai",
+    "name": "strivelabs.ai",
+    "partnerIds": [],
+    "vendorIds": [
+      100000017
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "subscriptionflow-inc",
+    "name": "SubscriptionFlow, Inc.",
+    "partnerIds": [],
+    "vendorIds": [
+      10000066
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "sundaydevs",
+    "name": "SundayDevs",
+    "partnerIds": [],
+    "vendorIds": [
+      10000199
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "super-workday",
+    "name": "Super Workday",
+    "partnerIds": [],
+    "vendorIds": [
+      10000175
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "surveysparrow",
+    "name": "SurveySparrow",
+    "partnerIds": [],
+    "vendorIds": [
+      52
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "syncmatters",
+    "name": "SyncMatters",
+    "partnerIds": [],
+    "vendorIds": [
+      10000149
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "syncoora",
+    "name": "Syncoora",
+    "partnerIds": [],
+    "vendorIds": [
+      100000029
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "synergytop",
+    "name": "Synergytop",
+    "partnerIds": [],
+    "vendorIds": [
+      100000084
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "synolia",
+    "name": "Synolia",
+    "partnerIds": [
+      "853adc4f-36f3-4704-9243-dd89d3bb9c8b"
+    ],
+    "vendorIds": [
+      53
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "linked in vendor-details.json / partner-details.json",
+      "2026-12-07 confirmed: same SIREN 452487416"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "sysmo-pl-rozwiazania-it",
+    "name": "Sysmo.pl - rozwiazania IT",
+    "partnerIds": [],
+    "vendorIds": [
+      100000006
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "takum-soluciones",
+    "name": "Takúm Soluciones",
+    "partnerIds": [
+      "fd1120b2-2abe-44d3-b4f5-7212c5574255"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "talenta-corp",
+    "name": "TalentA Corp.",
+    "partnerIds": [
+      "4362167b-d04b-4242-b8fb-42a6d07e30cd"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "tanuja-technologies-private-limited",
+    "name": "Tanuja Technologies Private Limited",
+    "partnerIds": [],
+    "vendorIds": [
+      10000183
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "tcs",
+    "name": "TCS",
+    "partnerIds": [
+      "371556b0-0479-4300-be46-69c9a6788f4d"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "tdeos",
+    "name": "TDEOS",
+    "partnerIds": [],
+    "vendorIds": [
+      100000207
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "tech-profuse-private-limited",
+    "name": "Tech Profuse Private Limited",
+    "partnerIds": [
+      "c235abda-c1ab-4cc1-abd1-d692c2d57a3d"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "techila-services",
+    "name": "Techila Services",
+    "partnerIds": [
+      "81d8c456-f90e-4195-924f-3c9572b8611d"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "techtime-initiative-group",
+    "name": "TechTime Initiative Group",
+    "partnerIds": [
+      "9a269351-5295-46cd-b434-1be44c9359cb"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "tedi-widjaja",
+    "name": "Tedi Widjaja",
+    "partnerIds": [],
+    "vendorIds": [
+      100000218
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "teketik",
+    "name": "Teketik",
+    "partnerIds": [],
+    "vendorIds": [
+      100000142
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "tempo-software",
+    "name": "Tempo Software",
+    "partnerIds": [],
+    "vendorIds": [
+      10000063
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null,
+    "enterprise": true,
+    "enterpriseReason": "large time-tracking software company"
+  },
+  {
+    "id": "testdino",
+    "name": "TestDino",
+    "partnerIds": [],
+    "vendorIds": [
+      100000148
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "thackd",
+    "name": "Thackd",
+    "partnerIds": [],
+    "vendorIds": [
+      10000226
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "thanks-io-llc",
+    "name": "Thanks.io, LLC",
+    "partnerIds": [],
+    "vendorIds": [
+      10000040
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "the-automation-partner",
+    "name": "The Automation Partner",
+    "partnerIds": [
+      "6d04988f-75c3-49eb-ba99-28f88fcc647b"
+    ],
+    "vendorIds": [
+      100000257
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "linked in vendor-details.json / partner-details.json"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "the-crm-team",
+    "name": "The CRM Team",
+    "partnerIds": [
+      "0eed90d9-d1b7-4f3b-b92a-b23a68244807"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "the-giving-block",
+    "name": "The Giving Block",
+    "partnerIds": [],
+    "vendorIds": [
+      10000051
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "the-penguin-group",
+    "name": "The Penguin Group",
+    "partnerIds": [
+      "b456a336-1c9e-4145-9098-92b80d62d93f"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "the-saas-jedi",
+    "name": "The SaaS JEDI",
+    "partnerIds": [
+      "90bef19a-d260-48cf-b274-7e6d2c63f4ad"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "the-saasy-people",
+    "name": "The SaaSy People",
+    "partnerIds": [
+      "f4d1c571-a49f-493e-8488-caf8e37aeb21"
+    ],
+    "vendorIds": [
+      10000208
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "linked in vendor-details.json / partner-details.json"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "the-workflow-people",
+    "name": "The Workflow People",
+    "partnerIds": [
+      "12223c40-4002-4949-809e-918d38ed83bc"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "theodoros-pitsikos",
+    "name": "Theodoros Pitsikos",
+    "partnerIds": [],
+    "vendorIds": [
+      100000290
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "thespelas-com",
+    "name": "thespelas.com",
+    "partnerIds": [
+      "bff5ab8e-312c-4d2d-a53c-f6bfe31386ea"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "thewebuiguy",
+    "name": "TheWebUiGuy",
+    "partnerIds": [],
+    "vendorIds": [
+      10000189
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "thinqloud-solutions",
+    "name": "Thinqloud Solutions",
+    "partnerIds": [
+      "1a135444-bcce-4cdf-9a35-13ac4b128723"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "thoughtflow-technologies-inc",
+    "name": "ThoughtFlow Technologies, Inc",
+    "partnerIds": [],
+    "vendorIds": [
+      10000011
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "thrivematics",
+    "name": "Thrivematics",
+    "partnerIds": [
+      "bdca9a39-2e0c-4821-b36a-4fbe3ccc9847"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "tiberiu-jinga",
+    "name": "Tiberiu Jinga",
+    "partnerIds": [],
+    "vendorIds": [
+      100000235
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "tiilt-io",
+    "name": "tiilt.io",
+    "partnerIds": [
+      "e857e1ca-3402-4220-a2ad-72ef8da4ab76"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "till-freitag-consulting-gmbh",
+    "name": "Till Freitag Consulting GmbH",
+    "partnerIds": [
+      "11be3e95-af51-42a4-bc7d-af5aceac1217"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "timely-as",
+    "name": "Timely AS",
+    "partnerIds": [],
+    "vendorIds": [
+      10000133
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "tinyfox-labs-s-r-o",
+    "name": "TinyFox Labs s. r. o.",
+    "partnerIds": [],
+    "vendorIds": [
+      100000030
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "titanapps",
+    "name": "Railsware Products Studio",
+    "partnerIds": [],
+    "vendorIds": [
+      10000136,
+      10000141
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "2026-12-07 merged: same legal entity: TitanApps and Coupler.io are both Railsware Products Studio LLC products"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "tivio-it",
+    "name": "Tivio IT",
+    "partnerIds": [],
+    "vendorIds": [
+      100000169
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "tm-appify",
+    "name": "TM Appify",
+    "partnerIds": [],
+    "vendorIds": [
+      10000206
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "toffu-ai",
+    "name": "Toffu AI",
+    "partnerIds": [],
+    "vendorIds": [
+      100000181
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "tolstoy-ltd",
+    "name": "Tolstoy, Ltd.",
+    "partnerIds": [],
+    "vendorIds": [
+      54
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "tomorrow-s-tools",
+    "name": "Tomorrow's Tools",
+    "partnerIds": [],
+    "vendorIds": [
+      4
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "toolstrek",
+    "name": "Toolstrek",
+    "partnerIds": [
+      "1c00a999-0250-4cde-8c32-b2f3c2f838af"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "toolution-studio",
+    "name": "Toolution Studio",
+    "partnerIds": [],
+    "vendorIds": [
+      100000053
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "tower-apps-ltd",
+    "name": "Tower Apps Ltd",
+    "partnerIds": [],
+    "vendorIds": [
+      10000135
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "tqsteam",
+    "name": "TQSTeam",
+    "partnerIds": [],
+    "vendorIds": [
+      10000240
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "transfunnel",
+    "name": "TransFunnel",
+    "partnerIds": [
+      "2ef4b1b7-abd5-4574-8889-bfad8e63be6d"
+    ],
+    "vendorIds": [
+      100000032
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "linked in vendor-details.json / partner-details.json"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "trundl",
+    "name": "Trundl",
+    "partnerIds": [
+      "9fd79405-cf6b-4102-b807-698b02504ceb"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "tryve",
+    "name": "Tryve",
+    "partnerIds": [
+      "7845f92e-0b98-47eb-ad93-e1bfdd4db909"
+    ],
+    "vendorIds": [
+      10000152
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "linked in vendor-details.json / partner-details.json"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "tuesday-wizard",
+    "name": "Tuesday wizard",
+    "partnerIds": [],
+    "vendorIds": [
+      100000258
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "turbo-flow",
+    "name": "Turbo Flow",
+    "partnerIds": [],
+    "vendorIds": [
+      10000200
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "twyst",
+    "name": "Twyst",
+    "partnerIds": [
+      "3e6a1a01-f0ef-4e84-9de3-f4fb463319b4"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "typeform",
+    "name": "Typeform",
+    "partnerIds": [],
+    "vendorIds": [
+      21
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null,
+    "enterprise": true,
+    "enterpriseReason": "large online forms software company"
+  },
+  {
+    "id": "typeswitch",
+    "name": "TypeSwitch",
+    "partnerIds": [],
+    "vendorIds": [
+      100000049
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "ugiftme",
+    "name": "UGiftMe",
+    "partnerIds": [],
+    "vendorIds": [
+      100000137
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "ulgebra",
+    "name": "Ulgebra",
+    "partnerIds": [],
+    "vendorIds": [
+      10000043
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "unikoo-bv",
+    "name": "Unikoo BV",
+    "partnerIds": [],
+    "vendorIds": [
+      10000020
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "unitask",
+    "name": "Unitask",
+    "partnerIds": [
+      "fd296931-6ee6-499a-9ed9-ba4dd24888e5"
+    ],
+    "vendorIds": [
+      10000016
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "linked in vendor-details.json / partner-details.json"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "unito",
+    "name": "Unito",
+    "partnerIds": [],
+    "vendorIds": [
+      9
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "upsmith",
+    "name": "UpSmith",
+    "partnerIds": [],
+    "vendorIds": [
+      10000239
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "upstream",
+    "name": "upstream",
+    "partnerIds": [
+      "2c0cfd7b-dacc-40bd-8611-ae4ccd2e10dc"
+    ],
+    "vendorIds": [
+      100000192,
+      38
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "linked in vendor-details.json / partner-details.json",
+      "2026-12-07 confirmed: upstream, upstream Apps and Luxie Tech share one legal entity: Jack Taylor Group Pty Ltd, ABN 39 159 555 889"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "usersentry",
+    "name": "UserSentry",
+    "partnerIds": [],
+    "vendorIds": [
+      100000122
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "uxb",
+    "name": "UXB",
+    "partnerIds": [
+      "0f8e22ad-fee6-4d08-9060-7a3abeb99bf5"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "valentis-apps",
+    "name": "Valentis Apps",
+    "partnerIds": [],
+    "vendorIds": [
+      100000272
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "valere",
+    "name": "Valere",
+    "partnerIds": [
+      "bfbbbfbd-95ab-4a6e-afc2-865f6abed34f"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "vb-investment-holdings-llc",
+    "name": "VB Investment Holdings LLC",
+    "partnerIds": [],
+    "vendorIds": [
+      10000217
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "vectsoft",
+    "name": "VectSoft",
+    "partnerIds": [],
+    "vendorIds": [
+      100000164
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "velo-apps",
+    "name": "Velo Apps",
+    "partnerIds": [],
+    "vendorIds": [
+      100000147
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "view26-gmbh",
+    "name": "view26 GmbH",
+    "partnerIds": [],
+    "vendorIds": [
+      10000170
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "virtenia-inc",
+    "name": "Virtenia Inc",
+    "partnerIds": [],
+    "vendorIds": [
+      10000279
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "virtual-vines",
+    "name": "Virtual Vines",
+    "partnerIds": [],
+    "vendorIds": [
+      100000073
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "visibreeze",
+    "name": "Visibreeze",
+    "partnerIds": [],
+    "vendorIds": [
+      100000194
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "visionapps",
+    "name": "VisionApps",
+    "partnerIds": [],
+    "vendorIds": [
+      100000015
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "viskode-solutions",
+    "name": "Viskode solutions",
+    "partnerIds": [],
+    "vendorIds": [
+      100000095
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "visme",
+    "name": "Visme",
+    "partnerIds": [],
+    "vendorIds": [
+      10000057
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "web3d",
+    "name": "WEB3D",
+    "partnerIds": [
+      "c83ed185-962c-4687-9b10-0e8bfd4a2650"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "websprites",
+    "name": "WebSprites",
+    "partnerIds": [],
+    "vendorIds": [
+      100000245
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "webstablish",
+    "name": "Webstablish",
+    "partnerIds": [],
+    "vendorIds": [
+      100000016
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "wellriverdev",
+    "name": "WellRiverDev",
+    "partnerIds": [],
+    "vendorIds": [
+      100000177
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "werbeagentur-15-sebastian-kunzel",
+    "name": "Werbeagentur 15° – Sebastian Künzel",
+    "partnerIds": [],
+    "vendorIds": [
+      100000288
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "westsmith-ltd",
+    "name": "Westsmith Ltd",
+    "partnerIds": [],
+    "vendorIds": [
+      10000280
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "weweave-ug-limited-liability",
+    "name": "weweave UG (limited liability)",
+    "partnerIds": [],
+    "vendorIds": [
+      10000045
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "whatcrm",
+    "name": "Whatcrm",
+    "partnerIds": [],
+    "vendorIds": [
+      10000176
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "wikky",
+    "name": "Wikky",
+    "partnerIds": [
+      "1795e794-c923-4dd8-8969-4f3fb7b4b22f"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "wild-6",
+    "name": "Wild 6",
+    "partnerIds": [
+      "bced93d2-6a1a-40cd-ba3b-27186dc5cea4"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "wiseautomations",
+    "name": "WiseAutomations",
+    "partnerIds": [],
+    "vendorIds": [
+      10000234
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "wisely",
+    "name": "Wisely",
+    "partnerIds": [
+      "f486bdf8-67c6-4feb-9ba7-d60a53729cb0"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "wistia",
+    "name": "Wistia",
+    "partnerIds": [],
+    "vendorIds": [
+      10000132
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "wme-solutions",
+    "name": "WME Solutions",
+    "partnerIds": [
+      "495b4e24-8393-4ead-b9ce-22279f4fa2a0"
+    ],
+    "vendorIds": [
+      10000044
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "linked in vendor-details.json / partner-details.json",
+      "2026-12-07 confirmed: WME Solutions and BeeLabX are the same company (research notes)"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "woodcat-pro",
+    "name": "Woodcat.pro",
+    "partnerIds": [],
+    "vendorIds": [
+      100000065
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "work-perfect-pty-ltd",
+    "name": "Work Perfect Pty Ltd",
+    "partnerIds": [
+      "d09f2b86-6ab2-40df-858a-3039139ae967"
+    ],
+    "vendorIds": [
+      10000073
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "linked in vendor-details.json / partner-details.json"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "workflow-boost",
+    "name": "Workflow Boost",
+    "partnerIds": [],
+    "vendorIds": [
+      10000265
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "workflow-design-co",
+    "name": "Workflow Design Co.",
+    "partnerIds": [
+      "7f1518d0-ea4e-48e1-b4d5-87ddb6104915"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "workflow-magic",
+    "name": "Workflow Magic",
+    "partnerIds": [
+      "d9cde900-7386-4ad8-bd9b-1b964d4ffd30"
+    ],
+    "vendorIds": [
+      10000162
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "linked in vendor-details.json / partner-details.json",
+      "2026-12-07 confirmed: same LLC on both listings (Monday Magic LLC trading as Workflow Magic)"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "workflow-pilot",
+    "name": "Workflow Pilot",
+    "partnerIds": [],
+    "vendorIds": [
+      10000209
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "workflow-polyglots",
+    "name": "Workflow Polyglots",
+    "partnerIds": [],
+    "vendorIds": [
+      100000058
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "workflowpower",
+    "name": "WorkflowPower",
+    "partnerIds": [
+      "7f45b40f-e3b3-4f37-b176-b88268bc0473"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "workiflow",
+    "name": "Workiflow",
+    "partnerIds": [
+      "8a9d6a78-3331-4c29-9062-c5eb13eba0cb",
+      "04ad6f88-8d92-44c6-89c7-fff19537d309"
+    ],
+    "vendorIds": [
+      10000221
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "linked in vendor-details.json / partner-details.json",
+      "2026-12-07 confirmed: Workiflow US and South Africa are regional companies of one brand"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "workise",
+    "name": "Workise",
+    "partnerIds": [
+      "57933c99-1776-4183-87ac-748fc72ecd40"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "workosmods",
+    "name": "WorkOSMods",
+    "partnerIds": [],
+    "vendorIds": [
+      10000190
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "worktables",
+    "name": "Worktables",
+    "partnerIds": [
+      "0cfc2b14-8700-4451-9c0e-684b86a5c443"
+    ],
+    "vendorIds": [
+      10000218
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "linked in vendor-details.json / partner-details.json"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "workwize",
+    "name": "Workwize",
+    "partnerIds": [],
+    "vendorIds": [
+      10000191
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "worqinc",
+    "name": "worqinc",
+    "partnerIds": [
+      "d0d09004-c920-455d-aae7-272e670e6fd5"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "worsy-work-easy-gmbh",
+    "name": "WORSY Work Easy GmbH",
+    "partnerIds": [
+      "5399c02d-f5f4-413b-aabc-cb9f88ee7eac"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "x-cloudops-llc",
+    "name": "X CloudOps LLC",
+    "partnerIds": [
+      "03ffe7e4-4823-4831-89ff-be41ed1c9f8a"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "xebia",
+    "name": "Xebia",
+    "partnerIds": [
+      "b9206817-b2c6-4dfa-bcc2-6b8118d91275",
+      "a500bc40-7131-4c22-86fe-d8ad15a357e7"
+    ],
+    "vendorIds": [
+      10000158
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "linked in vendor-details.json / partner-details.json",
+      "2026-12-07 confirmed: Xebia Netherlands, DACH and Belgium are regional companies of one brand"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "ximble",
+    "name": "Ximble",
+    "partnerIds": [
+      "510698dc-064a-462e-a716-50d2672d084c"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "xoft-srl",
+    "name": "Xoft SRL",
+    "partnerIds": [],
+    "vendorIds": [
+      100000110
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "xtellig-pvt-ltd",
+    "name": "XTELLIG (PVT) LTD",
+    "partnerIds": [],
+    "vendorIds": [
+      10000271
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "xtivia",
+    "name": "XTIVIA",
+    "partnerIds": [
+      "29b6b131-3652-426c-8994-cd9ab9c7e49b"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "xurpas-enterprise",
+    "name": "Xurpas Enterprise",
+    "partnerIds": [
+      "32da9dbe-e19e-4b76-9a81-a02b469bee35"
+    ],
+    "vendorIds": [],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "yep-solutions",
+    "name": "YEP Solutions",
+    "partnerIds": [
+      "4c799b86-07ce-4f11-956f-ad8294c7d82f"
+    ],
+    "vendorIds": [
+      100000045
+    ],
+    "groupId": null,
+    "matchEvidence": [
+      "linked in vendor-details.json / partner-details.json"
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "yuriy-klyuch",
+    "name": "Yuriy Klyuch",
+    "partnerIds": [],
+    "vendorIds": [
+      29
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "zenzap",
+    "name": "Zenzap",
+    "partnerIds": [],
+    "vendorIds": [
+      10000281
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "zerobounce",
+    "name": "ZeroBounce",
+    "partnerIds": [],
+    "vendorIds": [
+      100000283
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "zi-cloud",
+    "name": "Zi Cloud",
+    "partnerIds": [],
+    "vendorIds": [
+      10000268
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  },
+  {
+    "id": "ziflow-ltd",
+    "name": "Ziflow LTD",
+    "partnerIds": [],
+    "vendorIds": [
+      10000018
+    ],
+    "groupId": null,
+    "matchEvidence": [],
+    "reviewedAt": null
+  }
+]

@@ -1,0 +1,281 @@
+---
+layout: base.njk
+title: "Who makes up the monday.com ecosystem?"
+description: "An independent count of the businesses behind monday.com's partner directory and app marketplace: how many there are, how many both implement monday.com and build apps, and how partner tier relates to app development."
+permalink: /ecosystem/
+---
+{% set e = ecosystem %}
+{% set s = e.summary %}
+{% set accent = "#5559df" %}
+
+{% macro bar(value, label) %}
+  <div class="flex items-center gap-2" title="{{ label }}">
+    <div class="flex-1 bg-gray-100 rounded-sm h-2 min-w-[4rem]">
+      <div class="h-2 rounded-r" style="width: {{ value }}%; background: {{ accent }};"></div>
+    </div>
+    <span class="tabular-nums text-right w-12">{{ value | percent }}%</span>
+  </div>
+{% endmacro %}
+
+  <div class="breadcrumb">
+    <span>
+      <a href="/" title="Home">
+        <svg viewBox="0 0 20 20" fill="currentColor" width="14" height="14" class="breadcrumbIcon_d94850cf8c"><path d="M9.56992 2.1408C9.82591 1.95307 10.1741 1.95307 10.4301 2.1408L17.7028 7.47413C17.8896 7.61113 18 7.82894 18 8.06061V16.7879C18 17.1895 17.6744 17.5152 17.2727 17.5152H11.9394C11.5377 17.5152 11.2121 17.1895 11.2121 16.7879V13.1515H8.78788V16.7879C8.78788 17.1895 8.46227 17.5152 8.06061 17.5152H2.72727C2.32561 17.5152 2 17.1895 2 16.7879V8.06061C2 7.82894 2.11037 7.61113 2.29719 7.47413L9.56992 2.1408ZM3.45455 8.42914V16.0606H7.33333V12.4242C7.33333 12.0226 7.65894 11.697 8.06061 11.697H11.9394C12.3411 11.697 12.6667 12.0226 12.6667 12.4242V16.0606H16.5455V8.42914L10 3.62914L3.45455 8.42914Z" fill="currentColor" fill-rule="evenodd" clip-rule="evenodd"></path></svg>
+      </a>
+    </span>
+    <span>
+      <svg viewBox="0 0 20 20" fill="currentColor" width="14" height="14" class="separatorIcon_3a648a2555" aria-hidden="true"><path d="M13.5303 9.46967L13 10L13.5303 10.5303C13.8232 10.2374 13.8232 9.76256 13.5303 9.46967ZM11.9393 10L5.46967 16.4697C5.17678 16.7626 5.17678 17.2374 5.46967 17.5303C5.76256 17.8232 6.23744 17.8232 6.53033 17.5303L13.5303 10.5303L13 10L13.5303 9.46967L6.53033 2.46967C6.23744 2.17678 5.76256 2.17678 5.46967 2.46967C5.17678 2.76256 5.17678 3.23744 5.46967 3.53033L11.9393 10Z" fill="currentColor" fill-rule="evenodd" clip-rule="evenodd"></path></svg>
+    </span>
+    <span>
+      <a href="/ecosystem/">Ecosystem</a>
+    </span>
+  </div>
+
+{% if not e %}
+  <p>The ecosystem analysis could not be built from today's data.</p>
+{% else %}
+<div class="max-w-screen-md">
+
+  <h1 class="text-lg md:text-2xl font-semibold">Who makes up the monday.com ecosystem?</h1>
+
+  <p>
+    monday.com lists <b>{{ e.listings.partners }}</b> partners in its <a href="/partners/">partner directory</a> and
+    <b>{{ e.listings.vendors }}</b> vendors with installed apps in its <a href="/vendors/">marketplace</a>.
+    Some businesses appear in both, and some appear more than once in one of them, with regional listings or several vendor accounts.
+    Counted as businesses rather than listings, there are <b>{{ s.businesses }}</b>.
+  </p>
+  <p class="text-sm text-gray-600">
+    This page is recalculated every time the site is built. See <a href="#method">how businesses are counted</a>.
+  </p>
+
+  <h2 id="headlines">At a glance</h2>
+
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-3 my-4 not-prose">
+    <div class="border border-gray-200 rounded-lg p-3">
+      <div class="text-2xl font-semibold tabular-nums">{{ s.businesses }}</div>
+      <div class="text-sm text-gray-600">businesses behind {{ e.listings.total }} listings</div>
+    </div>
+    <div class="border border-gray-200 rounded-lg p-3">
+      <div class="text-2xl font-semibold tabular-nums">{{ s.both }}</div>
+      <div class="text-sm text-gray-600">are both monday.com partners and app developers</div>
+    </div>
+    <div class="border border-gray-200 rounded-lg p-3">
+      <div class="text-2xl font-semibold tabular-nums">{{ s.partnersAlsoPublishingShare | percent }}%</div>
+      <div class="text-sm text-gray-600">of partner businesses also publish marketplace apps</div>
+    </div>
+    <div class="border border-gray-200 rounded-lg p-3">
+      <div class="text-2xl font-semibold tabular-nums">{{ s.bothInstallShare | percent }}%</div>
+      <div class="text-sm text-gray-600">of marketplace installs belong to businesses that are also partners</div>
+    </div>
+  </div>
+
+  <ul>
+    <li>{{ s.withPartner }} businesses have a partner listing and {{ s.withVendor }} have a vendor account. {{ s.both }} have both.</li>
+    <li>Only {{ s.developersAlsoPartnersShare | percent }}% of app developers are also monday.com partners, but those businesses hold {{ s.bothInstallShare | percent }}% of all installs.</li>
+    <li>{{ s.multiListing }} businesses have more than one listing.</li>
+    {% if s.groups %}<li>{{ s.inGroups }} businesses belong to {{ s.groups }} corporate {{ "group" if s.groups == 1 else "groups" }} with other businesses in the ecosystem.</li>{% endif %}
+  </ul>
+
+  <h2 id="map">Where they are</h2>
+
+  <p>
+    A business can be in three places: the country on its monday.com partner profile, the country its company is registered in,
+    and the country it actually operates from on the evidence. These often differ. Switch between them below.
+  </p>
+
+  <div id="ecosystem-map" class="relative my-4 not-prose" hidden>
+    <div class="flex flex-wrap gap-2 mb-2 text-sm" role="group" aria-label="Location shown on the map">
+      {% for key, view in e.geography %}
+        <button type="button" data-map-view="{{ key }}" aria-pressed="false"
+                class="border border-gray-300 rounded-full px-3 py-1">{{ view.label }} <span class="opacity-70">({{ view.located }})</span></button>
+      {% endfor %}
+    </div>
+    <div data-map-canvas></div>
+    <div data-map-tooltip hidden
+         class="absolute z-10 pointer-events-none bg-white border border-gray-200 shadow rounded px-2 py-1 text-xs leading-5"></div>
+    <div class="flex items-end justify-between gap-4 mt-1">
+      <div data-map-legend class="text-xs text-gray-600"></div>
+      <p class="text-xs text-gray-600 text-right">Bubble area shows the number of businesses. Hover or tab to a bubble for details.</p>
+    </div>
+  </div>
+
+  {% for key, view in e.geography %}
+    <div data-map-table="{{ key }}" {{ "hidden" if not loop.first }} class="my-4">
+      <p class="text-sm text-gray-600">
+        <b>{{ view.label }}:</b> known for {{ view.located }} of the {{ s.businesses }} businesses, in {{ view.countries | length }} countries.
+        {% if key == "declared" %}Only partner listings have a country on monday.com, so app developers without a partner listing aren't included.{% endif %}
+        {% if key == "registered" %}Only businesses with a live company registration we have matched are included.{% endif %}
+        {% if key == "operational" %}Based on the address evidence gathered for researched businesses; most unresearched vendors aren't included yet.{% endif %}
+      </p>
+      <div class="overflow-x-auto max-h-96 overflow-y-auto border-b border-gray-200">
+        <table class="text-sm w-full border-collapse">
+          <thead class="sticky top-0 bg-white">
+            <tr class="border-b border-gray-300 text-left">
+              <th class="py-2 pr-4 font-semibold">Country</th>
+              <th class="py-2 pr-4 font-semibold text-right">Businesses</th>
+              <th class="py-2 pr-4 font-semibold text-right">Partners</th>
+              <th class="py-2 pr-4 font-semibold text-right">App developers</th>
+              <th class="py-2 font-semibold text-right">Both</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for c in view.countries %}
+              <tr class="border-b border-gray-200 tabular-nums">
+                <td class="py-1 pr-4">{{ c.name }}</td>
+                <td class="py-1 pr-4 text-right">{{ c.businesses }}</td>
+                <td class="py-1 pr-4 text-right">{{ c.partners }}</td>
+                <td class="py-1 pr-4 text-right">{{ c.developers }}</td>
+                <td class="py-1 text-right">{{ c.both }}</td>
+              </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  {% endfor %}
+
+  <script type="application/json" id="ecosystem-map-data">{{ { "initial": "operational", "atlasUrl": "https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json", "views": e.geography } | dump | safe }}</script>
+  <script src="https://cdn.jsdelivr.net/npm/d3-array@3"></script>
+  <script src="https://cdn.jsdelivr.net/npm/d3-geo@3"></script>
+  <script src="https://cdn.jsdelivr.net/npm/topojson-client@3"></script>
+  <script src="/js/ecosystem-map.js?_={{ '' | cacheBusterTimestamp }}" defer></script>
+
+  <h2 id="types">Types of business</h2>
+
+  <div class="overflow-x-auto my-4">
+    <table class="text-sm w-full border-collapse">
+      <thead>
+        <tr class="border-b border-gray-300 text-left">
+          <th class="py-2 pr-4 font-semibold">Type</th>
+          <th class="py-2 pr-4 font-semibold text-right">Businesses</th>
+          <th class="py-2 font-semibold w-1/2">Share of businesses</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for c in e.classes %}
+          <tr class="border-b border-gray-200">
+            <td class="py-2 pr-4">{{ c.label }}</td>
+            <td class="py-2 pr-4 text-right tabular-nums">{{ c.businesses }}</td>
+            <td class="py-2">{{ bar(c.share, c.businesses + " businesses") }}</td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+
+  <ul class="text-sm">
+    <li><b>Partner only:</b> in the partner directory, with no marketplace apps.</li>
+    <li><b>Marketplace developer:</b> publishes apps, with no partner listing.</li>
+    <li><b>Partner and developer:</b> both.</li>
+    <li><b>Enterprise / technology company:</b> a larger business, whichever directories it is in. That means it reports {{ e.enterpriseMinEmployees }} or more employees on its monday.com partner profile, or it belongs to a publicly listed group, or to a group whose businesses here report {{ e.enterpriseMinEmployees }} or more employees between them. Belonging to a small group, such as a consultancy and the app company it set up, doesn't count.</li>
+  </ul>
+
+  <h2 id="tiers">Do partners build apps?</h2>
+
+  <p>The share of partner businesses at each tier that also publish marketplace apps. A business with several partner listings is counted at its highest tier.</p>
+
+  <div class="overflow-x-auto my-4">
+    <table class="text-sm w-full border-collapse">
+      <thead>
+        <tr class="border-b border-gray-300 text-left">
+          <th class="py-2 pr-4 font-semibold">Partner tier</th>
+          <th class="py-2 pr-4 font-semibold text-right">Businesses</th>
+          <th class="py-2 pr-4 font-semibold text-right">Publish apps</th>
+          <th class="py-2 font-semibold w-1/2">Share publishing apps</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for t in e.tiers %}
+          <tr class="border-b border-gray-200">
+            <td class="py-2 pr-4">{{ t.label }}</td>
+            <td class="py-2 pr-4 text-right tabular-nums">{{ t.businesses }}</td>
+            <td class="py-2 pr-4 text-right tabular-nums">{{ t.publishing }}</td>
+            <td class="py-2">{{ bar(t.publishingShare, t.publishing + " of " + t.businesses) }}</td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="both">Partners that build apps</h2>
+
+  <p>Businesses that are both monday.com partners and marketplace app developers, by marketplace installs.</p>
+
+  <div class="overflow-x-auto my-4">
+    <table class="text-sm w-full border-collapse">
+      <thead>
+        <tr class="border-b border-gray-300 text-left">
+          <th class="py-2 pr-4 font-semibold">Business</th>
+          <th class="py-2 pr-4 font-semibold">Partner listings</th>
+          <th class="py-2 pr-4 font-semibold">Vendor accounts</th>
+          <th class="py-2 font-semibold text-right">Installs</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for c in e.partnerDevelopers %}
+          <tr class="border-b border-gray-200 align-top">
+            <td class="py-2 pr-4">{{ c.name }}</td>
+            <td class="py-2 pr-4">
+              {% for p in c.partners %}<a href="/partners/{{ p.slug }}/">{{ p.name }}</a> <span class="text-xs text-gray-500">{{ p.tier | lower | capitalize }}</span>{% if not loop.last %}<br>{% endif %}{% endfor %}
+            </td>
+            <td class="py-2 pr-4">
+              {% for v in c.vendors %}<a href="/vendors/{{ v.id }}/">{{ v.name }}</a>{% if not loop.last %}<br>{% endif %}{% endfor %}
+            </td>
+            <td class="py-2 text-right tabular-nums">{{ c.installs | numberFormat }}</td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="coverage">What we know about them</h2>
+
+  <p>
+    How many of the {{ s.businesses }} businesses have been researched so far, using the <a href="/about/company-verification/">company verification method</a>.
+    The geographic and corporate analysis will follow once more of them are researched.
+  </p>
+
+  <div class="overflow-x-auto my-4">
+    <table class="text-sm w-full border-collapse">
+      <tbody>
+        <tr class="border-b border-gray-200"><td class="py-2 pr-4">Researched</td><td class="py-2 text-right tabular-nums">{{ e.coverage.researched }}</td></tr>
+        {% for r in e.coverage.registrationStatuses %}
+          <tr class="border-b border-gray-200">
+            <td class="py-2 pr-4 {{ 'pl-4 text-gray-600' if r.status != 'not-researched' }}">
+              {% if r.status == "registered" %}of which a live company registration was found
+              {% elif r.status == "no-match" %}of which registers were searched without a match
+              {% elif r.status == "not-checked" %}of which registers are not yet searched
+              {% else %}Not yet researched (mostly vendors with under 100 installs){% endif %}
+            </td>
+            <td class="py-2 text-right tabular-nums">{{ r.businesses }}</td>
+          </tr>
+        {% endfor %}
+        <tr class="border-b border-gray-200"><td class="py-2 pr-4">Country on the monday.com partner profile</td><td class="py-2 text-right tabular-nums">{{ e.coverage.declaredCountry }}</td></tr>
+        <tr class="border-b border-gray-200"><td class="py-2 pr-4">Country of the registered company</td><td class="py-2 text-right tabular-nums">{{ e.coverage.registeredCountry }}</td></tr>
+        <tr><td class="py-2 pr-4">Country it operates from, on the evidence</td><td class="py-2 text-right tabular-nums">{{ e.coverage.operationalCountry }}</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="more">More analysis</h2>
+  <ul>
+    <li><a href="/ecosystem/marketplace/">How concentrated is the monday.com marketplace?</a> How installs are shared between vendors, and who is growing.</li>
+  </ul>
+
+  <h2 id="method">How businesses are counted</h2>
+
+  <ul>
+    <li><b>Listings:</b> every partner in monday.com's partner directory, and every marketplace vendor with at least one install.</li>
+    <li><b>One business:</b> listings are combined when they are the same operating business. This includes regional listings and regional subsidiaries trading under one brand, even when they are separate legal entities. Matches are proposed from shared company registration numbers, legal names, websites, email domains and named contacts, and each one is confirmed by hand. A similar name alone is never enough.</li>
+    <li><b>Groups:</b> distinct businesses or brands under common ownership are counted separately and linked as a group.</li>
+    <li><b>Tiers and installs</b> are monday.com's own published figures. Installs measure reach, not revenue.</li>
+    <li><b>Employees</b> are as reported by each partner on its monday.com profile. Vendors don't report a headcount, so vendor-only businesses are only counted as enterprise / technology companies when we have identified them by hand.</li>
+    <li>{{ s.reviewed }} of the {{ s.businesses }} businesses have a confirmed set of listings (including every business with a single listing). Matching is ongoing, so these counts can change as listings are combined.</li>
+  </ul>
+
+  <p class="text-sm text-gray-600">
+    This site is not affiliated with monday.com. It is run by <a href="/vendors/10000034/">David Simpson Apps</a>, which is itself a marketplace vendor and appears in these figures.
+  </p>
+
+</div>
+{% endif %}

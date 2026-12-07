@@ -139,6 +139,44 @@ for (const p of partners) {
   }
 }
 
+// ---- ecosystem/companies.json: every listing in at most one company, and
+// every reference resolvable (see scripts/ecosystem/companies.js)
+const E = require("../ecosystem/lib");
+const eco = E.load();
+if (eco.companies.length) {
+  const companyIds = new Set();
+  const owner = new Map();
+  const groupIds = new Set(eco.groups.map((g) => g.id));
+  for (const c of eco.companies) {
+    const where = `company ${c.id}`;
+    if (!/^[a-z0-9-]+$/.test(c.id || "")) err(where, "id must be a lowercase slug");
+    if (companyIds.has(c.id)) err(where, "duplicate company id");
+    companyIds.add(c.id);
+    if (typeof c.name !== "string" || !c.name) err(where, "name must be a non-empty string");
+    if (!Array.isArray(c.partnerIds) || c.partnerIds.some((id) => typeof id !== "string"))
+      err(where, "partnerIds must be an array of partner UUIDs");
+    if (!Array.isArray(c.vendorIds) || c.vendorIds.some((id) => !Number.isInteger(id)))
+      err(where, "vendorIds must be an array of integers");
+    if (!(c.partnerIds?.length || c.vendorIds?.length)) err(where, "has no listings");
+    if (c.groupId && !groupIds.has(c.groupId)) err(where, `groupId ${c.groupId} not in groups.json`);
+    if ("enterprise" in c && typeof c.enterprise !== "boolean") err(where, "enterprise must be a boolean");
+    for (const ref of E.refsOf(c)) {
+      if (owner.has(ref)) err(where, `${ref} is also in company ${owner.get(ref)}`);
+      owner.set(ref, c.id);
+    }
+  }
+  // Every researched partner must belong to a company (run
+  // `node scripts/ecosystem/companies.js sync` after adding one). Researched
+  // vendors aren't checked here: one with no installs is deliberately left out,
+  // and this script doesn't fetch the install counts to tell.
+  for (const p of partners)
+    if (!owner.has(E.partnerRef(p.id))) warn(`partner ${p.slug}`, "not in ecosystem/companies.json (run companies.js sync)");
+  for (const g of eco.groups) {
+    if (!eco.companies.some((c) => c.groupId === g.id)) warn(`group ${g.id}`, "has no companies");
+  }
+  console.log(`${eco.companies.length} companies, ${eco.groups.length} groups, ${eco.rejected.length} rejected matches checked`);
+}
+
 if (!quiet) for (const w of warnings) console.log(`warn  ${w}`);
 for (const e of errors) console.log(`ERROR ${e}`);
 const noCountry = warnings.filter((w) => w.endsWith("no country")).length;

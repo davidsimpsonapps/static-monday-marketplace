@@ -1,0 +1,23 @@
+[
+  {
+    "id": "cloud-concept",
+    "name": "Cloud Concept",
+    "listed": false,
+    "sources": [],
+    "notes": "Cloud Concept built the DocuGen app and the vendor was linked to it in the research; DocuGen, Inc. is a separate Delaware company"
+  },
+  {
+    "id": "moveo-group",
+    "name": "Moveo Group",
+    "listed": false,
+    "sources": [],
+    "notes": "Boost by Moveo and Moveo HLS are Moveo Group companies (research notes; shared contact Eyal Makover)"
+  },
+  {
+    "id": "the-obo-group",
+    "name": "The OBO Group",
+    "listed": false,
+    "sources": [],
+    "notes": "OrangeDot (OutboundOps, LLC) is part of The OBO Group, which publishes Hubday as vendor OBO"
+  }
+]

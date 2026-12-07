@@ -1,0 +1,188 @@
+// The monday.com ecosystem as businesses rather than directory listings, for
+// /ecosystem/. Membership comes from ecosystem/companies.json (maintained with
+// scripts/ecosystem/companies.js); everything else is derived here at build
+// time from the live feeds and the details files.
+const fs = require("fs");
+const path = require("path");
+const EleventyFetch = require("@11ty/eleventy-fetch");
+const countryjs = require("countryjs");
+const E = require("../../scripts/ecosystem/lib");
+const { vendorBlockList } = require("./data-filters");
+
+const VENDORS_URL =
+  "https://marketplace-ms.monday.com/marketplace_ms/public/marketplace-developers?includeEnrichment=true";
+const PARTNERS_URL = "https://monday.com/gotopartners/api/partners?sortOrder=DESC&limit=10000000";
+
+// Map positions for countries countryjs doesn't know.
+const EXTRA_LATLNG = { RS: [44, 21], ME: [42.5, 19.3], XK: [42.6, 20.9] };
+
+const TIERS = ["PLATINUM", "GOLD", "SILVER", "BRONZE", "AUTHORIZED"];
+const pct = (part, whole) => (whole ? (100 * part) / whole : 0);
+const count = (xs, fn) => xs.filter(fn).length;
+
+function readRoot(file) {
+  return JSON.parse(fs.readFileSync(path.join(E.ROOT, file), "utf-8"));
+}
+
+module.exports = async function () {
+  try {
+    const [vendorData, partnerData] = await Promise.all([
+      EleventyFetch(VENDORS_URL, { duration: "1d", type: "json" }),
+      EleventyFetch(PARTNERS_URL, { duration: "1d", type: "json" }),
+    ]);
+    const { companies, groups } = E.load();
+    if (!companies.length) return null;
+
+    const vendorDetails = readRoot("vendor-details.json");
+    const partnerDetails = readRoot("partner-details.json");
+    const vendorFeed = vendorData.marketplace_developers.filter((v) => !vendorBlockList.includes(v.id));
+    const partnerFeed = partnerData.partners;
+    const idx = E.indexSources({ vendorFeed, partnerFeed, vendorDetails, partnerDetails });
+
+    // Only count listings that are live today: a company whose listings have
+    // all gone from both directories drops out.
+    const liveVendors = new Set(vendorFeed.filter((v) => v.installs).map((v) => v.id));
+    const livePartners = new Set(partnerFeed.map((p) => p.id));
+    const groupsById = E.groupIndex(companies, groups, idx);
+
+    const derived = companies
+      .map((c) => ({
+        ...c,
+        partnerIds: c.partnerIds.filter((id) => livePartners.has(id)),
+        vendorIds: c.vendorIds.filter((id) => liveVendors.has(id)),
+      }))
+      .filter((c) => c.partnerIds.length + c.vendorIds.length > 0)
+      .map((c) => E.derive(c, idx, groupsById));
+
+    const total = derived.length;
+    const totalInstalls = derived.reduce((s, c) => s + c.installs, 0);
+    const withPartner = derived.filter((c) => c.hasPartner);
+    const withVendor = derived.filter((c) => c.hasVendor);
+    const both = derived.filter((c) => c.hasPartner && c.hasVendor);
+
+    const classes = Object.entries(E.CLASSES).map(([key, label]) => {
+      const inClass = derived.filter((c) => c.classification === key);
+      return { key, label, businesses: inClass.length, share: pct(inClass.length, total) };
+    });
+
+    // Partner tiers: how many businesses at each (best) tier also publish apps.
+    const tiers = TIERS.map((tier) => {
+      const atTier = withPartner.filter((c) => c.bestTier === tier);
+      const publishing = atTier.filter((c) => c.hasVendor);
+      return {
+        tier,
+        label: tier.charAt(0) + tier.slice(1).toLowerCase(),
+        businesses: atTier.length,
+        publishing: publishing.length,
+        publishingShare: pct(publishing.length, atTier.length),
+      };
+    }).filter((t) => t.businesses);
+
+    const installsOf = (cs) => cs.reduce((s, c) => s + c.installs, 0);
+    const registrationStatuses = ["registered", "no-match", "not-checked", "not-researched"].map((status) => ({
+      status,
+      businesses: count(derived, (c) => c.registrationStatus === status),
+    }));
+
+    // Businesses per country, for each of the three locations, with map
+    // coordinates where countryjs has them.
+    const regionNames = new Intl.DisplayNames(["en"], { type: "region" });
+    const countryInfo = (code) => {
+      let info = null;
+      try {
+        info = countryjs.info(code);
+      } catch {
+        /* unknown to countryjs */
+      }
+      let name = info?.name || code;
+      try {
+        name = regionNames.of(code) || name;
+      } catch {
+        /* keep countryjs name */
+      }
+      const latlng = Array.isArray(info?.latlng) && info.latlng.length === 2 ? info.latlng : EXTRA_LATLNG[code] || null;
+      return { name, latlng };
+    };
+    const byCountry = (key) => {
+      const rows = new Map();
+      for (const c of derived) {
+        const code = c.countries[key];
+        if (!code) continue;
+        if (!rows.has(code)) rows.set(code, { code, ...countryInfo(code), businesses: 0, partners: 0, developers: 0, both: 0, enterprise: 0, installs: 0 });
+        const row = rows.get(code);
+        row.businesses++;
+        if (c.hasPartner) row.partners++;
+        if (c.hasVendor) row.developers++;
+        if (c.hasPartner && c.hasVendor) row.both++;
+        if (c.classification === "enterprise") row.enterprise++;
+        row.installs += c.installs;
+      }
+      const list = [...rows.values()].sort((a, b) => b.businesses - a.businesses || a.name.localeCompare(b.name));
+      const located = list.reduce((s, r) => s + r.businesses, 0);
+      return { located, unknown: total - located, countries: list };
+    };
+    const geography = {
+      operational: { label: "Where they operate", ...byCountry("operational") },
+      declared: { label: "Country on the partner profile", ...byCountry("declared") },
+      registered: { label: "Where the company is registered", ...byCountry("registered") },
+    };
+
+    const result = {
+      geography,
+      generatedAt: new Date().toISOString().slice(0, 10),
+      enterpriseMinEmployees: E.ENTERPRISE_MIN_EMPLOYEES,
+      listings: {
+        partners: livePartners.size,
+        vendors: liveVendors.size,
+        total: livePartners.size + liveVendors.size,
+      },
+      summary: {
+        businesses: total,
+        multiListing: count(derived, (c) => c.listings > 1),
+        withPartner: withPartner.length,
+        withVendor: withVendor.length,
+        both: both.length,
+        partnersAlsoPublishingShare: pct(both.length, withPartner.length),
+        developersAlsoPartnersShare: pct(both.length, withVendor.length),
+        bothInstalls: installsOf(both),
+        bothInstallShare: pct(installsOf(both), totalInstalls),
+        enterpriseInstallShare: pct(installsOf(derived.filter((c) => c.classification === "enterprise")), totalInstalls),
+        totalInstalls,
+        groups: [...groupsById.values()].filter((g) => g.size > 0).length,
+        inGroups: count(derived, (c) => c.groupId),
+        reviewed: count(derived, (c) => c.reviewedAt || c.listings === 1),
+      },
+      classes,
+      tiers,
+      coverage: {
+        researched: count(derived, (c) => c.researched),
+        registrationStatuses,
+        declaredCountry: count(derived, (c) => c.countries.declared),
+        registeredCountry: count(derived, (c) => c.countries.registered),
+        operationalCountry: count(derived, (c) => c.countries.operational),
+      },
+      // The businesses that both implement and publish apps, largest first.
+      partnerDevelopers: both
+        .sort((a, b) => b.installs - a.installs)
+        .map((c) => ({
+          id: c.id,
+          name: c.name,
+          bestTier: c.bestTier,
+          installs: c.installs,
+          partners: c.partners,
+          vendors: c.vendors,
+          classification: c.classification,
+        })),
+      companies: derived,
+    };
+
+    console.log(
+      `[ecosystem] ${result.listings.total} listings -> ${total} businesses; ` +
+        `${both.length} both partner and developer; ${result.summary.groups} groups`,
+    );
+    return result;
+  } catch (error) {
+    console.error("Error building ecosystem data:", error);
+    return null;
+  }
+};

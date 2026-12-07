@@ -18,6 +18,7 @@
     "notify:marketplace-changes": "node scripts/notify-slack-marketplace-changes.js",
     "validate:details": "node scripts/company-details/validate.js",
     "report:details": "node scripts/company-details/report.js",
+    "ecosystem": "node scripts/ecosystem/companies.js",
     "crawl:developer-docs": "node scripts/crawl-developer-docs.js",
     "build:daily-report": "node scripts/build-daily-report.js",
     "notify:daily-report": "node scripts/notify-slack-daily-report.js"
