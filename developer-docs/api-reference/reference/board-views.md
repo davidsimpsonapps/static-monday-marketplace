@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-12-01T14:10:24.000Z
+updatedAt: 2026-12-07T07:12:21.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -573,6 +573,24 @@ mutation {
 
     <tr>
       <td>
+        subitems_sort
+      </td>
+
+      <td>
+        [`[ItemsQueryOrderBy!]`](https://developer.monday.com/api-reference/reference/board-views-other-types#itemsqueryorderby)
+      </td>
+
+      <td>
+        The sort order applied to subitems, specified by subitem columns. **Only available in API versions [`2027-01`](https://developer.monday.com/api-reference/docs/release-notes#2027-01) and later.**
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
         tags
       </td>
 
@@ -655,6 +673,7 @@ mutation {
 | name                              | `String`                                                                                                                                                     | The table view's name.                                                                                                                                                                                                  |
 | settings                          | [`TableViewSettingsInput`](https://developer.monday.com/api-reference/reference/board-views-other-types#tableviewsettingsinput)                              | The table view's configuration settings.                                                                                                                                                                                |
 | sort                              | [`[ItemsQueryOrderBy!]`](https://developer.monday.com/api-reference/reference/board-views-other-types#itemsqueryorderby)                                     | The table view's sort order.                                                                                                                                                                                            |
+| subitems\_sort                    | [`[ItemsQueryOrderBy!]`](https://developer.monday.com/api-reference/reference/board-views-other-types#itemsqueryorderby)                                     | The sort order applied to subitems, specified by subitem columns. **Only available in API versions [`2027-01`](https://developer.monday.com/api-reference/docs/release-notes#2027-01) and later.**                      |
 | tags                              | `[String!]`                                                                                                                                                  | The table view's tags.                                                                                                                                                                                                  |
 
 ## Update view
@@ -902,6 +921,24 @@ mutation {
 
     <tr>
       <td>
+        subitems_sort
+      </td>
+
+      <td>
+        [`[ItemsQueryOrderBy!]`](https://developer.monday.com/api-reference/reference/board-views-other-types#itemsqueryorderby)
+      </td>
+
+      <td>
+        The sort order applied to subitems, specified by subitem columns. **Only available in API versions [`2027-01`](https://developer.monday.com/api-reference/docs/release-notes#2027-01) and later.**
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
         tags
       </td>
 
@@ -997,6 +1034,7 @@ mutation {
 | name                              | `String`                                                                                                                                                     | The table view's name.                                                                                                                                                                                                  |
 | settings                          | [`TableViewSettingsInput`](https://developer.monday.com/api-reference/reference/board-views-other-types#tableviewsettingsinput)                              | The table view's configuration settings.                                                                                                                                                                                |
 | sort                              | [`[ItemsQueryOrderBy!]`](https://developer.monday.com/api-reference/reference/board-views-other-types#itemsqueryorderby)                                     | The table view's sort order.                                                                                                                                                                                            |
+| subitems\_sort                    | [`[ItemsQueryOrderBy!]`](https://developer.monday.com/api-reference/reference/board-views-other-types#itemsqueryorderby)                                     | The sort order applied to subitems, specified by subitem columns. **Only available in API versions [`2027-01`](https://developer.monday.com/api-reference/docs/release-notes#2027-01) and later.**                      |
 | tags                              | `[String!]`                                                                                                                                                  | The table view's tags.                                                                                                                                                                                                  |
 | view\_id                          | `ID!`                                                                                                                                                        | The view's unique identifier.                                                                                                                                                                                           |
 
