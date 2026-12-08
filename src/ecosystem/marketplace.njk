@@ -301,7 +301,7 @@ permalink: /ecosystem/marketplace/
   <h2 id="tiers">Marketplace partner tiers</h2>
 
   <p>
-    monday.com ranks some vendors as Bronze to Platinum marketplace partners. Tier reflects monday.com's own programme criteria, not install count alone.
+    monday.com ranks some vendors as Bronze to Platinum marketplace partners. Tier reflects monday.com's own <a target="_blank" href="https://developer.monday.com/apps/docs/partner-program">programme criteria</a>, not install count alone.
   </p>
 
   <div class="overflow-x-auto my-4">
@@ -326,6 +326,137 @@ permalink: /ecosystem/marketplace/
       </tbody>
     </table>
   </div>
+
+  {% set th = m.tierHistory %}
+  {% if th %}
+    {% macro inPartnerDirectory(id) %}
+      {%- set eco = ecosystem.related['v:' ~ id] if ecosystem and ecosystem.related else null -%}
+      {%- set det = vendorDetails | findVendorDetailsById(id) -%}
+      {%- set ids = eco.partnerIds if eco else (det.partnerIds if det else []) -%}
+      {{- "Yes" if ids and ids.length else "No" -}}
+    {% endmacro %}
+    {% macro changeDate(c) %}
+      {%- if c.gap %}<span class="text-gray-500 whitespace-nowrap">{{ c.after | formatDate }} to</span><br>{% endif %}<span class="whitespace-nowrap">{{ c.date | formatDate }}</span>{#- -#}
+    {% endmacro %}
+
+    <h2 id="tier-changes">Tier changes, {{ th.from | formatDate }} to {{ th.to | formatDate }}</h2>
+
+    <p>
+      From {{ th.snapshots }} complete daily copies of monday.com's vendor feed, kept by this site.
+      A change is dated by the first copy that shows the new tier.
+    </p>
+
+    <div class="overflow-x-auto my-4">
+      <table class="text-sm w-full border-collapse">
+        <thead>
+          <tr class="border-b border-gray-300 text-left">
+            <th class="py-2 pr-4 font-semibold">Year</th>
+            <th class="py-2 pr-4 font-semibold text-right">Existing vendors moved up</th>
+            <th class="py-2 pr-4 font-semibold text-right">Existing vendors moved down</th>
+            <th class="py-2 pr-4 font-semibold text-right">New vendor accounts</th>
+            <th class="py-2 font-semibold text-right">New accounts with a tier when first recorded</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for y in th.years %}
+            <tr class="border-b border-gray-200 tabular-nums">
+              <td class="py-2 pr-4">{{ y.year }}{% if loop.first %} <span class="text-gray-500">(to {{ th.to | formatDate }})</span>{% endif %}{% if loop.last %} <span class="text-gray-500">(from {{ th.from | formatDate }})</span>{% endif %}</td>
+              <td class="py-2 pr-4 text-right">{{ y.up }}</td>
+              <td class="py-2 pr-4 text-right">{{ y.down }}</td>
+              <td class="py-2 pr-4 text-right">{{ y.arrivals }}</td>
+              <td class="py-2 text-right">{{ y.arrivalsWithTier }}</td>
+            </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+
+    <h3 id="tier-changes-existing">Existing vendors whose tier changed</h3>
+
+    <p class="text-sm text-gray-500">{{ th.changes.length }} changes, newest first. Scroll the table to see them all.</p>
+
+    <div class="overflow-auto max-h-[28rem] my-4 border border-gray-200 rounded" tabindex="0" role="region" aria-label="Existing vendors whose tier changed">
+      <table class="text-sm w-full border-collapse">
+        <thead class="sticky top-0 bg-white z-10 shadow-[0_1px_0_#d1d5db]">
+          <tr class="text-left">
+            <th class="py-2 pl-3 pr-4 font-semibold">Recorded</th>
+            <th class="py-2 pr-4 font-semibold">Vendor</th>
+            <th class="py-2 pr-4 font-semibold">Change</th>
+            <th class="py-2 pr-4 font-semibold">Account created</th>
+            <th class="py-2 pr-4 font-semibold text-right">Installs at the change</th>
+            <th class="py-2 pr-4 font-semibold text-right">Installs now</th>
+            <th class="py-2 font-semibold">In partner directory</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for c in th.changes %}
+            <tr class="border-b border-gray-200 tabular-nums">
+              <td class="py-2 pl-3 pr-4">{{ changeDate(c) }}</td>
+              <td class="py-2 pr-4"><a href="/vendors/{{ c.id }}/">{{ c.name }}</a></td>
+              <td class="py-2 pr-4 whitespace-nowrap">{{ c.from }} → {{ c.to }}{% if c.reversed %} <a href="#tier-reversals" class="no-underline text-gray-500" title="See the note below the table">*</a>{% endif %}</td>
+              <td class="py-2 pr-4 whitespace-nowrap">{{ c.createdAt | formatDate if c.createdAt }}</td>
+              <td class="py-2 pr-4 text-right">{{ c.installsAt | numberFormat }}</td>
+              <td class="py-2 pr-4 text-right">{{ c.installsNow | numberFormat }}</td>
+              <td class="py-2">{{ inPartnerDirectory(c.id) }}</td>
+            </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+
+    {% if th.reversals.length %}
+      <div id="tier-reversals" class="text-sm text-gray-700 my-4">
+        {% for r in th.reversals %}
+          <p class="my-1">
+            * <a href="/vendors/{{ r.id }}/">{{ r.name }}</a>: monday.com's feed showed {{ r.tier }} from {{ r.from | formatDate }}, then {{ r.previous | lower }} again by {{ r.until | formatDate }}.
+            {%- for later in th.changes | reverse %}{% if later.id == r.id and later.date > r.until %} It showed {{ later.to | lower if later.to == "No tier" else later.to }} from {{ later.date | formatDate }}.{% endif %}{% endfor %}
+            The data is shown here as published. A tier that appears and is withdrawn within a few weeks may reflect an inconsistency in the data monday.com supplies rather than a change in the vendor's standing in the programme.
+          </p>
+        {% endfor %}
+      </div>
+    {% endif %}
+
+    <h3 id="tier-changes-new">New vendor accounts with a tier when first recorded</h3>
+
+    {% if th.arrivedWithTier.length %}
+      <p>
+        {{ th.arrivedWithTier.length }} of the {{ th.arrivals }} vendor accounts first recorded since {{ th.from | formatDate }} had a tier in the first copy that included them.
+      </p>
+
+      <div class="overflow-x-auto my-4">
+        <table class="text-sm w-full border-collapse">
+          <thead>
+            <tr class="border-b border-gray-300 text-left">
+              <th class="py-2 pr-4 font-semibold">First recorded</th>
+              <th class="py-2 pr-4 font-semibold">Vendor</th>
+              <th class="py-2 pr-4 font-semibold">Account created</th>
+              <th class="py-2 pr-4 font-semibold">Tier then</th>
+              <th class="py-2 pr-4 font-semibold">Tier now</th>
+              <th class="py-2 pr-4 font-semibold text-right">Installs then</th>
+              <th class="py-2 pr-4 font-semibold text-right">Installs now</th>
+              <th class="py-2 font-semibold">In partner directory</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for a in th.arrivedWithTier %}
+              <tr class="border-b border-gray-200 tabular-nums">
+                <td class="py-2 pr-4 whitespace-nowrap">{{ a.date | formatDate }}</td>
+                <td class="py-2 pr-4"><a href="/vendors/{{ a.id }}/">{{ a.name }}</a></td>
+                <td class="py-2 pr-4 whitespace-nowrap">{{ a.createdAt | formatDate if a.createdAt }}</td>
+                <td class="py-2 pr-4">{{ a.tier }}</td>
+                <td class="py-2 pr-4">{{ a.tierNow }}</td>
+                <td class="py-2 pr-4 text-right">{{ a.installsAt | numberFormat }}</td>
+                <td class="py-2 pr-4 text-right">{{ a.installsNow | numberFormat }}</td>
+                <td class="py-2">{{ inPartnerDirectory(a.id) }}</td>
+              </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    {% else %}
+      <p>None of the {{ th.arrivals }} vendor accounts first recorded since {{ th.from | formatDate }} had a tier in the first copy that included them.</p>
+    {% endif %}
+  {% endif %}
 
   {# ---------------------------------------------------------------- #}
   <h2 id="cohorts">Vendors by year they joined</h2>
@@ -454,6 +585,7 @@ permalink: /ecosystem/marketplace/
     <li><b>Former vendor:</b> a vendor all of whose apps are delisted (no longer in any marketplace category). Their installs stay in the totals because those accounts still have the apps installed.</li>
     <li><b>Listed app:</b> an app that appears in at least one marketplace category. An app counts as <b>established</b> for the portfolio figures if it has {{ m.thresholds.establishedAppInstalls | numberFormat }} or more installs.</li>
     <li><b>Trend and growth:</b> worked out from the daily install count of every app, recorded by this site since {{ m.historyFrom | formatDate }}, and attributed to each app's current vendor. An app that changed hands counts towards its current owner throughout.</li>
+    <li><b>Tier changes:</b> taken from the daily copies of the vendor feed this site keeps. Only complete copies are used: on many days between December 2024 and June 2025 the stored copy lacks the tier for a large share of vendors. Copies before 10 June 2025 have no vendor IDs, so those vendors are matched by name. A new tier counts once it appears in two copies in a row, or in the latest copy. Where there is a gap between complete copies, the change is shown as a date range. "Installs at the change" is the vendor's total from the daily per-app history on the date shown. "In partner directory" means the vendor is linked to a listing in monday.com's partner directory on this site today. Only vendors in today's feed with at least one install are included.</li>
     <li><b>Join year:</b> the date monday.com records for the vendor account, which may be earlier than its first published app.</li>
     <li><b>Sources, definitions and downloads</b> for all the ecosystem pages are on <a href="/ecosystem/methods/">methods and data</a>.</li>
     <li><b>One snapshot:</b> the headline figures, tables and the latest point on the trend all use the same marketplace feed, fetched on {{ m.generatedAt | formatDate }}. Earlier trend points and the growth figures use the daily history.</li>

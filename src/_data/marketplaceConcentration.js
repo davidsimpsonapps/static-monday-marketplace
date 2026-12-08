@@ -18,6 +18,7 @@ const VENDORS_URL =
 const APPS_URL = "https://cdn.monday.com/public_marketplace_apps";
 const HISTORY_DIR = path.join(__dirname, "json/installs/apps");
 const REMOVALS_FILE = path.join(__dirname, "json/marketplace/removals.json");
+const VENDOR_SNAPSHOT_DIR = path.join(__dirname, "../archive/json/installs/vendors/historical");
 
 // An app with at least this many installs counts as "established" when asking
 // how many vendors have more than one.
@@ -25,6 +26,9 @@ const ESTABLISHED_APP_INSTALLS = 1000;
 const LONG_TAIL_INSTALLS = 100;
 
 const TIERS = { 0: "Not in partner programme", 1: "Bronze", 2: "Silver", 3: "Gold", 4: "Platinum" };
+// A tier change undone within this many days is flagged on the page.
+const REVERSAL_DAYS = 90;
+const TIER_SHORT ={ 0: "No tier", 1: "Bronze", 2: "Silver", 3: "Gold", 4: "Platinum" };
 
 const INSTALL_BANDS = [
   { label: "Under 100", min: 0, max: 99 },
@@ -182,6 +186,81 @@ function appOwners(apps) {
   }
   for (const app of apps) owners.set(app.app_id, app.marketplace_developer_id);
   return owners;
+}
+
+// Daily copies of the vendor feed. Only complete snapshots are used: on many
+// days between December 2024 and June 2025 the file is a backfilled copy with
+// the tier missing for a large share of vendors. Snapshots before 10 June 2025
+// came from a feed without vendor IDs, so those vendors are matched by name.
+function loadTierSnapshots() {
+  const snapshots = [];
+  let files = [];
+  try {
+    files = fs.readdirSync(VENDOR_SNAPSHOT_DIR).filter((f) => /^\d{4}-\d{2}-\d{2}\.json$/.test(f)).sort();
+  } catch (error) {
+    console.error("[marketplaceConcentration] No vendor snapshots:", error.message);
+    return snapshots;
+  }
+  for (const file of files) {
+    let list;
+    try {
+      list = JSON.parse(fs.readFileSync(path.join(VENDOR_SNAPSHOT_DIR, file), "utf-8")).marketplace_developers;
+    } catch (error) {
+      continue;
+    }
+    if (!Array.isArray(list) || !list.length) continue;
+    if (list.some((v) => v.partners_program === undefined || v.partners_program === null)) continue;
+    snapshots.push({
+      date: file.slice(0, 10),
+      vendors: list.map((v) => ({ id: v.id ?? null, name: (v.name || "").trim(), tier: v.partners_program || 0 })),
+    });
+  }
+  return snapshots;
+}
+
+// Tier changes per vendor across the complete snapshots. A new tier counts
+// once it appears in two snapshots in a row (or in the latest one), so a
+// one-day glitch in the feed is not reported as two changes.
+function tierChanges(snapshots, universe) {
+  if (snapshots.length < 2) return null;
+  const nameToId = new Map();
+  for (const s of snapshots) for (const v of s.vendors) if (v.id) nameToId.set(v.name, v.id);
+
+  const timelines = new Map();
+  snapshots.forEach((s, index) => {
+    for (const v of s.vendors) {
+      const id = v.id ?? nameToId.get(v.name);
+      if (!id || !universe.has(id)) continue;
+      if (!timelines.has(id)) timelines.set(id, []);
+      const timeline = timelines.get(id);
+      if (timeline.length && timeline[timeline.length - 1].index === index) continue;
+      timeline.push({ index, date: s.date, tier: v.tier });
+    }
+  });
+
+  const from = snapshots[0].date;
+  const lastIndex = snapshots.length - 1;
+  const changes = [];
+  const arrivals = [];
+  for (const [id, timeline] of timelines) {
+    const vendor = universe.get(id);
+    const first = timeline[0];
+    if (first.index > 0 && (!vendor.createdAt || vendor.createdAt >= from)) {
+      arrivals.push({ id, date: first.date, tier: first.tier });
+    }
+    let current = first.tier;
+    let lastSeen = first.date;
+    for (let i = 1; i < timeline.length; i++) {
+      const entry = timeline[i];
+      const next = timeline[i + 1];
+      if (entry.tier !== current && (entry.index === lastIndex || (next && next.tier === entry.tier))) {
+        changes.push({ id, after: lastSeen, date: entry.date, from: current, to: entry.tier });
+        current = entry.tier;
+      }
+      if (entry.tier === current) lastSeen = entry.date;
+    }
+  }
+  return { from, to: snapshots[lastIndex].date, snapshots: snapshots.length, changes, arrivals };
 }
 
 function monthStarts(fromDate, toDate) {
@@ -358,6 +437,70 @@ module.exports = async function () {
       };
     };
 
+    // Tier changes, split into vendors that already existed when their tier
+    // changed and vendor accounts that had a tier when first recorded.
+    const byId = new Map(vendors.map((v) => [v.id, v]));
+    const tierLog = tierChanges(loadTierSnapshots(), byId);
+    let tierHistory = null;
+    if (tierLog) {
+      const describe = (id, date) => {
+        const v = byId.get(id);
+        return {
+          id, name: v.name, createdAt: v.createdAt, tierNow: TIER_SHORT[v.tier] || TIER_SHORT[0],
+          installsAt: vendorInstallsOn(id, date), installsNow: v.installs,
+        };
+      };
+      const changes = tierLog.changes
+        .map((c) => ({
+          ...describe(c.id, c.date),
+          after: c.after, date: c.date, gap: c.after !== addDays(c.date, -1),
+          from: TIER_SHORT[c.from], to: TIER_SHORT[c.to], up: c.to > c.from,
+        }))
+        .sort((a, b) => (a.date === b.date ? a.name.localeCompare(b.name) : a.date < b.date ? 1 : -1));
+      // A tier that the feed shows briefly and then takes back to the previous
+      // one. Reported as published, with a note on the page.
+      const reversals = [];
+      for (const c of changes) {
+        const undo = changes.find(
+          (d) => d.id === c.id && d.date > c.date && d.from === c.to && d.to === c.from &&
+            d.date <= addDays(c.date, REVERSAL_DAYS),
+        );
+        if (!undo) continue;
+        c.reversed = true;
+        undo.reversed = true;
+        reversals.push({ id: c.id, name: c.name, tier: c.to, previous: c.from, from: c.date, until: undo.date });
+      }
+      const arrivals = tierLog.arrivals.sort((a, b) => (a.date < b.date ? 1 : -1));
+      const arrivedWithTier = arrivals
+        .filter((a) => a.tier > 0)
+        .map((a) => ({ ...describe(a.id, a.date), date: a.date, tier: TIER_SHORT[a.tier] }));
+      const years = [...new Set([...changes.map((c) => c.date), ...arrivals.map((a) => a.date)].map((d) => d.slice(0, 4)))]
+        .sort()
+        .reverse()
+        .map((year) => {
+          const inYear = changes.filter((c) => c.date.startsWith(year));
+          const arrivedInYear = arrivals.filter((a) => a.date.startsWith(year));
+          return {
+            year,
+            up: inYear.filter((c) => c.up).length,
+            down: inYear.filter((c) => !c.up).length,
+            arrivals: arrivedInYear.length,
+            arrivalsWithTier: arrivedInYear.filter((a) => a.tier > 0).length,
+          };
+        });
+      tierHistory = {
+        from: tierLog.from,
+        to: tierLog.to,
+        snapshots: tierLog.snapshots,
+        years,
+        changes,
+        reversals,
+        reversalDays: REVERSAL_DAYS,
+        arrivedWithTier,
+        arrivals: arrivals.length,
+      };
+    }
+
     const result = {
       generatedAt: today,
       historyFrom: earliestDate,
@@ -385,6 +528,7 @@ module.exports = async function () {
       installBands,
       appCountBands,
       tiers,
+      tierHistory,
       cohorts,
       trend,
       // Rounded-up ceiling for the trend chart's y axis (always from 0), with headroom for the end labels.
