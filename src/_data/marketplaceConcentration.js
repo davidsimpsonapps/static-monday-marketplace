@@ -246,7 +246,8 @@ function tierChanges(snapshots, universe) {
     const vendor = universe.get(id);
     const first = timeline[0];
     if (first.index > 0 && (!vendor.createdAt || vendor.createdAt >= from)) {
-      arrivals.push({ id, date: first.date, tier: first.tier });
+      // Counted by account creation year, as in the join-year table.
+      arrivals.push({ id, date: first.date, year: (vendor.createdAt || first.date).slice(0, 4), tier: first.tier });
     }
     let current = first.tier;
     let lastSeen = first.date;
@@ -474,12 +475,12 @@ module.exports = async function () {
       const arrivedWithTier = arrivals
         .filter((a) => a.tier > 0)
         .map((a) => ({ ...describe(a.id, a.date), date: a.date, tier: TIER_SHORT[a.tier] }));
-      const years = [...new Set([...changes.map((c) => c.date), ...arrivals.map((a) => a.date)].map((d) => d.slice(0, 4)))]
+      const years = [...new Set([...changes.map((c) => c.date), ...arrivals.map((a) => a.year)].map((d) => d.slice(0, 4)))]
         .sort()
         .reverse()
         .map((year) => {
           const inYear = changes.filter((c) => c.date.startsWith(year));
-          const arrivedInYear = arrivals.filter((a) => a.date.startsWith(year));
+          const arrivedInYear = arrivals.filter((a) => a.year === year);
           return {
             year,
             up: inYear.filter((c) => c.up).length,
