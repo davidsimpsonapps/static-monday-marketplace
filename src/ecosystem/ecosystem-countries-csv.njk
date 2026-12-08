@@ -1,0 +1,9 @@
+---
+permalink: /ecosystem/ecosystem-countries.csv
+eleventyExcludeFromCollections: true
+---
+{%- set e = ecosystem -%}
+view,country_code,country,businesses,with_partner_listing,publishing_apps,both,enterprise,installs
+{% if e %}{% for key, view in e.geography %}{% for c in view.countries -%}
+{{ key }},{{ c.code }},"{{ c.name | replace('"', '""') | safe }}",{{ c.businesses }},{{ c.partners }},{{ c.developers }},{{ c.both }},{{ c.enterprise }},{{ c.installs }}
+{% endfor %}{% endfor %}{% endif -%}

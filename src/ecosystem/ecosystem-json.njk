@@ -1,0 +1,18 @@
+---
+permalink: /ecosystem/ecosystem.json
+eleventyExcludeFromCollections: true
+---
+{#- Aggregate figures only: per-business records are not published. -#}
+{%- set e = ecosystem -%}
+{{ ({
+  "generatedAt": e.generatedAt,
+  "source": "https://apps-for-monday.com/ecosystem/methods/",
+  "listings": e.listings,
+  "summary": e.summary,
+  "classes": e.classes,
+  "tiers": e.tiers,
+  "coverage": e.coverage,
+  "geography": e.geography,
+  "footprint": e.footprint,
+  "partnerDevelopers": e.partnerDevelopers
+} if e else null) | dump | safe }}
