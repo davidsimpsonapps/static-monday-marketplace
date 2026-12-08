@@ -332,12 +332,16 @@ module.exports = async function () {
 
     // Month-by-month concentration, from per-app history grouped by each app's
     // current owner.
-    const trendDates = monthStarts(earliestDate, latestDate);
-    if (trendDates[trendDates.length - 1] !== latestDate) trendDates.push(latestDate);
-    const trend = trendDates.map((date) => {
-      const c = concentration(vendors.map((v) => vendorInstallsOn(v.id, date)));
-      return { date, vendors: c.vendors, total: c.total, top10: c.top10, top20: c.top20, hhi: c.hhi, gini: c.gini };
+    // The last point is today's live feed, the same figures as the headline
+    // numbers, so the page has one current total rather than two.
+    const trendPoint = (date, c, live = false) => ({
+      date, live, vendors: c.vendors, total: c.total, top10: c.top10, top20: c.top20, hhi: c.hhi, gini: c.gini,
     });
+    const today = isoDate(new Date());
+    const trend = monthStarts(earliestDate, latestDate)
+      .filter((date) => date < today)
+      .map((date) => trendPoint(date, concentration(vendors.map((v) => vendorInstallsOn(v.id, date)))));
+    trend.push(trendPoint(today, concentration(installs), true));
 
     const momentum = (key) => {
       const rows = vendors.filter((v) => v[key] !== null);
@@ -355,7 +359,7 @@ module.exports = async function () {
     };
 
     const result = {
-      generatedAt: isoDate(new Date()),
+      generatedAt: today,
       historyFrom: earliestDate,
       historyTo: latestDate,
       date90,

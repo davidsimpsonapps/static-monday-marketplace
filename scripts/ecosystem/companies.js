@@ -400,7 +400,7 @@ function propose(data, src) {
   const enterpriseCheck = data.companies
     .filter((c) => !c.partnerIds.length && typeof c.enterprise !== "boolean")
     .map((c) => E.derive(c, src.idx, groupsById))
-    .filter((d) => d.classification !== "enterprise" && d.installs >= ENTERPRISE_CHECK_INSTALLS)
+    .filter((d) => !d.enterprise && d.installs >= ENTERPRISE_CHECK_INSTALLS)
     .sort((a, b) => b.installs - a.installs);
   lines.push(
     `## Vendor-only businesses to check for enterprise status (${enterpriseCheck.length})`,

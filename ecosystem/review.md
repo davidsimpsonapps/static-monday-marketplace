@@ -1,6 +1,6 @@
 # Company matching review
 
-Generated 2026-12-07 by `node scripts/ecosystem/companies.js propose`. Don't edit: run the commands, then re-run propose.
+Generated 2026-12-08 by `node scripts/ecosystem/companies.js propose`. Don't edit: run the commands, then re-run propose.
 
 For each item choose **one**:
 

@@ -111,6 +111,9 @@
     document.querySelectorAll("[data-map-table]").forEach((table) => {
       table.hidden = table.dataset.mapTable !== viewKey;
     });
+    root.querySelectorAll("[data-map-note]").forEach((note) => {
+      note.hidden = note.dataset.mapNote !== viewKey;
+    });
   }
 
   // Size legend.

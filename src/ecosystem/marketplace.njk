@@ -54,9 +54,12 @@ permalink: /ecosystem/marketplace/
   </p>
   <p class="text-sm text-gray-600">
     Installs show how many monday.com accounts have an app installed. They measure reach, not revenue or customer value.
-    Figures are recalculated every time the site is built, from monday.com's data as of {{ m.historyTo | formatDate }}.
-    See <a href="#method">how this is calculated</a>.
+    Every current figure on this page comes from one snapshot of monday.com's marketplace feed, taken on {{ m.generatedAt | formatDate }}.
+    Trends and growth use this site's daily install history from {{ m.historyFrom | formatDate }}.
   </p>
+
+  {% set methodLinks = 'See <a href="#method" class="underline">how this is calculated</a>.' %}
+  {% include "partials/ecosystem-disclosure.njk" %}
 
   {# ---------------------------------------------------------------- #}
   <h2 id="headlines">At a glance</h2>
@@ -120,7 +123,7 @@ permalink: /ecosystem/marketplace/
         <div class="flex justify-between max-w-sm text-xs text-gray-600 mt-1"><span>0%</span><span>Share of vendors, smallest first</span><span>100%</span></div>
       </div>
     </div>
-    <figcaption class="text-xs text-gray-600 mt-2 text-center">Gini coefficient {{ s.gini | round(2) }} (0 = installs shared equally, 1 = one vendor has them all).</figcaption>
+    <figcaption class="text-xs text-gray-600 mt-2 text-center">Gini coefficient {{ s.gini | round(2) }} (0 = installs shared equally, 1 = one vendor has them all). <a href="#gini-hhi" class="underline">Gini and HHI compared</a>.</figcaption>
   </figure>
 
   <div class="overflow-x-auto my-4">
@@ -149,6 +152,16 @@ permalink: /ecosystem/marketplace/
     Individual categories may look very different.
   </p>
 
+  <p id="gini-hhi">
+    <b>Why the Gini coefficient is high but the HHI is low.</b> They answer different questions.
+    The Gini coefficient ({{ s.gini | round(2) }}) measures <i>inequality</i>: how unevenly installs are spread across all {{ s.vendors }} vendors.
+    It is high because most vendors have very few installs.
+    The HHI ({{ s.hhi | round(0) }}) measures <i>concentration</i>: it adds up the square of each vendor's percentage share, so it is only high when a few vendors hold very large shares.
+    No vendor here holds more than {{ s.top1 | percent }}%, so the top 20 can hold {{ s.top20 | percent }}% between them and the HHI still stays low.
+    In short, the marketplace is very unequal but not dominated by any one vendor.
+    See <a href="#method">how both are calculated</a>.
+  </p>
+
   {# ---------------------------------------------------------------- #}
   <h2 id="trend">Is it becoming more or less concentrated?</h2>
 
@@ -158,7 +171,7 @@ permalink: /ecosystem/marketplace/
   {% set n = m.trend | length %}
 
   <p>
-    Share of installs held by the 10 largest vendors at the start of each month, since daily tracking began on {{ m.historyFrom | formatDate }}.
+    Share of installs held by the 10 largest vendors at the start of each month, since daily tracking began on {{ m.historyFrom | formatDate }}, and today.
     It went from {{ t0.top10 | percent }}% on {{ t0.date | formatDate }} to {{ tN.top10 | percent }}% on {{ tN.date | formatDate }},
     while the number of vendors with installs went from {{ t0.vendors }} to {{ tN.vendors }}.
   </p>
@@ -207,7 +220,7 @@ permalink: /ecosystem/marketplace/
         <tbody>
           {% for t in m.trend %}
             <tr class="border-b border-gray-200 tabular-nums">
-              <td class="py-1 pr-4 whitespace-nowrap">{{ t.date | formatDate }}</td>
+              <td class="py-1 pr-4 whitespace-nowrap">{{ t.date | formatDate }}{% if t.live %} <span class="text-xs text-gray-500">(today, as above)</span>{% endif %}</td>
               <td class="py-1 pr-4 text-right">{{ t.vendors }}</td>
               <td class="py-1 pr-4 text-right">{{ t.total | numberFormat }}</td>
               <td class="py-1 pr-4 text-right">{{ t.top10 | percent }}%</td>
@@ -442,13 +455,16 @@ permalink: /ecosystem/marketplace/
     <li><b>Listed app:</b> an app that appears in at least one marketplace category. An app counts as <b>established</b> for the portfolio figures if it has {{ m.thresholds.establishedAppInstalls | numberFormat }} or more installs.</li>
     <li><b>Trend and growth:</b> worked out from the daily install count of every app, recorded by this site since {{ m.historyFrom | formatDate }}, and attributed to each app's current vendor. An app that changed hands counts towards its current owner throughout.</li>
     <li><b>Join year:</b> the date monday.com records for the vendor account, which may be earlier than its first published app.</li>
-    <li><b>Concentration measures:</b> the share of the top N vendors, the <a href="https://en.wikipedia.org/wiki/Gini_coefficient" target="_blank" rel="noopener">Gini coefficient</a> and the <a href="https://en.wikipedia.org/wiki/Herfindahl%E2%80%93Hirschman_index" target="_blank" rel="noopener">Herfindahl–Hirschman Index</a>, all calculated across the whole marketplace. Concentration within a single category can be much higher.</li>
+    <li><b>One snapshot:</b> the headline figures, tables and the latest point on the trend all use the same marketplace feed, fetched on {{ m.generatedAt | formatDate }}. Earlier trend points and the growth figures use the daily history.</li>
+    <li><b>Concentration measures</b>, all calculated across the whole marketplace (concentration within a single category can be much higher):
+      <ul>
+        <li><b>Top N share:</b> the largest N vendors' installs as a percentage of all installs.</li>
+        <li><b><a href="https://en.wikipedia.org/wiki/Gini_coefficient" target="_blank" rel="noopener">Gini coefficient</a>:</b> inequality across all vendors with installs, from 0 (equal) to 1 (one vendor has everything). It is twice the area between the Lorenz curve and the diagonal.</li>
+        <li><b><a href="https://en.wikipedia.org/wiki/Herfindahl%E2%80%93Hirschman_index" target="_blank" rel="noopener">Herfindahl–Hirschman Index</a>:</b> the sum of every vendor's squared percentage share, from near 0 to 10,000 (one vendor). Squaring means large shares dominate it and the long tail barely registers, which is why it can be low while the Gini is high.</li>
+      </ul>
+    </li>
     <li><b>Groups:</b> each marketplace vendor account is counted separately. Brands that belong to the same company group are not yet combined, so the share held by the largest businesses may be understated.</li>
   </ul>
-
-  <p class="text-sm text-gray-600">
-    This site is not affiliated with monday.com. It is run by <a href="/vendors/10000034/">David Simpson Apps</a>, which is itself a marketplace vendor and appears in these figures.
-  </p>
 
 </div>
 {% endif %}

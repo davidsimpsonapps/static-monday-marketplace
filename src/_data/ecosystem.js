@@ -99,9 +99,17 @@ module.exports = async function () {
     const withVendor = derived.filter((c) => c.hasVendor);
     const both = derived.filter((c) => c.hasPartner && c.hasVendor);
 
+    const installsOfClass = (cs) => cs.reduce((s, c) => s + c.installs, 0);
     const classes = Object.entries(E.CLASSES).map(([key, label]) => {
       const inClass = derived.filter((c) => c.classification === key);
-      return { key, label, businesses: inClass.length, share: pct(inClass.length, total) };
+      return {
+        key,
+        label,
+        businesses: inClass.length,
+        share: pct(inClass.length, total),
+        enterprise: count(inClass, (c) => c.enterprise),
+        installs: installsOfClass(inClass),
+      };
     });
 
     // Partner tiers: how many businesses at each (best) tier also publish apps.
@@ -153,7 +161,7 @@ module.exports = async function () {
         if (c.hasPartner) row.partners++;
         if (c.hasVendor) row.developers++;
         if (c.hasPartner && c.hasVendor) row.both++;
-        if (c.classification === "enterprise") row.enterprise++;
+        if (c.enterprise) row.enterprise++;
         row.installs += c.installs;
       }
       const list = [...rows.values()].sort((a, b) => b.businesses - a.businesses || a.name.localeCompare(b.name));
@@ -186,7 +194,8 @@ module.exports = async function () {
         developersAlsoPartnersShare: pct(both.length, withVendor.length),
         bothInstalls: installsOf(both),
         bothInstallShare: pct(installsOf(both), totalInstalls),
-        enterpriseInstallShare: pct(installsOf(derived.filter((c) => c.classification === "enterprise")), totalInstalls),
+        enterprise: count(derived, (c) => c.enterprise),
+        enterpriseInstallShare: pct(installsOf(derived.filter((c) => c.enterprise)), totalInstalls),
         totalInstalls,
         groups: [...groupsById.values()].filter((g) => g.size > 0).length,
         inGroups: count(derived, (c) => c.groupId),
@@ -213,6 +222,7 @@ module.exports = async function () {
           partners: c.partners,
           vendors: c.vendors,
           classification: c.classification,
+          enterprise: c.enterprise,
         })),
       companies: derived,
       related: relatedListings(derived),

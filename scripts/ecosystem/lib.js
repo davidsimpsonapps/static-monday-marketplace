@@ -24,15 +24,15 @@ const FILES = {
   review: path.join(DIR, "review.md"),
 };
 
-// A self-declared partner companySize at or above this makes a business an
-// enterprise / technology company.
+// A self-declared partner companySize at or above this flags a business as an
+// enterprise / technology company. Enterprise is a flag on top of the business
+// type, not a type of its own, so the types always add up to the total.
 const ENTERPRISE_MIN_EMPLOYEES = 200;
 
 const CLASSES = {
   "partner-only": "Partner only",
   developer: "Marketplace developer",
   "partner-and-developer": "Partner and developer",
-  enterprise: "Enterprise / technology company",
 };
 
 // Same test as the company verification stats: a registration whose status
@@ -211,7 +211,7 @@ function derive(company, idx, groupsById) {
     enterpriseReasons.splice(0, enterpriseReasons.length, `set by hand${company.enterpriseReason ? `: ${company.enterpriseReason}` : ""}`);
   }
   const baseClass = hasPartner && hasVendor ? "partner-and-developer" : hasPartner ? "partner-only" : "developer";
-  const classification = enterprise ? "enterprise" : baseClass;
+  const classification = baseClass;
 
   // ---- registrations, across every researched listing
   const detailEntries = [...partners.map((p) => p.details), ...vendors.map((v) => v.details)].filter(Boolean);
@@ -269,6 +269,7 @@ function derive(company, idx, groupsById) {
     classification,
     classificationLabel: CLASSES[classification],
     baseClass,
+    enterprise,
     enterpriseReasons: enterprise ? enterpriseReasons : [],
     legalName: preferred?.name || detailEntries.find((d) => d.legalName)?.legalName || null,
     registrationStatus,

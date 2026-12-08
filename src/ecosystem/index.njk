@@ -47,8 +47,11 @@ permalink: /ecosystem/
     Counted as businesses rather than listings, there are <b>{{ s.businesses }}</b>.
   </p>
   <p class="text-sm text-gray-600">
-    This page is recalculated every time the site is built. See <a href="#method">how businesses are counted</a>.
+    This page is recalculated every time the site is built.
   </p>
+
+  {% set methodLinks = 'See <a href="#method" class="underline">how businesses are counted</a> and <a href="/about/company-verification/" class="underline">how companies are verified</a>.' %}
+  {% include "partials/ecosystem-disclosure.njk" %}
 
   <h2 id="headlines">At a glance</h2>
 
@@ -74,6 +77,7 @@ permalink: /ecosystem/
   <ul>
     <li>{{ s.withPartner }} businesses have a partner listing and {{ s.withVendor }} have a vendor account. {{ s.both }} have both.</li>
     <li>Only {{ s.developersAlsoPartnersShare | percent }}% of app developers are also monday.com partners, but those businesses hold {{ s.bothInstallShare | percent }}% of all installs.</li>
+    <li>{{ s.enterprise }} of the {{ s.businesses }} are enterprise / technology companies, of whatever type, holding {{ s.enterpriseInstallShare | percent }}% of installs.</li>
     <li>{{ s.multiListing }} businesses have more than one listing.</li>
     {% if s.groups %}<li>{{ s.inGroups }} businesses belong to {{ s.groups }} corporate {{ "group" if s.groups == 1 else "groups" }} with other businesses in the ecosystem.</li>{% endif %}
   </ul>
@@ -92,6 +96,22 @@ permalink: /ecosystem/
                 class="inline-flex items-center gap-1 rounded-full border border-gray-200 bg-white px-3 py-1.5 text-gray-700 transition">{{ view.label }} <span class="opacity-70">({{ view.located }})</span></button>
       {% endfor %}
     </div>
+    {% for key, view in e.geography %}
+      {% set known = (100 * view.located / s.businesses) %}
+      <div data-map-note="{{ key }}" {{ "hidden" if not loop.first }} class="mb-3 text-sm text-gray-600">
+        <div class="flex items-center gap-3">
+          <span class="whitespace-nowrap"><b class="text-gray-900">Known for {{ view.located }} of {{ s.businesses }}</b> businesses ({{ known | percent(0) }}%)</span>
+          <div class="flex-1 max-w-xs h-1.5 rounded-full bg-gray-100" aria-hidden="true"><div class="h-1.5 rounded-full" style="width: {{ known }}%; background: {{ accent }};"></div></div>
+        </div>
+        <p class="my-1">
+          {% if key == "declared" %}Only partner listings have a country on monday.com, so app developers without a partner listing aren't included.{% endif %}
+          {% if key == "vendorProfile" %}The country on the vendor's page on this site, from its researched company address, so only researched app developers are included.{% endif %}
+          {% if key == "registered" %}Only businesses with a live company registration we have matched are included. This is a research sample, not a census of where the ecosystem is incorporated.{% endif %}
+          {% if key == "operational" %}Based on the address evidence gathered for researched businesses; most unresearched vendors aren't included yet.{% endif %}
+          The other {{ s.businesses - view.located }} businesses are left off the map and the table.
+        </p>
+      </div>
+    {% endfor %}
     <div data-map-canvas></div>
     <div data-map-tooltip hidden
          class="absolute z-10 pointer-events-none bg-white border border-gray-200 shadow rounded px-2 py-1 text-xs leading-5"></div>
@@ -103,13 +123,6 @@ permalink: /ecosystem/
 
   {% for key, view in e.geography %}
     <div data-map-table="{{ key }}" {{ "hidden" if not loop.first }} class="my-4">
-      <p class="text-sm text-gray-600">
-        <b>{{ view.label }}:</b> known for {{ view.located }} of the {{ s.businesses }} businesses, in {{ view.countries | length }} countries.
-        {% if key == "declared" %}Only partner listings have a country on monday.com, so app developers without a partner listing aren't included.{% endif %}
-        {% if key == "vendorProfile" %}The country on the vendor's page on this site, from its researched company address, so only researched app developers are included.{% endif %}
-        {% if key == "registered" %}Only businesses with a live company registration we have matched are included.{% endif %}
-        {% if key == "operational" %}Based on the address evidence gathered for researched businesses; most unresearched vendors aren't included yet.{% endif %}
-      </p>
       <div class="overflow-x-auto max-h-96 overflow-y-auto border-b border-gray-200">
         <table class="text-sm w-full border-collapse">
           <thead class="sticky top-0 bg-white">
@@ -151,7 +164,8 @@ permalink: /ecosystem/
         <tr class="border-b border-gray-300 text-left">
           <th class="py-2 pr-4 font-semibold">Type</th>
           <th class="py-2 pr-4 font-semibold text-right">Businesses</th>
-          <th class="py-2 font-semibold w-1/2">Share of businesses</th>
+          <th class="py-2 pr-4 font-semibold text-right">of which enterprise</th>
+          <th class="py-2 font-semibold w-2/5">Share of businesses</th>
         </tr>
       </thead>
       <tbody>
@@ -159,9 +173,16 @@ permalink: /ecosystem/
           <tr class="border-b border-gray-200">
             <td class="py-2 pr-4">{{ c.label }}</td>
             <td class="py-2 pr-4 text-right tabular-nums">{{ c.businesses }}</td>
+            <td class="py-2 pr-4 text-right tabular-nums">{{ c.enterprise }}</td>
             <td class="py-2">{{ bar(c.share, c.businesses + " businesses") }}</td>
           </tr>
         {% endfor %}
+        <tr class="font-semibold">
+          <td class="py-2 pr-4">All businesses</td>
+          <td class="py-2 pr-4 text-right tabular-nums">{{ s.businesses }}</td>
+          <td class="py-2 pr-4 text-right tabular-nums">{{ s.enterprise }}</td>
+          <td class="py-2"></td>
+        </tr>
       </tbody>
     </table>
   </div>
@@ -169,9 +190,12 @@ permalink: /ecosystem/
   <ul class="text-sm">
     <li><b>Partner only:</b> in the partner directory, with no marketplace apps.</li>
     <li><b>Marketplace developer:</b> publishes apps, with no partner listing.</li>
-    <li><b>Partner and developer:</b> both.</li>
-    <li><b>Enterprise / technology company:</b> a larger business, whichever directories it is in. That means it reports {{ e.enterpriseMinEmployees }} or more employees on its monday.com partner profile, or it belongs to a publicly listed group, or to a group whose businesses here report {{ e.enterpriseMinEmployees }} or more employees between them. Belonging to a small group, such as a consultancy and the app company it set up, doesn't count.</li>
+    <li><b>Partner and developer:</b> both. This is the same {{ s.both }} as in the headline figures.</li>
   </ul>
+  <p class="text-sm">
+    The three types don't overlap and add up to all {{ s.businesses }} businesses.
+    <b>Enterprise / technology company</b> is a separate flag that can apply to a business of any type. A business is flagged when it reports {{ e.enterpriseMinEmployees }} or more employees on its monday.com partner profile, or it belongs to a publicly listed group, or to a group whose businesses here report {{ e.enterpriseMinEmployees }} or more employees between them. Belonging to a small group, such as a consultancy and the app company it set up, doesn't count.
+  </p>
 
   <h2 id="tiers">Do partners build apps?</h2>
 
@@ -276,10 +300,6 @@ permalink: /ecosystem/
     <li><b>Employees</b> are as reported by each partner on its monday.com profile. Vendors don't report a headcount, so vendor-only businesses are only counted as enterprise / technology companies when we have identified them by hand.</li>
     <li>{{ s.reviewed }} of the {{ s.businesses }} businesses have a confirmed set of listings (including every business with a single listing). Matching is ongoing, so these counts can change as listings are combined.</li>
   </ul>
-
-  <p class="text-sm text-gray-600">
-    This site is not affiliated with monday.com. It is run by <a href="/vendors/10000034/">David Simpson Apps</a>, which is itself a marketplace vendor and appears in these figures.
-  </p>
 
 </div>
 {% endif %}
