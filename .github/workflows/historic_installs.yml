@@ -372,6 +372,20 @@ jobs:
             fi
           done
 
+      - name: Archive partner directory
+        run: |
+          # One pretty-printed, key-sorted file kept outside src/ (so it is not
+          # published). Git history holds each day's version as a small diff:
+          #   git log -p -- archive/partners/partners.json
+          #   git show <commit>:archive/partners/partners.json
+          mkdir -p archive/partners
+          curl -sf "https://monday.com/gotopartners/api/partners?sortOrder=DESC&limit=10000000" > partners.json
+          if jq -e '.partners | length > 0' partners.json > /dev/null; then
+            jq -S '.partners | sort_by(.id)' partners.json > archive/partners/partners.json
+          else
+            echo "Partner API returned no partners; keeping the previous archive"
+          fi
+
       - name: Detect install anomalies
         run: node scripts/update-anomalies.js
 
@@ -384,6 +398,6 @@ jobs:
         run: |
           git config --global user.name "GitHub Actions"
           git config --global user.email "actions@github.com"
-          git add src/_data/json/ src/archive/json/
+          git add src/_data/json/ src/archive/json/ archive/partners/
           git commit -m "Auto-update install data - $(date +'%Y-%m-%d %H:%M')"
           git push
