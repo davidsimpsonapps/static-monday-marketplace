@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-11-29T10:21:21.000Z
+updatedAt: 2026-12-02T07:45:32.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -465,3 +465,47 @@ The formatting a conditional formatting condition applies, referenced by [`Condi
 | Field            | Type        | Description                                                                              |
 | :--------------- | :---------- | :--------------------------------------------------------------------------------------- |
 | highlight\_color | `[String!]` | The color names to highlight with, such as `["orange"]` or `["dark_red", "done-green"]`. |
+
+***
+
+# UpdateViewRestrictionPermitteeResult
+
+<Callout icon="🚧" theme="warn">
+  **Only available in API versions [`2027-01`](https://developer.monday.com/api-reference/docs/release-notes#2027-01) and later**
+</Callout>
+
+The result of adding or removing a permitted user or team on a view rule, returned by [`update_view_restriction_permittee`](https://developer.monday.com/api-reference/reference/board-views#update-view-restriction-permittee).
+
+| Field   | Type      | Description                                                                           |
+| :------ | :-------- | :------------------------------------------------------------------------------------ |
+| changed | `Boolean` | Whether the members were changed. `false` if the rule is not set to specific members. |
+
+***
+
+# ViewPermitteeAction
+
+<Callout icon="🚧" theme="warn">
+  **Only available in API versions [`2027-01`](https://developer.monday.com/api-reference/docs/release-notes#2027-01) and later**
+</Callout>
+
+Whether to add or remove a permitted user or team. Passed to [`update_view_restriction_permittee`](https://developer.monday.com/api-reference/reference/board-views#update-view-restriction-permittee) via the `action` argument.
+
+| Enum value | Description                             |
+| :--------- | :-------------------------------------- |
+| `ADD`      | Adds the user or team to the rule.      |
+| `REMOVE`   | Removes the user or team from the rule. |
+
+***
+
+# ViewPermitteeType
+
+<Callout icon="🚧" theme="warn">
+  **Only available in API versions [`2027-01`](https://developer.monday.com/api-reference/docs/release-notes#2027-01) and later**
+</Callout>
+
+The kind of entity permitted by a view rule. Passed to [`update_view_restriction_permittee`](https://developer.monday.com/api-reference/reference/board-views#update-view-restriction-permittee) via the `permittee_type` argument.
+
+| Enum value | Description |
+| :--------- | :---------- |
+| `USER`     | A user.     |
+| `TEAM`     | A team.     |

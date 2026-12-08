@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-12-07T07:12:21.000Z
+updatedAt: 2026-12-08T07:11:02.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -1195,3 +1195,39 @@ mutation {
 | Field   | Type      | Description                                                                                      |
 | :------ | :-------- | :----------------------------------------------------------------------------------------------- |
 | changed | `Boolean` | Whether the restriction type was changed. Returns `false` if it already had the requested value. |
+
+## Update view restriction permittee
+
+Adds or removes a user or team from a view rule that is set to specific members. Returns [`UpdateViewRestrictionPermitteeResult`](https://developer.monday.com/api-reference/reference/board-views-other-types#updateviewrestrictionpermitteeresult).
+
+* **Required scope: `boards:read`**
+
+<Callout icon="🚧" theme="warn">
+  **Only available in API versions [`2027-01`](https://developer.monday.com/api-reference/docs/release-notes#2027-01) and later**
+</Callout>
+
+```graphql GraphQL
+mutation {
+  update_view_restriction_permittee(
+    board_id: 1234567890
+    view_id: 54321
+    rule_type: SEE
+    permittee_type: USER
+    permittee_id: 9876543
+    action: ADD
+  ) {
+    changed
+  }
+}
+```
+
+### Arguments
+
+| Argument        | Type                                                                                                                       | Description                                                                                             |
+| :-------------- | :------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------ |
+| board\_id       | `ID!`                                                                                                                      | The id of the board the view belongs to.                                                                |
+| view\_id        | `ID!`                                                                                                                      | The id of the view.                                                                                     |
+| rule\_type      | `ViewRuleType!`                                                                                                            | Which rule to change: who can see, or who can customize, the view. Possible values: `SEE`, `CUSTOMIZE`. |
+| permittee\_type | [`ViewPermitteeType!`](https://developer.monday.com/api-reference/reference/board-views-other-types#viewpermitteetype)     | Whether the permittee is a user or a team.                                                              |
+| permittee\_id   | `ID!`                                                                                                                      | The id of the user or team.                                                                             |
+| action          | [`ViewPermitteeAction!`](https://developer.monday.com/api-reference/reference/board-views-other-types#viewpermitteeaction) | Whether to add or remove the user or team.                                                              |
