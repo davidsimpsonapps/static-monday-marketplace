@@ -15945,5 +15945,153 @@
     "notes": "Copied from the linked monday.com partner entry (Msquare Automation); added because the vendor is linked to a partner.",
     "lastVerified": "2026-10-22",
     "registrationsCheckedAt": "2026-10-22"
+  },
+  {
+    "vendorId": 100000289,
+    "name": "Adaptive Pace",
+    "tier": "Platinum",
+    "partnerIds": ["7e8209cb-8acf-4c73-97b8-939bb31c0dda"],
+    "legalName": "Adaptive Pace Pty Ltd",
+    "contactName": "Jane Chen",
+    "contactTitle": "Managing Director",
+    "alternativeContacts": [
+      {
+        "contactName": "Philip Tan",
+        "contactTitle": "Director"
+      }
+    ],
+    "address": {
+      "street": "Level 3, 478 George Street",
+      "city": "Sydney",
+      "region": "NSW",
+      "postalCode": "2000",
+      "country": "Australia",
+      "countryCode": "AU"
+    },
+    "alternativeAddresses": [
+      {
+        "label": "Singapore office",
+        "street": "60 Paya Lebar Road, #07-54 Paya Lebar Square",
+        "city": "Singapore",
+        "region": null,
+        "postalCode": "409051",
+        "country": "Singapore",
+        "countryCode": "SG"
+      }
+    ],
+    "registrations": [
+      {
+        "register": "ABN Lookup (Australian Business Register)",
+        "jurisdiction": "ABN Lookup (Australian Business Register)",
+        "kind": "domestic",
+        "id": "56 666 193 460",
+        "name": "ADAPTIVE PACE PTY LTD",
+        "companyType": null,
+        "status": "Active",
+        "registeredAgent": null,
+        "registeredAddress": "2070 NSW",
+        "url": "https://abr.business.gov.au/ABN/View/56666193460"
+      }
+    ],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://www.adaptivepace.com/"
+      },
+      {
+        "type": "legal",
+        "url": "https://www.adaptivepace.com/privacy"
+      },
+      {
+        "type": "about",
+        "url": "https://www.adaptivepace.com/about"
+      },
+      {
+        "type": "marketplace",
+        "url": "https://monday.com/gotopartners/directory/adaptive-pace",
+        "label": "monday.com partner profile"
+      },
+      {
+        "type": "business-register",
+        "url": "https://abr.business.gov.au/ABN/View/56666193460",
+        "id": "56 666 193 460",
+        "label": "ABN 56 666 193 460"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "Same company as the partner \"Adaptive Pace\" (same website and brand); details copied from its partner entry, researched 2026-12-08. Vendor contact email support@adaptivepace.com.",
+    "lastVerified": "2026-12-08",
+    "registrationsCheckedAt": "2026-10-06"
+  },
+  {
+    "vendorId": 100000294,
+    "name": "Ignition Consulting Group",
+    "tier": "Gold",
+    "partnerIds": ["2309c7b0-887c-4b2f-ada6-4862def819c0"],
+    "legalName": "Ignition Consulting Group Pty Ltd",
+    "contactName": "Christopher Gheller",
+    "contactTitle": "Founder and Principal Consultant",
+    "alternativeContacts": [
+      {
+        "contactName": "Christian Wyman",
+        "contactTitle": "Head of Growth"
+      }
+    ],
+    "address": {
+      "street": null,
+      "city": "Sydney",
+      "region": "NSW",
+      "postalCode": "2046",
+      "country": "Australia",
+      "countryCode": "AU"
+    },
+    "alternativeAddresses": [],
+    "registrations": [
+      {
+        "register": "ABN Lookup (Australian Business Register)",
+        "jurisdiction": "ABN Lookup (Australian Business Register)",
+        "kind": "domestic",
+        "id": "51 689 001 849",
+        "name": "IGNITION CONSULTING GROUP PTY LTD",
+        "companyType": null,
+        "status": "Active",
+        "registeredAgent": null,
+        "registeredAddress": "2046 NSW",
+        "url": "https://abr.business.gov.au/ABN/View/51689001849"
+      }
+    ],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://ignitioncg.com.au/"
+      },
+      {
+        "type": "about",
+        "url": "https://ignitioncg.com.au/about/"
+      },
+      {
+        "type": "contact",
+        "url": "https://ignitioncg.com.au/contact/"
+      },
+      {
+        "type": "legal",
+        "url": "https://ignitioncg.com.au/privacy/"
+      },
+      {
+        "type": "marketplace",
+        "url": "https://monday.com/gotopartners/directory/ignition-consulting-group",
+        "label": "monday.com partner profile"
+      },
+      {
+        "type": "business-register",
+        "url": "https://abr.business.gov.au/ABN/View/51689001849",
+        "id": "51 689 001 849",
+        "label": "ABN 51 689 001 849"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "Same company as the partner \"Ignition Consulting Group\" (same website and brand); details copied from its partner entry, researched 2026-12-08. Vendor contact email chris@ignitioncg.com.au.",
+    "lastVerified": "2026-12-08",
+    "registrationsCheckedAt": "2026-10-06"
   }
 ]

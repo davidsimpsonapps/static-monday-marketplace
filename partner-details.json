@@ -135,7 +135,9 @@
     "url": "https://www.adaptivepace.com/",
     "email": "jane@adaptivepace.com",
     "isMicrosoftPartner": false,
-    "vendorIds": [],
+    "vendorIds": [
+      100000289
+    ],
     "legalName": "Adaptive Pace Pty Ltd",
     "contactName": "Jane Chen",
     "contactTitle": "Managing Director",
@@ -204,8 +206,8 @@
       }
     ],
     "locationFlag": null,
-    "notes": null,
-    "lastVerified": "2026-10-06",
+    "notes": "Re-verified 2026-12-08 from the website (privacy, about, contact) and ABN Lookup. Philip Tan leads Adaptive Pace Singapore (partner profile). Publishes on the monday.com marketplace as vendor 100000289 (vendor account created 2026-11-17).",
+    "lastVerified": "2026-12-08",
     "registrationsCheckedAt": "2026-10-06"
   },
   {
@@ -6072,14 +6074,21 @@
     "url": "https://ignitioncg.com.au/",
     "email": "chris@ignitioncg.com.au",
     "isMicrosoftPartner": false,
-    "vendorIds": [],
+    "vendorIds": [
+      100000294
+    ],
     "legalName": "Ignition Consulting Group Pty Ltd",
-    "contactName": "Chris",
-    "contactTitle": null,
-    "alternativeContacts": [],
+    "contactName": "Christopher Gheller",
+    "contactTitle": "Founder and Principal Consultant",
+    "alternativeContacts": [
+      {
+        "contactName": "Christian Wyman",
+        "contactTitle": "Head of Growth"
+      }
+    ],
     "address": {
       "street": null,
-      "city": null,
+      "city": "Sydney",
       "region": "NSW",
       "postalCode": "2046",
       "country": "Australia",
@@ -6106,6 +6115,14 @@
         "url": "https://ignitioncg.com.au/"
       },
       {
+        "type": "about",
+        "url": "https://ignitioncg.com.au/about/"
+      },
+      {
+        "type": "contact",
+        "url": "https://ignitioncg.com.au/contact/"
+      },
+      {
         "type": "legal",
         "url": "https://ignitioncg.com.au/privacy/"
       },
@@ -6122,8 +6139,8 @@
       }
     ],
     "locationFlag": null,
-    "notes": "First name only, from the profile email chris@ignitioncg.com.au. Country confirmed by the company register.",
-    "lastVerified": "2026-10-06",
+    "notes": "Re-verified 2026-12-08. The website footer and privacy policy give Ignition Consulting Group Pty Ltd, ABN 51 689 001 849, \"of Sydney NSW, Australia\"; the postcode is from ABN Lookup. No street address is published. People from the about page; the partner profile spells the Head of Growth \"Wtman\", the company's own about page \"Wyman\". Publishes on the monday.com marketplace as vendor 100000294 (vendor account created 2026-12-01).",
+    "lastVerified": "2026-12-08",
     "registrationsCheckedAt": "2026-10-06"
   },
   {

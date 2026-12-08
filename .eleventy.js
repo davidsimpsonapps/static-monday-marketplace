@@ -851,6 +851,10 @@ module.exports = async function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/d54ac31dd1524dc1934ba92fe211d1c6.txt");
 
   // Watch for changes in these folders
+  // Hand-maintained research files in the repo root, read by src/_data/*.js.
+  eleventyConfig.addWatchTarget("vendor-details.json");
+  eleventyConfig.addWatchTarget("partner-details.json");
+  eleventyConfig.addWatchTarget("ecosystem/");
   eleventyConfig.addWatchTarget("src/css");
   eleventyConfig.addWatchTarget("src/_data/json");
   eleventyConfig.addWatchTarget("src/archive/json");
