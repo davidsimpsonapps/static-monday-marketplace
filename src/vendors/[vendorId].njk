@@ -24,7 +24,11 @@ eleventyComputed:
 {% set details = vendorDetails | findVendorDetailsById(vendor.id) %}
 {% set vendorCountryCode = details.address.countryCode if details else null %}
 {% set vendorRegion = vendorCountryCode | regionName if vendorCountryCode else '' %}
-{% set linkedPartners = partners | findPartnersByIds(details.partnerIds) if details else [] %}
+{# Partner listings of the same business: from the company layer (ecosystem/companies.json)
+   when the vendor is in it, otherwise from the details-file links. #}
+{% set eco = ecosystem.related['v:' ~ vendor.id] if ecosystem and ecosystem.related else null %}
+{% set linkedPartners = partners | findPartnersByIds(eco.partnerIds if eco else (details.partnerIds if details else [])) %}
+{% set otherVendors = vendors | findVendorsByIds(eco.vendorIds) if eco else [] %}
 {% set offshore = details | offshoreStatus(linkedPartners[0].countryCode if linkedPartners.length else null) %}
 
 <div class="mx-auto">
@@ -110,6 +114,18 @@ eleventyComputed:
                 <p class="text-sm text-gray-600 mb-1">
                   Also a monday.com partner:
                   {% for p in linkedPartners %}<a href="/partners/{{ p.slug }}/" class="text-blue-600 hover:text-blue-800">{{ p.name }} →</a>{% if not loop.last %}, {% endif %}{% endfor %}
+                </p>
+              {% endif %}
+              {% if otherVendors.length %}
+                <p class="text-sm text-gray-600 mb-1">
+                  Same business, also publishing as:
+                  {% for v in otherVendors %}<a href="/vendors/{{ v.id }}/" class="text-blue-600 hover:text-blue-800">{{ v.name }} →</a>{% if not loop.last %}, {% endif %}{% endfor %}
+                </p>
+              {% endif %}
+              {% if eco and eco.group %}
+                <p class="text-sm text-gray-600 mb-1">
+                  Part of {{ eco.group.name }}, with
+                  {% for m in eco.group.members %}<a href="{{ m.href }}" class="text-blue-600 hover:text-blue-800">{{ m.name }} →</a>{% if not loop.last %}, {% endif %}{% endfor %}
                 </p>
               {% endif %}
               <p class="text-gray-600">

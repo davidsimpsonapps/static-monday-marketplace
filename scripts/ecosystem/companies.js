@@ -21,6 +21,8 @@
 //       Move one listing out into a company of its own.
 //   node scripts/ecosystem/companies.js enterprise <ref> yes|no|auto [--reason "why"]
 //       Override the enterprise / technology company test.
+//   node scripts/ecosystem/companies.js rename <ref> --name "Name"
+//       Change a company's display name (its id stays the same).
 //   node scripts/ecosystem/companies.js show <ref>
 //   node scripts/ecosystem/companies.js batch <file>
 //       Run one decision per line (e.g. "merge v:1 v:2 --note \"…\"", without
@@ -526,6 +528,14 @@ function enterprise(data, src, [ref, value], { reason }) {
   console.log(`${company.id}: enterprise ${value}`);
 }
 
+function rename(data, src, [ref], { name }) {
+  if (!ref || typeof name !== "string" || !name.trim()) throw new Error('usage: rename <ref> --name "Name"');
+  const { company } = resolveRef(ref, data, src);
+  const before = company.name;
+  company.name = name.trim();
+  console.log(`${company.id}: renamed "${before}" to "${company.name}"`);
+}
+
 function show(data, src, [ref]) {
   const { company } = resolveRef(ref, data, src);
   const groupsById = groupSizes(data, src);
@@ -538,8 +548,8 @@ function groupSizes(data, src) {
 
 // ---------------------------------------------------------------- main
 
-const COMMANDS = { sync, propose, merge, group, reject, confirm, split, enterprise, show };
-const DECISIONS = ["merge", "group", "reject", "confirm", "split", "enterprise"];
+const COMMANDS = { sync, propose, merge, group, reject, confirm, split, enterprise, rename, show };
+const DECISIONS = ["merge", "group", "reject", "confirm", "split", "enterprise", "rename"];
 
 function parseOptions(args) {
   return {
@@ -581,7 +591,7 @@ async function main() {
   const opts = parseOptions(args);
   const commands = { ...COMMANDS, batch };
   if (!commands[command]) {
-    console.log(fs.readFileSync(__filename, "utf-8").split("\n").slice(1, 31).join("\n").replace(/^\/\/ ?/gm, ""));
+    console.log(fs.readFileSync(__filename, "utf-8").split("\n").slice(1, 33).join("\n").replace(/^\/\/ ?/gm, ""));
     process.exit(command ? 1 : 0);
   }
   const src = await loadSources();

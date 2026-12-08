@@ -225,7 +225,9 @@
     ],
     "groupId": null,
     "matchEvidence": [],
-    "reviewedAt": null
+    "reviewedAt": null,
+    "enterprise": false,
+    "enterpriseReason": "independent app developer, well under 200 employees"
   },
   {
     "id": "advaiya-solutions",
@@ -559,7 +561,9 @@
     ],
     "groupId": null,
     "matchEvidence": [],
-    "reviewedAt": null
+    "reviewedAt": null,
+    "enterprise": false,
+    "enterpriseReason": "independent app developer, well under 200 employees"
   },
   {
     "id": "appgami",
@@ -614,7 +618,9 @@
     ],
     "groupId": null,
     "matchEvidence": [],
-    "reviewedAt": null
+    "reviewedAt": null,
+    "enterprise": false,
+    "enterpriseReason": "independent app developer, well under 200 employees"
   },
   {
     "id": "appstorm",
@@ -636,7 +642,9 @@
     ],
     "groupId": null,
     "matchEvidence": [],
-    "reviewedAt": null
+    "reviewedAt": null,
+    "enterprise": false,
+    "enterpriseReason": "independent app developer, well under 200 employees"
   },
   {
     "id": "appvibe",
@@ -647,7 +655,9 @@
     ],
     "groupId": null,
     "matchEvidence": [],
-    "reviewedAt": null
+    "reviewedAt": null,
+    "enterprise": false,
+    "enterpriseReason": "independent app developer, well under 200 employees"
   },
   {
     "id": "arcpulse-labs",
@@ -893,7 +903,9 @@
     ],
     "groupId": null,
     "matchEvidence": [],
-    "reviewedAt": null
+    "reviewedAt": null,
+    "enterprise": false,
+    "enterpriseReason": "independent app developer, well under 200 employees"
   },
   {
     "id": "bargain-technologies-pvt-ltd",
@@ -915,7 +927,9 @@
     ],
     "groupId": null,
     "matchEvidence": [],
-    "reviewedAt": null
+    "reviewedAt": null,
+    "enterprise": false,
+    "enterpriseReason": "independent app developer, well under 200 employees"
   },
   {
     "id": "beautiful-ai",
@@ -970,7 +984,9 @@
     ],
     "groupId": null,
     "matchEvidence": [],
-    "reviewedAt": null
+    "reviewedAt": null,
+    "enterprise": false,
+    "enterpriseReason": "independent app developer, well under 200 employees"
   },
   {
     "id": "bison-layer",
@@ -1055,7 +1071,7 @@
   },
   {
     "id": "boost-uk",
-    "name": "boost UK",
+    "name": "Boost by Moveo",
     "partnerIds": [
       "d09a92f8-be52-4d30-bcc9-68b7f87c12a5",
       "73969265-8430-4648-bf58-8a32f25b34e4",
@@ -1685,7 +1701,9 @@
     ],
     "groupId": null,
     "matchEvidence": [],
-    "reviewedAt": null
+    "reviewedAt": null,
+    "enterprise": false,
+    "enterpriseReason": "independent app developer, well under 200 employees"
   },
   {
     "id": "commpeak",
@@ -1847,7 +1865,9 @@
     ],
     "groupId": null,
     "matchEvidence": [],
-    "reviewedAt": null
+    "reviewedAt": null,
+    "enterprise": false,
+    "enterpriseReason": "independent app developer, well under 200 employees"
   },
   {
     "id": "datumai",
@@ -2058,7 +2078,9 @@
     "matchEvidence": [
       "2026-12-07 split from cloud-concept"
     ],
-    "reviewedAt": "2026-12-07"
+    "reviewedAt": "2026-12-07",
+    "enterprise": false,
+    "enterpriseReason": "independent app developer, well under 200 employees"
   },
   {
     "id": "docusign-inc",
@@ -2137,7 +2159,9 @@
     ],
     "groupId": null,
     "matchEvidence": [],
-    "reviewedAt": null
+    "reviewedAt": null,
+    "enterprise": false,
+    "enterpriseReason": "independent app developer, well under 200 employees"
   },
   {
     "id": "easysend",
@@ -2203,7 +2227,9 @@
     ],
     "groupId": null,
     "matchEvidence": [],
-    "reviewedAt": null
+    "reviewedAt": null,
+    "enterprise": false,
+    "enterpriseReason": "independent app developer, well under 200 employees"
   },
   {
     "id": "elephatech",
@@ -2502,7 +2528,9 @@
     ],
     "groupId": null,
     "matchEvidence": [],
-    "reviewedAt": null
+    "reviewedAt": null,
+    "enterprise": false,
+    "enterpriseReason": "independent app developer, well under 200 employees"
   },
   {
     "id": "exponenciel-inc",
@@ -2546,7 +2574,9 @@
     ],
     "groupId": null,
     "matchEvidence": [],
-    "reviewedAt": null
+    "reviewedAt": null,
+    "enterprise": false,
+    "enterpriseReason": "independent app developer, well under 200 employees"
   },
   {
     "id": "farport-software-s-r-l",
@@ -2770,7 +2800,9 @@
     ],
     "groupId": null,
     "matchEvidence": [],
-    "reviewedAt": null
+    "reviewedAt": null,
+    "enterprise": false,
+    "enterpriseReason": "independent app developer, well under 200 employees"
   },
   {
     "id": "getparallax",
@@ -3070,7 +3102,9 @@
     ],
     "groupId": null,
     "matchEvidence": [],
-    "reviewedAt": null
+    "reviewedAt": null,
+    "enterprise": false,
+    "enterpriseReason": "independent app developer, well under 200 employees"
   },
   {
     "id": "holistic-data-solutions-sl",
@@ -3503,7 +3537,9 @@
     ],
     "groupId": null,
     "matchEvidence": [],
-    "reviewedAt": null
+    "reviewedAt": null,
+    "enterprise": false,
+    "enterpriseReason": "independent app developer, well under 200 employees"
   },
   {
     "id": "jotform",
@@ -3560,7 +3596,9 @@
     ],
     "groupId": null,
     "matchEvidence": [],
-    "reviewedAt": null
+    "reviewedAt": null,
+    "enterprise": false,
+    "enterpriseReason": "independent app developer, well under 200 employees"
   },
   {
     "id": "kick-consulting",
@@ -3648,7 +3686,9 @@
     ],
     "groupId": null,
     "matchEvidence": [],
-    "reviewedAt": null
+    "reviewedAt": null,
+    "enterprise": false,
+    "enterpriseReason": "independent app developer, well under 200 employees"
   },
   {
     "id": "kolme-group",
@@ -3777,7 +3817,9 @@
     ],
     "groupId": null,
     "matchEvidence": [],
-    "reviewedAt": null
+    "reviewedAt": null,
+    "enterprise": false,
+    "enterpriseReason": "independent app developer, well under 200 employees"
   },
   {
     "id": "leno-apps",
@@ -4469,7 +4511,9 @@
     ],
     "groupId": null,
     "matchEvidence": [],
-    "reviewedAt": null
+    "reviewedAt": null,
+    "enterprise": false,
+    "enterpriseReason": "independent app developer, well under 200 employees"
   },
   {
     "id": "moveo-group",
@@ -4565,7 +4609,9 @@
     ],
     "groupId": null,
     "matchEvidence": [],
-    "reviewedAt": null
+    "reviewedAt": null,
+    "enterprise": false,
+    "enterpriseReason": "independent app developer, well under 200 employees"
   },
   {
     "id": "nanocorp-ag",
@@ -4757,7 +4803,9 @@
     ],
     "groupId": null,
     "matchEvidence": [],
-    "reviewedAt": null
+    "reviewedAt": null,
+    "enterprise": false,
+    "enterpriseReason": "independent app developer, well under 200 employees"
   },
   {
     "id": "oluwatobi-adeyinka",
@@ -5049,7 +5097,9 @@
     ],
     "groupId": null,
     "matchEvidence": [],
-    "reviewedAt": null
+    "reviewedAt": null,
+    "enterprise": false,
+    "enterpriseReason": "independent app developer, well under 200 employees"
   },
   {
     "id": "partner-it",
@@ -5115,7 +5165,9 @@
     ],
     "groupId": null,
     "matchEvidence": [],
-    "reviewedAt": null
+    "reviewedAt": null,
+    "enterprise": false,
+    "enterpriseReason": "independent app developer, well under 200 employees"
   },
   {
     "id": "pioneera",
@@ -5126,7 +5178,9 @@
     ],
     "groupId": null,
     "matchEvidence": [],
-    "reviewedAt": null
+    "reviewedAt": null,
+    "enterprise": false,
+    "enterpriseReason": "independent app developer, well under 200 employees"
   },
   {
     "id": "pipedrive",
@@ -5183,7 +5237,9 @@
     ],
     "groupId": null,
     "matchEvidence": [],
-    "reviewedAt": null
+    "reviewedAt": null,
+    "enterprise": false,
+    "enterpriseReason": "independent app developer, well under 200 employees"
   },
   {
     "id": "pluginpro",
@@ -5254,7 +5310,9 @@
     ],
     "groupId": null,
     "matchEvidence": [],
-    "reviewedAt": null
+    "reviewedAt": null,
+    "enterprise": false,
+    "enterpriseReason": "independent app developer, well under 200 employees"
   },
   {
     "id": "prismattic-llc",
@@ -5485,7 +5543,9 @@
     ],
     "groupId": null,
     "matchEvidence": [],
-    "reviewedAt": null
+    "reviewedAt": null,
+    "enterprise": false,
+    "enterpriseReason": "independent app developer, well under 200 employees"
   },
   {
     "id": "quinsy-ug-haftungsbeschrankt",
@@ -5544,7 +5604,9 @@
     ],
     "groupId": null,
     "matchEvidence": [],
-    "reviewedAt": null
+    "reviewedAt": null,
+    "enterprise": false,
+    "enterpriseReason": "independent app developer, well under 200 employees"
   },
   {
     "id": "re-focus",
@@ -5841,7 +5903,9 @@
     ],
     "groupId": null,
     "matchEvidence": [],
-    "reviewedAt": null
+    "reviewedAt": null,
+    "enterprise": false,
+    "enterpriseReason": "independent app developer, well under 200 employees"
   },
   {
     "id": "scritt",
@@ -5912,7 +5976,9 @@
     ],
     "groupId": null,
     "matchEvidence": [],
-    "reviewedAt": null
+    "reviewedAt": null,
+    "enterprise": false,
+    "enterpriseReason": "independent app developer, well under 200 employees"
   },
   {
     "id": "set",
@@ -6257,7 +6323,9 @@
     ],
     "groupId": null,
     "matchEvidence": [],
-    "reviewedAt": null
+    "reviewedAt": null,
+    "enterprise": false,
+    "enterpriseReason": "independent app developer, well under 200 employees"
   },
   {
     "id": "spot-nik",
@@ -6268,7 +6336,9 @@
     ],
     "groupId": null,
     "matchEvidence": [],
-    "reviewedAt": null
+    "reviewedAt": null,
+    "enterprise": false,
+    "enterpriseReason": "independent app developer, well under 200 employees"
   },
   {
     "id": "spritle-softwares",
@@ -6400,7 +6470,9 @@
     ],
     "groupId": null,
     "matchEvidence": [],
-    "reviewedAt": null
+    "reviewedAt": null,
+    "enterprise": false,
+    "enterpriseReason": "independent app developer, well under 200 employees"
   },
   {
     "id": "surveysparrow",
@@ -6767,7 +6839,9 @@
     ],
     "groupId": null,
     "matchEvidence": [],
-    "reviewedAt": null
+    "reviewedAt": null,
+    "enterprise": false,
+    "enterpriseReason": "independent app developer, well under 200 employees"
   },
   {
     "id": "thrivematics",
@@ -6902,7 +6976,9 @@
     ],
     "groupId": null,
     "matchEvidence": [],
-    "reviewedAt": null
+    "reviewedAt": null,
+    "enterprise": false,
+    "enterpriseReason": "independent app developer, well under 200 employees"
   },
   {
     "id": "toolstrek",
@@ -6935,7 +7011,9 @@
     ],
     "groupId": null,
     "matchEvidence": [],
-    "reviewedAt": null
+    "reviewedAt": null,
+    "enterprise": false,
+    "enterpriseReason": "independent app developer, well under 200 employees"
   },
   {
     "id": "tqsteam",
@@ -7066,7 +7144,9 @@
     ],
     "groupId": null,
     "matchEvidence": [],
-    "reviewedAt": null
+    "reviewedAt": null,
+    "enterprise": false,
+    "enterpriseReason": "independent app developer, well under 200 employees"
   },
   {
     "id": "unikoo-bv",

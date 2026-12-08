@@ -4,5 +4,17 @@
     "b": "v:10000024",
     "note": "DocuSign's own vendor account; Boost builds and supports the app under contract (apps@moveoboost.com)",
     "date": "2026-12-07"
+  },
+  {
+    "a": "v:100000063",
+    "b": "v:10000163",
+    "note": "resolution holds 25-50% of Capable Works Ltd; Jack Graves holds 50-75% and control (Companies House PSC register)",
+    "date": "2026-12-07"
+  },
+  {
+    "a": "p:a0f554a1-0aae-40d8-9970-5e318002b261",
+    "b": "p:b2fe3545-207e-48d2-be62-0cd5acd6a42b",
+    "note": "no common ownership: demicon GmbH is owned and run by Philipp Batman; Noliam AG is part of the Infometis Group. Shared contact only",
+    "date": "2026-12-07"
   }
 ]

@@ -245,6 +245,12 @@ function derive(company, idx, groupsById) {
   const registered = preferred ? registrationCountry(preferred) : null;
   const addressed = detailEntries.find((d) => d.address?.countryCode);
   const operational = addressed ? addressed.address.countryCode : null;
+  // The country shown on this site's vendor page (from the vendor's details
+  // address), taking the vendor account with the most installs.
+  const vendorAddressed = [...vendors]
+    .sort((a, b) => (b.feed?.installs || 0) - (a.feed?.installs || 0))
+    .find((v) => v.details?.address?.countryCode);
+  const vendorProfile = vendorAddressed ? vendorAddressed.details.address.countryCode : null;
   const locationFlags = [...new Set(detailEntries.map((d) => d.locationFlag).filter(Boolean))];
 
   return {
@@ -270,7 +276,7 @@ function derive(company, idx, groupsById) {
     registration: preferred
       ? { register: preferred.register, id: preferred.id, status: preferred.status, url: preferred.url || null }
       : null,
-    countries: { declared, registered, operational },
+    countries: { declared, vendorProfile, registered, operational },
     locationFlags,
     researched: detailEntries.length > 0,
     reviewedAt: company.reviewedAt || null,

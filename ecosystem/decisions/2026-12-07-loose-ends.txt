@@ -1,0 +1,58 @@
+# Phase 1 loose ends, 2026-12-07.
+# Applied with: node scripts/ecosystem/companies.js batch ecosystem/decisions/2026-12-07-loose-ends.txt
+
+# ---- Names
+rename p:boost-il --name "Boost by Moveo"
+
+# ---- Undecided matches, now researched
+# Companies House PSC register for Capable Works Ltd (14563835): Jack Francis Graves holds 50-75% of shares and votes
+# and can appoint directors; resolution Reichert Network Solutions GmbH (Zweibrücken) holds 25-50%. A minority stake,
+# not common control, so these are separate businesses.
+reject v:100000063 v:10000163 --note "resolution holds 25-50% of Capable Works Ltd; Jack Graves holds 50-75% and control (Companies House PSC register)"
+# demicon's imprint names Philipp Batman as managing shareholder and doesn't mention Noliam; Noliam AG says it is part
+# of the Infometis Group (Zug). The shared contact, Dmitry Rasin, appears to have moved from demicon to Noliam.
+reject p:demicon p:noliam-ag --note "no common ownership: demicon GmbH is owned and run by Philipp Batman; Noliam AG is part of the Infometis Group. Shared contact only"
+
+# ---- Enterprise: vendor-only businesses with 5,000+ installs
+# Judged from general knowledge, not yet sourced: independent app developers well under 200 employees.
+# Left undecided (headcount uncertain): titanapps (Railsware), stiltsoft-europe-ou, avisi-apps, devsamurai, beautiful-ai.
+enterprise collabsoft no --reason "independent app developer, well under 200 employees"
+enterprise fantasy-media-ltd no --reason "independent app developer, well under 200 employees"
+enterprise serandibsoft no --reason "independent app developer, well under 200 employees"
+enterprise presago no --reason "independent app developer, well under 200 employees"
+enterprise spot-nik no --reason "independent app developer, well under 200 employees"
+enterprise jetpack-apps no --reason "independent app developer, well under 200 employees"
+enterprise docugen-inc no --reason "independent app developer, well under 200 employees"
+enterprise myndbend no --reason "independent app developer, well under 200 employees"
+enterprise adf-tech no --reason "independent app developer, well under 200 employees"
+enterprise baruzo-tech no --reason "independent app developer, well under 200 employees"
+enterprise pioneera no --reason "independent app developer, well under 200 employees"
+enterprise excellent-team no --reason "independent app developer, well under 200 employees"
+enterprise tomorrow-s-tools no --reason "independent app developer, well under 200 employees"
+enterprise screenful no --reason "independent app developer, well under 200 employees"
+enterprise tower-apps-ltd no --reason "independent app developer, well under 200 employees"
+enterprise appfox no --reason "independent app developer, well under 200 employees"
+enterprise super-workday no --reason "independent app developer, well under 200 employees"
+enterprise spicytab no --reason "independent app developer, well under 200 employees"
+enterprise easyapps no --reason "independent app developer, well under 200 employees"
+enterprise pickapps no --reason "independent app developer, well under 200 employees"
+enterprise kolaai no --reason "independent app developer, well under 200 employees"
+enterprise keem-apps no --reason "independent app developer, well under 200 employees"
+enterprise ulgebra no --reason "independent app developer, well under 200 employees"
+enterprise thoughtflow-technologies-inc no --reason "independent app developer, well under 200 employees"
+enterprise appvibe no --reason "independent app developer, well under 200 employees"
+enterprise leanylabs-ou no --reason "independent app developer, well under 200 employees"
+enterprise move-work-forward no --reason "independent app developer, well under 200 employees"
+enterprise barefoot-australia-pty-ltd no --reason "independent app developer, well under 200 employees"
+enterprise okapya-software-solutions no --reason "independent app developer, well under 200 employees"
+enterprise quickley-inc no --reason "independent app developer, well under 200 employees"
+enterprise elasticday no --reason "independent app developer, well under 200 employees"
+enterprise datanexify no --reason "independent app developer, well under 200 employees"
+enterprise plugin-genie-llc no --reason "independent app developer, well under 200 employees"
+enterprise hls-s-r-o no --reason "independent app developer, well under 200 employees"
+enterprise rayatt-australia-pty-ltd no --reason "independent app developer, well under 200 employees"
+enterprise binatica no --reason "independent app developer, well under 200 employees"
+enterprise appsolution no --reason "independent app developer, well under 200 employees"
+enterprise appstronauts no --reason "independent app developer, well under 200 employees"
+enterprise pangolin-labs-ltd no --reason "independent app developer, well under 200 employees"
+enterprise get-report-llc no --reason "independent app developer, well under 200 employees"

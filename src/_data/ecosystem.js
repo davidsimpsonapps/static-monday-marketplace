@@ -24,6 +24,45 @@ function readRoot(file) {
   return JSON.parse(fs.readFileSync(path.join(E.ROOT, file), "utf-8"));
 }
 
+// For each listing ("p:<id>" / "v:<id>"), the other listings of the same
+// business and the other businesses in its group, for the cross-links on
+// vendor and partner pages.
+function relatedListings(companies) {
+  const href = (c) =>
+    c.partners.length ? `/partners/${c.partners[0].slug}/` : c.vendors.length ? `/vendors/${c.vendors[0].id}/` : null;
+  const byGroup = new Map();
+  for (const c of companies) {
+    if (!c.groupId) continue;
+    if (!byGroup.has(c.groupId)) byGroup.set(c.groupId, []);
+    byGroup.get(c.groupId).push(c);
+  }
+  const related = {};
+  for (const c of companies) {
+    const members = c.groupId ? byGroup.get(c.groupId) : [];
+    const group =
+      members.length > 1
+        ? {
+            name: c.groupName,
+            members: members
+              .filter((m) => m.id !== c.id)
+              .map((m) => ({ name: m.name, href: href(m) }))
+              .filter((m) => m.href)
+              .sort((a, b) => a.name.localeCompare(b.name)),
+          }
+        : null;
+    const refs = [...c.partners.map((p) => ["p", p.id]), ...c.vendors.map((v) => ["v", v.id])];
+    for (const [kind, id] of refs) {
+      related[`${kind}:${id}`] = {
+        company: c.name,
+        partnerIds: c.partners.filter((p) => kind !== "p" || p.id !== id).map((p) => p.id),
+        vendorIds: c.vendors.filter((v) => kind !== "v" || v.id !== id).map((v) => v.id),
+        group,
+      };
+    }
+  }
+  return related;
+}
+
 module.exports = async function () {
   try {
     const [vendorData, partnerData] = await Promise.all([
@@ -124,6 +163,7 @@ module.exports = async function () {
     const geography = {
       operational: { label: "Where they operate", ...byCountry("operational") },
       declared: { label: "Country on the partner profile", ...byCountry("declared") },
+      vendorProfile: { label: "Country on the vendor profile", ...byCountry("vendorProfile") },
       registered: { label: "Where the company is registered", ...byCountry("registered") },
     };
 
@@ -158,6 +198,7 @@ module.exports = async function () {
         researched: count(derived, (c) => c.researched),
         registrationStatuses,
         declaredCountry: count(derived, (c) => c.countries.declared),
+        vendorProfileCountry: count(derived, (c) => c.countries.vendorProfile),
         registeredCountry: count(derived, (c) => c.countries.registered),
         operationalCountry: count(derived, (c) => c.countries.operational),
       },
@@ -174,6 +215,7 @@ module.exports = async function () {
           classification: c.classification,
         })),
       companies: derived,
+      related: relatedListings(derived),
     };
 
     console.log(

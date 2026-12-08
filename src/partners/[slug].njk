@@ -93,7 +93,9 @@ eleventyComputed:
             {% endif %}
             <div>
               {% set partnerSite = partnerDetails | findPartnerDetailsById(partner.id) %}
-              {% set linkedVendors = vendors | findVendorsByIds(partnerSite.vendorIds) if partnerSite else [] %}
+              {% set eco = ecosystem.related['p:' ~ partner.id] if ecosystem and ecosystem.related else null %}
+              {% set linkedVendors = vendors | findVendorsByIds(eco.vendorIds if eco else (partnerSite.vendorIds if partnerSite else [])) %}
+              {% set otherPartners = partners | findPartnersByIds(eco.partnerIds) if eco else [] %}
               <h1 class="text-xl sm:text-3xl font-bold mb-2 flex gap-1 no-tocbot">
                 <span>{{ partner.name }}</span>
 
@@ -128,6 +130,18 @@ eleventyComputed:
                 <p class="text-sm text-gray-600 mb-1">
                   Also a marketplace vendor:
                   {% for v in linkedVendors %}<a href="/vendors/{{ v.id }}/" class="text-blue-600 hover:text-blue-800">{{ v.name }} →</a>{% if not loop.last %}, {% endif %}{% endfor %}
+                </p>
+              {% endif %}
+              {% if otherPartners.length %}
+                <p class="text-sm text-gray-600 mb-1">
+                  Same business, also listed as:
+                  {% for p in otherPartners %}<a href="/partners/{{ p.slug }}/" class="text-blue-600 hover:text-blue-800">{{ p.name }} →</a>{% if not loop.last %}, {% endif %}{% endfor %}
+                </p>
+              {% endif %}
+              {% if eco and eco.group %}
+                <p class="text-sm text-gray-600 mb-1">
+                  Part of {{ eco.group.name }}, with
+                  {% for m in eco.group.members %}<a href="{{ m.href }}" class="text-blue-600 hover:text-blue-800">{{ m.name }} →</a>{% if not loop.last %}, {% endif %}{% endfor %}
                 </p>
               {% endif %}
 

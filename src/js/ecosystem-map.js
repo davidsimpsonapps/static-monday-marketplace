@@ -104,6 +104,9 @@
       button.classList.toggle("text-white", active);
       button.classList.toggle("bg-white", !active);
       button.classList.toggle("text-gray-700", !active);
+      // Hover styles only on idle chips, so the active chip keeps white text.
+      button.classList.toggle("hover:border-gray-400", !active);
+      button.classList.toggle("hover:text-gray-900", !active);
     });
     document.querySelectorAll("[data-map-table]").forEach((table) => {
       table.hidden = table.dataset.mapTable !== viewKey;
