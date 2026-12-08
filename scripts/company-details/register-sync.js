@@ -100,6 +100,8 @@ function siteText(e) {
 const ID_PATTERNS = {
   PL: /\bKRS[:\s]*(?:nr\.?|no\.?|number)?\s*(\d{10})\b/i,
   BE: /\b(?:BE|enterprise (?:no\.?|number)|ondernemingsnummer|KBO|BCE|VAT)[:\s]*(?:BE)?\s?(0?[01]\d{3}[.\s]?\d{3}[.\s]?\d{3})\b/i,
+  // "company number 516314150", "Israeli company no. 516314150", "ח.פ. 516314150"
+  IL: /(?:company (?:no\.?|number|registration (?:no\.?|number))|ח["״'׳.]?\s?פ\.?)[:\s#]*(5\d{8})\b/i,
 };
 function registerIdFromEntry(e, cc) {
   const re = ID_PATTERNS[cc];

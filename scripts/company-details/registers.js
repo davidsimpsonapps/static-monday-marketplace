@@ -87,8 +87,14 @@ async function fr(name) {
 }
 
 const IL_RESOURCE = "f004176c-b85f-4542-8901-7b3176f9a054";
-async function il(name) {
-  const d = await (await get(`https://data.gov.il/api/3/action/datastore_search?resource_id=${IL_RESOURCE}&q=${encodeURIComponent(name)}&limit=5`)).json();
+// Israel: by company number (opts.id, e.g. from the company's own legal
+// pages; many companies are registered only under a Hebrew name, which a
+// name search for the brand won't find) or by name.
+async function il(name, { id } = {}) {
+  const query = id
+    ? `filters=${encodeURIComponent(JSON.stringify({ "מספר חברה": Number(String(id).replace(/\D/g, "")) }))}`
+    : `q=${encodeURIComponent(name)}`;
+  const d = await (await get(`https://data.gov.il/api/3/action/datastore_search?resource_id=${IL_RESOURCE}&${query}&limit=5`)).json();
   return (d.result?.records || []).map((r) => {
     const n = r["מספר חברה"];
     return {
@@ -102,6 +108,7 @@ async function il(name) {
       url: `https://data.gov.il/dataset/ica_companies/resource/${IL_RESOURCE}?filters=%7B%22%D7%9E%D7%A1%D7%A4%D7%A8%20%D7%97%D7%91%D7%A8%D7%94%22%3A%22${n}%22%7D`,
       address: [r["שם רחוב"], r["מספר בית"], r["שם עיר"], r["מיקוד"]].filter(Boolean).join(" "),
       people: [],
+      ...(id ? { how: "id-from-site" } : {}),
     };
   });
 }

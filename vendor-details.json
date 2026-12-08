@@ -729,20 +729,33 @@
     "name": "Spot-nik",
     "tier": "Platinum",
     "partnerIds": [],
-    "legalName": "Spot-nik Ltd.",
+    "legalName": "Spotnik Business Consulting Ltd",
     "contactName": "Guy Gavish",
     "contactTitle": null,
     "alternativeContacts": [],
     "address": {
-      "street": null,
-      "city": null,
+      "street": "9 HaGra St.",
+      "city": "Kfar Saba",
       "region": null,
-      "postalCode": null,
+      "postalCode": "4445409",
       "country": "Israel",
       "countryCode": "IL"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "Israeli Registrar of Companies (data.gov.il)",
+        "jurisdiction": "Israeli Registrar of Companies (data.gov.il)",
+        "kind": "domestic",
+        "id": "516314150",
+        "name": "ספוטניק ייעוץ עסקי בע\"מ",
+        "companyType": "Israeli private company",
+        "status": "Active",
+        "registeredAgent": null,
+        "registeredAddress": "9 HaGra St., Kfar Saba 4445409",
+        "url": "https://data.gov.il/dataset/ica_companies/resource/f004176c-b85f-4542-8901-7b3176f9a054?filters=%7B%22%D7%9E%D7%A1%D7%A4%D7%A8%20%D7%97%D7%91%D7%A8%D7%94%22%3A%22516314150%22%7D"
+      }
+    ],
     "sources": [
       {
         "type": "legal",
@@ -751,12 +764,23 @@
       {
         "type": "legal",
         "url": "https://spot-nik.com/terms-of-service/"
+      },
+      {
+        "type": "legal",
+        "url": "https://app.ollie24.com/privacy",
+        "label": "Ollie privacy policy (names the legal entity, company number and registered address)"
+      },
+      {
+        "type": "business-register",
+        "url": "https://data.gov.il/dataset/ica_companies/resource/f004176c-b85f-4542-8901-7b3176f9a054?filters=%7B%22%D7%9E%D7%A1%D7%A4%D7%A8%20%D7%97%D7%91%D7%A8%D7%94%22%3A%22516314150%22%7D",
+        "id": "516314150",
+        "label": "Israeli company no. 516314150"
       }
     ],
     "locationFlag": null,
-    "notes": "No postal address is published. Israel is inferred from the governing-law clause and the privacy policy. Guy Gavish is named as the privacy/support contact (guy.gavish@spot-nik.com); his title isn't stated.",
-    "lastVerified": "2026-09-30",
-    "registrationsCheckedAt": "2026-10-06"
+    "notes": "Spotnik Business Consulting Ltd (ספוטניק ייעוץ עסקי בע\"מ), Israeli company no. 516314150, incorporated 10 January 2021, active, annual report for 2025 filed. Its registered address, 9 HaGra St., Kfar Saba, is also given in the privacy policy of its Ollie AI support app. Guy Gavish is named as the privacy/support contact (guy.gavish@spot-nik.com); his title isn't stated.",
+    "lastVerified": "2026-12-08",
+    "registrationsCheckedAt": "2026-12-08"
   },
   {
     "vendorId": 45,
