@@ -126,10 +126,18 @@ module.exports = async function () {
     }).filter((t) => t.businesses);
 
     const installsOf = (cs) => cs.reduce((s, c) => s + c.installs, 0);
-    const registrationStatuses = ["registered", "no-match", "not-checked", "not-researched"].map((status) => ({
-      status,
-      businesses: count(derived, (c) => c.registrationStatus === status),
-    }));
+    // Research progress, from most to least verified. Colours are one hue,
+    // darkest for a found registration, with grey for "not researched".
+    const STATUS_INFO = {
+      registered: { label: "Live registration found", color: "#2f33a8", text: "#fff" },
+      "no-match": { label: "Registers searched, no match", color: "#6366e0", text: "#fff" },
+      "not-checked": { label: "Researched, registers not yet searched", color: "#a3a6ef", text: "#111827" },
+      "not-researched": { label: "Not yet researched", color: "#e5e7eb", text: "#111827" },
+    };
+    const registrationStatuses = Object.entries(STATUS_INFO).map(([status, info]) => {
+      const businesses = count(derived, (c) => c.registrationStatus === status);
+      return { status, ...info, businesses, share: pct(businesses, total) };
+    });
 
     // Businesses per country, for each of the three locations, with map
     // coordinates where countryjs has them.
