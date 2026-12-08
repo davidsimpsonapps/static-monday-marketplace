@@ -461,6 +461,19 @@ nav.tabs a.font-bold {
   content: "";
   @apply h-px flex-1 bg-gray-200;
 }
+/* Contents list in the spare space to the right of the column (xl and up). */
+.eco-page {
+  @apply relative;
+}
+.eco-toc {
+  @apply absolute top-0 bottom-0 left-full ml-12 w-64;
+}
+/* Same look as the vendor and app pages: tocbot's defaults plus the
+   li.toc-list-item rules above. Only stop the global list styles leaking in. */
+.eco-toc .toc-list {
+  @apply list-none my-0;
+}
+
 /* Keep figures off the table edges and scrollbars. Zero specificity
    (:where), so a padding class on a cell, such as an indent, still wins. */
 :where(.eco-page th:first-child, .eco-page td:first-child) {
