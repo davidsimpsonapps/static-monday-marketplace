@@ -235,6 +235,18 @@ function derive(company, idx, groupsById) {
       .filter((r) => r.kind !== "foreign")
       .map((r) => `${registrationCountry(r)}:${r.id}`),
   ).size;
+  // Countries with a live domestic entity, and anything registered to trade
+  // outside its home state or country.
+  const entityCountries = [
+    ...new Set(
+      registrations
+        .filter(isLive)
+        .filter((r) => r.kind !== "foreign")
+        .map(registrationCountry)
+        .filter(Boolean),
+    ),
+  ];
+  const foreignRegistrations = registrations.filter(isLive).filter((r) => r.kind === "foreign").length;
   let registrationStatus = "not-researched";
   if (preferred) registrationStatus = "registered";
   else if (detailEntries.some((d) => d.registrationsCheckedAt)) registrationStatus = "no-match";
@@ -274,8 +286,18 @@ function derive(company, idx, groupsById) {
     legalName: preferred?.name || detailEntries.find((d) => d.legalName)?.legalName || null,
     registrationStatus,
     legalEntities,
+    entityCountries,
+    foreignRegistrations,
     registration: preferred
-      ? { register: preferred.register, id: preferred.id, status: preferred.status, url: preferred.url || null }
+      ? {
+          register: preferred.register,
+          id: preferred.id,
+          status: preferred.status,
+          url: preferred.url || null,
+          companyType: preferred.companyType || null,
+          usState: /\(US\)$/.test(preferred.jurisdiction || "") ? preferred.jurisdiction.replace(/\s*\(US\)$/, "") : null,
+          registeredAgent: Boolean(preferred.registeredAgent),
+        }
       : null,
     countries: { declared, vendorProfile, registered, operational },
     locationFlags,

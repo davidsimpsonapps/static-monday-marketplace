@@ -183,7 +183,70 @@ module.exports = async function () {
       registered: { label: "Where the company is registered", ...byCountry("registered") },
     };
 
+    // Corporate footprint: legal entities, where they are incorporated, and
+    // whether the countries we hold for each business agree.
+    const registeredCos = derived.filter((c) => c.registration);
+    const researchedCount = count(derived, (c) => c.researched);
+    const tally = (items) => {
+      const m = new Map();
+      for (const k of items) m.set(k, (m.get(k) || 0) + 1);
+      return [...m.entries()].map(([key, n]) => ({ key, businesses: n })).sort((a, b) => b.businesses - a.businesses || a.key.localeCompare(b.key));
+    };
+    const usStates = tally(registeredCos.map((c) => c.registration.usState).filter(Boolean));
+    const LOCATION_LABELS = {
+      declared: "the partner profile",
+      vendorProfile: "the vendor profile",
+      registered: "the registered company",
+      operational: "where it operates",
+    };
+    const agreement = [
+      ["declared", "operational"],
+      ["declared", "registered"],
+      ["vendorProfile", "operational"],
+      ["vendorProfile", "registered"],
+      ["registered", "operational"],
+    ].map(([a, b]) => {
+      const withBoth = derived.filter((c) => c.countries[a] && c.countries[b]);
+      const differ = withBoth.filter((c) => c.countries[a] !== c.countries[b]);
+      return {
+        a,
+        b,
+        label: `Country on ${LOCATION_LABELS[a]} vs ${LOCATION_LABELS[b]}`,
+        businesses: withBoth.length,
+        differ: differ.length,
+        differShare: pct(differ.length, withBoth.length),
+        pairs: tally(differ.map((c) => `${countryInfo(c.countries[a]).name} → ${countryInfo(c.countries[b]).name}`)),
+      };
+    });
+    const footprint = {
+      researched: researchedCount,
+      registered: registeredCos.length,
+      registeredShareOfResearched: pct(registeredCos.length, researchedCount),
+      incorporationCountries: geography.registered.countries.length,
+      usTotal: usStates.reduce((s, r) => s + r.businesses, 0),
+      usStates,
+      delawareShareOfUs: pct(usStates.find((r) => r.key === "Delaware")?.businesses || 0, usStates.reduce((s, r) => s + r.businesses, 0)),
+      registeredAgent: count(registeredCos, (c) => c.registration.registeredAgent),
+      foreignRegistrations: count(derived, (c) => c.foreignRegistrations > 0),
+      multiEntity: count(derived, (c) => c.legalEntities > 1),
+      multiCountry: derived
+        .filter((c) => c.entityCountries.length > 1)
+        .map((c) => ({
+          name: c.name,
+          href: c.partners.length ? `/partners/${c.partners[0].slug}/` : `/vendors/${c.vendors[0].id}/`,
+          countries: c.entityCountries.map((code) => countryInfo(code).name),
+        }))
+        .sort((a, b) => b.countries.length - a.countries.length || a.name.localeCompare(b.name)),
+      agreement,
+      addresses: {
+        elsewhere: count(derived, (c) => c.locationFlags.includes("offshore-moved")),
+        elsewhereUnconfirmed: count(derived, (c) => c.locationFlags.includes("possible-offshore") && !c.locationFlags.includes("offshore-moved")),
+        registeredAgentAddress: count(derived, (c) => c.locationFlags.includes("registered-agent")),
+      },
+    };
+
     const result = {
+      footprint,
       geography,
       generatedAt: new Date().toISOString().slice(0, 10),
       enterpriseMinEmployees: E.ENTERPRISE_MIN_EMPLOYEES,

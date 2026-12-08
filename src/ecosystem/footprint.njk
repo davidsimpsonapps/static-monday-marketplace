@@ -1,0 +1,240 @@
+---
+layout: base.njk
+title: "Where are monday.com ecosystem businesses legally based?"
+description: "An independent look at the legal entities behind monday.com's partners and app developers: countries and US states of incorporation, businesses with entities in several countries, and where the countries on their profiles differ from where they are registered or operate."
+permalink: /ecosystem/footprint/
+---
+{% set e = ecosystem %}
+{% set s = e.summary if e else null %}
+{% set f = e.footprint if e else null %}
+{% set accent = "#5559df" %}
+
+{# A single horizontal bar, sized as a percentage of its column. #}
+{% macro bar(value, max, label) %}
+  <div class="flex items-center gap-2" title="{{ label }}">
+    <div class="flex-1 bg-gray-100 rounded-sm h-2 min-w-[4rem]">
+      <div class="h-2 rounded-r" style="width: {{ (100 * value / max) if max else 0 }}%; background: {{ accent }};"></div>
+    </div>
+    <span class="tabular-nums text-right w-12">{{ (100 * value / max) | percent(0) if max else 0 }}%</span>
+  </div>
+{% endmacro %}
+
+  <div class="breadcrumb">
+    <span>
+      <a href="/" title="Home">
+        <svg viewBox="0 0 20 20" fill="currentColor" width="14" height="14" class="breadcrumbIcon_d94850cf8c"><path d="M9.56992 2.1408C9.82591 1.95307 10.1741 1.95307 10.4301 2.1408L17.7028 7.47413C17.8896 7.61113 18 7.82894 18 8.06061V16.7879C18 17.1895 17.6744 17.5152 17.2727 17.5152H11.9394C11.5377 17.5152 11.2121 17.1895 11.2121 16.7879V13.1515H8.78788V16.7879C8.78788 17.1895 8.46227 17.5152 8.06061 17.5152H2.72727C2.32561 17.5152 2 17.1895 2 16.7879V8.06061C2 7.82894 2.11037 7.61113 2.29719 7.47413L9.56992 2.1408ZM3.45455 8.42914V16.0606H7.33333V12.4242C7.33333 12.0226 7.65894 11.697 8.06061 11.697H11.9394C12.3411 11.697 12.6667 12.0226 12.6667 12.4242V16.0606H16.5455V8.42914L10 3.62914L3.45455 8.42914Z" fill="currentColor" fill-rule="evenodd" clip-rule="evenodd"></path></svg>
+      </a>
+    </span>
+    <span>
+      <svg viewBox="0 0 20 20" fill="currentColor" width="14" height="14" class="separatorIcon_3a648a2555" aria-hidden="true"><path d="M13.5303 9.46967L13 10L13.5303 10.5303C13.8232 10.2374 13.8232 9.76256 13.5303 9.46967ZM11.9393 10L5.46967 16.4697C5.17678 16.7626 5.17678 17.2374 5.46967 17.5303C5.76256 17.8232 6.23744 17.8232 6.53033 17.5303L13.5303 10.5303L13 10L13.5303 9.46967L6.53033 2.46967C6.23744 2.17678 5.76256 2.17678 5.46967 2.46967C5.17678 2.76256 5.17678 3.23744 5.46967 3.53033L11.9393 10Z" fill="currentColor" fill-rule="evenodd" clip-rule="evenodd"></path></svg>
+    </span>
+    <span>
+      <a href="/ecosystem/">Ecosystem</a>
+    </span>
+    <span>
+      <svg viewBox="0 0 20 20" fill="currentColor" width="14" height="14" class="separatorIcon_3a648a2555" aria-hidden="true"><path d="M13.5303 9.46967L13 10L13.5303 10.5303C13.8232 10.2374 13.8232 9.76256 13.5303 9.46967ZM11.9393 10L5.46967 16.4697C5.17678 16.7626 5.17678 17.2374 5.46967 17.5303C5.76256 17.8232 6.23744 17.8232 6.53033 17.5303L13.5303 10.5303L13 10L13.5303 9.46967L6.53033 2.46967C6.23744 2.17678 5.76256 2.17678 5.46967 2.46967C5.17678 2.76256 5.17678 3.23744 5.46967 3.53033L11.9393 10Z" fill="currentColor" fill-rule="evenodd" clip-rule="evenodd"></path></svg>
+    </span>
+    <span>
+      <a href="/ecosystem/footprint/">Corporate footprint</a>
+    </span>
+  </div>
+
+{% include "partials/ecosystem-header.njk" %}
+
+{% if not e %}
+  <p>The ecosystem analysis could not be built from today's data.</p>
+{% else %}
+{% set tile = "rounded-2xl border border-blue-100 bg-gradient-to-br from-blue-50 via-white to-white p-4 sm:p-5" %}
+<div class="max-w-3xl eco-page">
+
+  <h2 class="eco-lead text-2xl sm:text-4xl font-bold tracking-tight leading-tight text-gray-900 mt-0 mb-4">Where are the businesses legally based?</h2>
+
+  <p class="text-lg leading-relaxed text-gray-600">
+    Behind each partner listing and vendor account is a legal entity, registered somewhere, and a team working somewhere.
+    This page describes that corporate footprint for the {{ s.businesses }} businesses in the ecosystem, from official company registers.
+    It describes structures; it doesn't judge them. Incorporating in Delaware or using a registered agent is normal and legitimate.
+  </p>
+  <p class="text-sm text-gray-600">
+    These figures cover a research sample, not the whole ecosystem: a live registration has been matched for
+    <b>{{ f.registered }}</b> of the {{ s.businesses }} businesses. Recalculated every time the site is built.
+  </p>
+
+  {% set methodLinks = 'See <a href="#method" class="underline">how this is worked out</a> and <a href="/about/company-verification/" class="underline">how companies are verified</a>.' %}
+  {% include "partials/ecosystem-disclosure.njk" %}
+
+  <h2 id="headlines">At a glance</h2>
+
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-3 my-4 not-prose">
+    <div class="{{ tile }}">
+      <div class="text-3xl sm:text-4xl font-bold tracking-tight text-gray-900 tabular-nums">{{ f.registeredShareOfResearched | percent(0) }}%</div>
+      <div class="text-sm leading-snug text-gray-600 mt-1">of researched businesses matched to a live registration ({{ f.registered }} of {{ f.researched }})</div>
+    </div>
+    <div class="{{ tile }}">
+      <div class="text-3xl sm:text-4xl font-bold tracking-tight text-gray-900 tabular-nums">{{ f.incorporationCountries }}</div>
+      <div class="text-sm leading-snug text-gray-600 mt-1">countries of incorporation</div>
+    </div>
+    <div class="{{ tile }}">
+      <div class="text-3xl sm:text-4xl font-bold tracking-tight text-gray-900 tabular-nums">{{ f.delawareShareOfUs | percent(0) }}%</div>
+      <div class="text-sm leading-snug text-gray-600 mt-1">of US-registered businesses are Delaware companies</div>
+    </div>
+    <div class="{{ tile }}">
+      <div class="text-3xl sm:text-4xl font-bold tracking-tight text-gray-900 tabular-nums">{{ f.multiCountry | length }}</div>
+      <div class="text-sm leading-snug text-gray-600 mt-1">businesses with legal entities in more than one country</div>
+    </div>
+  </div>
+
+  <ul>
+    <li>{{ f.registeredAgent }} of the {{ f.registered }} registered businesses use a registered agent for their registered office.</li>
+    <li>{{ f.foreignRegistrations }} are also registered to trade outside their home state or country.</li>
+    <li>{{ f.multiEntity }} businesses trade through more than one legal entity.</li>
+  </ul>
+
+  <h2 id="research">Research coverage</h2>
+
+  <p>How far the research has got for all {{ s.businesses }} businesses. Everything below is based on the darkest segment.</p>
+  {% include "partials/ecosystem-research-bar.njk" %}
+  <p class="text-sm text-gray-600">
+    <b>No match is not the same as unregistered.</b> A business may trade under a different legal name, as a sole trader or through a
+    parent company, or be registered somewhere whose registers we can't search.
+  </p>
+
+  <h2 id="countries">Countries of incorporation</h2>
+
+  <p>Where the {{ f.registered }} businesses with a matched registration are incorporated. For a business with entities in several countries, its main entity is used.</p>
+
+  <div class="overflow-x-auto max-h-96 overflow-y-auto border-b border-gray-200 my-4">
+    <table class="text-sm w-full border-collapse">
+      <thead class="sticky top-0 bg-white">
+        <tr class="border-b border-gray-300 text-left">
+          <th class="py-2 pr-4 font-semibold">Country</th>
+          <th class="py-2 pr-4 font-semibold text-right">Businesses</th>
+          <th class="py-2 font-semibold w-1/2">Share of registered businesses</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for c in e.geography.registered.countries %}
+          <tr class="border-b border-gray-200">
+            <td class="py-1 pr-4">{{ c.name }}</td>
+            <td class="py-1 pr-4 text-right tabular-nums">{{ c.businesses }}</td>
+            <td class="py-1">{{ bar(c.businesses, f.registered, c.businesses + " of " + f.registered) }}</td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+
+  {% if f.usStates.length %}
+  <h2 id="us-states">US states of incorporation</h2>
+
+  <p>
+    US companies are incorporated by a state, not nationally. Of the {{ f.usTotal }} US-registered businesses,
+    {{ f.usStates[0].businesses }} are incorporated in {{ f.usStates[0].key }}, which many companies choose for its company law
+    whether or not they have staff there.
+  </p>
+
+  <div class="overflow-x-auto my-4">
+    <table class="text-sm w-full border-collapse">
+      <thead>
+        <tr class="border-b border-gray-300 text-left">
+          <th class="py-2 pr-4 font-semibold">State</th>
+          <th class="py-2 pr-4 font-semibold text-right">Businesses</th>
+          <th class="py-2 font-semibold w-1/2">Share of US-registered businesses</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for r in f.usStates %}
+          <tr class="border-b border-gray-200">
+            <td class="py-1 pr-4">{{ r.key }}</td>
+            <td class="py-1 pr-4 text-right tabular-nums">{{ r.businesses }}</td>
+            <td class="py-1">{{ bar(r.businesses, f.usTotal, r.businesses + " of " + f.usTotal) }}</td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% endif %}
+
+  <h2 id="agreement">Do the countries agree?</h2>
+
+  <p>
+    We hold up to four countries for each business (see <a href="/ecosystem/#map">where they are</a>).
+    Each row compares two of them, for the businesses where both are known.
+  </p>
+
+  <div class="overflow-x-auto my-4">
+    <table class="text-sm w-full border-collapse">
+      <thead>
+        <tr class="border-b border-gray-300 text-left">
+          <th class="py-2 pr-4 font-semibold">Comparison</th>
+          <th class="py-2 pr-4 font-semibold text-right">Both known</th>
+          <th class="py-2 pr-4 font-semibold text-right">Differ</th>
+          <th class="py-2 font-semibold">Where they differ</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for a in f.agreement %}
+          <tr class="border-b border-gray-200 align-top">
+            <td class="py-2 pr-4">{{ a.label }}</td>
+            <td class="py-2 pr-4 text-right tabular-nums">{{ a.businesses }}</td>
+            <td class="py-2 pr-4 text-right tabular-nums whitespace-nowrap">{{ a.differ }} <span class="text-gray-500">({{ a.differShare | percent(0) }}%)</span></td>
+            <td class="py-2 text-gray-600">{% for p in a.pairs %}{{ p.key }}{% if p.businesses > 1 %} ×{{ p.businesses }}{% endif %}{% if not loop.last %}; {% endif %}{% else %}–{% endfor %}</td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+
+  <p class="text-sm text-gray-600">
+    Most differences have ordinary explanations: a regional office listed under a parent's country, a company registered where its founders
+    live, or a team in a neighbouring country. The registered company and where a business operates nearly always agree, partly by design:
+    registers are searched first in the country a business appears to operate from.
+  </p>
+
+  <h2 id="addresses">Published address and where the team works</h2>
+
+  <ul>
+    <li><b>{{ f.addresses.elsewhere }}</b> businesses publish a main address in one country while their team works in another, confirmed from their own sites, people or registrations.</li>
+    <li><b>{{ f.addresses.elsewhereUnconfirmed }}</b> more show signs of the same that we haven't been able to confirm.</li>
+    <li><b>{{ f.addresses.registeredAgentAddress }}</b> publish a registered-agent or mailbox address as their address. On its own this is common and legitimate, especially for US companies.</li>
+  </ul>
+  <p class="text-sm text-gray-600">
+    These are descriptions of how a business presents itself, not findings of wrongdoing. Each case is explained on the business's own vendor or partner page.
+  </p>
+
+  {% if f.multiCountry.length %}
+  <h2 id="multi-country">Legal entities in more than one country</h2>
+
+  <p>Businesses trading through live legal entities in more than one country, such as a parent company and regional subsidiaries under one brand.</p>
+
+  <div class="overflow-x-auto my-4">
+    <table class="text-sm w-full border-collapse">
+      <thead>
+        <tr class="border-b border-gray-300 text-left">
+          <th class="py-2 pr-4 font-semibold">Business</th>
+          <th class="py-2 font-semibold">Countries with a legal entity</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for c in f.multiCountry %}
+          <tr class="border-b border-gray-200">
+            <td class="py-2 pr-4"><a href="{{ c.href }}">{{ c.name }}</a></td>
+            <td class="py-2">{{ c.countries | join(", ") }}</td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% endif %}
+
+  <h2 id="method">How this is worked out</h2>
+
+  <ul>
+    <li><b>Registrations</b> are matched by hand to official company registers using the <a href="/about/company-verification/">company verification method</a>. Only registrations that are still live count.</li>
+    <li><b>Main entity:</b> a business with several entities is placed by the entity of its main listing (its highest-tier partner listing, otherwise its vendor account with the most installs).</li>
+    <li><b>Legal entities in more than one country</b> counts live domestic registrations only. A registration to trade in another US state or country (a "foreign" registration) is counted separately.</li>
+    <li><b>Registered agent:</b> the register record of the main entity names a registered agent. This is separate from the address checks, which look at the address a business publishes.</li>
+    <li><b>Country comparisons</b> use the same four countries as the <a href="/ecosystem/#map">map on the overview</a>. Rows only count businesses where both countries are known, so the samples differ in size.</li>
+  </ul>
+
+</div>
+{% endif %}
