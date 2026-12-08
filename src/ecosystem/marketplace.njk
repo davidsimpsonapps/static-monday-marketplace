@@ -8,6 +8,14 @@ permalink: /ecosystem/marketplace/
 {% set s = m.summary %}
 {% set accent = "#5559df" %}
 
+{# Country code from the vendor's profile (vendor-details), with the full
+   name on hover. A dash when the profile has no address yet. #}
+{% macro vendorCountry(id) %}
+  {%- set det = vendorDetails | findVendorDetailsById(id) -%}
+  {%- set code = det.address.countryCode if det and det.address else null -%}
+  {%- if code %}<span title="{{ code | countryName }}">{{ code }}</span>{% else %}<span class="text-gray-400" title="Not known">–</span>{% endif -%}
+{% endmacro %}
+
 {# A single horizontal bar, sized as a percentage of its column. #}
 {% macro bar(value, max, label) %}
   <div class="flex items-center gap-2" title="{{ label }}">
@@ -382,10 +390,9 @@ permalink: /ecosystem/marketplace/
           <tr class="text-left">
             <th class="py-2 pl-3 pr-4 font-semibold">Recorded</th>
             <th class="py-2 pr-4 font-semibold">Vendor</th>
+            <th class="py-2 pr-4 font-semibold">Country</th>
             <th class="py-2 pr-4 font-semibold">Change</th>
             <th class="py-2 pr-4 font-semibold">Account created</th>
-            <th class="py-2 pr-4 font-semibold text-right">Installs at the change</th>
-            <th class="py-2 pr-4 font-semibold text-right">Installs now</th>
             <th class="py-2 font-semibold">In partner directory</th>
           </tr>
         </thead>
@@ -394,10 +401,9 @@ permalink: /ecosystem/marketplace/
             <tr class="border-b border-gray-200 tabular-nums">
               <td class="py-2 pl-3 pr-4">{{ changeDate(c) }}</td>
               <td class="py-2 pr-4"><a href="/vendors/{{ c.id }}/">{{ c.name }}</a></td>
+              <td class="py-2 pr-4">{{ vendorCountry(c.id) }}</td>
               <td class="py-2 pr-4 whitespace-nowrap">{{ c.from }} → {{ c.to }}{% if c.reversed %} <a href="#tier-reversals" class="no-underline text-gray-500" title="See the note below the table">*</a>{% endif %}</td>
               <td class="py-2 pr-4 whitespace-nowrap">{{ c.createdAt | formatDate if c.createdAt }}</td>
-              <td class="py-2 pr-4 text-right">{{ c.installsAt | numberFormat }}</td>
-              <td class="py-2 pr-4 text-right">{{ c.installsNow | numberFormat }}</td>
               <td class="py-2">{{ inPartnerDirectory(c.id) }}</td>
             </tr>
           {% endfor %}
@@ -430,11 +436,10 @@ permalink: /ecosystem/marketplace/
             <tr class="border-b border-gray-300 text-left">
               <th class="py-2 pr-4 font-semibold">First recorded</th>
               <th class="py-2 pr-4 font-semibold">Vendor</th>
+              <th class="py-2 pr-4 font-semibold">Country</th>
               <th class="py-2 pr-4 font-semibold">Account created</th>
               <th class="py-2 pr-4 font-semibold">Tier then</th>
               <th class="py-2 pr-4 font-semibold">Tier now</th>
-              <th class="py-2 pr-4 font-semibold text-right">Installs then</th>
-              <th class="py-2 pr-4 font-semibold text-right">Installs now</th>
               <th class="py-2 font-semibold">In partner directory</th>
             </tr>
           </thead>
@@ -443,11 +448,10 @@ permalink: /ecosystem/marketplace/
               <tr class="border-b border-gray-200 tabular-nums">
                 <td class="py-2 pr-4 whitespace-nowrap">{{ a.date | formatDate }}</td>
                 <td class="py-2 pr-4"><a href="/vendors/{{ a.id }}/">{{ a.name }}</a></td>
+                <td class="py-2 pr-4">{{ vendorCountry(a.id) }}</td>
                 <td class="py-2 pr-4 whitespace-nowrap">{{ a.createdAt | formatDate if a.createdAt }}</td>
                 <td class="py-2 pr-4">{{ a.tier }}</td>
                 <td class="py-2 pr-4">{{ a.tierNow }}</td>
-                <td class="py-2 pr-4 text-right">{{ a.installsAt | numberFormat }}</td>
-                <td class="py-2 pr-4 text-right">{{ a.installsNow | numberFormat }}</td>
                 <td class="py-2">{{ inPartnerDirectory(a.id) }}</td>
               </tr>
             {% endfor %}
@@ -520,6 +524,7 @@ permalink: /ecosystem/marketplace/
       <thead>
         <tr class="border-b border-gray-300 text-left">
           <th class="py-2 pr-4 font-semibold">Fastest-growing vendors, {{ moLabel }}</th>
+          <th class="py-2 pr-4 font-semibold">Country</th>
           <th class="py-2 pr-4 font-semibold text-right">Net change</th>
           <th class="py-2 font-semibold text-right">Installs now</th>
         </tr>
@@ -528,6 +533,7 @@ permalink: /ecosystem/marketplace/
         {% for v in mo.topGrowers %}
           <tr class="border-b border-gray-200">
             <td class="py-2 pr-4"><a href="/vendors/{{ v.id }}/">{{ v.name }}</a></td>
+            <td class="py-2 pr-4">{{ vendorCountry(v.id) }}</td>
             <td class="py-2 pr-4 text-right tabular-nums">+{{ v.change | numberFormat }}</td>
             <td class="py-2 text-right tabular-nums">{{ v.installs | numberFormat }}</td>
           </tr>
@@ -545,6 +551,7 @@ permalink: /ecosystem/marketplace/
         <tr class="border-b border-gray-300 text-left">
           <th class="py-2 pr-2 font-semibold text-right">#</th>
           <th class="py-2 pr-4 font-semibold">Vendor</th>
+          <th class="py-2 pr-4 font-semibold">Country</th>
           <th class="py-2 pr-4 font-semibold text-right">Listed apps</th>
           <th class="py-2 pr-4 font-semibold text-right">Installs</th>
           <th class="py-2 pr-4 font-semibold text-right">Share</th>
@@ -558,6 +565,7 @@ permalink: /ecosystem/marketplace/
           <tr class="border-b border-gray-200 tabular-nums">
             <td class="py-2 pr-2 text-right">{{ v.rank }}</td>
             <td class="py-2 pr-4"><a href="/vendors/{{ v.id }}/">{{ v.name }}</a>{% if v.tier %} <span class="text-xs text-gray-500">{{ v.tierName }}</span>{% endif %}</td>
+            <td class="py-2 pr-4">{{ vendorCountry(v.id) }}</td>
             <td class="py-2 pr-4 text-right">{{ v.listedApps }}</td>
             <td class="py-2 pr-4 text-right">{{ v.installs | numberFormat }}</td>
             <td class="py-2 pr-4 text-right">{{ v.share | percent }}%</td>
@@ -586,7 +594,8 @@ permalink: /ecosystem/marketplace/
     <li><b>Former vendor:</b> a vendor all of whose apps are delisted (no longer in any marketplace category). Their installs stay in the totals because those accounts still have the apps installed.</li>
     <li><b>Listed app:</b> an app that appears in at least one marketplace category. An app counts as <b>established</b> for the portfolio figures if it has {{ m.thresholds.establishedAppInstalls | numberFormat }} or more installs.</li>
     <li><b>Trend and growth:</b> worked out from the daily install count of every app, recorded by this site since {{ m.historyFrom | formatDate }}, and attributed to each app's current vendor. An app that changed hands counts towards its current owner throughout.</li>
-    <li><b>Tier changes:</b> taken from the daily copies of the vendor feed this site keeps. Only complete copies are used: on many days between December 2024 and June 2025 the stored copy lacks the tier for a large share of vendors. Copies before 10 June 2025 have no vendor IDs, so those vendors are matched by name. A new tier counts once it appears in two copies in a row, or in the latest copy. Where there is a gap between complete copies, the change is shown as a date range. New vendor accounts are counted by the year the account was created, as in the join-year table; whether an account had a tier is taken from the first copy that includes it. "Installs at the change" is the vendor's total from the daily per-app history on the date shown. "In partner directory" means the vendor is linked to a listing in monday.com's partner directory on this site today. Only vendors in today's feed with at least one install are included.</li>
+    <li><b>Tier changes:</b> taken from the daily copies of the vendor feed this site keeps. Only complete copies are used: on many days between December 2024 and June 2025 the stored copy lacks the tier for a large share of vendors. Copies before 10 June 2025 have no vendor IDs, so those vendors are matched by name. A new tier counts once it appears in two copies in a row, or in the latest copy. Where there is a gap between complete copies, the change is shown as a date range. New vendor accounts are counted by the year the account was created, as in the join-year table; whether an account had a tier is taken from the first copy that includes it. "In partner directory" means the vendor is linked to a listing in monday.com's partner directory on this site today. Only vendors in today's feed with at least one install are included.</li>
+    <li><b>Country:</b> the country of the address shown on the vendor's page on this site. A dash means the vendor has no address recorded yet.</li>
     <li><b>Join year:</b> the date monday.com records for the vendor account, which may be earlier than its first published app.</li>
     <li><b>Sources, definitions and downloads</b> for all the ecosystem pages are on <a href="/ecosystem/methods/">methods and data</a>.</li>
     <li><b>One snapshot:</b> the headline figures, tables and the latest point on the trend all use the same marketplace feed, fetched on {{ m.generatedAt | formatDate }}. Earlier trend points and the growth figures use the daily history.</li>
