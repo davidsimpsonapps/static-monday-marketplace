@@ -2817,10 +2817,10 @@
         "kind": "domestic",
         "id": "6511075",
         "name": "CODE PIRATES SYNDICATE",
-        "companyType": null,
-        "status": null,
-        "registeredAgent": null,
-        "registeredAddress": null,
+        "companyType": "Stock Corporation - CA - General",
+        "status": "Active",
+        "registeredAgent": "IAN J HUNTER",
+        "registeredAddress": "1721 MARGARET LANE, ARCATA, 95521, CA, United States",
         "url": "https://opencorporates.com/companies/us_ca/6511075"
       }
     ],
@@ -2843,7 +2843,7 @@
     "locationFlag": null,
     "notes": "Nothing beyond the brand name is published.",
     "lastVerified": "2026-12-09",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000202,
@@ -2910,10 +2910,10 @@
         "kind": "domestic",
         "id": "24028315",
         "name": "Bonfire Apps LLC",
-        "companyType": null,
-        "status": null,
-        "registeredAgent": null,
-        "registeredAddress": null,
+        "companyType": "Domestic Limited Liability Company",
+        "status": "Active/Compliance",
+        "registeredAgent": "Oliver Albrecht",
+        "registeredAddress": "1451 Rainbrook Ct, Lilburn, 30047, GA, United States",
         "url": "https://opencorporates.com/companies/us_ga/24028315"
       }
     ],
@@ -2932,7 +2932,7 @@
     "locationFlag": null,
     "notes": "No address or people published. Web results for 'Bonfire Apps' founded by Théo Voglimacci are a different (Paris couples-app) company.",
     "lastVerified": "2026-12-09",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000196,
@@ -12367,11 +12367,23 @@
         "kind": "domestic",
         "id": "7660332",
         "name": "REVAPPS INCORPORATED",
-        "companyType": null,
+        "companyType": "Domestic Corporation",
         "status": null,
-        "registeredAgent": null,
-        "registeredAddress": null,
+        "registeredAgent": "CORPORATION SERVICE COMPANY",
+        "registeredAddress": "New Castle, DE, United States",
         "url": "https://opencorporates.com/companies/us_de/7660332"
+      },
+      {
+        "register": "OpenCorporates (California (US))",
+        "jurisdiction": "California (US)",
+        "kind": "foreign",
+        "id": "5904887",
+        "name": "RevApps Incorporated",
+        "companyType": "Stock Corporation - Out of State - Stock",
+        "status": "Active",
+        "registeredAgent": "CORPORATION SERVICE COMPANY WHICH WILL DO BUSINESS IN CALIFORNIA AS CSC - LAWYERS INCORPORATING SERVICE",
+        "registeredAddress": "405 ROCKEFELLER, #1008, IRVINE, 92612, CA, United States",
+        "url": "https://opencorporates.com/companies/us_ca/5904887"
       }
     ],
     "sources": [
@@ -12389,7 +12401,7 @@
     "locationFlag": null,
     "notes": "First name from the vendor email alexander@revapps.io. Country from the domain's WHOIS registrant record (California).",
     "lastVerified": "2026-12-09",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000066,
@@ -12431,10 +12443,10 @@
         "kind": "domestic",
         "id": "6465665",
         "name": "SUBSCRIPTIONFLOW, INC.",
-        "companyType": null,
+        "companyType": "Domestic Corporation",
         "status": null,
-        "registeredAgent": null,
-        "registeredAddress": null,
+        "registeredAgent": "COGENCY GLOBAL INC",
+        "registeredAddress": "Kent, DE, United States",
         "url": "https://opencorporates.com/companies/us_de/6465665"
       }
     ],
@@ -12458,7 +12470,7 @@
     "locationFlag": null,
     "notes": "The product is developed and operated by Techloyce Limited (UK, Brentwood CM14 5XD). Techloyce Limited is UK company no. 08376132 (The Hermitage, 15a Shenfield Road, Brentwood CM15 8AG), director Kashif Saleem (UK-resident).",
     "lastVerified": "2026-12-09",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000226,
@@ -12545,10 +12557,10 @@
         "kind": "domestic",
         "id": "202357017948",
         "name": "Canary Apps LLC",
-        "companyType": null,
-        "status": null,
-        "registeredAgent": null,
-        "registeredAddress": null,
+        "companyType": "Limited Liability Company - CA",
+        "status": "Active",
+        "registeredAgent": "NORTHWEST REGISTERED AGENT, INC",
+        "registeredAddress": "66 CLEARY CT, APT 503, SAN FRANCISCO, 94109, CA, United States",
         "url": "https://opencorporates.com/companies/us_ca/202357017948"
       }
     ],
@@ -12567,7 +12579,7 @@
     "locationFlag": null,
     "notes": "Country inferred from the 'LLC' form only; unconfirmed.",
     "lastVerified": "2026-12-09",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 54,
@@ -12869,11 +12881,23 @@
         "kind": "domestic",
         "id": "7394585",
         "name": "CIRCLEBACK AI, INC.",
-        "companyType": null,
+        "companyType": "Domestic Corporation",
         "status": null,
-        "registeredAgent": null,
-        "registeredAddress": null,
+        "registeredAgent": "LEGALINC CORPORATE SERVICES INC",
+        "registeredAddress": "New Castle, DE, United States",
         "url": "https://opencorporates.com/companies/us_de/7394585"
+      },
+      {
+        "register": "OpenCorporates (California (US))",
+        "jurisdiction": "California (US)",
+        "kind": "foreign",
+        "id": "5870867",
+        "name": "CIRCLEBACK AI, INC.",
+        "companyType": "Stock Corporation - Out of State - Stock",
+        "status": "Active",
+        "registeredAgent": "ALI HAGHANI",
+        "registeredAddress": "3445 GEARY BLVD, 406, SAN FRANCISCO, 94118, CA, United States",
+        "url": "https://opencorporates.com/companies/us_ca/5870867"
       }
     ],
     "sources": [
@@ -12891,7 +12915,7 @@
     "locationFlag": null,
     "notes": null,
     "lastVerified": "2026-12-09",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000230,
@@ -12967,10 +12991,10 @@
         "kind": "domestic",
         "id": "2025-001590800",
         "name": "FLOWTECH APPS LLC",
-        "companyType": null,
-        "status": null,
-        "registeredAgent": null,
-        "registeredAddress": null,
+        "companyType": "Limited Liability Company",
+        "status": "Active",
+        "registeredAgent": "Registered Agents Inc",
+        "registeredAddress": "30 N GOULD ST STE R, SHERIDAN, 82801, WY, USA",
         "url": "https://opencorporates.com/companies/us_wy/2025-001590800"
       }
     ],
@@ -12989,7 +13013,7 @@
     "locationFlag": null,
     "notes": null,
     "lastVerified": "2026-12-09",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 100000059,
@@ -13104,10 +13128,10 @@
         "kind": "domestic",
         "id": "5060976-0142",
         "name": "M.E. SOMMER'S INC.",
-        "companyType": null,
-        "status": null,
+        "companyType": "Domestic Business Corporation",
+        "status": "Active",
         "registeredAgent": null,
-        "registeredAddress": null,
+        "registeredAddress": "918 WEST 500 SOUTH, FARMINGTON, 84025, UT, United States",
         "url": "https://opencorporates.com/companies/us_ut/5060976-0142"
       }
     ],
@@ -13126,7 +13150,7 @@
     "locationFlag": null,
     "notes": "United States (Utah) is inferred from the WHOIS registrant state for mesommersinc.com.",
     "lastVerified": "2026-12-09",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000060,
@@ -14966,17 +14990,48 @@
       "countryCode": "NZ"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Delaware (US))",
+        "jurisdiction": "Delaware (US)",
+        "kind": "domestic",
+        "id": "5879725",
+        "name": "LUMIN PDF CORPORATION",
+        "companyType": "Domestic Corporation",
+        "status": null,
+        "registeredAgent": "A REGISTERED AGENT, INC",
+        "registeredAddress": "Kent, DE, United States",
+        "url": "https://opencorporates.com/companies/us_de/5879725"
+      },
+      {
+        "register": "OpenCorporates (California (US))",
+        "jurisdiction": "California (US)",
+        "kind": "foreign",
+        "id": "4752653",
+        "name": "LUMIN PDF CORPORATION",
+        "companyType": "Stock Corporation - Out of State - Stock",
+        "status": "Active",
+        "registeredAgent": "REGISTERED AGENTS INC",
+        "registeredAddress": "8 THE GREEN, SUITE A, DOVER, 19901, DE, United States",
+        "url": "https://opencorporates.com/companies/us_ca/4752653"
+      }
+    ],
     "sources": [
       {
         "type": "about",
         "url": "https://www.luminpdf.com/company/who-we-are"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/us_de/5879725",
+        "id": "5879725",
+        "label": "Delaware (US) company no. 5879725 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": "Lumin is headquartered in Auckland; US entity Lumin PDF, Inc.",
-    "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "lastVerified": "2026-12-09",
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 100000025,
@@ -15238,7 +15293,20 @@
         "countryCode": "GB"
       }
     ],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (United Kingdom)",
+        "jurisdiction": "United Kingdom",
+        "kind": "domestic",
+        "id": "OC445385",
+        "name": "BROKEN BUILD LLP",
+        "companyType": "Limited Liability Partnership",
+        "status": "Active",
+        "registeredAgent": null,
+        "registeredAddress": "44 Broadway, London, E15 1XH, United Kingdom",
+        "url": "https://opencorporates.com/companies/gb/OC445385"
+      }
+    ],
     "sources": [
       {
         "type": "about",
@@ -15252,12 +15320,18 @@
         "type": "companies-house",
         "url": "https://find-and-update.company-information.service.gov.uk/company/OC445385",
         "id": "OC445385"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/gb/OC445385",
+        "id": "OC445385",
+        "label": "United Kingdom company no. OC445385 (OpenCorporates)"
       }
     ],
     "locationFlag": "offshore-moved",
     "notes": "Offshore company with a UK address: Broken Build LLP (OC445385) is registered at 44 Broadway, London E15 1XH, but all three designated members (Vasyl Krokha, Artem Oleshko, Oleksandr Zhebryakov) live in Ukraine (Kyiv, Lviv region). CEO Olexiy Artemenko per the site; vendor email alex.zhebryakov@.",
-    "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "lastVerified": "2026-12-09",
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000146,
@@ -15720,7 +15794,7 @@
     "locationFlag": null,
     "notes": "Country from site content only; unconfirmed.",
     "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 100000095,
@@ -15780,7 +15854,7 @@
     "locationFlag": null,
     "notes": "Country from site content only; unconfirmed.",
     "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 100000149,
@@ -15860,17 +15934,420 @@
       "countryCode": "US"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Delaware (US))",
+        "jurisdiction": "Delaware (US)",
+        "kind": "domestic",
+        "id": "4524406",
+        "name": "WISTIA, INC.",
+        "companyType": "Corporation",
+        "status": null,
+        "registeredAgent": "THE CORPORATION TRUST COMPANY",
+        "registeredAddress": null,
+        "url": "https://opencorporates.com/companies/us_de/4524406"
+      },
+      {
+        "register": "OpenCorporates (Utah (US))",
+        "jurisdiction": "Utah (US)",
+        "kind": "foreign",
+        "id": "13391772-0143",
+        "name": "WISTIA INC.",
+        "companyType": "Foreign Business Corporation",
+        "status": "Active",
+        "registeredAgent": "REGISTERED AGENT SOLUTIONS, INC",
+        "registeredAddress": "120 BROOKLINE ST, Cambridge, MA",
+        "url": "https://opencorporates.com/companies/us_ut/13391772-0143"
+      },
+      {
+        "register": "OpenCorporates (Maryland (US))",
+        "jurisdiction": "Maryland (US)",
+        "kind": "foreign",
+        "id": "F24554834",
+        "name": "WISTIA, INC",
+        "companyType": "FOREIGN CORPORATION",
+        "status": "Incorporated",
+        "registeredAgent": "REGISTERED AGENT SOLUTIONS, INC",
+        "registeredAddress": "120 BROOKLINE STREET, CAMBRIDGE, 02139, MA, United States",
+        "url": "https://opencorporates.com/companies/us_md/F24554834"
+      },
+      {
+        "register": "OpenCorporates (Oklahoma (US))",
+        "jurisdiction": "Oklahoma (US)",
+        "kind": "foreign",
+        "id": "2313211115",
+        "name": "WISTIA, INC.",
+        "companyType": "Foreign For Profit Business Corporation",
+        "status": "In Existence",
+        "registeredAgent": "REGISTERED AGENT SOLUTIONS, INC",
+        "registeredAddress": null,
+        "url": "https://opencorporates.com/companies/us_ok/2313211115"
+      },
+      {
+        "register": "OpenCorporates (Florida (US))",
+        "jurisdiction": "Florida (US)",
+        "kind": "foreign",
+        "id": "F19000000779",
+        "name": "WISTIA, INC.",
+        "companyType": "Foreign for Profit",
+        "status": "Active",
+        "registeredAgent": "REGISTERED AGENT SOLUTIONS, INC",
+        "registeredAddress": null,
+        "url": "https://opencorporates.com/companies/us_fl/F19000000779"
+      },
+      {
+        "register": "OpenCorporates (New Hampshire (US))",
+        "jurisdiction": "New Hampshire (US)",
+        "kind": "foreign",
+        "id": "863216",
+        "name": "WISTIA, INC.",
+        "companyType": "Foreign Profit Corporation",
+        "status": "Good Standing",
+        "registeredAgent": "Registered Agent Solutions, Inc",
+        "registeredAddress": "120 BROOKLINE STREET, Cambridge, Middlesex, 02139, MA, USA",
+        "url": "https://opencorporates.com/companies/us_nh/863216"
+      },
+      {
+        "register": "OpenCorporates (Idaho (US))",
+        "jurisdiction": "Idaho (US)",
+        "kind": "foreign",
+        "id": "0004504588",
+        "name": "WISTIA, INC.",
+        "companyType": "Foreign Business Corporation",
+        "status": "Active Good Standing",
+        "registeredAgent": "REGISTERED AGENT SOLUTIONS, INC",
+        "registeredAddress": "120 BROOKLINE ST, CAMBRIDGE, 02139, MA, USA",
+        "url": "https://opencorporates.com/companies/us_id/0004504588"
+      },
+      {
+        "register": "OpenCorporates (Tennessee (US))",
+        "jurisdiction": "Tennessee (US)",
+        "kind": "foreign",
+        "id": "001211786",
+        "name": "WISTIA, INC.",
+        "companyType": "Foreign For-profit Corporation",
+        "status": "Active",
+        "registeredAgent": "REGISTERED AGENT SOLUTIONS, INC",
+        "registeredAddress": null,
+        "url": "https://opencorporates.com/companies/us_tn/001211786"
+      },
+      {
+        "register": "OpenCorporates (Colorado (US))",
+        "jurisdiction": "Colorado (US)",
+        "kind": "foreign",
+        "id": "20201801868",
+        "name": "WISTIA, INC.",
+        "companyType": "Foreign profit corporation",
+        "status": "Good Standing",
+        "registeredAgent": "Registered Agent Solutions, Inc",
+        "registeredAddress": null,
+        "url": "https://opencorporates.com/companies/us_co/20201801868"
+      },
+      {
+        "register": "OpenCorporates (Missouri (US))",
+        "jurisdiction": "Missouri (US)",
+        "kind": "foreign",
+        "id": "F01420664",
+        "name": "WISTIA, INC.",
+        "companyType": "Gen. Business - For Profit",
+        "status": "Good Standing",
+        "registeredAgent": "REGISTERED AGENT SOLUTIONS, INC",
+        "registeredAddress": "5661 Telegraph Rd Ste 4B, Saint Louis, 63129-4275, MO, USA",
+        "url": "https://opencorporates.com/companies/us_mo/F01420664"
+      },
+      {
+        "register": "OpenCorporates (Vermont (US))",
+        "jurisdiction": "Vermont (US)",
+        "kind": "foreign",
+        "id": "0353389",
+        "name": "WISTIA, INC.",
+        "companyType": "Foreign Business Corporation",
+        "status": "Active In Good Standing",
+        "registeredAgent": "REGISTERED AGENT SOLUTIONS INC",
+        "registeredAddress": "120 Brookline Street, Cambridge, 02139, MA, United States",
+        "url": "https://opencorporates.com/companies/us_vt/0353389"
+      },
+      {
+        "register": "OpenCorporates (New York (US))",
+        "jurisdiction": "New York (US)",
+        "kind": "foreign",
+        "id": "5743081",
+        "name": "WISTIA, INC.",
+        "companyType": "FOREIGN BUSINESS CORPORATION",
+        "status": "Active",
+        "registeredAgent": "REGISTERED AGENT SOLUTIONS, INC",
+        "registeredAddress": "99 WASHINGTON AVENUE, SUITE 700, ALBANY, 12260, NY, United States",
+        "url": "https://opencorporates.com/companies/us_ny/5743081"
+      },
+      {
+        "register": "OpenCorporates (Arizona (US))",
+        "jurisdiction": "Arizona (US)",
+        "kind": "foreign",
+        "id": "23080096",
+        "name": "WISTIA, INC.",
+        "companyType": "Foreign For-Profit Corporation",
+        "status": "Active",
+        "registeredAgent": "REGISTERED AGENT SOLUTIONS, INC",
+        "registeredAddress": "300 W Clarendon Ave Suite 240, PHOENIX, 85013, AZ",
+        "url": "https://opencorporates.com/companies/us_az/23080096"
+      },
+      {
+        "register": "OpenCorporates (Michigan (US))",
+        "jurisdiction": "Michigan (US)",
+        "kind": "foreign",
+        "id": "802805824",
+        "name": "WISTIA, INC.",
+        "companyType": "Foreign Profit Corporation",
+        "status": "Active",
+        "registeredAgent": "REGISTERED AGENT SOLUTIONS, INC",
+        "registeredAddress": "40600 ANN ARBOR ROAD E STE 201, PLYMOUTH, 48170, MI, United States",
+        "url": "https://opencorporates.com/companies/us_mi/802805824"
+      },
+      {
+        "register": "OpenCorporates (Ohio (US))",
+        "jurisdiction": "Ohio (US)",
+        "kind": "foreign",
+        "id": "4871111",
+        "name": "WISTIA, INC.",
+        "companyType": "FOREIGN CORPORATION",
+        "status": "Active",
+        "registeredAgent": "REGISTERED AGENT SOLUTIONS, INC",
+        "registeredAddress": "120 BROOKLINE STREET, CAMBRIDGE, 02139, MA, United States",
+        "url": "https://opencorporates.com/companies/us_oh/4871111"
+      },
+      {
+        "register": "OpenCorporates (Kentucky (US))",
+        "jurisdiction": "Kentucky (US)",
+        "kind": "foreign",
+        "id": "1318773",
+        "name": "WISTIA, INC.",
+        "companyType": "Foreign Corporation",
+        "status": "Active",
+        "registeredAgent": "REGISTERED AGENT SOLUTIONS, INC",
+        "registeredAddress": null,
+        "url": "https://opencorporates.com/companies/us_ky/1318773"
+      },
+      {
+        "register": "OpenCorporates (Oregon (US))",
+        "jurisdiction": "Oregon (US)",
+        "kind": "foreign",
+        "id": "171534697",
+        "name": "WISTIA, INC.",
+        "companyType": "FOREIGN BUSINESS CORPORATION",
+        "status": "Active",
+        "registeredAgent": "REGISTERED AGENT SOLUTIONS, INC",
+        "registeredAddress": null,
+        "url": "https://opencorporates.com/companies/us_or/171534697"
+      },
+      {
+        "register": "OpenCorporates (West Virginia (US))",
+        "jurisdiction": "West Virginia (US)",
+        "kind": "foreign",
+        "id": "629928",
+        "name": "WISTIA, INC.",
+        "companyType": "Corporation (Foreign Profit)",
+        "status": "Active",
+        "registeredAgent": "REGISTERED AGENT SOLUTIONS, INC",
+        "registeredAddress": null,
+        "url": "https://opencorporates.com/companies/us_wv/629928"
+      },
+      {
+        "register": "OpenCorporates (Nevada (US))",
+        "jurisdiction": "Nevada (US)",
+        "kind": "foreign",
+        "id": "E19574742021-0",
+        "name": "WISTIA, INC.",
+        "companyType": "Foreign Corporation",
+        "status": "Active",
+        "registeredAgent": "REGISTERED AGENT SOLUTIONS, INC.*",
+        "registeredAddress": null,
+        "url": "https://opencorporates.com/companies/us_nv/E19574742021-0"
+      },
+      {
+        "register": "OpenCorporates (Washington (US))",
+        "jurisdiction": "Washington (US)",
+        "kind": "foreign",
+        "id": "604015345",
+        "name": "WISTIA, INC.",
+        "companyType": "FOREIGN PROFIT CORPORATION",
+        "status": "Active",
+        "registeredAgent": "REGISTERED AGENT SOLUTIONS, INC",
+        "registeredAddress": "120 BROOKLINE ST, CAMBRIDGE, 02139, MA, UNITED STATES",
+        "url": "https://opencorporates.com/companies/us_wa/604015345"
+      },
+      {
+        "register": "OpenCorporates (Minnesota (US))",
+        "jurisdiction": "Minnesota (US)",
+        "kind": "foreign",
+        "id": "9c85f8c1-e10d-ed11-9061-00155d01c614",
+        "name": "WISTIA, INC.",
+        "companyType": "Business Corporation (Foreign)",
+        "status": "Active",
+        "registeredAgent": "Registered Agent Solutions, Inc",
+        "registeredAddress": "1010 Dale St N, Saint Paul, 55117-5603, MN, USA",
+        "url": "https://opencorporates.com/companies/us_mn/9c85f8c1-e10d-ed11-9061-00155d01c614"
+      },
+      {
+        "register": "OpenCorporates (Connecticut (US))",
+        "jurisdiction": "Connecticut (US)",
+        "kind": "foreign",
+        "id": "1299087",
+        "name": "WISTIA, INC.",
+        "companyType": "Stock",
+        "status": "Active",
+        "registeredAgent": "REGISTERED AGENT SOLUTIONS, INC",
+        "registeredAddress": "120 BROOKLINE STREET, CAMBRIDGE, 02139, MA, United States",
+        "url": "https://opencorporates.com/companies/us_ct/1299087"
+      },
+      {
+        "register": "OpenCorporates (Illinois (US))",
+        "jurisdiction": "Illinois (US)",
+        "kind": "foreign",
+        "id": "CORP_73554284",
+        "name": "WISTIA, INC.",
+        "companyType": "Foreign BCA",
+        "status": "Revoked",
+        "registeredAgent": null,
+        "registeredAddress": null,
+        "url": "https://opencorporates.com/companies/us_il/CORP_73554284"
+      },
+      {
+        "register": "OpenCorporates (Maine (US))",
+        "jurisdiction": "Maine (US)",
+        "kind": "foreign",
+        "id": "20210452F",
+        "name": "WISTIA, INC.",
+        "companyType": "BUSINESS CORPORATION DOING BUSINESS IN MAINE",
+        "status": "Good Standing",
+        "registeredAgent": "REGISTERED AGENT SOLUTIONS, INC",
+        "registeredAddress": "ONE CANAL PLAZA, 9TH FLOOR, PORTLAND, 04112, ME, US",
+        "url": "https://opencorporates.com/companies/us_me/20210452F"
+      },
+      {
+        "register": "OpenCorporates (Massachusetts (US))",
+        "jurisdiction": "Massachusetts (US)",
+        "kind": "foreign",
+        "id": "000977401",
+        "name": "WISTIA, INC.",
+        "companyType": "Foreign Corporation",
+        "status": "Active",
+        "registeredAgent": "REGISTERED AGENT SOLUTIONS, INC",
+        "registeredAddress": "120 BROOKLINE STREET, CAMBRIDGE, 02139, MA, USA",
+        "url": "https://opencorporates.com/companies/us_ma/000977401"
+      },
+      {
+        "register": "OpenCorporates (District of Columbia (US))",
+        "jurisdiction": "District of Columbia (US)",
+        "kind": "foreign",
+        "id": "C00007471893",
+        "name": "Wistia, Inc.",
+        "companyType": "Foreign Business Corporation",
+        "status": "Active In Good Standing",
+        "registeredAgent": "REGISTERED AGENT SOLUTIONS, INC",
+        "registeredAddress": "120 Brookline Street, Cambridge, 02139, MA, USA",
+        "url": "https://opencorporates.com/companies/us_dc/C00007471893"
+      },
+      {
+        "register": "OpenCorporates (Pennsylvania (US))",
+        "jurisdiction": "Pennsylvania (US)",
+        "kind": "foreign",
+        "id": "7053418",
+        "name": "Wistia, Inc.",
+        "companyType": "Foreign Business Corporation",
+        "status": "Active",
+        "registeredAgent": null,
+        "registeredAddress": null,
+        "url": "https://opencorporates.com/companies/us_pa/7053418"
+      },
+      {
+        "register": "OpenCorporates (North Carolina (US))",
+        "jurisdiction": "North Carolina (US)",
+        "kind": "foreign",
+        "id": "1997222",
+        "name": "Wistia, Inc.",
+        "companyType": "Business Corporation - Foreign",
+        "status": "Current Active",
+        "registeredAgent": "Corporate Research Solutions, Inc",
+        "registeredAddress": "176 Mine Lake Court, Ste. 100, Raleigh, 27615, NC, United States",
+        "url": "https://opencorporates.com/companies/us_nc/1997222"
+      },
+      {
+        "register": "OpenCorporates (California (US))",
+        "jurisdiction": "California (US)",
+        "kind": "foreign",
+        "id": "5163852",
+        "name": "Wistia, Inc.",
+        "companyType": "Stock Corporation - Out of State - Stock",
+        "status": "Active",
+        "registeredAgent": "REGISTERED AGENT SOLUTIONS, INC",
+        "registeredAddress": "120 BROOKLINE ST, CAMBRIDGE, 02139-4558, MA, United States",
+        "url": "https://opencorporates.com/companies/us_ca/5163852"
+      },
+      {
+        "register": "OpenCorporates (South Carolina (US))",
+        "jurisdiction": "South Carolina (US)",
+        "kind": "foreign",
+        "id": "1262130",
+        "name": "Wistia, Inc.",
+        "companyType": "Corporation",
+        "status": "Good Standing",
+        "registeredAgent": "Registered Agent Solutions, Inc",
+        "registeredAddress": null,
+        "url": "https://opencorporates.com/companies/us_sc/1262130"
+      },
+      {
+        "register": "OpenCorporates (Texas (US))",
+        "jurisdiction": "Texas (US)",
+        "kind": "foreign",
+        "id": "802548288",
+        "name": "Wistia, Inc.",
+        "companyType": "Foreign For-Profit Corporation",
+        "status": "In Existence",
+        "registeredAgent": "Registered Agent Solutions, Inc",
+        "registeredAddress": "17 Tudor St., Cambridge, 02139, MA, USA",
+        "url": "https://opencorporates.com/companies/us_tx/802548288"
+      },
+      {
+        "register": "OpenCorporates (Rhode Island (US))",
+        "jurisdiction": "Rhode Island (US)",
+        "kind": "foreign",
+        "id": "001693283",
+        "name": "Wistia, Inc.",
+        "companyType": "Foreign Corporation",
+        "status": "Active",
+        "registeredAgent": "REGISTERED AGENT SOLUTIONS, INC",
+        "registeredAddress": "120 BROOKLINE STREET, CAMBRIDGE, 02139, MA, USA",
+        "url": "https://opencorporates.com/companies/us_ri/001693283"
+      },
+      {
+        "register": "OpenCorporates (Georgia (US))",
+        "jurisdiction": "Georgia (US)",
+        "kind": "foreign",
+        "id": "20238001",
+        "name": "Wistia, Inc.",
+        "companyType": "Foreign Profit Corporation",
+        "status": "Active/Compliance",
+        "registeredAgent": "REGISTERED AGENT SOLUTIONS, INC",
+        "registeredAddress": "120 Brookline Street, Cambridge, 02139, MA, United States",
+        "url": "https://opencorporates.com/companies/us_ga/20238001"
+      }
+    ],
     "sources": [
       {
         "type": "legal",
         "url": "https://wistia.com/terms"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/us_de/4524406",
+        "id": "4524406",
+        "label": "Delaware (US) company no. 4524406 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": null,
-    "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "lastVerified": "2026-12-09",
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 100000042,
@@ -15890,7 +16367,20 @@
       "countryCode": "US"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Delaware (US))",
+        "jurisdiction": "Delaware (US)",
+        "kind": "domestic",
+        "id": "7087436",
+        "name": "RIGHT TEAM, INC.",
+        "companyType": "Domestic Corporation",
+        "status": null,
+        "registeredAgent": "THE CORPORATION TRUST COMPANY",
+        "registeredAddress": "New Castle, DE, United States",
+        "url": "https://opencorporates.com/companies/us_de/7087436"
+      }
+    ],
     "sources": [
       {
         "type": "legal",
@@ -15899,12 +16389,18 @@
       {
         "type": "legal",
         "url": "https://www.getparallax.com/terms-of-use/"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/us_de/7087436",
+        "id": "7087436",
+        "label": "Delaware (US) company no. 7087436 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": "Product: Parallax. United States is inferred from the terms, which choose Delaware law and courts; this only shows where Right Team Inc is incorporated, not where it operates.",
-    "lastVerified": "2026-11-27",
-    "registrationsCheckedAt": null
+    "lastVerified": "2026-12-09",
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000266,
@@ -16033,17 +16529,36 @@
       "countryCode": "US"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Delaware (US))",
+        "jurisdiction": "Delaware (US)",
+        "kind": "domestic",
+        "id": "3125897",
+        "name": "THE GIVING BLOCK, INC.",
+        "companyType": "Domestic Corporation",
+        "status": null,
+        "registeredAgent": "INCORPORATING SERVICES, LTD",
+        "registeredAddress": "Kent, DE, United States",
+        "url": "https://opencorporates.com/companies/us_de/3125897"
+      }
+    ],
     "sources": [
       {
         "type": "about",
         "url": "https://thegivingblock.com/about/"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/us_de/3125897",
+        "id": "3125897",
+        "label": "Delaware (US) company no. 3125897 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": "Part of Shift4.",
-    "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "lastVerified": "2026-12-09",
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000166,
@@ -16126,17 +16641,36 @@
       "countryCode": "HK"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Hong Kong)",
+        "jurisdiction": "Hong Kong",
+        "kind": "domestic",
+        "id": "1691980",
+        "name": "CommPeak Limited",
+        "companyType": "Private company limited by shares",
+        "status": "Live",
+        "registeredAgent": null,
+        "registeredAddress": null,
+        "url": "https://opencorporates.com/companies/hk/1691980"
+      }
+    ],
     "sources": [
       {
         "type": "contact",
         "url": "https://www.commpeak.com/contacts"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/hk/1691980",
+        "id": "1691980",
+        "label": "Hong Kong company no. 1691980 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": null,
-    "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "lastVerified": "2026-12-09",
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000255,
@@ -16231,7 +16765,44 @@
         "countryCode": "IL"
       }
     ],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Delaware (US))",
+        "jurisdiction": "Delaware (US)",
+        "kind": "domestic",
+        "id": "7331370",
+        "name": "RIGHTBOUND, INC.",
+        "companyType": "Domestic Corporation",
+        "status": null,
+        "registeredAgent": "CORPORATION SERVICE COMPANY",
+        "registeredAddress": "New Castle, DE, United States",
+        "url": "https://opencorporates.com/companies/us_de/7331370"
+      },
+      {
+        "register": "OpenCorporates (Washington (US))",
+        "jurisdiction": "Washington (US)",
+        "kind": "foreign",
+        "id": "604468454",
+        "name": "RIGHTBOUND, INC.",
+        "companyType": "FOREIGN PROFIT CORPORATION",
+        "status": "Active",
+        "registeredAgent": "RAN OELGIESSER",
+        "registeredAddress": "201 SPEAR ST FL 13, SAN FRANCISCO, 94105-1630, CA, UNITED STATES",
+        "url": "https://opencorporates.com/companies/us_wa/604468454"
+      },
+      {
+        "register": "OpenCorporates (Missouri (US))",
+        "jurisdiction": "Missouri (US)",
+        "kind": "foreign",
+        "id": "F001424142",
+        "name": "RIGHTBOUND, INC.",
+        "companyType": "Gen. Business - For Profit",
+        "status": "Admin Diss/Cancel Repor",
+        "registeredAgent": null,
+        "registeredAddress": "600 West Main, Jefferson City, 65101, MO, USA",
+        "url": "https://opencorporates.com/companies/us_mo/F001424142"
+      }
+    ],
     "sources": [
       {
         "type": "contact",
@@ -16240,12 +16811,18 @@
       {
         "type": "about",
         "url": "https://rightbound.com/about/"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/us_de/7331370",
+        "id": "7331370",
+        "label": "Delaware (US) company no. 7331370 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": "Also an office in Aviv Tower, Tel Aviv (Israel).",
-    "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "lastVerified": "2026-12-09",
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 100000017,
@@ -16441,7 +17018,7 @@
     "locationFlag": null,
     "notes": "Copied from the linked monday.com partner entry (Ified (SPH)); added because the vendor is linked to a partner.",
     "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 100000192,
@@ -16755,7 +17332,7 @@
     "name": "Achievan",
     "tier": null,
     "partnerIds": ["8f50e2b5-03a0-4b58-a099-4fba07d533f9"],
-    "legalName": null,
+    "legalName": "Execute Strategy Inc.",
     "contactName": "Amin Panjwani",
     "contactTitle": "Partner",
     "alternativeContacts": [],
@@ -16768,7 +17345,20 @@
       "countryCode": "CA"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Ontario (Canada))",
+        "jurisdiction": "Ontario (Canada)",
+        "kind": "domestic",
+        "id": "2215773",
+        "name": "EXECUTE STRATEGY INC.",
+        "companyType": "Ontario Business Corporation",
+        "status": "Active",
+        "registeredAgent": null,
+        "registeredAddress": "Richmond Hill, Ontario, Canada",
+        "url": "https://opencorporates.com/companies/ca_on/2215773"
+      }
+    ],
     "sources": [
       {
         "type": "website",
@@ -16777,12 +17367,18 @@
       {
         "type": "about",
         "url": "https://www.achievan.com/aboutus"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/ca_on/2215773",
+        "id": "2215773",
+        "label": "Ontario (Canada) company no. 2215773 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": "Copied from the linked monday.com partner entry (Achievan); added because the vendor is linked to a partner.",
-    "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": null
+    "lastVerified": "2026-12-09",
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 100000100,
