@@ -2399,7 +2399,7 @@
     "locationFlag": null,
     "notes": "Legal name from the site footer. No matching company found on UK Companies House, so the country is unknown.",
     "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000242,
@@ -3712,7 +3712,20 @@
       "countryCode": "CA"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Quebec (Canada))",
+        "jurisdiction": "Quebec (Canada)",
+        "kind": "domestic",
+        "id": "1161724639",
+        "name": "EXPONENCIEL INC.",
+        "companyType": "Société par actions ou compagnie",
+        "status": "Immatriculée",
+        "registeredAgent": null,
+        "registeredAddress": "6-215 63e Avenue, Laval (Québec), H7V2H4, Canada",
+        "url": "https://opencorporates.com/companies/ca_qc/1161724639"
+      }
+    ],
     "sources": [
       {
         "type": "website",
@@ -3721,12 +3734,18 @@
       {
         "type": "contact",
         "url": "https://www.exponenciel.com/contactus.aspx"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/ca_qc/1161724639",
+        "id": "1161724639",
+        "label": "Quebec (Canada) company no. 1161724639 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": "Trades as mdBoosters. No address or people published.",
-    "lastVerified": "2026-09-30",
-    "registrationsCheckedAt": null
+    "lastVerified": "2026-12-09",
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000130,
@@ -9590,7 +9609,7 @@
     "locationFlag": "registered-agent",
     "notes": null,
     "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 100000152,
@@ -9738,7 +9757,7 @@
     "locationFlag": null,
     "notes": "Moneylogz is operated by Etay Lev Limited. Hong Kong is inferred from the terms, which choose Hong Kong law.",
     "lastVerified": "2026-11-27",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000091,
@@ -9758,7 +9777,32 @@
       "countryCode": "US"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Delaware (US))",
+        "jurisdiction": "Delaware (US)",
+        "kind": "domestic",
+        "id": "5990596",
+        "name": "GIVEBUTTER, INC.",
+        "companyType": "Limited Liability Company",
+        "status": null,
+        "registeredAgent": "A REGISTERED AGENT, INC",
+        "registeredAddress": null,
+        "url": "https://opencorporates.com/companies/us_de/5990596"
+      },
+      {
+        "register": "OpenCorporates (Maine (US))",
+        "jurisdiction": "Maine (US)",
+        "kind": "foreign",
+        "id": "202700106F",
+        "name": "GIVEBUTTER, INC.",
+        "companyType": "BUSINESS CORPORATION DOING BUSINESS IN MAINE",
+        "status": "Good Standing",
+        "registeredAgent": "C T CORPORATION SYSTEM",
+        "registeredAddress": "3 CHASE AVENUE, AUGUSTA, 04330, ME, US",
+        "url": "https://opencorporates.com/companies/us_me/202700106F"
+      }
+    ],
     "sources": [
       {
         "type": "legal",
@@ -9767,12 +9811,18 @@
       {
         "type": "about",
         "url": "https://givebutter.com/about"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/us_de/5990596",
+        "id": "5990596",
+        "label": "Delaware (US) company no. 5990596 (OpenCorporates)"
       }
     ],
     "locationFlag": "registered-agent",
     "notes": "The Wilmington, DE address is a registered-agent address, but Givebutter is a genuine US company. Vendor email floyd@givebutter.com.",
-    "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "lastVerified": "2026-12-09",
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000068,
@@ -9892,7 +9942,7 @@
     "locationFlag": null,
     "notes": "Country from the governing-law clause ('laws of lt').",
     "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000149,
@@ -9912,7 +9962,20 @@
       "countryCode": "US"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Texas (US))",
+        "jurisdiction": "Texas (US)",
+        "kind": "domestic",
+        "id": "803937049",
+        "name": "SyncMatters Inc.",
+        "companyType": "Domestic For-Profit Corporation",
+        "status": "In Existence",
+        "registeredAgent": "Darren S Trumeter",
+        "registeredAddress": "1036 LIBERTY PARK DR, Austin, 78746-6986, TX, USA",
+        "url": "https://opencorporates.com/companies/us_tx/803937049"
+      }
+    ],
     "sources": [
       {
         "type": "website",
@@ -9921,12 +9984,18 @@
       {
         "type": "press",
         "url": "https://www.newswire.com/news/trujay-and-integratehq-unite-as-syncmatters-powering-unified-data-22261288"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/us_tx/803937049",
+        "id": "803937049",
+        "label": "Texas (US) company no. 803937049 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": "Product: Trujay data migration. SyncMatters was formed in 2024 when Trujay and IntegrateHQ merged; the merger announcement is datelined Austin, Texas.",
-    "lastVerified": "2026-11-27",
-    "registrationsCheckedAt": null
+    "lastVerified": "2026-12-09",
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000262,
@@ -9956,7 +10025,7 @@
     "locationFlag": null,
     "notes": "Country from site content.",
     "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000083,
@@ -10001,7 +10070,32 @@
       "countryCode": "US"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Virginia (US))",
+        "jurisdiction": "Virginia (US)",
+        "kind": "domestic",
+        "id": "11609781",
+        "name": "Modus Create, LLC",
+        "companyType": "Limited Liability Company",
+        "status": "Pendinact",
+        "registeredAgent": "Valerie Kongolo",
+        "registeredAddress": "1900 Reston Metro Plz Fl 6, Reston, 20190-5218, Virginia, United States",
+        "url": "https://opencorporates.com/companies/us_va/11609781"
+      },
+      {
+        "register": "OpenCorporates (Pennsylvania (US))",
+        "jurisdiction": "Pennsylvania (US)",
+        "kind": "foreign",
+        "id": "13529878",
+        "name": "Modus Create, LLC",
+        "companyType": "Foreign Limited Liability Company",
+        "status": "Active",
+        "registeredAgent": null,
+        "registeredAddress": null,
+        "url": "https://opencorporates.com/companies/us_pa/13529878"
+      }
+    ],
     "sources": [
       {
         "type": "legal",
@@ -10010,12 +10104,18 @@
       {
         "type": "about",
         "url": "https://www.moduscreate.com/about"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/us_va/11609781",
+        "id": "11609781",
+        "label": "Virginia (US) company no. 11609781 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": "Atlas Authority is now part of Modus Create. Sharon Lynch is listed as Chief Executive Officer. Vendor email boris@atlasauthority.com.",
-    "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "lastVerified": "2026-12-09",
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000201,
@@ -10134,17 +10234,36 @@
       "countryCode": "US"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Delaware (US))",
+        "jurisdiction": "Delaware (US)",
+        "kind": "domestic",
+        "id": "10095731",
+        "name": "BOOST PLUGINS, INC.",
+        "companyType": "Domestic Corporation",
+        "status": null,
+        "registeredAgent": "LEGALINC CORPORATE SERVICES INC",
+        "registeredAddress": "New Castle, DE",
+        "url": "https://opencorporates.com/companies/us_de/10095731"
+      }
+    ],
     "sources": [
       {
         "type": "about",
         "url": "https://boostplugins.com/about"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/us_de/10095731",
+        "id": "10095731",
+        "label": "Delaware (US) company no. 10095731 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": null,
-    "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "lastVerified": "2026-12-09",
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000094,
@@ -10194,17 +10313,36 @@
       "countryCode": "US"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Delaware (US))",
+        "jurisdiction": "Delaware (US)",
+        "kind": "domestic",
+        "id": "4619029",
+        "name": "GREY BOTTLE, LLC",
+        "companyType": "Domestic Limited Liability Company",
+        "status": null,
+        "registeredAgent": "LEGALINC CORPORATE SERVICES INC",
+        "registeredAddress": "New Castle, DE, United States",
+        "url": "https://opencorporates.com/companies/us_de/4619029"
+      }
+    ],
     "sources": [
       {
         "type": "legal",
         "url": "https://greybottle.com/terms.html"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/us_de/4619029",
+        "id": "4619029",
+        "label": "Delaware (US) company no. 4619029 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": "Country inferred from the 'LLC' form only; unconfirmed.",
-    "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "lastVerified": "2026-12-09",
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000185,
@@ -10452,7 +10590,7 @@
     "locationFlag": null,
     "notes": "Country from the domain's WHOIS registrant record.",
     "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000056,
@@ -10615,17 +10753,36 @@
       "countryCode": "US"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Delaware (US))",
+        "jurisdiction": "Delaware (US)",
+        "kind": "domestic",
+        "id": "6362067",
+        "name": "CRAZY ANT LABS LLC",
+        "companyType": "Domestic Limited Liability Company",
+        "status": null,
+        "registeredAgent": "LOCAL AGENT SERVICES LLC",
+        "registeredAddress": "New Castle, DE, United States",
+        "url": "https://opencorporates.com/companies/us_de/6362067"
+      }
+    ],
     "sources": [
       {
         "type": "website",
         "url": "https://sundae.so/"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/us_de/6362067",
+        "id": "6362067",
+        "label": "Delaware (US) company no. 6362067 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": null,
-    "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "lastVerified": "2026-12-09",
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 100000030,
@@ -10728,17 +10885,60 @@
       "countryCode": "US"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Delaware (US))",
+        "jurisdiction": "Delaware (US)",
+        "kind": "domestic",
+        "id": "4561733",
+        "name": "HERZUM (NORTH AMERICA), INC.",
+        "companyType": "Corporation",
+        "status": null,
+        "registeredAgent": "CORPORATION SERVICE COMPANY",
+        "registeredAddress": null,
+        "url": "https://opencorporates.com/companies/us_de/4561733"
+      },
+      {
+        "register": "OpenCorporates (Illinois (US))",
+        "jurisdiction": "Illinois (US)",
+        "kind": "foreign",
+        "id": "CORP_66209695",
+        "name": "HERZUM (NORTH AMERICA), INC.",
+        "companyType": "Foreign BCA",
+        "status": "Active",
+        "registeredAgent": "STEPHEN PAWELKIEWICZ",
+        "registeredAddress": null,
+        "url": "https://opencorporates.com/companies/us_il/CORP_66209695"
+      },
+      {
+        "register": "OpenCorporates (Indiana (US))",
+        "jurisdiction": "Indiana (US)",
+        "kind": "foreign",
+        "id": "202006241400720",
+        "name": "HERZUM (NORTH AMERICA), INC.",
+        "companyType": "Foreign For-Profit Corporation",
+        "status": "Active",
+        "registeredAgent": "CORPORATION SERVICE COMPANY",
+        "registeredAddress": null,
+        "url": "https://opencorporates.com/companies/us_in/202006241400720"
+      }
+    ],
     "sources": [
       {
         "type": "website",
         "url": "https://www.herzum.com/monday/"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/us_de/4561733",
+        "id": "4561733",
+        "label": "Delaware (US) company no. 4561733 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": "Contact name from the vendor email adam.betzen@herzum.com. Herzum is part of the catworkx/STAGIL group.",
-    "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "lastVerified": "2026-12-09",
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000234,
@@ -11112,17 +11312,72 @@
       "countryCode": "US"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (New Hampshire (US))",
+        "jurisdiction": "New Hampshire (US)",
+        "kind": "domestic",
+        "id": "764204",
+        "name": "THANKS.IO LLC",
+        "companyType": "Domestic Limited Liability Company",
+        "status": "Good Standing",
+        "registeredAgent": "Donohue Joseph M",
+        "registeredAddress": "18 Hampton Road, Suite 3A-2, Exeter, Rockingham, 03833, NH, USA",
+        "url": "https://opencorporates.com/companies/us_nh/764204"
+      },
+      {
+        "register": "OpenCorporates (Alaska (US))",
+        "jurisdiction": "Alaska (US)",
+        "kind": "foreign",
+        "id": "10165396",
+        "name": "THANKS.IO LLC",
+        "companyType": "Limited Liability Company",
+        "status": "Good Standing",
+        "registeredAgent": "Registered Agent Solutions, Inc",
+        "registeredAddress": "4 HIDDEN MEADOW, WARWICK, 10990, NY, UNITED STATES",
+        "url": "https://opencorporates.com/companies/us_ak/10165396"
+      },
+      {
+        "register": "OpenCorporates (Florida (US))",
+        "jurisdiction": "Florida (US)",
+        "kind": "foreign",
+        "id": "M20000006550",
+        "name": "THANKS.IO LLC",
+        "companyType": "Foreign Limited Liability",
+        "status": "Active",
+        "registeredAgent": "REGISTERED AGENT SOLUTIONS, INC",
+        "registeredAddress": null,
+        "url": "https://opencorporates.com/companies/us_fl/M20000006550"
+      },
+      {
+        "register": "OpenCorporates (New York (US))",
+        "jurisdiction": "New York (US)",
+        "kind": "foreign",
+        "id": "5541525",
+        "name": "THANKS.IO LLC",
+        "companyType": "FOREIGN LIMITED LIABILITY COMPANY",
+        "status": "Active",
+        "registeredAgent": null,
+        "registeredAddress": "11 OAKLAND AVE., WARWICK, 10990, NY, United States",
+        "url": "https://opencorporates.com/companies/us_ny/5541525"
+      }
+    ],
     "sources": [
       {
         "type": "legal",
         "url": "https://www.thanks.io/terms"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/us_nh/764204",
+        "id": "764204",
+        "label": "New Hampshire (US) company no. 764204 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": null,
-    "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "lastVerified": "2026-12-09",
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000260,
@@ -11280,7 +11535,7 @@
     "locationFlag": null,
     "notes": "Also a US office in Menlo Park, CA.",
     "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 100000051,
@@ -11335,7 +11590,20 @@
       "countryCode": "US"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Delaware (US))",
+        "jurisdiction": "Delaware (US)",
+        "kind": "domestic",
+        "id": "5915805",
+        "name": "QBEEQ INC.",
+        "companyType": "Domestic Corporation",
+        "status": null,
+        "registeredAgent": "VALIS GROUP INC",
+        "registeredAddress": "New Castle, DE, United States",
+        "url": "https://opencorporates.com/companies/us_de/5915805"
+      }
+    ],
     "sources": [
       {
         "type": "about",
@@ -11344,12 +11612,18 @@
       {
         "type": "legal",
         "url": "https://www.qbeeq.io/privacy-policy"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/us_de/5915805",
+        "id": "5915805",
+        "label": "Delaware (US) company no. 5915805 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": "An older about page lists Michael Becker as CEO & Co-Founder and Ido Darnell as COO.",
-    "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "lastVerified": "2026-12-09",
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000058,
@@ -11538,17 +11812,36 @@
       "countryCode": "JP"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Japan)",
+        "jurisdiction": "Japan",
+        "kind": "domestic",
+        "id": "2010401054559",
+        "name": "株式会社オプロ",
+        "companyType": "Stock Company (株式会社)",
+        "status": "Active",
+        "registeredAgent": null,
+        "registeredAddress": "京橋２丁目１４番１号, 中央区, 1040031, 東京都, Japan",
+        "url": "https://opencorporates.com/companies/jp/2010401054559"
+      }
+    ],
     "sources": [
       {
         "type": "website",
         "url": "https://corp.opro.net/"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/jp/2010401054559",
+        "id": "2010401054559",
+        "label": "Japan company no. 2010401054559 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": "Country from the Japanese site and jp.opro.net email.",
-    "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "lastVerified": "2026-12-09",
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000106,
@@ -11914,7 +12207,7 @@
     "locationFlag": null,
     "notes": "The site says it is based in Ho Chi Minh City.",
     "lastVerified": "2026-11-27",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 100000121,
@@ -11944,7 +12237,7 @@
     "locationFlag": null,
     "notes": "Stargate Apps is the product name of Stargate Tech Labs SRL.",
     "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000286,
@@ -12651,7 +12944,7 @@
     "locationFlag": null,
     "notes": "Turbo Flow (GetTurboflow) is an Indonesian sole proprietorship.",
     "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000181,
@@ -12711,7 +13004,7 @@
     "locationFlag": null,
     "notes": "Contact name from the vendor email kivanc.gumrukcu@evatro.com.",
     "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000239,
@@ -12741,7 +13034,7 @@
     "locationFlag": null,
     "notes": "Country from the Malaysian 'Sdn. Bhd.' legal form.",
     "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000141,
@@ -12771,7 +13064,7 @@
     "locationFlag": null,
     "notes": "Product: Coupler.io. Same company as Bronze vendor 10000136 (TitanApps).",
     "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000144,
@@ -12861,7 +13154,7 @@
     "locationFlag": null,
     "notes": null,
     "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000131,
@@ -12948,7 +13241,7 @@
     "locationFlag": null,
     "notes": "Contact name from the vendor email varunkundrabiz@gmail.com. Canada is inferred from the privacy policy, whose definitions say \"Country refers to: Canada\".",
     "lastVerified": "2026-11-27",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000245,
@@ -13027,7 +13320,7 @@
     "locationFlag": null,
     "notes": "Spanish-language support email (soporte@). Mexico (Jalisco) is inferred from the WHOIS registrant, InteliK Soluciones Tecnologicas SA de CV, and the Guadalajara (+52 33) phone number; the site also gives a US (+1 302, Delaware) number.",
     "lastVerified": "2026-11-27",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 100000064,
@@ -13047,17 +13340,36 @@
       "countryCode": "US"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Virginia (US))",
+        "jurisdiction": "Virginia (US)",
+        "kind": "domestic",
+        "id": "11610157",
+        "name": "Kryl Solutions LLC",
+        "companyType": "Limited Liability Company",
+        "status": "Active",
+        "registeredAgent": "United States Corporation Agents Inc",
+        "registeredAddress": "4820 Garden View Ln, Chantilly, 20151, Virginia, United States",
+        "url": "https://opencorporates.com/companies/us_va/11610157"
+      }
+    ],
     "sources": [
       {
         "type": "website",
         "url": "https://kryl.com"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/us_va/11610157",
+        "id": "11610157",
+        "label": "Virginia (US) company no. 11610157 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": null,
-    "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "lastVerified": "2026-12-09",
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000078,
@@ -13077,17 +13389,144 @@
       "countryCode": "US"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Delaware (US))",
+        "jurisdiction": "Delaware (US)",
+        "kind": "domestic",
+        "id": "2784284",
+        "name": "CANTO, INC.",
+        "companyType": "Corporation",
+        "status": null,
+        "registeredAgent": "THE CORPORATION TRUST COMPANY",
+        "registeredAddress": null,
+        "url": "https://opencorporates.com/companies/us_de/2784284"
+      },
+      {
+        "register": "OpenCorporates (California (US))",
+        "jurisdiction": "California (US)",
+        "kind": "foreign",
+        "id": "B20250408125",
+        "name": "Canto, Inc.",
+        "companyType": "Stock Corporation - Out of State - Stock",
+        "status": "Active",
+        "registeredAgent": "C T CORPORATION SYSTEM",
+        "registeredAddress": "3343 PEACHTREE ROAD NE, SUITE 145-2447, ATLANTA, 30326, GA, United States",
+        "url": "https://opencorporates.com/companies/us_ca/B20250408125"
+      },
+      {
+        "register": "OpenCorporates (Maryland (US))",
+        "jurisdiction": "Maryland (US)",
+        "kind": "foreign",
+        "id": "F21894324",
+        "name": "CANTO, INC",
+        "companyType": "FOREIGN CORPORATION",
+        "status": "Incorporated",
+        "registeredAgent": "THE CORPORATION TRUST INCORPORATED",
+        "registeredAddress": "625 MARKET ST., #600, SAN FRANCISCO, 94105, CA, United States",
+        "url": "https://opencorporates.com/companies/us_md/F21894324"
+      },
+      {
+        "register": "OpenCorporates (Arizona (US))",
+        "jurisdiction": "Arizona (US)",
+        "kind": "foreign",
+        "id": "25091086",
+        "name": "CANTO, INC.",
+        "companyType": "Foreign For-Profit Corporation",
+        "status": "Active",
+        "registeredAgent": "C T CORPORATION SYSTEM",
+        "registeredAddress": "3800 N Central Ave Ste 460, Phoenix, 85012-1995, AZ",
+        "url": "https://opencorporates.com/companies/us_az/25091086"
+      },
+      {
+        "register": "OpenCorporates (Florida (US))",
+        "jurisdiction": "Florida (US)",
+        "kind": "foreign",
+        "id": "F24000004225",
+        "name": "CANTO, INC.",
+        "companyType": "Foreign for Profit",
+        "status": "Active",
+        "registeredAgent": "C T CORPORATION SYSTEM",
+        "registeredAddress": null,
+        "url": "https://opencorporates.com/companies/us_fl/F24000004225"
+      },
+      {
+        "register": "OpenCorporates (Minnesota (US))",
+        "jurisdiction": "Minnesota (US)",
+        "kind": "foreign",
+        "id": "d2050a4e-9592-f111-90a8-00155d01c53c",
+        "name": "CANTO, INC.",
+        "companyType": "Business Corporation (Foreign)",
+        "status": "Active",
+        "registeredAgent": "C T Corporation System Inc",
+        "registeredAddress": "1010 DALE ST N, SAINT PAUL, 55117-5603, MN, USA",
+        "url": "https://opencorporates.com/companies/us_mn/d2050a4e-9592-f111-90a8-00155d01c53c"
+      },
+      {
+        "register": "OpenCorporates (Colorado (US))",
+        "jurisdiction": "Colorado (US)",
+        "kind": "foreign",
+        "id": "20248033586",
+        "name": "Canto, Inc.",
+        "companyType": "Foreign profit corporation",
+        "status": "Good Standing",
+        "registeredAgent": "C T CORPORATION SYSTEM",
+        "registeredAddress": null,
+        "url": "https://opencorporates.com/companies/us_co/20248033586"
+      },
+      {
+        "register": "OpenCorporates (District of Columbia (US))",
+        "jurisdiction": "District of Columbia (US)",
+        "kind": "foreign",
+        "id": "US-DC-FN112601585",
+        "name": "Canto, INC.",
+        "companyType": "Foreign Business Corporation",
+        "status": "Active In Good Standing",
+        "registeredAgent": "C T CORPORATION SYSTEM",
+        "registeredAddress": "3343 Peachtree Road NE, Suite 145-2447, Atlanta, 30326, GA, USA",
+        "url": "https://opencorporates.com/companies/us_dc/US-DC-FN112601585"
+      },
+      {
+        "register": "OpenCorporates (Georgia (US))",
+        "jurisdiction": "Georgia (US)",
+        "kind": "foreign",
+        "id": "23113943",
+        "name": "Canto, Inc.",
+        "companyType": "Foreign Profit Corporation",
+        "status": "Active/Compliance",
+        "registeredAgent": "C T Corporation System",
+        "registeredAddress": "3343 Peachtree Road NE, Suite 145-2447, Atlanta, 30326, GA, United States",
+        "url": "https://opencorporates.com/companies/us_ga/23113943"
+      },
+      {
+        "register": "OpenCorporates (North Carolina (US))",
+        "jurisdiction": "North Carolina (US)",
+        "kind": "foreign",
+        "id": "1911111",
+        "name": "Canto, Inc.",
+        "companyType": "Business Corporation - Foreign",
+        "status": "Current Active",
+        "registeredAgent": "CT Corporation System",
+        "registeredAddress": "160 Mine Lake Ct Ste 200, Raleigh, 27615, NC, United States",
+        "url": "https://opencorporates.com/companies/us_nc/1911111"
+      }
+    ],
     "sources": [
       {
         "type": "about",
         "url": "https://www.canto.com/about-us/"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/us_de/2784284",
+        "id": "2784284",
+        "label": "Delaware (US) company no. 2784284 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": "German subsidiary Canto GmbH, Berlin.",
-    "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "lastVerified": "2026-12-09",
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000084,
@@ -13117,7 +13556,7 @@
     "locationFlag": null,
     "notes": "Contact name from the vendor email glenn.coward@capabilitysource.com.",
     "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000199,
@@ -13147,7 +13586,7 @@
     "locationFlag": null,
     "notes": "Country from the domain's WHOIS registrant record.",
     "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000194,
@@ -13288,7 +13727,7 @@
     "locationFlag": null,
     "notes": "Country from the domain's WHOIS registrant record.",
     "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000050,
@@ -13308,17 +13747,48 @@
       "countryCode": "US"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Delaware (US))",
+        "jurisdiction": "Delaware (US)",
+        "kind": "domestic",
+        "id": "10315644",
+        "name": "TEDESCO AND AFFILIATES, LLC",
+        "companyType": "Domestic Limited Liability Company",
+        "status": null,
+        "registeredAgent": "CORPORATION SERVICE COMPANY",
+        "registeredAddress": "New Castle, DE",
+        "url": "https://opencorporates.com/companies/us_de/10315644"
+      },
+      {
+        "register": "OpenCorporates (Maryland (US))",
+        "jurisdiction": "Maryland (US)",
+        "kind": "foreign",
+        "id": "Z26381475",
+        "name": "DONORSEARCH, LLC",
+        "companyType": "FOREIGN LLC",
+        "status": "Active",
+        "registeredAgent": "CSC-LAWYERS INCORPORATING SERVICE COMPANY",
+        "registeredAddress": "11245 DOVEDALE COURT, MARRIOTTSVILLE, 21104, MD",
+        "url": "https://opencorporates.com/companies/us_md/Z26381475"
+      }
+    ],
     "sources": [
       {
         "type": "about",
         "url": "https://www.donorsearch.net/about-donorsearch/"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/us_de/10315644",
+        "id": "10315644",
+        "label": "Delaware (US) company no. 10315644 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": "Vendor email nikil@donorsearch.net. Linked pages suggest DonorSearch is now part of EverTrue (CEO Adam Blake).",
-    "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "lastVerified": "2026-12-09",
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 100000057,
@@ -13338,7 +13808,20 @@
       "countryCode": "ES"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Spain)",
+        "jurisdiction": "Spain",
+        "kind": "domestic",
+        "id": "81878597",
+        "name": "DEISER DESARROLLO E INTEGRACION DE SISTEMAS SL",
+        "companyType": "Sociedad Limitada",
+        "status": null,
+        "registeredAgent": null,
+        "registeredAddress": null,
+        "url": "https://opencorporates.com/companies/es/81878597"
+      }
+    ],
     "sources": [
       {
         "type": "legal",
@@ -13347,12 +13830,18 @@
       {
         "type": "contact",
         "url": "https://www.deiser.com/contact-us"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/es/81878597",
+        "id": "81878597",
+        "label": "Spain company no. 81878597 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": "Also DEISER APPS, S.L.",
-    "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "lastVerified": "2026-12-09",
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 100000122,
@@ -13432,17 +13921,36 @@
       "countryCode": "JP"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Japan)",
+        "jurisdiction": "Japan",
+        "kind": "domestic",
+        "id": "2013303002189",
+        "name": "合同会社アクセスラボ",
+        "companyType": "Amalgamated Company (合同会社)",
+        "status": "Active",
+        "registeredAgent": null,
+        "registeredAddress": "池袋２丁目３６番１号ＩＮＦＩＮＩＴＹＩＫＥＢＵＫＵＲＯ６Ｆ, 豊島区, 1710014, 東京都, Japan",
+        "url": "https://opencorporates.com/companies/jp/2013303002189"
+      }
+    ],
     "sources": [
       {
         "type": "about",
         "url": "https://accesslab.co.jp/en/about-us/"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/jp/2013303002189",
+        "id": "2013303002189",
+        "label": "Japan company no. 2013303002189 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": "Japanese LLC (gōdō kaisha).",
-    "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "lastVerified": "2026-12-09",
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000236,
@@ -13502,7 +14010,7 @@
     "locationFlag": null,
     "notes": "Country inferred from the 'DOO' legal form and a +382 (Montenegro) phone number; also lists +46 and +44 numbers.",
     "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000082,
@@ -13655,7 +14163,20 @@
       "countryCode": "US"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (California (US))",
+        "jurisdiction": "California (US)",
+        "kind": "domestic",
+        "id": "4716357",
+        "name": "SCOOP ANALYTICS, INC.",
+        "companyType": "Stock Corporation - CA - General",
+        "status": "Active",
+        "registeredAgent": "BRADLEY PETERS",
+        "registeredAddress": "15 COTTONWOOD COURT, HILLSBOROUGH, 94010, CA, United States",
+        "url": "https://opencorporates.com/companies/us_ca/4716357"
+      }
+    ],
     "sources": [
       {
         "type": "legal",
@@ -13664,12 +14185,18 @@
       {
         "type": "about",
         "url": "https://www.scoopanalytics.com/about"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/us_ca/4716357",
+        "id": "4716357",
+        "label": "California (US) company no. 4716357 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": null,
-    "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "lastVerified": "2026-12-09",
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000079,
@@ -13854,17 +14381,36 @@
       "countryCode": "US"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Massachusetts (US))",
+        "jurisdiction": "Massachusetts (US)",
+        "kind": "domestic",
+        "id": "001373435",
+        "name": "KOBO, INC.",
+        "companyType": "Nonprofit Corporation",
+        "status": "Active",
+        "registeredAgent": "PATRICK VINCK",
+        "registeredAddress": "37 HIGHLAND AVE., CAMBRIDGE, 02139, MA, USA",
+        "url": "https://opencorporates.com/companies/us_ma/001373435"
+      }
+    ],
     "sources": [
       {
         "type": "legal",
         "url": "https://www.kobotoolbox.org/terms/"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/us_ma/001373435",
+        "id": "001373435",
+        "label": "Massachusetts (US) company no. 001373435 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": "Product: KoboToolbox (non-profit).",
-    "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "lastVerified": "2026-12-09",
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000251,
@@ -14090,7 +14636,7 @@
     "locationFlag": null,
     "notes": "Contact name from the vendor email luiggi.vilca@protiviti.com.pe.",
     "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000219,
@@ -14219,17 +14765,36 @@
       "countryCode": "US"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Wyoming (US))",
+        "jurisdiction": "Wyoming (US)",
+        "kind": "domestic",
+        "id": "2022-001113084",
+        "name": "PRISMATTIC LLC",
+        "companyType": "Limited Liability Company",
+        "status": "Active",
+        "registeredAgent": "Registered Agents Inc",
+        "registeredAddress": "30 N Gould St Ste R, Sheridan, 82801, WY, USA",
+        "url": "https://opencorporates.com/companies/us_wy/2022-001113084"
+      }
+    ],
     "sources": [
       {
         "type": "legal",
         "url": "https://prismattic.io/privacy"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/us_wy/2022-001113084",
+        "id": "2022-001113084",
+        "label": "Wyoming (US) company no. 2022-001113084 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": "Country inferred from the 'LLC' form only; unconfirmed.",
-    "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "lastVerified": "2026-12-09",
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000243,
