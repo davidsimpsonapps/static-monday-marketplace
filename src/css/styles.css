@@ -548,3 +548,7 @@ nav.tabs {
 .report-body.prose code::after {
   content: none;
 }
+
+tr {
+  vertical-align: top;
+}

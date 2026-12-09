@@ -383,6 +383,12 @@ permalink: /ecosystem/marketplace/
     <h3 id="tier-changes-existing">Existing vendors whose tier changed</h3>
 
     <p class="text-sm text-gray-500">{{ th.changes.length }} changes, newest first. Scroll the table to see them all.</p>
+    {% if th.monthsSinceLastChange > 3 %}
+      <p class="text-sm text-amber-800 bg-amber-50 border border-amber-200 rounded px-3 py-2 my-2">
+        No tier has changed in over {{ th.monthsSinceLastChange }} months (the last change was recorded on {{ th.lastChange | formatDate }}).
+        This suggests the <a target="_blank" href="https://developer.monday.com/apps/docs/partner-program#requirements">partner programme</a>'s quarterly performance evaluations may not have been applied to monday.com's public datasets recently.
+      </p>
+    {% endif %}
 
     <div class="overflow-auto max-h-[28rem] my-4 border border-gray-200 rounded" tabindex="0" role="region" aria-label="Existing vendors whose tier changed">
       <table class="text-sm w-full border-collapse">

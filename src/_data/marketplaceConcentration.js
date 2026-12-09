@@ -489,7 +489,18 @@ module.exports = async function () {
             arrivalsWithTier: arrivedInYear.filter((a) => a.tier > 0).length,
           };
         });
+      // Whole calendar months from the newest change to the latest snapshot. A
+      // long quiet spell suggests monday.com hasn't applied a quarterly review.
+      const lastChange = changes[0]?.date || null;
+      let monthsSinceLastChange = null;
+      if (lastChange) {
+        const [y1, m1, d1] = lastChange.split("-").map(Number);
+        const [y2, m2, d2] = tierLog.to.split("-").map(Number);
+        monthsSinceLastChange = (y2 - y1) * 12 + (m2 - m1) - (d2 < d1 ? 1 : 0);
+      }
       tierHistory = {
+        lastChange,
+        monthsSinceLastChange,
         from: tierLog.from,
         to: tierLog.to,
         snapshots: tierLog.snapshots,
