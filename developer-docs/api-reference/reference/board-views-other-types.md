@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-12-02T07:45:32.000Z
+updatedAt: 2026-12-09T07:14:56.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -100,6 +100,151 @@ The rules to filter your queries by specific columns.
 
       <td>
 
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        operator
+      </td>
+
+      <td>
+        `ItemsQueryRuleOperator`
+      </td>
+
+      <td>
+        The condition for value comparison. The default is `any_of`.
+      </td>
+
+      <td>
+        `any_of`  
+        `not_any_of`  
+        `is_empty`  
+        `is_not_empty`  
+        `greater_than`  
+        `greater_than_or_equals`  
+        `lower_than`  
+        `lower_than_or_equal`  
+        `between`  
+        `not_contains_text`  
+        `contains_text`  
+        `contains_terms`  
+        `starts_with`  
+        `ends_with`  
+        `within_the_next`  
+        `within_the_last`
+      </td>
+    </tr>
+  </tbody>
+</Table>
+
+***
+
+# ItemsQueryFilterInput
+
+An object containing a group of filtering rules. It is the type of the `filter` argument of the `create_view`, `create_view_table`, `update_view` and `update_view_table` mutations in versions `2027-04` and later. **Only available in versions `2027-04` and later.**
+
+| Field    | Type                                                                                                                                     | Description                                                    | Enum Values |
+| :------- | :--------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------- | :---------- |
+| groups   | `[ItemsQueryFilterInput!]`                                                                                                               | The rule groups to filter your queries.                        |             |
+| operator | `ItemsQueryOperator`                                                                                                                     | The operator to use for the rule groups. The default is `and`. | `and` `or`  |
+| rules    | [`[ItemsQueryRuleFilterInput!]`](https://developer.monday.com/api-reference/reference/board-views-other-types#itemsqueryrulefilterinput) | The rules to filter your queries.                              |             |
+
+## ItemsQueryRuleFilterInput
+
+The rules to filter your queries by specific columns.
+
+<Table align={["left","left","left","left"]}>
+  <thead>
+    <tr>
+      <th>
+        Field
+      </th>
+
+      <th>
+        Type
+      </th>
+
+      <th>
+        Description
+      </th>
+
+      <th>
+        Enum Values
+      </th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>
+        column_id
+      </td>
+
+      <td>
+        `ID!`
+      </td>
+
+      <td>
+        The unique identifier of the column to filter by.
+      </td>
+
+      <td>
+        
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        compare_attribute
+      </td>
+
+      <td>
+        `String`
+      </td>
+
+      <td>
+        The comparison attribute. You can find the supported attributes for each column type in the [column types reference](https://developer.monday.com/api-reference/docs/column-types-reference). Most columns don't have a `compare_attribute`.
+      </td>
+
+      <td>
+        
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        compare_value
+      </td>
+
+      <td>
+        `CompareValue!`
+      </td>
+
+      <td>
+        The column value to filter by. This can be a `string` or index value depending on the column type. You can find the supported values for each column type in the [column types reference](https://developer.monday.com/api-reference/docs/column-types-reference).
+      </td>
+
+      <td>
+        
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        is_subitem_column
+      </td>
+
+      <td>
+        `Boolean`
+      </td>
+
+      <td>
+        Whether `column_id` is a subitem column.
+      </td>
+
+      <td>
+        
       </td>
     </tr>
 

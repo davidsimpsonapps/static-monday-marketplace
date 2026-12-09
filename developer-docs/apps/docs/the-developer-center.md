@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-01-30T16:02:38.000Z
+updatedAt: 2026-12-09T13:39:01.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/apps/llms.txt
@@ -174,7 +174,7 @@ This section allows you to view key app metrics related to sales, installs, usag
 
 | Tab name         | Description                                                                                                                                                         | Documentation link                                                                    |
 | :--------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :------------------------------------------------------------------------------------ |
-| Sales            | Tracks your app's marketplace ARR, MRR, and app subscriptions. Only available for apps that are monetized by monday.                                                | Read more [here](https://developer.monday.com/apps/docs/sales-analytics)              |
+| Sales            | Tracks your app's marketplace ARR, MRR, and app subscriptions. Only available for apps that are monetized by monday.                                                | Read more [here](https://developer.monday.com/apps/docs/sales)                        |
 | Installs         | Tracks your app's installations and uninstallations                                                                                                                 | Read more [here](https://developer.monday.com/apps/docs/installs)                     |
 | Usage            | Tracks how your app is being used across accounts and users                                                                                                         | Read more [here](https://developer.monday.com/apps/docs/usage)                        |
 | Payment          | Tracks key payment metrics, including install-to-purchase funnels and conversion timelines                                                                          | Read more [here](https://developer.monday.com/apps/docs/payment)                      |

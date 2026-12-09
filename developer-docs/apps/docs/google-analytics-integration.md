@@ -1,5 +1,5 @@
 ---
-updatedAt: 2025-10-23T05:28:14.000Z
+updatedAt: 2026-12-09T13:39:01.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/apps/llms.txt
@@ -9,7 +9,7 @@ agentTools:
 
 Learn how to integrate your app listing page with Google Analytics
 
-In addition to our built-in [app](https://developer.monday.com/apps/docs/app-analytics) and [sales](https://developer.monday.com/apps/docs/sales-analytics) analytics, you can integrate your app with [Google Analytics 4](https://support.google.com/analytics/answer/10089681?hl=en) to generate even more data and insights.
+In addition to our built-in [app](https://developer.monday.com/apps/docs/analytics) and [sales](https://developer.monday.com/apps/docs/sales) analytics, you can integrate your app with [Google Analytics 4](https://support.google.com/analytics/answer/10089681?hl=en) to generate even more data and insights.
 
 # How it works
 

@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-09-06T08:35:49.000Z
+updatedAt: 2026-11-27T13:23:42.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -16,6 +16,8 @@ monday.com <Glossary>dashboards</Glossary> compile data from one or more boards 
 ## Create dashboard
 
 Creates a new dashboard. Returns [`Dashboard`](https://developer.monday.com/api-reference/reference/dashboards-and-widgets-other-types#dashboard).
+
+* **Required scope: `dashboards:write`**
 
 ```graphql GraphQL
 mutation {
@@ -170,6 +172,8 @@ mutation {
 
 Creates a new widget. Returns [`WidgetModel`](https://developer.monday.com/api-reference/reference/dashboards-and-widgets-other-types#widgetmodel).
 
+* **Required scope: `dashboards:write`**
+
 ```graphql GraphQL
 mutation CreateNumberWidget($settings: JSON!) {
   create_widget(
@@ -249,16 +253,18 @@ mutation CreateNumberWidget($settings: JSON!) {
 
 Updates a dashboard. Returns [`Dashboard`](https://developer.monday.com/api-reference/reference/dashboards-and-widgets-other-types#dashboard).
 
+* **Required scope: `dashboards:write`**
+
 ```graphql GraphQL
 mutation {
   update_dashboard(
     id: 12345
-		board_folder_id: 9876543210
+  board_folder_id: 9876543210
     kind: PUBLIC
     name: "Team Performance Q4"
     workspace_id: -1
   ) {
-		id
+  id
     name
     kind
     workspace_id
@@ -437,7 +443,7 @@ mutation {
       "overview": {
         "workspace_id": "-1",
         "name": "New Dashboard",
-				"state": "1",
+    "state": "1",
         "creator": {
           "id": "1234567890"
         }
@@ -460,6 +466,8 @@ mutation {
 ## Delete dashboard
 
 Deletes a dashboard. Returns a Boolean indicating whether the deletion was successful.
+
+* **Required scope: `dashboards:write`**
 
 ```graphql GraphQL
 mutation {
@@ -486,6 +494,8 @@ mutation {
 ## Delete widget
 
 Deletes a widget. Returns a Boolean indicating whether the deletion was successful.
+
+* **Required scope: `dashboards:write`**
 
 ```graphql GraphQL
 mutation {

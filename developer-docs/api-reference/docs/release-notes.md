@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-11-16T07:20:20.000Z
+updatedAt: 2026-12-09T10:16:22.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -21,6 +21,10 @@ Versions earlier than `2025-04` are deprecated and no longer supported, but we�
 
 ### Breaking changes
 
+* **Automations:**
+  * The `board_id` field on `AccountTriggerStatisticsFiltersInput` and `AccountTriggersByEntityIdFiltersInput` is now `ID` (previously `Int`). Update any variable that declares it as `Int`
+* **Board views:**
+  * The `filter` argument of `create_view`, `create_view_table`, `update_view`, and `update_view_table` is now `ItemsQueryFilterInput` (previously `ItemsQueryGroup`). `ItemsQueryFilterInput` takes `rules` (`ItemsQueryRuleFilterInput`: `column_id`, `compare_value`, `compare_attribute`, `operator`, and `is_subitem_column`), nested `groups`, and an `operator`. Update any variable that declares the old type
 * **Boards:**
   * `Board.creator` is now nullable (`User` instead of `User!`). It returns `null` when the creator can't be resolved, so handle a `null` value in clients that assumed it is always present
 * **Assets:**
@@ -42,24 +46,24 @@ Versions earlier than `2025-04` are deprecated and no longer supported, but we�
 
 ### Breaking changes
 
-* **Activity logs:**
-  * `Board.activity_logs` returns a `BoardActivityLogsPage` (`logs` and `cursor`) instead of a list of `ActivityLogType`. Select the entries under `logs` and read `cursor` to fetch the next page
-  * The `page` argument is removed. Paginate with the new `cursor` argument instead
-  * The `from` and `to` arguments are now `String` (previously `ISO8601DateTime`)
-  * The `column_ids` and `group_ids` arguments are now `[ID!]` (previously `[String]`)
-  * The `limit` argument no longer declares a schema default of `25`. It accepts 1–1000 and the documented default is still 25
 * **App subscriptions:**
   * The `value` field on [`SubscriptionDiscount`](https://developer.monday.com/api-reference/reference/app-subscriptions-other-types#subscriptiondiscount), returned in the `discounts` list of an app subscription, is now `Float!` (previously `Int!`). Update any client that parses it as an integer
 * **Apps:**
   * The `input` argument of [`create_app`](https://developer.monday.com/api-reference/reference/app#create-app) is now `CreateAppInputV2!` (previously `CreateAppInput!`), and the `input` argument of [`update_app`](https://developer.monday.com/api-reference/reference/app#update-app) is now `UpdateAppInputV2!` (previously `UpdateAppInput!`). `CreateAppInputV2` and `UpdateAppInputV2` are new input types, and the old `CreateAppInput` and `UpdateAppInput` are removed. Update any query that declares a variable with the old input type
   * The `permissions` field on the new inputs is `[String!]` (previously `[AppPermission!]`), so pass permission scopes as strings. The `AppPermission` enum is no longer used by any app input
+* **Bulk import:**
+  * **Dangerous change:** New `QUEUED` and `CANCELLED` values on the `BulkImportState` enum, returned in the `status` field of `ItemsJobStatus`. Clients that handle the enum values exhaustively must handle both
+  * **Dangerous change:** New `HOURLY_ACCOUNT_CAPACITY_EXCEEDED`, `BOARD_QUEUE_FULL`, `TIMED_OUT`, `CANCELLED_BY_USER`, and `UPLOAD_NOT_FOUND` values on the `BulkImportFailureReason` enum, returned in the `failure_reason` field of `ItemsJobStatus`. Clients that handle the enum values exhaustively must handle all five
 * **Columns:**
   * **Dangerous change:** New `UNIQUE_VALUES` value on the [`CalculatedFunction`](https://developer.monday.com/api-reference/reference/columns-other-types#calculated-function) enum, which a column's `capabilities { calculated { function } }` can return. Clients that handle the enum values exhaustively must handle `UNIQUE_VALUES`
 
 ### Non-breaking changes
 
-* **Activity logs:**
-  * New `event_types`, `correlation_ids`, `cursor`, and `search` arguments on `Board.activity_logs` — filter by event type or correlation ID, page with a cursor, and prefix-search item names
+* **Bulk import:**
+  * New `cancel_bulk_import` mutation — cancel a bulk import by its `import_id`. It returns the import's `ItemsJobStatus`. A queued import is removed from its board queue and ends `CANCELLED`. A running import stops after the item waves it has already started and ends `CANCELLED` with the counts so far. The status can still read `QUEUED` or `PROCESSING` for a moment after the call returns, so poll `fetch_job_status` and don't retry the cancel. A second call for a queued import in that window returns `IMPORT_NOT_CANCELLABLE` (409), and so does a job created on an API version older than `2027-01`. Requires the `boards:write` scope
+  * New `queue_position` field on `ItemsJobStatus` — the job's position in its board queue while its `status` is `QUEUED`, starting at 1 for the next job to run. It is `null` in any other state or when the position is unknown. Requires the `boards:read` scope
+* **Automations:**
+  * New `automation_ids` and `workflow_entity_ids` input fields on `TriggerEventsFiltersInput` — filter `trigger_events` by `[ID!]`. They are the `[ID!]` counterparts of `automationIds` and `workflowEntityIds`, which take `[Int!]`
 * **External agents:**
   * New [`agents`](https://developer.monday.com/api-reference/reference/agents#get-agents) query — retrieve agents and filter their user or team subscribers by type and role
   * New `subscribers` field on the `Agent` type — lists the users and teams subscribed to an agent and their owner, editor, or member role
@@ -77,7 +81,11 @@ Versions earlier than `2025-04` are deprecated and no longer supported, but we�
 * **Dependencies:**
   * New `board_dependency_cycles` query — returns the dependency cycles found on a board. Pass `board_id`. Each cycle is an ordered `path` of items, each with the `predecessor_id` it depends on and a link `type` (`FS`, `SS`, `FF`, `SF`, or `HIERARCHY`). An empty `cycles` list means the board was checked and has none, and `truncated` is `true` when more cycles exist than the reporting cap allows
 * **Board views:**
-  * New `is_pinned` argument on [`update_view`](https://developer.monday.com/api-reference/reference/board-views#update-view) and [`update_view_table`](https://developer.monday.com/api-reference/reference/board-views#update-view-table) — pin or unpin a view for all board members. Requires a board owner or admin
+  * New `is_pinned` argument on `create_view`, `create_view_table`, [`update_view`](https://developer.monday.com/api-reference/reference/board-views#update-view), and [`update_view_table`](https://developer.monday.com/api-reference/reference/board-views#update-view-table) — pin or unpin a view for all board members. Requires a board owner or admin
+  * New `subitems_sort` argument on `create_view`, `create_view_table`, `update_view`, and `update_view_table` — set the sort order applied to the subitems of the view
+  * New `update_view_restriction_type` mutation — set who can see or customize a view. Pass `board_id`, `view_id`, a `rule_type` (`SEE` or `CUSTOMIZE`), and a `restriction_type` (`EVERYONE`, `ONLY_ME`, or `SPECIFIC_MEMBERS`). It returns `changed`, which is `false` when the rule already had the requested value. Requires the `boards:read` scope
+  * New `update_view_restriction_permittee` mutation — add or remove a user or team on a view rule that is set to specific members. Pass `board_id`, `view_id`, a `rule_type` (`SEE` or `CUSTOMIZE`), a `permittee_type` (`USER` or `TEAM`), the `permittee_id`, and an `action` (`ADD` or `REMOVE`). It returns `changed`, which is `false` when the rule isn't set to specific members. Requires the `boards:read` scope
+  * New `subitems_column_order` and `floating_sub_columns_count` input fields on `ColumnsConfigInput` — set the order of the subitems columns and the number of floating subitems columns
   * New `is_pinned` field on `BoardView` — returns whether the view is pinned
 * **Items:**
   * New `parent_item_id` argument on [`move_item_to_board`](https://developer.monday.com/api-reference/reference/items#move-item-to-board) — move an item to be a subitem of the given parent item. `board_id` must be the parent item's board and `group_id` is ignored. `columns_mapping` maps to the columns of the board the item lands on, and is not allowed on a same-board move. `subitems_columns_mapping` is not allowed with `parent_item_id`
@@ -87,6 +95,12 @@ Versions earlier than `2025-04` are deprecated and no longer supported, but we�
   * New `workspaces` field on `Meeting` — returns the workspaces (`id` and `name`) the meeting is linked to that the current user can open
   * New `dynamics` field on `Meeting` — returns speaker and turn-taking statistics computed from the transcript, or `null` when the meeting has no transcript or the statistics have not been computed yet. The `MeetingDynamics` object includes total talk time, turn switches per minute, the interruption count, the longest monologue (`speaker`, `duration_seconds`, `start_time_seconds`), attendees who did not speak, and per-speaker stats (`speaker`, `talk_time_seconds`, `talk_time_percentage`, `questions_asked`) sorted by talk time
   * New `recording` field on `Meeting` — returns a temporary signed download link (`url`), the `media_type` (`VIDEO` or `AUDIO`), and `expires_at`, the latest time the link works (it can stop working earlier, and it is `null` when the expiry is unknown), or `null` when the meeting has no recording. Anyone with the link can download the file until it expires, so don't share or log it. Request a new link if the download returns 403 or the link has expired. Only a limited number of recordings can be requested per query
+  * New `recording_status` field on `Meeting` — returns `RECORDED`, `IN_PROGRESS`, `FAILED`, or `NOT_RECORDED`. Only `RECORDED` meetings have a summary, topics, action items, and a transcript
+  * New `recording_failure_reason` field on `Meeting` — returns why the notetaker could not record the meeting: `WAITING_ROOM_NOT_ADMITTED`, `REMOVED_FROM_CALL`, `RECORDING_NOT_PERMITTED`, `MEETING_NEVER_HAPPENED`, `MEETING_ENDED`, `INVALID_OR_EXPIRED_LINK`, `SIGN_IN_OR_REGISTRATION_REQUIRED`, `BLOCKED_BY_ORG_POLICY`, or `UNKNOWN`. It is `null` unless `recording_status` is `FAILED`
+  * New `include_unrecorded` and `workspace_ids` input fields on `MeetingsFilterInput` — `include_unrecorded` also returns meetings the notetaker did not record (the default `false` returns only recorded meetings). `workspace_ids` returns only meetings linked to the given workspaces (1 to 100 IDs) that you can access, newest first; when it is set, the `access` filter is ignored
+* **Notetaker:**
+  * New `settings` query on `NotetakerQueries` — returns your Notetaker setup. `status` names the first unmet step (`NO_ACCESS`, `NOT_CONNECTED`, `AUTO_JOIN_OFF`, `AUTO_JOIN_LOCKED_OFF`, or `ACTIVE`), alongside `has_access`, `reason` (`NOT_ALLOWED_PER_SCOPE`, `BLOCKED`, `AI_DISABLED`, or `NO_CREDITS`), `calendar_connected`, `setup_url`, `instructions`, and the effective `auto_join` settings. It returns `null` when the feature isn't enabled for the account. Requires the `meetings:read` or `me:read` scope
+  * New `update_notetaker_auto_join_settings` mutation — choose which meetings Notetaker joins automatically: `self_hosted` for meetings you host and `invited` for meetings you're invited to, each `OFF`, `INTERNAL`, `EXTERNAL`, or `ALL`. Omitted arguments stay unchanged. It returns the `NotetakerAutoJoinSettings`, including which settings an admin has `locked`. Fails with `AUTO_JOIN_FIELD_LOCKED` when an account admin locked a requested setting to a different value. Requires the `users:write` or `meetings:write` scope
 * New [`include_project_board_link`](https://developer.monday.com/api-reference/docs/board-export-other-types#createboardexportoptionsinput) input on [`create_board_export`](https://developer.monday.com/api-reference/docs/board-export-api-reference#create-board-export) — add a trailing `Project Board` column with the first linked project board ID to CSV exports, or a blank value when no project is linked; the column is only added on accounts where this capability is enabled
 * New `DATA_VIEW` source for [`aggregate`](https://developer.monday.com/api-reference/reference/aggregate) — aggregate from a data view ID as well as a table ID
 * New `subitem_columns` field on `Board` — returns the board's subitem columns

@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-11-26T15:48:59.000Z
+updatedAt: 2026-12-01T13:41:52.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -206,7 +206,7 @@ For field-level details on nested types, see [Other types](https://developer.mon
 
 # Mutations
 
-* **Required scope: `me:write`**
+* **Required scope: `meetings:write` or `users:write`**
 
 ## `update_notetaker_auto_join_settings`
 
