@@ -2810,7 +2810,20 @@
       "countryCode": "US"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (California (US))",
+        "jurisdiction": "California (US)",
+        "kind": "domestic",
+        "id": "6511075",
+        "name": "CODE PIRATES SYNDICATE",
+        "companyType": null,
+        "status": null,
+        "registeredAgent": null,
+        "registeredAddress": null,
+        "url": "https://opencorporates.com/companies/us_ca/6511075"
+      }
+    ],
     "sources": [
       {
         "type": "website",
@@ -2819,11 +2832,17 @@
       {
         "type": "linkedin",
         "url": "https://www.linkedin.com/company/q-argh/"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/us_ca/6511075",
+        "id": "6511075",
+        "label": "California (US) company no. 6511075 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": "Nothing beyond the brand name is published.",
-    "lastVerified": "2026-09-30",
+    "lastVerified": "2026-12-09",
     "registrationsCheckedAt": null
   },
   {
@@ -2884,16 +2903,35 @@
       "countryCode": "US"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Georgia (US))",
+        "jurisdiction": "Georgia (US)",
+        "kind": "domestic",
+        "id": "24028315",
+        "name": "Bonfire Apps LLC",
+        "companyType": null,
+        "status": null,
+        "registeredAgent": null,
+        "registeredAddress": null,
+        "url": "https://opencorporates.com/companies/us_ga/24028315"
+      }
+    ],
     "sources": [
       {
         "type": "website",
         "url": "https://www.bonfireapps.com/"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/us_ga/24028315",
+        "id": "24028315",
+        "label": "Georgia (US) company no. 24028315 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": "No address or people published. Web results for 'Bonfire Apps' founded by Théo Voglimacci are a different (Paris couples-app) company.",
-    "lastVerified": "2026-09-30",
+    "lastVerified": "2026-12-09",
     "registrationsCheckedAt": null
   },
   {
@@ -4204,7 +4242,7 @@
     "locationFlag": null,
     "notes": "First name only; no legal entity or address published. United States (Massachusetts) is inferred from the terms, which choose Massachusetts law and the courts in Berkshire County, and from the WHOIS registrant state.",
     "lastVerified": "2026-11-27",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000081,
@@ -12302,7 +12340,7 @@
     "locationFlag": null,
     "notes": "Country from the Mexican 'SA de CV' legal form.",
     "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000222,
@@ -12322,16 +12360,35 @@
       "countryCode": "US"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Delaware (US))",
+        "jurisdiction": "Delaware (US)",
+        "kind": "domestic",
+        "id": "7660332",
+        "name": "REVAPPS INCORPORATED",
+        "companyType": null,
+        "status": null,
+        "registeredAgent": null,
+        "registeredAddress": null,
+        "url": "https://opencorporates.com/companies/us_de/7660332"
+      }
+    ],
     "sources": [
       {
         "type": "website",
         "url": "http://revapps.io/"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/us_de/7660332",
+        "id": "7660332",
+        "label": "Delaware (US) company no. 7660332 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": "First name from the vendor email alexander@revapps.io. Country from the domain's WHOIS registrant record (California).",
-    "lastVerified": "2026-10-01",
+    "lastVerified": "2026-12-09",
     "registrationsCheckedAt": null
   },
   {
@@ -12367,7 +12424,20 @@
         "countryCode": "GB"
       }
     ],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Delaware (US))",
+        "jurisdiction": "Delaware (US)",
+        "kind": "domestic",
+        "id": "6465665",
+        "name": "SUBSCRIPTIONFLOW, INC.",
+        "companyType": null,
+        "status": null,
+        "registeredAgent": null,
+        "registeredAddress": null,
+        "url": "https://opencorporates.com/companies/us_de/6465665"
+      }
+    ],
     "sources": [
       {
         "type": "legal",
@@ -12377,11 +12447,17 @@
         "type": "companies-house",
         "url": "https://find-and-update.company-information.service.gov.uk/company/08376132",
         "id": "08376132"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/us_de/6465665",
+        "id": "6465665",
+        "label": "Delaware (US) company no. 6465665 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": "The product is developed and operated by Techloyce Limited (UK, Brentwood CM14 5XD). Techloyce Limited is UK company no. 08376132 (The Hermitage, 15a Shenfield Road, Brentwood CM15 8AG), director Kashif Saleem (UK-resident).",
-    "lastVerified": "2026-10-01",
+    "lastVerified": "2026-12-09",
     "registrationsCheckedAt": null
   },
   {
@@ -12462,16 +12538,35 @@
       "countryCode": "US"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (California (US))",
+        "jurisdiction": "California (US)",
+        "kind": "domestic",
+        "id": "202357017948",
+        "name": "Canary Apps LLC",
+        "companyType": null,
+        "status": null,
+        "registeredAgent": null,
+        "registeredAddress": null,
+        "url": "https://opencorporates.com/companies/us_ca/202357017948"
+      }
+    ],
     "sources": [
       {
         "type": "website",
         "url": "https://canary-apps.com/"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/us_ca/202357017948",
+        "id": "202357017948",
+        "label": "California (US) company no. 202357017948 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": "Country inferred from the 'LLC' form only; unconfirmed.",
-    "lastVerified": "2026-10-01",
+    "lastVerified": "2026-12-09",
     "registrationsCheckedAt": null
   },
   {
@@ -12664,7 +12759,7 @@
     "locationFlag": null,
     "notes": "United States (Connecticut) is inferred from the terms, which choose the courts in Connecticut.",
     "lastVerified": "2026-11-27",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 100000143,
@@ -12747,7 +12842,7 @@
     "locationFlag": null,
     "notes": "Country from the domain's WHOIS registrant record.",
     "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000238,
@@ -12767,16 +12862,35 @@
       "countryCode": "US"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Delaware (US))",
+        "jurisdiction": "Delaware (US)",
+        "kind": "domestic",
+        "id": "7394585",
+        "name": "CIRCLEBACK AI, INC.",
+        "companyType": null,
+        "status": null,
+        "registeredAgent": null,
+        "registeredAddress": null,
+        "url": "https://opencorporates.com/companies/us_de/7394585"
+      }
+    ],
     "sources": [
       {
         "type": "website",
         "url": "https://circleback.ai/"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/us_de/7394585",
+        "id": "7394585",
+        "label": "Delaware (US) company no. 7394585 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": null,
-    "lastVerified": "2026-10-01",
+    "lastVerified": "2026-12-09",
     "registrationsCheckedAt": null
   },
   {
@@ -12846,16 +12960,35 @@
       "countryCode": "US"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Wyoming (US))",
+        "jurisdiction": "Wyoming (US)",
+        "kind": "domestic",
+        "id": "2025-001590800",
+        "name": "FLOWTECH APPS LLC",
+        "companyType": null,
+        "status": null,
+        "registeredAgent": null,
+        "registeredAddress": null,
+        "url": "https://opencorporates.com/companies/us_wy/2025-001590800"
+      }
+    ],
     "sources": [
       {
         "type": "website",
         "url": "https://flowtechapps.com/"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/us_wy/2025-001590800",
+        "id": "2025-001590800",
+        "label": "Wyoming (US) company no. 2025-001590800 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": null,
-    "lastVerified": "2026-10-01",
+    "lastVerified": "2026-12-09",
     "registrationsCheckedAt": null
   },
   {
@@ -12964,16 +13097,35 @@
       "countryCode": "US"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Utah (US))",
+        "jurisdiction": "Utah (US)",
+        "kind": "domestic",
+        "id": "5060976-0142",
+        "name": "M.E. SOMMER'S INC.",
+        "companyType": null,
+        "status": null,
+        "registeredAgent": null,
+        "registeredAddress": null,
+        "url": "https://opencorporates.com/companies/us_ut/5060976-0142"
+      }
+    ],
     "sources": [
       {
         "type": "website",
         "url": "https://mesommersinc.com/"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/us_ut/5060976-0142",
+        "id": "5060976-0142",
+        "label": "Utah (US) company no. 5060976-0142 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": "United States (Utah) is inferred from the WHOIS registrant state for mesommersinc.com.",
-    "lastVerified": "2026-11-27",
+    "lastVerified": "2026-12-09",
     "registrationsCheckedAt": null
   },
   {
@@ -15013,7 +15165,7 @@
     "locationFlag": null,
     "notes": "Trades as D7 Networks (Dubai). Indian affiliate Direct7 Telecom Solutions Pvt Ltd, Kochi.",
     "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000041,
@@ -15043,7 +15195,7 @@
     "locationFlag": null,
     "notes": null,
     "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000173,
@@ -15598,7 +15750,7 @@
     "locationFlag": null,
     "notes": "Country from the domain's WHOIS registrant record.",
     "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 100000133,
@@ -15861,7 +16013,7 @@
     "locationFlag": null,
     "notes": "The site says it is based in Stockholm and gives a Swedish (+46) phone number.",
     "lastVerified": "2026-11-27",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000051,
@@ -16660,7 +16812,7 @@
     "locationFlag": null,
     "notes": "Copied from the linked monday.com partner entry (CopperHill); added because the vendor is linked to a partner.",
     "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 100000257,
@@ -16695,7 +16847,7 @@
     "locationFlag": null,
     "notes": "Copied from the linked monday.com partner entry (The Automation Partner); added because the vendor is linked to a partner.",
     "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 100000197,
