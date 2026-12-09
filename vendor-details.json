@@ -3780,7 +3780,20 @@
       "countryCode": "SE"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Sweden)",
+        "jurisdiction": "Sweden",
+        "kind": "domestic",
+        "id": "556829-8094",
+        "name": "BOJA Technology AB",
+        "companyType": "Aktiebolag",
+        "status": "Registrerad",
+        "registeredAgent": null,
+        "registeredAddress": "Vikingagatan 33A, Johan Brodin, LIMHAMN, 21618, Sweden",
+        "url": "https://opencorporates.com/companies/se/556829-8094"
+      }
+    ],
     "sources": [
       {
         "type": "legal",
@@ -3801,12 +3814,18 @@
       {
         "type": "website",
         "url": "https://www.hitta.se/f%C3%B6retagsinformation/boja+technology%20ab/5568298094"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/se/556829-8094",
+        "id": "556829-8094",
+        "label": "Sweden company no. 556829-8094 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
-    "notes": "Previously named BOJA Consulting AB. No address published.",
-    "lastVerified": "2026-09-30",
-    "registrationsCheckedAt": null
+    "notes": "BOJA Consulting AB (Swedish org. no. 559442-9150) is a separate company at the same address and with the same contact, not a former name of BOJA Technology AB. No address published.",
+    "lastVerified": "2026-12-09",
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000108,
@@ -4303,7 +4322,7 @@
     "locationFlag": null,
     "notes": "Location from the founder bio; no street address published.",
     "lastVerified": "2026-09-30",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000074,
@@ -5357,7 +5376,20 @@
       "countryCode": "US"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Utah (US))",
+        "jurisdiction": "Utah (US)",
+        "kind": "domestic",
+        "id": "12735226-0160",
+        "name": "TOMORROWS TOOLS, LLC",
+        "companyType": "Domestic Limited Liability Company",
+        "status": "Active",
+        "registeredAgent": "WAPITI VENTURES LLC",
+        "registeredAddress": "415 W SALEM CANAL RD, SALEM, 84653, UT, United States",
+        "url": "https://opencorporates.com/companies/us_ut/12735226-0160"
+      }
+    ],
     "sources": [
       {
         "type": "website",
@@ -5366,12 +5398,18 @@
       {
         "type": "legal",
         "url": "https://www.tomorrows-tools.com/pro/privacy-policy"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/us_ut/12735226-0160",
+        "id": "12735226-0160",
+        "label": "Utah (US) company no. 12735226-0160 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": "No legal entity, address or people published. The privacy policy names Tomorrows Tools LLC and says it is located in the United States; the state isn't given.",
-    "lastVerified": "2026-11-27",
-    "registrationsCheckedAt": null
+    "lastVerified": "2026-12-09",
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 17,
@@ -8817,7 +8855,7 @@
     "locationFlag": null,
     "notes": "Co-founder/CTO Chad Hutchins (vendor email chad@glances.com). United States (Minnesota) is inferred from the terms, which choose Minnesota law.",
     "lastVerified": "2026-11-27",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000171,
@@ -8837,17 +8875,36 @@
       "countryCode": "US"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Delaware (US))",
+        "jurisdiction": "Delaware (US)",
+        "kind": "domestic",
+        "id": "5590357",
+        "name": "CRUNCHBASE, INC.",
+        "companyType": "Corporation",
+        "status": null,
+        "registeredAgent": "CORPORATION SERVICE COMPANY",
+        "registeredAddress": null,
+        "url": "https://opencorporates.com/companies/us_de/5590357"
+      }
+    ],
     "sources": [
       {
         "type": "crunchbase",
         "url": "https://about.crunchbase.com/"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/us_de/5590357",
+        "id": "5590357",
+        "label": "Delaware (US) company no. 5590357 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": null,
-    "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "lastVerified": "2026-12-09",
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000177,
@@ -8951,7 +9008,140 @@
       "countryCode": "US"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Delaware (US))",
+        "jurisdiction": "Delaware (US)",
+        "kind": "domestic",
+        "id": "6256601",
+        "name": "PERFORCE SOFTWARE, INC.",
+        "companyType": "Corporation",
+        "status": null,
+        "registeredAgent": "THE CORPORATION TRUST COMPANY",
+        "registeredAddress": null,
+        "url": "https://opencorporates.com/companies/us_de/6256601"
+      },
+      {
+        "register": "OpenCorporates (California (US))",
+        "jurisdiction": "California (US)",
+        "kind": "foreign",
+        "id": "3973995",
+        "name": "PERFORCE SOFTWARE, INC.",
+        "companyType": "Stock Corporation - Out of State - Stock",
+        "status": "Active",
+        "registeredAgent": "CSC - LAWYERS INCORPORATING SERVICE",
+        "registeredAddress": "400 FIRST AVENUE NORTH, SUITE 400, MINNEAPOLIS, 55401, MN, United States",
+        "url": "https://opencorporates.com/companies/us_ca/3973995"
+      },
+      {
+        "register": "OpenCorporates (Florida (US))",
+        "jurisdiction": "Florida (US)",
+        "kind": "foreign",
+        "id": "F17000000031",
+        "name": "PERFORCE SOFTWARE, INC.",
+        "companyType": "Foreign for Profit",
+        "status": "Active",
+        "registeredAgent": "CORPORATION SERVICE COMPANY",
+        "registeredAddress": null,
+        "url": "https://opencorporates.com/companies/us_fl/F17000000031"
+      },
+      {
+        "register": "OpenCorporates (Illinois (US))",
+        "jurisdiction": "Illinois (US)",
+        "kind": "foreign",
+        "id": "CORP_71522555",
+        "name": "PERFORCE SOFTWARE, INC.",
+        "companyType": "Foreign BCA",
+        "status": "Active",
+        "registeredAgent": "ILLINOIS CORPORATION SERVICE COMPANY",
+        "registeredAddress": null,
+        "url": "https://opencorporates.com/companies/us_il/CORP_71522555"
+      },
+      {
+        "register": "OpenCorporates (Massachusetts (US))",
+        "jurisdiction": "Massachusetts (US)",
+        "kind": "foreign",
+        "id": "001253843",
+        "name": "PERFORCE SOFTWARE, INC.",
+        "companyType": "Foreign Corporation",
+        "status": "Active",
+        "registeredAgent": "CORPORATION SERVICE COMPANY",
+        "registeredAddress": "400 1ST AVE N, SUITE 400, MINNEAPOLIS, 55401, MN, USA",
+        "url": "https://opencorporates.com/companies/us_ma/001253843"
+      },
+      {
+        "register": "OpenCorporates (Maryland (US))",
+        "jurisdiction": "Maryland (US)",
+        "kind": "foreign",
+        "id": "F25872979",
+        "name": "PERFORCE SOFTWARE, INC",
+        "companyType": "FOREIGN CORPORATION",
+        "status": "Incorporated",
+        "registeredAgent": "CSC-LAWYERS INCORPORATING SERVICE COMPANY",
+        "registeredAddress": "400 FIRST AVENUE NORTH, STE 400, MINNEAPOLIS, 55401, MN",
+        "url": "https://opencorporates.com/companies/us_md/F25872979"
+      },
+      {
+        "register": "OpenCorporates (Michigan (US))",
+        "jurisdiction": "Michigan (US)",
+        "kind": "foreign",
+        "id": "802150205",
+        "name": "PERFORCE SOFTWARE, INC.",
+        "companyType": "Foreign Profit Corporation",
+        "status": "Active",
+        "registeredAgent": "CSC-LAWYERS INCORPORATING SERVICE (COMPANY)",
+        "registeredAddress": "3410 BELLE CHASE WAY STE 600, LANSING, 48911, MI, United States",
+        "url": "https://opencorporates.com/companies/us_mi/802150205"
+      },
+      {
+        "register": "OpenCorporates (New Hampshire (US))",
+        "jurisdiction": "New Hampshire (US)",
+        "kind": "foreign",
+        "id": "762329",
+        "name": "PERFORCE SOFTWARE, INC.",
+        "companyType": "Foreign Profit Corporation",
+        "status": "Good Standing",
+        "registeredAgent": "CORPORATION SERVICE COMPANY",
+        "registeredAddress": "400 First Avenue North, Suite 400, Minneapolis, Hennepin, 55401, MN, USA",
+        "url": "https://opencorporates.com/companies/us_nh/762329"
+      },
+      {
+        "register": "OpenCorporates (Nevada (US))",
+        "jurisdiction": "Nevada (US)",
+        "kind": "foreign",
+        "id": "E0014592017-8",
+        "name": "PERFORCE SOFTWARE, INC.",
+        "companyType": "Foreign Corporation",
+        "status": "Withdrawn",
+        "registeredAgent": null,
+        "registeredAddress": null,
+        "url": "https://opencorporates.com/companies/us_nv/E0014592017-8"
+      },
+      {
+        "register": "OpenCorporates (Ohio (US))",
+        "jurisdiction": "Ohio (US)",
+        "kind": "foreign",
+        "id": "3974399",
+        "name": "PERFORCE SOFTWARE, INC.",
+        "companyType": "FOREIGN CORPORATION",
+        "status": "Active",
+        "registeredAgent": "CORPORATION SERVICE COMPANY",
+        "registeredAddress": "400 NORTH FIRST AVENUE, SUITE 200, MINNEAPOLIS, 55401, MN, United States",
+        "url": "https://opencorporates.com/companies/us_oh/3974399"
+      },
+      {
+        "register": "OpenCorporates (Oregon (US))",
+        "jurisdiction": "Oregon (US)",
+        "kind": "foreign",
+        "id": "237619390",
+        "name": "PERFORCE SOFTWARE, INC.",
+        "companyType": "FOREIGN BUSINESS CORPORATION",
+        "status": "Active",
+        "registeredAgent": "CORPORATION SERVICE COMPANY",
+        "registeredAddress": null,
+        "url": "https://opencorporates.com/companies/us_or/237619390"
+      }
+    ],
     "sources": [
       {
         "type": "contact",
@@ -8960,12 +9150,18 @@
       {
         "type": "legal",
         "url": "https://www.perforce.com/privacy-policy"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/us_de/6256601",
+        "id": "6256601",
+        "label": "Delaware (US) company no. 6256601 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": "Product: Gliffy.",
-    "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "lastVerified": "2026-12-09",
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 100000032,
@@ -9048,17 +9244,36 @@
       "countryCode": "US"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (New Jersey (US))",
+        "jurisdiction": "New Jersey (US)",
+        "kind": "domestic",
+        "id": "0450849607",
+        "name": "WORKTABLES LLC",
+        "companyType": "Domestic Limited Liability Company",
+        "status": null,
+        "registeredAgent": null,
+        "registeredAddress": "POMPTON PLAINS",
+        "url": "https://opencorporates.com/companies/us_nj/0450849607"
+      }
+    ],
     "sources": [
       {
         "type": "website",
         "url": "https://worktables.io/"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/us_nj/0450849607",
+        "id": "0450849607",
+        "label": "New Jersey (US) company no. 0450849607 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": "Site says 'Location: New Jersey USA | Sao Paulo Brazil' with a US (+1 862) number.",
-    "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "lastVerified": "2026-12-09",
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000000,
@@ -9078,7 +9293,20 @@
       "countryCode": "HK"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Hong Kong)",
+        "jurisdiction": "Hong Kong",
+        "kind": "domestic",
+        "id": "2744426",
+        "name": "DEVART LIMITED",
+        "companyType": "Private company limited by shares",
+        "status": "Live",
+        "registeredAgent": null,
+        "registeredAddress": null,
+        "url": "https://opencorporates.com/companies/hk/2744426"
+      }
+    ],
     "sources": [
       {
         "type": "legal",
@@ -9087,12 +9315,18 @@
       {
         "type": "legal",
         "url": "https://tmetric.com/terms-of-service/"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/hk/2744426",
+        "id": "2744426",
+        "label": "Hong Kong company no. 2744426 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": "Product: TMetric. No address published on the TMetric site. The TMetric terms say Devart is incorporated in the Hong Kong SAR and choose Hong Kong law and courts.",
-    "lastVerified": "2026-11-27",
-    "registrationsCheckedAt": null
+    "lastVerified": "2026-12-09",
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000036,
@@ -9260,17 +9494,48 @@
       "countryCode": "US"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Delaware (US))",
+        "jurisdiction": "Delaware (US)",
+        "kind": "domestic",
+        "id": "10162952",
+        "name": "EASY WEBCONTENT, LLC",
+        "companyType": "Domestic Limited Liability Company",
+        "status": null,
+        "registeredAgent": "REGISTERED AGENT SOLUTIONS, INC",
+        "registeredAddress": "Kent, DE",
+        "url": "https://opencorporates.com/companies/us_de/10162952"
+      },
+      {
+        "register": "OpenCorporates (Maryland (US))",
+        "jurisdiction": "Maryland (US)",
+        "kind": "foreign",
+        "id": "Z26361576",
+        "name": "EASY WEBCONTENT, LLC",
+        "companyType": "FOREIGN LLC",
+        "status": "Active",
+        "registeredAgent": "REGISTERED AGENTS INC",
+        "registeredAddress": "5000 THAYER CENTER STE C, OAKLAND, 21550, MD",
+        "url": "https://opencorporates.com/companies/us_md/Z26361576"
+      }
+    ],
     "sources": [
       {
         "type": "legal",
         "url": "https://www.visme.co/terms_conditions/"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/us_de/10162952",
+        "id": "10162952",
+        "label": "Delaware (US) company no. 10162952 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": "Trades as Visme (Rockville, MD).",
-    "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "lastVerified": "2026-12-09",
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 29,
@@ -9345,17 +9610,48 @@
       "countryCode": "US"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Delaware (US))",
+        "jurisdiction": "Delaware (US)",
+        "kind": "domestic",
+        "id": "3582691",
+        "name": "GOOGLE LLC",
+        "companyType": "Limited Liability Company",
+        "status": null,
+        "registeredAgent": "CORPORATION SERVICE COMPANY",
+        "registeredAddress": null,
+        "url": "https://opencorporates.com/companies/us_de/3582691"
+      },
+      {
+        "register": "OpenCorporates (California (US))",
+        "jurisdiction": "California (US)",
+        "kind": "foreign",
+        "id": "201727810678",
+        "name": "GOOGLE LLC",
+        "companyType": "Limited Liability Company - Out of State",
+        "status": "Active",
+        "registeredAgent": "CORPORATION SERVICE COMPANY WHICH WILL DO BUSINESS IN CALIFORNIA AS CSC - LAWYERS INCORPORATING SERVICE",
+        "registeredAddress": "1600 AMPHITHEATRE PARKWAY, MOUNTAIN VIEW, 94043, CA, United States",
+        "url": "https://opencorporates.com/companies/us_ca/201727810678"
+      }
+    ],
     "sources": [
       {
         "type": "website",
         "url": "https://cloud.google.com/gemini-enterprise"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/us_de/3582691",
+        "id": "3582691",
+        "label": "Delaware (US) company no. 3582691 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": null,
-    "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": null
+    "lastVerified": "2026-12-09",
+    "registrationsCheckedAt": "2026-12-09"
   },
   {
     "vendorId": 10000163,
