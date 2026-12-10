@@ -18656,7 +18656,7 @@
       }
     ],
     "locationFlag": null,
-    "notes": "Nothing could be established. lenoapps.com returns HTTP 403 on the home page, its app's privacy and terms URLs (lenoapps.com/privacy, /terms, from the monday.com app listing for Subitem Template Builder) now serve an Indonesian online-gambling page (\"PELANGI189\"), and the how-to page (/docs-complete.html) is 404 (all checked 2026-12-10). The domain looks expired/hijacked; a human should check whether the vendor's app is still maintained. No archived copy, register entry or named person found. WHOIS shows only San Mateo, CA, which is not treated as the company's location.",
+    "notes": "Its domain now serves a gambling site. Nothing could be established. lenoapps.com returns HTTP 403 on the home page, its app's privacy and terms URLs (lenoapps.com/privacy, /terms, from the monday.com app listing for Subitem Template Builder) now serve an Indonesian online-gambling page (\"PELANGI189\"), and the how-to page (/docs-complete.html) is 404 (all checked 2026-12-10). No archived copy, register entry or named person found. WHOIS shows only San Mateo, CA, which is not treated as the company's location.",
     "lastVerified": "2026-12-10",
     "registrationsCheckedAt": null
   },
@@ -18764,7 +18764,7 @@
       }
     ],
     "locationFlag": null,
-    "notes": "Low confidence. The vendor's only app, Versatile PlantUML Renderer, is delisted. Its website is a Confluence space that requires login, and its how-to document is hosted on tech.purplerhapsody.co.uk (now HTTP 502); the .co.uk domain is the only country signal, so the country is UK from the domain only. purplerhapsody.co.uk itself is an individual's music project; a link between that and the app developer wasn't confirmed, so no person is recorded. Companies House has no company named Purple Rhapsody (Tech) — likely a sole trader. A human may want to drop this vendor as inactive.",
+    "notes": "Its only app is delisted and its websites are down. Low confidence. The vendor's only app, Versatile PlantUML Renderer, is delisted. Its website is a Confluence space that requires login, and its how-to document is hosted on tech.purplerhapsody.co.uk (now HTTP 502); the .co.uk domain is the only country signal, so the country is UK from the domain only. purplerhapsody.co.uk itself is an individual's music project; a link between that and the app developer wasn't confirmed, so no person is recorded. Companies House has no company named Purple Rhapsody (Tech) — likely a sole trader.",
     "lastVerified": "2026-12-10",
     "registrationsCheckedAt": "2026-12-10"
   },
@@ -19861,7 +19861,7 @@
       }
     ],
     "locationFlag": null,
-    "notes": "Product: Akita.Cloud, \"An EdgeDefence Cyber Company\" (Zero Trust security; directory profile says Israel, founded 2017). Neither edgedefence.cloud (does not resolve) nor akita.cloud (parked, redirects to /lander) has a live site any more, so nothing comes from the company's own pages. Israeli register: EDGE DEFENCE LTD 516470291, status 'liquidated due to merger', registered at 3 HaTor, Netanya, the same address as HighIoT Ltd (515558443, active), the company behind Akita. In June 2023 odix announced a merger with AKITA. Name match is EdgeDefence vs EDGE DEFENCE (space only), corroborated by the shared HighIoT address. The WHOIS registrant for edgedefence.cloud is in San Mateo, CA, but the evidence otherwise points to Israel. The vendor account looks dormant (company merged, sites down); a human may want to check whether it should still be listed. No people named by the company itself.",
+    "notes": "Its company was dissolved in a merger and its websites are down. Product: Akita.Cloud, \"An EdgeDefence Cyber Company\" (Zero Trust security; directory profile says Israel, founded 2017). Neither edgedefence.cloud (does not resolve) nor akita.cloud (parked, redirects to /lander) has a live site any more, so nothing comes from the company's own pages. Israeli register: EDGE DEFENCE LTD 516470291, status 'liquidated due to merger', registered at 3 HaTor, Netanya, the same address as HighIoT Ltd (515558443, active), the company behind Akita. In June 2023 odix announced a merger with AKITA. Name match is EdgeDefence vs EDGE DEFENCE (space only), corroborated by the shared HighIoT address. The WHOIS registrant for edgedefence.cloud is in San Mateo, CA, but the evidence otherwise points to Israel. No people named by the company itself.",
     "lastVerified": "2026-12-10",
     "registrationsCheckedAt": "2026-12-10"
   },
@@ -19905,7 +19905,7 @@
       }
     ],
     "locationFlag": null,
-    "notes": "Product: Plentive incentive-compensation / commissions tool (monday.com app now archived). plentive.com currently shows only a hosting placeholder ('domain not yet pointed') and the listed /monday page is 404, so nothing comes from the company's own site. Plentive's March 2024 rebrand press release (datelined Richfield, Utah) says Plentive was formerly ourlinQ, founded in 2019 by Ryan Jolley, Founder and CEO, and began at Jones and DeMille Engineering. OpenCorporates: OURLINQ, INC., Utah 11425086-0142, status Inactive, registered at 1535 S 100 W, Richfield, UT. No entity named Plentive was found on OpenCorporates, so the current legal entity is unconfirmed (legalName null); the inactive OURLINQ registration (former entity under the old brand) is not recorded as a current registration. A human may want to check the Utah register for a current Plentive entity and whether this inactive vendor should stay listed.",
+    "notes": "Its website is a hosting placeholder and its monday.com app is archived. Product: Plentive incentive-compensation / commissions tool (monday.com app now archived). plentive.com currently shows only a hosting placeholder ('domain not yet pointed') and the listed /monday page is 404, so nothing comes from the company's own site. Plentive's March 2024 rebrand press release (datelined Richfield, Utah) says Plentive was formerly ourlinQ, founded in 2019 by Ryan Jolley, Founder and CEO, and began at Jones and DeMille Engineering. OpenCorporates: OURLINQ, INC., Utah 11425086-0142, status Inactive, registered at 1535 S 100 W, Richfield, UT. No entity named Plentive was found on OpenCorporates, so the current legal entity is unconfirmed (legalName null); the inactive OURLINQ registration (former entity under the old brand) is not recorded as a current registration.",
     "lastVerified": "2026-12-10",
     "registrationsCheckedAt": "2026-12-10"
   },
@@ -20258,7 +20258,7 @@
       }
     ],
     "locationFlag": null,
-    "notes": "Probably defunct: on 2026-12-10 www.decipad.com redirected to a GoDaddy domain-for-sale page and app.decipad.com (the app's terms/privacy host) failed TLS. London HQ (founded 2020) from Built In; Nuno Job as co-founder & CEO from Crunchbase/Owler and his own Product Hunt AMA. Raised a $5M seed in 2022 (TechCrunch). Legal entity unknown: Companies House has no company named 'Decipad' and OpenCorporates (GB, US, global) has no match; the entity may trade under a different registered name. A human should decide whether to keep listing this vendor.",
+    "notes": "Its domain is now for sale. On 2026-12-10 www.decipad.com redirected to a GoDaddy domain-for-sale page and app.decipad.com (the app's terms/privacy host) failed TLS. London HQ (founded 2020) from Built In; Nuno Job as co-founder & CEO from Crunchbase/Owler and his own Product Hunt AMA. Raised a $5M seed in 2022 (TechCrunch). Legal entity unknown: Companies House has no company named 'Decipad' and OpenCorporates (GB, US, global) has no match; the entity may trade under a different registered name.",
     "lastVerified": "2026-12-10",
     "registrationsCheckedAt": "2026-12-10"
   },
@@ -20627,7 +20627,7 @@
       }
     ],
     "locationFlag": null,
-    "notes": "Products: Hill Charts for monday.com and Item Assign. brewmysoftware.com did not resolve on 2026-12-10 (DNS failure), so the site, privacy policy and terms could not be read; the Wayback Machine has a 2025-11 copy, but it could not be fetched here. Web searches found nothing else about the developer. Country unknown. OpenCorporates (US) has ESPRESSO SOFTWARE LLC (California, no. 202027510624, active, 2290 Lenox Place, Santa Clara, CA 95054) and an inactive ESPRESSO SOFTWARE DEVELOPMENT L.L.C. (Washington, no. 602264225). Nothing links either to brewmysoftware.com, so per the matching rules (generic name, no corroboration) nothing was recorded; a human could check the archived terms for the governing law or entity. Possibly no longer maintained.",
+    "notes": "Its website no longer resolves. Products: Hill Charts for monday.com and Item Assign. brewmysoftware.com did not resolve on 2026-12-10 (DNS failure), so the site, privacy policy and terms could not be read; the Wayback Machine has a 2025-11 copy, but it could not be fetched here. Web searches found nothing else about the developer. Country unknown. OpenCorporates (US) has ESPRESSO SOFTWARE LLC (California, no. 202027510624, active, 2290 Lenox Place, Santa Clara, CA 95054) and an inactive ESPRESSO SOFTWARE DEVELOPMENT L.L.C. (Washington, no. 602264225). Nothing links either to brewmysoftware.com, so per the matching rules (generic name, no corroboration) nothing was recorded.",
     "lastVerified": "2026-12-10",
     "registrationsCheckedAt": "2026-12-10"
   },
@@ -20729,7 +20729,7 @@
       }
     ],
     "locationFlag": null,
-    "notes": "Product: AI Workflow Builder (monday.com app now archived). www.centworks.io no longer resolves (DNS failure on 2026-12-10); the archived homepage (May 2026) shows only the brand \"CentWorks\" (\"© 2026 CentWorks\") with no legal entity, address or people; its privacy/terms pages were not archived. WHOIS is a privacy service (Lewes, DE), so no country could be established. No web presence found for the brand beyond its own site. OpenCorporates has CENTWORKS COMPANY LTD (England, 08893967, active), but nothing on the site links to it (no UK signal at all), so it was not recorded.",
+    "notes": "Its website no longer resolves. Product: AI Workflow Builder (monday.com app now archived). www.centworks.io no longer resolves (DNS failure on 2026-12-10); the archived homepage (May 2026) shows only the brand \"CentWorks\" (\"© 2026 CentWorks\") with no legal entity, address or people; its privacy/terms pages were not archived. WHOIS is a privacy service (Lewes, DE), so no country could be established. No web presence found for the brand beyond its own site. OpenCorporates has CENTWORKS COMPANY LTD (England, 08893967, active), but nothing on the site links to it (no UK signal at all), so it was not recorded.",
     "lastVerified": "2026-12-10",
     "registrationsCheckedAt": "2026-12-10"
   },
@@ -20960,7 +20960,7 @@
       }
     ],
     "locationFlag": "registered-agent",
-    "notes": "Product: AI Wireframe Wizard (monday.com app now archived). pth.ai no longer resolves (DNS failure on 2026-12-10). Archived terms (dated 06/06/2023) say the site is operated by \"Pth AI, Inc\" and are governed by the laws of the State of Delaware; the archived privacy policy says data is transferred to and processed in the United States. No address or people published. Country US from the governing-law clause and privacy policy; WHOIS is a privacy service (Lewes, DE). OpenCorporates: PTH AI, INC., Delaware domestic corporation 7412999, agent Legalinc Corporate Services (a commercial registered agent); no other US registration found. With no address, people or other presence published, where the team is located wasn't established (registered-agent flag; a possible-offshore case can't be ruled out).",
+    "notes": "Its website no longer resolves. Product: AI Wireframe Wizard (monday.com app now archived). pth.ai no longer resolves (DNS failure on 2026-12-10). Archived terms (dated 06/06/2023) say the site is operated by \"Pth AI, Inc\" and are governed by the laws of the State of Delaware; the archived privacy policy says data is transferred to and processed in the United States. No address or people published. Country US from the governing-law clause and privacy policy; WHOIS is a privacy service (Lewes, DE). OpenCorporates: PTH AI, INC., Delaware domestic corporation 7412999, agent Legalinc Corporate Services (a commercial registered agent); no other US registration found. With no address, people or other presence published, where the team is located wasn't established (registered-agent flag; a possible-offshore case can't be ruled out).",
     "lastVerified": "2026-12-10",
     "registrationsCheckedAt": "2026-12-10"
   },
@@ -21082,7 +21082,7 @@
       }
     ],
     "locationFlag": null,
-    "notes": "Product: Chassis (AI LinkedIn content creation, scheduling and analytics; monday.com app now archived). www.onchassis.com no longer resolves (DNS failure on 2026-12-10); the archived homepage (Dec 2024) shows \"© 2024 Chassis Technologies Inc.\" and team@onchassis.com, no address or people. The marketplace account name \"Chassis Technologies Inc LLC\" mixes two legal forms; legalName follows the site's \"Chassis Technologies Inc.\". A CB Insights profile (cbinsights.com/company/chassis-technologies, not fetchable) describes a Chassis Technologies founded in 2023 in New York making decision-management tools for product teams, which is plausibly the same company (the Product Hunt maker @chassis is \"Building productivity tools for PM's\") but not confirmed, so no country is recorded. OpenCorporates: CHASSIS TECHNOLOGIES, INC., Delaware domestic corporation 6873263 (agent Harvard Business Services) is the only US registration with that exact name and matches the site's copyright line, so it was accepted; nothing else ties it to the product, so treat with moderate confidence. Country not set because no operating address is confirmed.",
+    "notes": "Its website no longer resolves. Product: Chassis (AI LinkedIn content creation, scheduling and analytics; monday.com app now archived). www.onchassis.com no longer resolves (DNS failure on 2026-12-10); the archived homepage (Dec 2024) shows \"© 2024 Chassis Technologies Inc.\" and team@onchassis.com, no address or people. The marketplace account name \"Chassis Technologies Inc LLC\" mixes two legal forms; legalName follows the site's \"Chassis Technologies Inc.\". A CB Insights profile (cbinsights.com/company/chassis-technologies, not fetchable) describes a Chassis Technologies founded in 2023 in New York making decision-management tools for product teams, which is plausibly the same company (the Product Hunt maker @chassis is \"Building productivity tools for PM's\") but not confirmed, so no country is recorded. OpenCorporates: CHASSIS TECHNOLOGIES, INC., Delaware domestic corporation 6873263 (agent Harvard Business Services) is the only US registration with that exact name and matches the site's copyright line, so it was accepted; nothing else ties it to the product, so treat with moderate confidence. Country not set because no operating address is confirmed.",
     "lastVerified": "2026-12-10",
     "registrationsCheckedAt": "2026-12-10"
   },
