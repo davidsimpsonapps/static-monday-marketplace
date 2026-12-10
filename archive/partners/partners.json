@@ -1815,7 +1815,7 @@
     ],
     "profilePictureUrl": "assets/partners/03ffe7e4-4823-4831-89ff-be41ed1c9f8a/profile/profile_1764593698711.png",
     "projectsTimeframeMonths": 12,
-    "rating": 4.979375,
+    "rating": 4.978,
     "salesforceId": null,
     "salesforceName": null,
     "services": [
@@ -10488,7 +10488,7 @@
     "longDescription": "Investing in the right technology sets the stage; implementing it correctly steals the show. At Wikky, we’re your Monday.com partners, helping you design workflows, build tailored boards, automate repetitive tasks, and train your team for long-term success. From advanced integrations to ongoing support, we ensure your systems evolve with you. Book a FREE consultation today: https://calendly.com/omara-wikky/freeconsultation",
     "mondayUserId": null,
     "name": "Wikky",
-    "numOfProjects": 20,
+    "numOfProjects": 19,
     "partnerSince": 2020,
     "price": 115,
     "productExpertise": [
@@ -11370,7 +11370,7 @@
     "longDescription": "<p><span>CarbonWeb empowers businesses to achieve their full potential through innovative solutions and automation on </span><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"http://monday.com\"><span>monday.com</span></a><span>. </span></p><p></p><p><span>By combining technology and a client-focused approach, we revolutionize how businesses operate in the modern age.  </span></p><p></p><p><span><em>Why us? </em></span></p><p><span>As platform users for more than 5 years, we’ve put our experience to work, creating seamless workflow building blocks.  </span></p>",
     "mondayUserId": null,
     "name": "CarbonWeb",
-    "numOfProjects": 463,
+    "numOfProjects": 462,
     "partnerSince": 2022,
     "price": 200,
     "productExpertise": [
@@ -11823,7 +11823,7 @@
     "available": true,
     "awards": [],
     "baseMatchmakerScore": 0,
-    "calendlyUrl": "https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ343NBS0BD_VaqL5kCKU0ChoLMvHxlX0zYguk9a1ASr54NrYk0P43KQtuXOhgMkYEgv3x42F4Cx",
+    "calendlyUrl": "https://calendly.com/slorenzocartagon/exploratorycall",
     "certificates": [
       {
         "certificationTemplateId": "7f180a89-afc8-4cd4-842c-ee2456534ba9",
@@ -11972,16 +11972,16 @@
         "name": "Manufacturing & Warehousing"
       },
       {
+        "id": "9ea3b891-a709-4fa2-b845-c6cdfc3dc76d",
+        "name": "Technology"
+      },
+      {
         "id": "c7792e86-4439-4965-b42a-4d8fe8b946fb",
         "name": "Other"
       },
       {
         "id": "afeedee6-22ed-40f4-b851-c565fca23304",
         "name": "Real Estate"
-      },
-      {
-        "id": "9ea3b891-a709-4fa2-b845-c6cdfc3dc76d",
-        "name": "Technology"
       }
     ],
     "isInMatchmaker": false,
@@ -12176,7 +12176,7 @@
     ],
     "tier": "PLATINUM",
     "type": "PARTNER",
-    "updatedAt": "2026-04-30T12:06:30.808Z",
+    "updatedAt": "2026-12-09T11:14:29.176Z",
     "useCases": [
       {
         "clientLogoUrl": "assets/partners/18670242-437d-409f-9c5e-13a809e70280/usecases/3809d00b-faa0-456c-9ee4-56d1190f9b4f/media/media_1763486115293.jpeg",
@@ -15771,7 +15771,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Abra-it",
-    "numOfProjects": 29,
+    "numOfProjects": 25,
     "partnerSince": 2025,
     "price": 2000,
     "productExpertise": [
@@ -16311,19 +16311,6 @@
       },
       {
         "countryCode": "US",
-        "createdAt": "2025-12-11T14:56:29.741Z",
-        "description": "Vivian Viverito brings a diverse background and deep technical expertise to her role as Solutions Consultant at Purple Plum Consulting. She began her career as an electrical engineer and spent over 20 years as a defense contractor, specializing in custom software development for aircraft like the F-16 and A-10. This experience cultivated her passion for data modeling and her dedication to precision.\n\nSeeking new horizons, Vivian moved to the private sector as a software engineer for a major retailer, where she managed large-scale software deployments and designed the company’s field service data model on Salesforce, supporting a user base of 250,000.\n\nIn 2019, Vivian joined Purple Plum Consulting, drawn by the opportunity to apply her skills to the unique challenges of monday.com solutions. She thrives on helping clients translate their needs into structured, data-driven workflows, firmly believing that a strong data model leads to operational efficiency and success.",
-        "id": "d2e866e4-f075-4b2a-aef4-2a9c30d8bcb0",
-        "imageUrl": "assets/partners/1fa5eda4-f81f-4a1a-99b8-c5f50137686b/members/d2e866e4-f075-4b2a-aef4-2a9c30d8bcb0/profile/profile_1765464989907.png",
-        "languages": [
-          "en"
-        ],
-        "name": "Vivian Viverito",
-        "title": "Solution Consultant",
-        "updatedAt": "2025-12-11T15:26:07.893Z"
-      },
-      {
-        "countryCode": "US",
         "createdAt": "2025-12-11T14:57:17.635Z",
         "description": "Grace Griffin joined Purple Plum Consulting as its second Solutions Consultant, bringing over five years of dedication to helping clients maximize their use of monday.com. Grace’s diverse background spans equipment leasing, finance, marketing, education, IT, and even running her own web design and development company. She also spent decades as a professional miniaturist, gaining recognition in publications such as the New York Times and serving clients around the globe.\n\nGrace has partnered with a wide array of organizations, from start-ups and sole proprietors to international corporations, government bodies, and Native American tribes. This breadth of experience provides her with unique insights into the diverse needs of businesses across multiple industries.\n\nDriven by a genuine passion for data organization, Grace is committed to empowering companies to build efficient, adaptable, and scalable workflows with monday.com—systems designed to meet today’s demands and grow with them into the future.",
         "id": "ab4bc75e-57db-4639-8cf9-83c66e99ed1c",
@@ -16333,34 +16320,7 @@
         ],
         "name": "Grace Griffin",
         "title": "Support Consultant",
-        "updatedAt": "2026-02-26T20:16:38.432Z"
-      },
-      {
-        "countryCode": "US",
-        "createdAt": "2025-12-11T15:00:12.227Z",
-        "description": "Reyna Rojas is a skilled consultant with a strong focus on optimizing processes and empowering teams through intuitive technology. With a practical and collaborative approach, she helps companies structure their information, automate tasks, and gain clear visibility into their operations.\n\nReyna brings a unique blend of strategic insight and empathy to every project. She is known for her ability to understand the needs of both operational teams—who manage large volumes of information—and leadership teams—who require strategic oversight to make informed decisions. Her solutions are crafted to work across all levels of an organization, ensuring alignment, clarity, and long-term impact.\n\nWith experience across a wide range of industries, Reyna partners with fast-growing companies to build scalable systems that drive efficiency and help teams maintain momentum as they grow.",
-        "id": "b5fad014-9014-401e-b26f-16fc553ef326",
-        "imageUrl": "assets/partners/1fa5eda4-f81f-4a1a-99b8-c5f50137686b/members/b5fad014-9014-401e-b26f-16fc553ef326/profile/profile_1765465212435.png",
-        "languages": [
-          "en",
-          "es"
-        ],
-        "name": "Reyna Rojas",
-        "title": "Solution Consultant",
-        "updatedAt": "2025-12-11T15:26:07.893Z"
-      },
-      {
-        "countryCode": "US",
-        "createdAt": "2025-12-11T15:00:49.166Z",
-        "description": "Amber Alden is a specialist in workflow optimization and leveraging digital solutions to enhance operational efficiency and collaboration. With a background as an in-house consultant in the digital marketing industry, she excelled at designing, developing, and deploying complex, interconnected workflows within monday.com for departments including Sales, HR, and Fulfillment. This work was critical in streamlining the entire organizational pipeline and fostering effective cross-departmental collaboration, always ensuring the resulting system is an ideal, needs-based fit for the customer’s exact operational requirements.\n\nAmber excels at creating custom integrations and sophisticated systems, where attention to detail is paramount. Known for a methodical yet personable and professional approach, her expertise is further supported by a foundational background in the IT field, including technical experience in hardware repair and software solutions. This dual experience provides a well-rounded perspective, allowing her to approach problem-solving from both a strategic and technical standpoint. Amber thrives on transforming complex, fragmented processes into streamlined, adaptable systems, ultimately empowering organizations to unlock the full potential of their digital tools.",
-        "id": "be849efd-b84b-437a-8900-ce90b494b717",
-        "imageUrl": "assets/partners/1fa5eda4-f81f-4a1a-99b8-c5f50137686b/members/be849efd-b84b-437a-8900-ce90b494b717/profile/profile_1765465249372.png",
-        "languages": [
-          "en"
-        ],
-        "name": "Amber Alden",
-        "title": "Solution Consultant",
-        "updatedAt": "2025-12-11T15:26:07.893Z"
+        "updatedAt": "2026-12-09T20:25:54.074Z"
       },
       {
         "countryCode": "US",
@@ -16373,25 +16333,12 @@
         ],
         "name": "Annie Carney",
         "title": "Product Consultant",
-        "updatedAt": "2026-01-29T13:58:26.997Z"
-      },
-      {
-        "countryCode": "US",
-        "createdAt": "2025-12-11T15:02:12.334Z",
-        "description": "Hailee Wilson is an energetic marketing leader who thrives at the intersection of creativity and strategy. Based in Cincinnati, she’s built her career helping businesses—from startups to established organizations—find their voice, grow their brand, and connect with the right audience. With experience spanning web design, SEO, content marketing, social media, and fractional CMO services, she’s passionate about using marketing to create clarity and momentum for teams.\n\nA natural collaborator, Hailee loves using monday.com for the workflows, to keep projects on track, and make teamwork feel effortless. She’s excited to bring that same focus and enthusiasm to her role as Marketing/Ops Lead at Purple Plum Consulting, where she’s helping shape campaigns, build systems, and keep marketing aligned with business goals.",
-        "id": "0bd32e41-47b0-4805-b501-b2b6556764e3",
-        "imageUrl": "assets/partners/1fa5eda4-f81f-4a1a-99b8-c5f50137686b/members/0bd32e41-47b0-4805-b501-b2b6556764e3/profile/profile_1765465332534.png",
-        "languages": [
-          "en"
-        ],
-        "name": "Hailee Wilson",
-        "title": "Marketing Lead",
-        "updatedAt": "2025-12-11T15:26:07.893Z"
+        "updatedAt": "2026-12-09T20:26:02.171Z"
       }
     ],
     "expertiseAndFocus": "Real Estate, Lead Management, Transaction Management, Residential and Commercial Real Estate, Property Management, Institutional Lending, Real Estate Operations, Property Development, Marketing, Franchising, Multi-Location Operations and much more!",
     "foundedYear": 2020,
-    "hourlyRate": 225,
+    "hourlyRate": 190,
     "id": "1fa5eda4-f81f-4a1a-99b8-c5f50137686b",
     "industries": [
       {
@@ -16429,9 +16376,9 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Purple Plum Consulting",
-    "numOfProjects": 145,
+    "numOfProjects": 144,
     "partnerSince": 2020,
-    "price": 2000,
+    "price": 1900,
     "productExpertise": [
       "MONDAY_WORK_MANAGEMENT",
       "MONDAY_SALES_CRM",
@@ -16615,7 +16562,7 @@
     ],
     "tier": "PLATINUM",
     "type": "PARTNER",
-    "updatedAt": "2026-07-29T09:36:07.123Z",
+    "updatedAt": "2026-12-09T20:27:01.040Z",
     "useCases": [
       {
         "clientLogoUrl": "assets/partners/1fa5eda4-f81f-4a1a-99b8-c5f50137686b/usecases/a087481e-b335-4473-ad39-c9dabedc057d/media/media_1763412306266.png",
@@ -18070,7 +18017,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Adaptavist",
-    "numOfProjects": 27,
+    "numOfProjects": 26,
     "partnerSince": 2022,
     "price": 5000,
     "productExpertise": [
@@ -25580,7 +25527,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "axa·nexa",
-    "numOfProjects": 62,
+    "numOfProjects": 61,
     "partnerSince": 2022,
     "price": 5000,
     "productExpertise": [
@@ -45345,7 +45292,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Empyra.com, Inc.",
-    "numOfProjects": 27,
+    "numOfProjects": 24,
     "partnerSince": 2020,
     "price": 2400,
     "productExpertise": [
@@ -52563,7 +52510,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Adaptive Pace",
-    "numOfProjects": 71,
+    "numOfProjects": 69,
     "partnerSince": 2025,
     "price": 2500,
     "productExpertise": [
@@ -58365,7 +58312,7 @@
     "longDescription": "Unlock your business potential with our expert monday.com solutions. As a trusted partner for 6+ years, we’ve helped 1000+ companies boost productivity and efficiency. Our 25+ specialists deliver tailored setups, seamless Make.com & Zapier integrations, and custom apps like Templify. We empower you through live buildout sessions and clear workflow diagrams. \n\nBook your free 30-min consultation today:\nhttps://calendly.com/ruan_jonker/ruan-strategy-consultation",
     "mondayUserId": null,
     "name": "Workiflow",
-    "numOfProjects": 65,
+    "numOfProjects": 64,
     "partnerSince": 2023,
     "price": 1850,
     "productExpertise": [
@@ -71882,7 +71829,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Ability Ops",
-    "numOfProjects": 224,
+    "numOfProjects": 223,
     "partnerSince": 2022,
     "price": 160,
     "productExpertise": [
@@ -78751,7 +78698,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "boost UK",
-    "numOfProjects": 69,
+    "numOfProjects": 68,
     "partnerSince": 2023,
     "price": 3000,
     "productExpertise": [
@@ -79281,7 +79228,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Work Perfect Pty Ltd",
-    "numOfProjects": 13,
+    "numOfProjects": 12,
     "partnerSince": 2020,
     "price": 500,
     "productExpertise": [
@@ -81586,7 +81533,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "eligeo ai",
-    "numOfProjects": 47,
+    "numOfProjects": 45,
     "partnerSince": 2018,
     "price": 2500,
     "productExpertise": [
@@ -83208,7 +83155,7 @@
     "longDescription": "<p>We’re a Platinum Channel Partner &amp; Advanced Delivery Partner specializing in <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"http://monday.com\">monday.com</a> implementations. Our expert team helps clients boost efficiency in project management, CRM &amp; marketing. We also integrate with third-party apps using <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"http://Make.com\">Make.com</a> &amp; Zapier. From strategy &amp; training to managed services, we provide tailored solutions, starting with a free 30-minute consultation, to help businesses achieve their goals.</p>",
     "mondayUserId": null,
     "name": "Workflow Magic",
-    "numOfProjects": 297,
+    "numOfProjects": 296,
     "partnerSince": 2023,
     "price": 2500,
     "productExpertise": [
@@ -88896,7 +88843,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "OrangeDot",
-    "numOfProjects": 71,
+    "numOfProjects": 70,
     "partnerSince": 2020,
     "price": 2000,
     "productExpertise": [
