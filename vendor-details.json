@@ -23011,9 +23011,9 @@
       }
     ],
     "locationFlag": null,
-    "notes": "App: GenieTools. Barcelona business-intelligence/EPM consultancy (also a Jedox and LucaNet partner). Legal name and address from the GenieTools privacy policy and contact page. A search snippet of the infonif/Informa record said it was incorporated in 2016 and is registered in the Barcelona Mercantile Registry, sheet B 481158; this wasn't confirmed on an official register, so it isn't recorded as a source id. CIF not found. Spain has no register in registers.js; OpenCorporates wasn't reachable (browser-verification page) on 2026-12-10, so no register lookup was made. Contact person not identified.",
+    "notes": "App: GenieTools. Barcelona business-intelligence/EPM consultancy (also a Jedox and LucaNet partner). Legal name and address from the GenieTools privacy policy and contact page. A search snippet of the infonif/Informa record said it was incorporated in 2016 and is registered in the Barcelona Mercantile Registry, sheet B 481158; this wasn't confirmed on an official register, so it isn't recorded as a source id. CIF not found. OpenCorporates (searched 2026-12-10) has no Spanish company of this name. Contact person not identified.",
     "lastVerified": "2026-12-10",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "vendorId": 100000240,
@@ -23053,9 +23053,9 @@
       }
     ],
     "locationFlag": null,
-    "notes": "App: Item to Form. The site names only the brand 'Prodactive Software' (no entity type, people, address or phone). Its terms choose Delaware law and AAA arbitration in Delaware, which suggests but doesn't establish a Delaware entity, so no country was recorded. WHOIS registrant is a privacy service (Lewes, DE). OpenCorporates wasn't reachable (browser-verification page) on 2026-12-10, so no register lookup was made.",
+    "notes": "App: Item to Form. The site names only the brand 'Prodactive Software' (no entity type, people, address or phone). Its terms choose Delaware law and AAA arbitration in Delaware, which suggests but doesn't establish a Delaware entity, so no country was recorded. WHOIS registrant is a privacy service (Lewes, DE). OpenCorporates (searched 2026-12-10) has no company named Prodactive Software.",
     "lastVerified": "2026-12-10",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "vendorId": 100000178,
@@ -23241,7 +23241,20 @@
       "countryCode": "CA"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Canada)",
+        "jurisdiction": "Canada",
+        "kind": "domestic",
+        "id": "18083827",
+        "name": "WorkCurrent AI Inc.",
+        "companyType": null,
+        "status": "Active",
+        "registeredAgent": null,
+        "registeredAddress": "150 King St. W, Suite 200, Toronto, M5H 1J9, ON, CA",
+        "url": "https://opencorporates.com/companies/ca/18083827"
+      }
+    ],
     "sources": [
       {
         "type": "website",
@@ -23254,12 +23267,18 @@
       {
         "type": "legal",
         "url": "https://workcurrent.ai/termsofservice"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/ca/18083827",
+        "id": "18083827",
+        "label": "Canada company no. 18083827 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
-    "notes": "App: Super CRM. The privacy policy and terms say the service is provided by WorkCurrent AI Inc., 'a Canadian federal corporation' at 150 King St. W, Suite 200, Toronto (Ontario law). The marketplace account name is Fractional Ops Global Inc., which isn't mentioned on the site or found in web searches; how the two relate is unconfirmed. 150 King St W Suite 200 is a shared/flexible office building; this was not treated as a registered-agent address. Only a 'corey-peck' demo-booking slug names a person, with no role, so no contact recorded. Canada's federal register isn't in registers.js; OpenCorporates wasn't reachable (browser-verification page) on 2026-12-10, so no register lookup was made.",
+    "notes": "App: Super CRM. The privacy policy and terms say the service is provided by WorkCurrent AI Inc., 'a Canadian federal corporation' at 150 King St. W, Suite 200, Toronto (Ontario law). The marketplace account name is Fractional Ops Global Inc., which isn't mentioned on the site or found in web searches; how the two relate is unconfirmed. 150 King St W Suite 200 is a shared/flexible office building; this was not treated as a registered-agent address. Only a 'corey-peck' demo-booking slug names a person, with no role, so no contact recorded. OpenCorporates (searched 2026-12-10) confirms WorkCurrent AI Inc. as an active Canadian federal corporation (18083827) in Toronto; the link to the account name Fractional Ops Global is still unconfirmed.",
     "lastVerified": "2026-12-10",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "vendorId": 100000254,
@@ -23527,7 +23546,32 @@
       "countryCode": "US"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Delaware (US))",
+        "jurisdiction": "Delaware (US)",
+        "kind": "domestic",
+        "id": "5769655",
+        "name": "HELLOTRACKS, LLC",
+        "companyType": "Limited Liability Company",
+        "status": null,
+        "registeredAgent": "CORPORATIONS USA, LLC",
+        "registeredAddress": null,
+        "url": "https://opencorporates.com/companies/us_de/5769655"
+      },
+      {
+        "register": "OpenCorporates (California (US))",
+        "jurisdiction": "California (US)",
+        "kind": "foreign",
+        "id": "201602610718",
+        "name": "HELLOTRACKS, LLC",
+        "companyType": "Limited Liability Company - Out of State",
+        "status": "Terminated",
+        "registeredAgent": null,
+        "registeredAddress": "San Francisco, CA, United States",
+        "url": "https://opencorporates.com/companies/us_ca/201602610718"
+      }
+    ],
     "sources": [
       {
         "type": "website",
@@ -23546,12 +23590,18 @@
         "url": "https://sg.chregister.ch/cr-portal/auszug/auszug.xhtml?uid=CHE-358.123.727",
         "id": "CHE-358.123.727",
         "label": "Zefix UID CHE-358.123.727 (Hellotracks KLG, Diepoldsau)"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/us_de/5769655",
+        "id": "5769655",
+        "label": "Delaware (US) company no. 5769655 (OpenCorporates)"
       }
     ],
     "locationFlag": "possible-offshore",
-    "notes": "Possible offshore company: the about page says Hellotracks LLC was set up in the USA in 2015 (when Mariana Frese joined co-founder Mario Bertschler) but gives no US address, while it has a Switzerland office and LinkedIn (per search snippet) lists St. Gallen as HQ. Zefix has a Swiss partnership \"Hellotracks KLG\" (UID CHE-358.123.727, seat Diepoldsau, SG, status existing); it shares the brand but is a different entity from the LLC, so it is not recorded as a registration; a human should decide whether to add it or move the address to Switzerland. The LLC's US state is unknown: OpenCorporates wasn't reachable (browser-verification page), so no US registration was checked.",
+    "notes": "Possible offshore company: the about page says Hellotracks LLC was set up in the USA in 2015 (when Mariana Frese joined co-founder Mario Bertschler) but gives no US address, while it has a Switzerland office and LinkedIn (per search snippet) lists St. Gallen as HQ. Zefix has a Swiss partnership \"Hellotracks KLG\" (UID CHE-358.123.727, seat Diepoldsau, SG, status existing); it shares the brand but is a different entity from the LLC, so it is not recorded as a registration; a human should decide whether to add it or move the address to Switzerland. OpenCorporates (searched 2026-12-10) shows HELLOTRACKS, LLC as a Delaware LLC (5769655, agent Corporations USA, LLC) with a terminated California branch; the street of the branch's San Francisco apartment address is left out.",
     "lastVerified": "2026-12-10",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "vendorId": 100000238,
@@ -23571,7 +23621,20 @@
       "countryCode": "US"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Delaware (US))",
+        "jurisdiction": "Delaware (US)",
+        "kind": "domestic",
+        "id": "10345605",
+        "name": "BUSTBRAIN LABS, CORP.",
+        "companyType": "Domestic Corporation",
+        "status": null,
+        "registeredAgent": "LEGALINC CORPORATE SERVICES INC",
+        "registeredAddress": "New Castle, DE",
+        "url": "https://opencorporates.com/companies/us_de/10345605"
+      }
+    ],
     "sources": [
       {
         "type": "website",
@@ -23588,12 +23651,18 @@
       {
         "type": "website",
         "url": "https://bustbrainlabs.com/"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/us_de/10345605",
+        "id": "10345605",
+        "label": "Delaware (US) company no. 10345605 (OpenCorporates)"
       }
     ],
     "locationFlag": "registered-agent",
-    "notes": "Products: ClientlyBase, ShareMyBase and PDF Maker (acquired), per bustbrainlabs.com. The privacy policy and terms give only an \"operational address\" at 1111B S Governors Ave STE 40441, Dover, DE, a virtual-office/registered-agent style suite address; no people, phones or other offices are published and the domain WHOIS is privacy-protected (Lewes, DE). Where the team is was not established. OpenCorporates wasn't reachable (browser-verification page), so the Delaware registration was not checked.",
+    "notes": "Products: ClientlyBase, ShareMyBase and PDF Maker (acquired), per bustbrainlabs.com. The privacy policy and terms give only an \"operational address\" at 1111B S Governors Ave STE 40441, Dover, DE, a virtual-office/registered-agent style suite address; no people, phones or other offices are published and the domain WHOIS is privacy-protected (Lewes, DE). Where the team is was not established. OpenCorporates (searched 2026-12-10) confirms BUSTBRAIN LABS, CORP. as a Delaware corporation (10345605) with registered agent Legalinc Corporate Services Inc.",
     "lastVerified": "2026-12-10",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "vendorId": 100000087,
@@ -23642,9 +23711,9 @@
       }
     ],
     "locationFlag": null,
-    "notes": "Outgrow is part of VenturePact: the privacy policy's Data Privacy Framework section lists VenturePact, Outgrow, Omniengage and Chatbot builder as U.S. entities/subsidiaries of VenturePact, but no exact registered name is given, so legalName is null. The site gives only \"Florida, USA\"; the terms are governed by Delaware law (JAMS arbitration in Delaware). Co-founders from the about page. OpenCorporates wasn't reachable (browser-verification page), so no US registration was checked.",
+    "notes": "Outgrow is part of VenturePact: the privacy policy's Data Privacy Framework section lists VenturePact, Outgrow, Omniengage and Chatbot builder as U.S. entities/subsidiaries of VenturePact, but no exact registered name is given, so legalName is null. The site gives only \"Florida, USA\"; the terms are governed by Delaware law (JAMS arbitration in Delaware). Co-founders from the about page. OpenCorporates (searched 2026-12-10) has no company named just Outgrow, only unrelated names such as Outgrow Alliance LLC.",
     "lastVerified": "2026-12-10",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "vendorId": 100000055,
@@ -23936,7 +24005,20 @@
       "countryCode": "SE"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Sweden)",
+        "jurisdiction": "Sweden",
+        "kind": "domestic",
+        "id": "559127-0953",
+        "name": "Borgware AB",
+        "companyType": "Aktiebolag",
+        "status": "Registrerad",
+        "registeredAgent": null,
+        "registeredAddress": "Uppsala, Sweden",
+        "url": "https://opencorporates.com/companies/se/559127-0953"
+      }
+    ],
     "sources": [
       {
         "type": "website",
@@ -23959,12 +24041,18 @@
       {
         "type": "directory",
         "url": "https://funnelfeedr.com/en/company/se/borgware-ab-5591270953"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/se/559127-0953",
+        "id": "559127-0953",
+        "label": "Sweden company no. 559127-0953 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
-    "notes": "Product: MeetVista. The terms name Borgware AB and are governed by the laws of Sweden; the privacy policy says MeetVista is \"a product operated by Borgware AB\". Org. no. 559127-0953, registered address in Uppsala (street omitted, likely residential) and board member Nils Kristofer Borg come from allabolag.se (a directory mirroring Bolagsverket), not from Bolagsverket itself. Sweden has no register in registers.js; registrations are left empty. OpenCorporates wasn't reachable (browser verification page) on 2026-12-10, so no register lookup was made.",
+    "notes": "Product: MeetVista. The terms name Borgware AB and are governed by the laws of Sweden; the privacy policy says MeetVista is \"a product operated by Borgware AB\". Org. no. 559127-0953, registered address in Uppsala (street omitted, likely residential) and board member Nils Kristofer Borg come from allabolag.se (a directory mirroring Bolagsverket), not from Bolagsverket itself. Sweden has no register in registers.js; registrations are left empty. OpenCorporates (searched 2026-12-10) confirms Borgware AB (559127-0953) as registered; the street of its c/o registered address is left out.",
     "lastVerified": "2026-12-10",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "vendorId": 100000210,
@@ -24091,9 +24179,9 @@
       }
     ],
     "locationFlag": null,
-    "notes": "Apps: RecapIQ (weekly board recaps) and YellowHatIQ (construction permits, coming soon), per search snippets of its Notion help hub. www.agilizeiq.com and agilizeiq.com returned HTTP 404 on 2026-12-10. Country/state low confidence, from WHOIS only: registrant organisation ProjenixIQ, Georgia (GA), US. A search snippet of BuiltWith names \"Agilize Consulting LLC\" for the domain, but the page couldn't be read and no state was given, so legalName is left null. No street address, so the US offshore check couldn't be done. OpenCorporates wasn't reachable (browser verification page) on 2026-12-10, so no register lookup was made.",
+    "notes": "Apps: RecapIQ (weekly board recaps) and YellowHatIQ (construction permits, coming soon), per search snippets of its Notion help hub. www.agilizeiq.com and agilizeiq.com returned HTTP 404 on 2026-12-10. Country/state low confidence, from WHOIS only: registrant organisation ProjenixIQ, Georgia (GA), US. A search snippet of BuiltWith names \"Agilize Consulting LLC\" for the domain, but the page couldn't be read and no state was given, so legalName is left null. No street address, so the US offshore check couldn't be done. OpenCorporates (searched 2026-12-10) has Agilize Consulting LLC in Georgia (26029905, active), but nothing published by AgilizeIQ confirms that name, so it isn't recorded.",
     "lastVerified": "2026-12-10",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "vendorId": 100000082,
@@ -24246,7 +24334,20 @@
       "countryCode": "SE"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Sweden)",
+        "jurisdiction": "Sweden",
+        "kind": "domestic",
+        "id": "559450-0463",
+        "name": "NoSpareTime AB",
+        "companyType": "Aktiebolag",
+        "status": "Registrerad",
+        "registeredAgent": null,
+        "registeredAddress": "Solna, Sweden",
+        "url": "https://opencorporates.com/companies/se/559450-0463"
+      }
+    ],
     "sources": [
       {
         "type": "website",
@@ -24265,12 +24366,18 @@
       {
         "type": "directory",
         "url": "https://www.ratsit.se/5594500463-NoSpareTime_AB"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/se/559450-0463",
+        "id": "559450-0463",
+        "label": "Sweden company no. 559450-0463 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
-    "notes": "Product: SequenceDiagram.org, which says it is provided by NoSpareTime AB, a private limited company. Org. no. 559450-0463, registered address in Solna (street omitted, an apartment address) and board member Per Staffan Persson come from allabolag.se (a directory mirroring Bolagsverket); a search snippet of its 2024 annual report says it develops and sells a sequence-diagram app, first financial year from 2023-09-27. Sweden has no register in registers.js; registrations are left empty. OpenCorporates wasn't reachable (browser verification page) on 2026-12-10, so no register lookup was made.",
+    "notes": "Product: SequenceDiagram.org, which says it is provided by NoSpareTime AB, a private limited company. Org. no. 559450-0463, registered address in Solna (street omitted, an apartment address) and board member Per Staffan Persson come from allabolag.se (a directory mirroring Bolagsverket); a search snippet of its 2024 annual report says it develops and sells a sequence-diagram app, first financial year from 2023-09-27. Sweden has no register in registers.js; registrations are left empty. OpenCorporates (searched 2026-12-10) confirms NoSpareTime AB (559450-0463) as registered; the street of its residential registered address is left out.",
     "lastVerified": "2026-12-10",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "vendorId": 100000282,
@@ -24504,9 +24611,9 @@
       }
     ],
     "locationFlag": null,
-    "notes": "Brand: SiteThing (web development and IT services of Kainabinoids GmbH, per the imprint). Imprint gives the address, Firmenbuch FN 607246i (Handelsgericht Wien), UID ATU80796845 and managing director Kai Juszko. Austria has no register script here; OpenCorporates (which this country needs) was not reachable (browser verification), so no register was searched; registrationsCheckedAt left null.",
+    "notes": "Brand: SiteThing (web development and IT services of Kainabinoids GmbH, per the imprint). Imprint gives the address, Firmenbuch FN 607246i (Handelsgericht Wien), UID ATU80796845 and managing director Kai Juszko. OpenCorporates (searched 2026-12-10) has no Austrian company of this name; the firmenbuch number is only cited from the imprint.",
     "lastVerified": "2026-12-10",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "vendorId": 100000239,
@@ -24590,9 +24697,9 @@
       }
     ],
     "locationFlag": null,
-    "notes": "Product: Chad (AI agents for support, lead qualification, orders). The subscription agreement contracts with Chad Enterprises Inc. under Delaware law and Delaware courts; the privacy policy refers to US law and the EU-US Data Privacy Framework and names an EU/UK GDPR representative (Euverify Ltd). No address or people are published. WHOIS registrant is CA, US, so the state of incorporation (possibly Delaware) and location are unconfirmed. OpenCorporates (which this country needs) was not reachable (browser verification), so no register was searched; registrationsCheckedAt left null.",
+    "notes": "Product: Chad (AI agents for support, lead qualification, orders). The subscription agreement contracts with Chad Enterprises Inc. under Delaware law and Delaware courts; the privacy policy refers to US law and the EU-US Data Privacy Framework and names an EU/UK GDPR representative (Euverify Ltd). No address or people are published. WHOIS registrant is CA, US, so the state of incorporation (possibly Delaware) and location are unconfirmed. OpenCorporates (searched 2026-12-10) has no US company named Chad Enterprises Inc., only unrelated names such as C.H.A.D. Enterprises.",
     "lastVerified": "2026-12-10",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "vendorId": 100000202,
@@ -24820,7 +24927,32 @@
       "countryCode": "US"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Delaware (US))",
+        "jurisdiction": "Delaware (US)",
+        "kind": "domestic",
+        "id": "5678555",
+        "name": "COMMON SUN, INC.",
+        "companyType": "Corporation",
+        "status": null,
+        "registeredAgent": "CORPORATION SERVICE COMPANY",
+        "registeredAddress": null,
+        "url": "https://opencorporates.com/companies/us_de/5678555"
+      },
+      {
+        "register": "OpenCorporates (California (US))",
+        "jurisdiction": "California (US)",
+        "kind": "foreign",
+        "id": "3753021",
+        "name": "COMMON SUN, INC.",
+        "companyType": "Stock Corporation - Out of State - Stock",
+        "status": "Active",
+        "registeredAgent": "AMIT KULKARNI",
+        "registeredAddress": "2443 FILLMORE ST #510, SAN FRANCISCO, 94115, CA, United States",
+        "url": "https://opencorporates.com/companies/us_ca/3753021"
+      }
+    ],
     "sources": [
       {
         "type": "website",
@@ -24837,12 +24969,18 @@
       {
         "type": "directory",
         "url": "https://hackernoon.com/company/heymarket/about"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/us_de/5678555",
+        "id": "5678555",
+        "label": "Delaware (US) company no. 5678555 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
-    "notes": "Heymarket is the d/b/a of Common Sun, Inc. (privacy policy). The Fremont, CA address is the privacy and DMCA contact address in the privacy policy and terms; the terms are governed by California law. A HackerNoon directory profile (unverified) says founded 2016, headquartered in San Francisco, and names Amit Kulkarni and Manav Monga as founders; not used as contact. The \"#203\" unit may be a mailbox; not established. OpenCorporates wasn't reachable (browser-verification page on 2026-12-10), so no register was searched.",
+    "notes": "Heymarket is the d/b/a of Common Sun, Inc. (privacy policy). The Fremont, CA address is the privacy and DMCA contact address in the privacy policy and terms; the terms are governed by California law. A HackerNoon directory profile (unverified) says founded 2016, headquartered in San Francisco, and names Amit Kulkarni and Manav Monga as founders; not used as contact. The \"#203\" unit may be a mailbox; not established. OpenCorporates (searched 2026-12-10) shows COMMON SUN, INC. as a Delaware corporation (5678555) with an active California branch (3753021).",
     "lastVerified": "2026-12-10",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "vendorId": 100000206,
@@ -24906,7 +25044,20 @@
       "countryCode": "US"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Delaware (US))",
+        "jurisdiction": "Delaware (US)",
+        "kind": "domestic",
+        "id": "10525875",
+        "name": "REMOTE RETRIEVAL LLC",
+        "companyType": "Domestic Limited Liability Company",
+        "status": null,
+        "registeredAgent": "VCORP AGENT SERVICES, INC",
+        "registeredAddress": "New Castle, DE",
+        "url": "https://opencorporates.com/companies/us_de/10525875"
+      }
+    ],
     "sources": [
       {
         "type": "website",
@@ -24919,12 +25070,18 @@
       {
         "type": "legal",
         "url": "https://www.remoteretrieval.com/privacy-policy"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/us_de/10525875",
+        "id": "10525875",
+        "label": "Delaware (US) company no. 10525875 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
-    "notes": "Product: Remote Retrieval (laptop/device return service). The terms name \"Remote Retrieval LLC d/b/a RemoteRetrieval.com\" and choose Delaware law, so the LLC may be a Delaware company; the Yardley, PA address and +1 888 phone are in the site footer. The monday.com vendor account is named \"LogoDesignGuru.com Inc\"; no source found linking that company to Remote Retrieval, so the relationship (parent, former name or account owner) is unconfirmed. OpenCorporates wasn't reachable (browser-verification page on 2026-12-10), so no register was searched.",
+    "notes": "Product: Remote Retrieval (laptop/device return service). The terms name \"Remote Retrieval LLC d/b/a RemoteRetrieval.com\" and choose Delaware law, so the LLC may be a Delaware company; the Yardley, PA address and +1 888 phone are in the site footer. The monday.com vendor account is named \"LogoDesignGuru.com Inc\"; no source found linking that company to Remote Retrieval, so the relationship (parent, former name or account owner) is unconfirmed. OpenCorporates (searched 2026-12-10) shows REMOTE RETRIEVAL LLC as a Delaware LLC (10525875); a New Jersey foreign LLC of the same name (0451422615, Titusville) doesn't say which home company it belongs to, so it isn't recorded.",
     "lastVerified": "2026-12-10",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "vendorId": 100000268,
@@ -25012,13 +25169,26 @@
     "address": {
       "street": null,
       "city": null,
-      "region": null,
+      "region": "Ohio",
       "postalCode": null,
-      "country": null,
-      "countryCode": null
+      "country": "United States",
+      "countryCode": "US"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Ohio (US))",
+        "jurisdiction": "Ohio (US)",
+        "kind": "domestic",
+        "id": "4267332",
+        "name": "PEPWARE LLC",
+        "companyType": "DOMESTIC LIMITED LIABILITY COMPANY",
+        "status": "Active",
+        "registeredAgent": "SAMUEL BORICK",
+        "registeredAddress": null,
+        "url": "https://opencorporates.com/companies/us_oh/4267332"
+      }
+    ],
     "sources": [
       {
         "type": "website",
@@ -25043,12 +25213,18 @@
         "url": null,
         "id": "pepware.io",
         "label": "WHOIS pepware.io (registrant OH, US)"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/us_oh/4267332",
+        "id": "4267332",
+        "label": "Ohio (US) company no. 4267332 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
-    "notes": "The footer says Redpepper Apps is \"a division of Pepware LLC\" (parent site pepware.io, which returned no content). No address, people or governing law is published. Country not established: WHOIS for redpepperapps.com gives Toronto, Ontario, Canada, while pepware.io gives Ohio, US, and the LLC form suggests a US company; left null. A web search found only an unrelated PepWear, LLC (Cedar Hill, TX, apparel). OpenCorporates wasn't reachable (browser-verification page on 2026-12-10), so no register was searched.",
+    "notes": "The footer says Redpepper Apps is \"a division of Pepware LLC\" (parent site pepware.io, which returned no content). No address, people or governing law is published. Country not established: WHOIS for redpepperapps.com gives Toronto, Ontario, Canada, while pepware.io gives Ohio, US, and the LLC form suggests a US company; left null. A web search found only an unrelated PepWear, LLC (Cedar Hill, TX, apparel). OpenCorporates (searched 2026-12-10) has one PEPWARE LLC, an active Ohio LLC (4267332), which fits the Ohio WHOIS for pepware.io; the only other Pepware is a Dutch B.V.",
     "lastVerified": "2026-12-10",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "vendorId": 100000176,
@@ -25146,9 +25322,9 @@
       }
     ],
     "locationFlag": null,
-    "notes": "Product: Onro (courier/delivery management software). Legal name from the privacy policy (\"MB Onro Technologies\"; MB = mažoji bendrija, Lithuanian small partnership). HQ address from the contact page (\"Europe\") and the Atlassian Marketplace vendor profile (with postcode); phone +370 published. The UK \"Office 3977\" address in East Ham looks like a virtual-office/mailbox address. Companies House has no Onro Technologies company; ONRO UK LTD. (12218270, 12 New Fetter Lane, directors resident in the UAE) is not linked to Onro and was not used. A Product Hunt profile (unverified) lists Hojat Delfan as co-founder; not used as contact. The Lithuanian Register of Legal Entities is not covered by registers.js and OpenCorporates wasn't reachable, so the company code is unconfirmed.",
+    "notes": "Product: Onro (courier/delivery management software). Legal name from the privacy policy (\"MB Onro Technologies\"; MB = mažoji bendrija, Lithuanian small partnership). HQ address from the contact page (\"Europe\") and the Atlassian Marketplace vendor profile (with postcode); phone +370 published. The UK \"Office 3977\" address in East Ham looks like a virtual-office/mailbox address. Companies House has no Onro Technologies company; ONRO UK LTD. (12218270, 12 New Fetter Lane, directors resident in the UAE) is not linked to Onro and was not used. A Product Hunt profile (unverified) lists Hojat Delfan as co-founder; not used as contact. OpenCorporates (searched 2026-12-10) has no Lithuanian company of this name, so the company code is unconfirmed; Registrų centras would confirm it.",
     "lastVerified": "2026-12-10",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "vendorId": 100000269,
@@ -25324,9 +25500,9 @@
       }
     ],
     "locationFlag": null,
-    "notes": "The terms and privacy policy name Oomol Studio Limited (\"Service Provider\") with its registered address at 26 Harbour Road, Wan Chai, Hong Kong; the terms are governed by Hong Kong law. The About page names the CEO by first name only (Shaun) and calls the team globally distributed and remote. No company number is published. OpenCorporates wasn't reachable (browser verification), so the Hong Kong registration wasn't checked; a human could check the Hong Kong Companies Registry (ICRIS).",
+    "notes": "The terms and privacy policy name Oomol Studio Limited (\"Service Provider\") with its registered address at 26 Harbour Road, Wan Chai, Hong Kong; the terms are governed by Hong Kong law. The About page names the CEO by first name only (Shaun) and calls the team globally distributed and remote. No company number is published. OpenCorporates (searched 2026-12-10) has no Hong Kong company of this name; a human could check the Hong Kong Companies Registry (ICRIS).",
     "lastVerified": "2026-12-10",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "vendorId": 100000227,
@@ -25356,9 +25532,9 @@
       }
     ],
     "locationFlag": null,
-    "notes": "Its website matchflowhq.com does not resolve (no DNS records). The domain was registered on 2026-03-26 through Porkbun and shows no public registrant. The marketplace account name says \"MatchFlow, LLC\", but no source confirms that entity or its state, so legalName is null. A web search found nothing about the company. OpenCorporates wasn't reachable (browser verification), so no US register was searched.",
+    "notes": "Its website matchflowhq.com does not resolve (no DNS records). The domain was registered on 2026-03-26 through Porkbun and shows no public registrant. The marketplace account name says \"MatchFlow, LLC\", but no source confirms that entity or its state, so legalName is null. A web search found nothing about the company. OpenCorporates (searched 2026-12-10) has no MatchFlow, LLC, only unrelated MatchFlow Media LLC (California) and MatchFlow Soccer LLC (Georgia).",
     "lastVerified": "2026-12-10",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "vendorId": 100000220,
@@ -25422,7 +25598,20 @@
       "countryCode": "US"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Delaware (US))",
+        "jurisdiction": "Delaware (US)",
+        "kind": "domestic",
+        "id": "6068566",
+        "name": "CELONIS, INC.",
+        "companyType": "Corporation",
+        "status": null,
+        "registeredAgent": "INCORPORATING SERVICES, LTD",
+        "registeredAddress": null,
+        "url": "https://opencorporates.com/companies/us_de/6068566"
+      }
+    ],
     "sources": [
       {
         "type": "website",
@@ -25441,11 +25630,17 @@
         "url": "https://www.unternehmensregister.de/en/search/register-information?companyEuid=DED2601V.HRB225439",
         "id": "HRB 225439",
         "label": "Celonis SE, HRB 225439 (Amtsgericht München)"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/us_de/6068566",
+        "id": "6068566",
+        "label": "Delaware (US) company no. 6068566 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
-    "notes": "Make (formerly Integromat) is part of Celonis. Make's privacy notice names Celonis Inc. (One World Trade Center, 87th Floor, New York, NY 10007) as controller, \"and/or the Celonis subsidiary\" responsible, and refers to Celonis SE as headquarters. The terms page footer reads \"© 2026 Celonis, Inc.\" The contracting entity is in the Master Services Agreement, which wasn't read. Celonis SE is registered in Munich (HRB 225439). The Czech register (ARES) also lists Celonis s.r.o. (IČO 29152861, Menclova 2538/2, Praha 8), but no source links it to Make, so it isn't recorded. The vendor account uses a personal make.com email; no contact is named. OpenCorporates wasn't reachable (browser verification), so Celonis Inc.'s US registration wasn't checked.",
+    "notes": "Make (formerly Integromat) is part of Celonis. Make's privacy notice names Celonis Inc. (One World Trade Center, 87th Floor, New York, NY 10007) as controller, \"and/or the Celonis subsidiary\" responsible, and refers to Celonis SE as headquarters. The terms page footer reads \"© 2026 Celonis, Inc.\" The contracting entity is in the Master Services Agreement, which wasn't read. Celonis SE is registered in Munich (HRB 225439). The Czech register (ARES) also lists Celonis s.r.o. (IČO 29152861, Menclova 2538/2, Praha 8), but no source links it to Make, so it isn't recorded. The vendor account uses a personal make.com email; no contact is named. OpenCorporates (searched 2026-12-10) shows CELONIS, INC. as a Delaware corporation (6068566); its foreign branches in other states weren't recorded.",
     "lastVerified": "2026-12-10",
-    "registrationsCheckedAt": null
+    "registrationsCheckedAt": "2026-12-10"
   }
 ]
