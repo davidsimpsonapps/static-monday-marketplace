@@ -17802,5 +17802,654 @@
     "notes": "Same company as the partner \"Ignition Consulting Group\" (same website and brand); details copied from its partner entry, researched 2026-12-08. Vendor contact email chris@ignitioncg.com.au.",
     "lastVerified": "2026-12-08",
     "registrationsCheckedAt": "2026-10-06"
+  },
+  {
+    "vendorId": 100000109,
+    "name": "Sampark Inc",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": "Sampark Inc.",
+    "contactName": "Soham Ganatra",
+    "contactTitle": "Co-Founder & CEO",
+    "alternativeContacts": [
+      {
+        "contactName": "Karan Vaidya",
+        "contactTitle": "Co-Founder"
+      }
+    ],
+    "address": {
+      "street": null,
+      "city": "San Francisco",
+      "region": "California",
+      "postalCode": null,
+      "country": "United States",
+      "countryCode": "US"
+    },
+    "alternativeAddresses": [
+      {
+        "label": "Office",
+        "street": null,
+        "city": "Bengaluru",
+        "region": "Karnataka",
+        "postalCode": null,
+        "country": "India",
+        "countryCode": "IN"
+      }
+    ],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Delaware (US))",
+        "jurisdiction": "Delaware (US)",
+        "kind": "domestic",
+        "id": "7417658",
+        "name": "SAMPARK INC.",
+        "companyType": "Domestic Corporation",
+        "status": null,
+        "registeredAgent": "REGISTERED AGENT SOLUTIONS, INC",
+        "registeredAddress": "Kent, DE, United States",
+        "url": "https://opencorporates.com/companies/us_de/7417658"
+      },
+      {
+        "register": "OpenCorporates (California (US))",
+        "jurisdiction": "California (US)",
+        "kind": "foreign",
+        "id": "6552682",
+        "name": "Sampark Inc.",
+        "companyType": "Stock Corporation - Out of State - Stock",
+        "status": "Active",
+        "registeredAgent": "UNIVERSAL REGISTERED AGENTS, INC",
+        "registeredAddress": "838 WALKER RD, SUITE 21-2, DOVER, 19904, DE, United States",
+        "url": "https://opencorporates.com/companies/us_ca/6552682"
+      },
+      {
+        "register": "OpenCorporates (Washington (US))",
+        "jurisdiction": "Washington (US)",
+        "kind": "foreign",
+        "id": "606107322",
+        "name": "SAMPARK INC.",
+        "companyType": "FOREIGN PROFIT CORPORATION",
+        "status": "Active",
+        "registeredAgent": "NORTHWEST REGISTERED AGENT, LLC",
+        "registeredAddress": "522 W RIVERSIDE AVE STE N, SPOKANE, 99201, WA, UNITED STATES",
+        "url": "https://opencorporates.com/companies/us_wa/606107322"
+      }
+    ],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://composio.dev/"
+      },
+      {
+        "type": "legal",
+        "url": "https://composio.dev/privacy"
+      },
+      {
+        "type": "press",
+        "url": "https://india.entrepreneur.com/news-and-trends/composio-raises-usd-25-mn-from-lightspeed-to-advance/494938"
+      },
+      {
+        "type": "linkedin",
+        "url": "https://linkedin.com/company/composio-dev"
+      },
+      {
+        "type": "directory",
+        "url": "https://www.cbinsights.com/company/composio/people"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/us_de/7417658",
+        "id": "7417658",
+        "label": "Delaware (US) company no. 7417658 (OpenCorporates)"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "Brand: Composio (composio.dev). The privacy policy names Sampark Inc as the operator. Entrepreneur India (funding round with Lightspeed) says Composio operates out of San Francisco and Bengaluru and names Soham Ganatra as co-founder and CEO and Karan Vaidya as co-founder; no street address is published, so HQ city is from press/directories (one directory gives 970 Hayes Street, San Francisco, unconfirmed). Delaware corporation SAMPARK INC. 7417658 is the only same-name Delaware registration and its California and Washington foreign registrations are both 'Branch of SAMPARK INC. (Delaware (US))'; the California branch fits the SF base. Commercial registered agents only, but the company has a real SF presence per press, so no offshore flag; the Bengaluru team is an office, not a hidden HQ.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": "2026-12-10"
+  },
+  {
+    "vendorId": 100000053,
+    "name": "Toolution Studio",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": "TOOLUTION AI LTD",
+    "contactName": "Peng Cheng",
+    "contactTitle": "Founder & CEO",
+    "alternativeContacts": [],
+    "address": {
+      "street": null,
+      "city": null,
+      "region": null,
+      "postalCode": null,
+      "country": "China",
+      "countryCode": "CN"
+    },
+    "alternativeAddresses": [
+      {
+        "label": "UK registered office (virtual office)",
+        "street": "71-75 Shelton Street, Covent Garden",
+        "city": "London",
+        "region": null,
+        "postalCode": "WC2H 9JQ",
+        "country": "United Kingdom",
+        "countryCode": "GB"
+      }
+    ],
+    "registrations": [
+      {
+        "register": "Companies House",
+        "jurisdiction": "Companies House",
+        "kind": "domestic",
+        "id": "16630949",
+        "name": "TOOLUTION AI LTD",
+        "companyType": null,
+        "status": "Active",
+        "registeredAgent": null,
+        "registeredAddress": "71-75 Shelton Street, Covent Garden, London, United Kingdom, WC2H 9JQ",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/16630949"
+      }
+    ],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://toolution.ai/"
+      },
+      {
+        "type": "about",
+        "url": "https://toolution.ai/about"
+      },
+      {
+        "type": "legal",
+        "url": "https://toolution.ai/privacy-policy"
+      },
+      {
+        "type": "legal",
+        "url": "https://toolution.ai/terms-of-service"
+      },
+      {
+        "type": "companies-house",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/16630949",
+        "id": "16630949"
+      }
+    ],
+    "locationFlag": "offshore-moved",
+    "notes": "Offshore company with a UK address: TOOLUTION AI LTD (Companies House 16630949, Active) is registered at 71-75 Shelton Street, Covent Garden, London WC2H 9JQ, a well-known virtual-office/registered-office service address and the only address the site publishes, while its sole director and PSC (Cheng Peng, also secretary) is resident in China with Chinese nationality. Address moved to China (no city known); the London address kept as the UK registered office. Brand: Toolution Studio / toolution.ai; the site's about/privacy/terms pages name Peng Cheng as founder and CEO.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": "2026-12-10"
+  },
+  {
+    "vendorId": 100000295,
+    "name": "draw.io Ltd",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": "draw.io Ltd",
+    "contactName": "David Benson",
+    "contactTitle": "Director",
+    "alternativeContacts": [
+      {
+        "contactName": "Alyssa Joanne Benson",
+        "contactTitle": "Director"
+      }
+    ],
+    "address": {
+      "street": "Artisans' House, 7 Queensbridge",
+      "city": "Northampton",
+      "region": "Northamptonshire",
+      "postalCode": "NN4 7BF",
+      "country": "United Kingdom",
+      "countryCode": "GB"
+    },
+    "alternativeAddresses": [],
+    "registrations": [
+      {
+        "register": "Companies House",
+        "jurisdiction": "Companies House",
+        "kind": "domestic",
+        "id": "04051179",
+        "name": "DRAW.IO LTD",
+        "companyType": null,
+        "status": "Active",
+        "registeredAgent": null,
+        "registeredAddress": "Artisans' House, 7 Queensbridge, Northampton, Northamptonshire, NN4 7BF",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/04051179"
+      }
+    ],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://www.drawio.com/"
+      },
+      {
+        "type": "about",
+        "url": "https://www.drawio.com/docs/about/"
+      },
+      {
+        "type": "legal",
+        "url": "https://www.drawio.com/trust/terms-of-use/"
+      },
+      {
+        "type": "legal",
+        "url": "https://www.drawio.com/trust/"
+      },
+      {
+        "type": "companies-house",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/04051179",
+        "id": "04051179"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "draw.io's terms and about pages say draw.io Ltd is registered in England and Wales, company no. 04051179, registered office Artisans' House, 7 Queensbridge, Northampton NN4 7BF. Companies House: DRAW.IO LTD, Active, same office; directors David Benson (also secretary) and Alyssa Joanne Benson, both resident in the UK, British; PSC resident in the UK. The terms note the Confluence/Jira apps are distributed by Seibert Group GmbH.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": "2026-12-10"
+  },
+  {
+    "vendorId": 100000067,
+    "name": "Anchor",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": "Anchor Group, Inc.",
+    "contactName": "Rom Lakritz",
+    "contactTitle": "Co-Founder & CEO",
+    "alternativeContacts": [
+      {
+        "contactName": "Omry Man",
+        "contactTitle": "Co-Founder & CRO"
+      },
+      {
+        "contactName": "Leeor Aharon",
+        "contactTitle": "Co-Founder & CTO"
+      }
+    ],
+    "address": {
+      "street": "1216 Broadway, 2nd Floor",
+      "city": "New York",
+      "region": "NY",
+      "postalCode": "10001",
+      "country": "United States",
+      "countryCode": "US"
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://www.sayanchor.com/"
+      },
+      {
+        "type": "about",
+        "url": "https://www.sayanchor.com/about"
+      },
+      {
+        "type": "legal",
+        "url": "https://www.sayanchor.com/terms-of-service"
+      },
+      {
+        "type": "legal",
+        "url": "https://www.sayanchor.com/privacy-policy"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "Terms of service name ANCHOR GROUP, INC. ('Anchor Group, Inc., operating as Anchor'), governed by Delaware law. The site footer/about give 1216 Broadway, 2nd Floor, New York, NY 10001 (a real office address, not a known registered-agent address) and list the three co-founders. OpenCorporates (searched 2026-12-10) has two Delaware corporations named ANCHOR GROUP INC: 7883311 (Domestic Corporation, agent AGENTS AND CORPORATIONS, INC, New Castle) and 2249819 (Corporation, agent THE CORPORATION TRUST COMPANY; an old low number); nothing on the site picks one, and no New York foreign registration named Anchor Group, Inc. was found, so registrations are left empty (ambiguous). Team location outside the US was not checked beyond the site; no offshore evidence found.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": "2026-12-10"
+  },
+  {
+    "vendorId": 10000229,
+    "name": "Cloud Analogy CRM Specialist Limited",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": "Cloud Analogy CRM Specialist Limited",
+    "contactName": "Ajay Dubedi",
+    "contactTitle": "CEO",
+    "alternativeContacts": [
+      {
+        "contactName": "Arjun Nagulapally",
+        "contactTitle": "Nominee Director"
+      },
+      {
+        "contactName": "Sandeep Kumar Sharma",
+        "contactTitle": "Nominee Director"
+      }
+    ],
+    "address": {
+      "street": "3rd Floor, Gopal Das Bhawan, 28 Barakhamba Road, Connaught Place",
+      "city": "New Delhi",
+      "region": "Delhi",
+      "postalCode": "110001",
+      "country": "India",
+      "countryCode": "IN"
+    },
+    "alternativeAddresses": [
+      {
+        "label": "Noida office",
+        "street": "14th & 15th Floor, Bhutani Alphathum, Tower A, Plot No. 1, Sector 90",
+        "city": "Noida",
+        "region": "Uttar Pradesh",
+        "postalCode": "201305",
+        "country": "India",
+        "countryCode": "IN"
+      },
+      {
+        "label": "Gurugram office",
+        "street": "2nd Floor, Institutional Area, Sector 32",
+        "city": "Gurugram",
+        "region": "Haryana",
+        "postalCode": "122001",
+        "country": "India",
+        "countryCode": "IN"
+      },
+      {
+        "label": "US office",
+        "street": "1325 Fourth Avenue, Suite 940",
+        "city": "Seattle",
+        "region": "WA",
+        "postalCode": "98101",
+        "country": "United States",
+        "countryCode": "US"
+      },
+      {
+        "label": "Australia office",
+        "street": "Suite 106, 377 Kent Street, Seabridge House",
+        "city": "Sydney",
+        "region": "NSW",
+        "postalCode": "2000",
+        "country": "Australia",
+        "countryCode": "AU"
+      },
+      {
+        "label": "Singapore office",
+        "street": "77 High Street #03-10, High Street Plaza",
+        "city": "Singapore",
+        "region": null,
+        "postalCode": "179433",
+        "country": "Singapore",
+        "countryCode": "SG"
+      }
+    ],
+    "registrations": [
+      {
+        "register": "MCA company master data (via Falconebiz)",
+        "jurisdiction": "India",
+        "kind": "domestic",
+        "id": "U74999DC2021PLC473576",
+        "name": "CLOUD ANALOGY CRM SPECIALIST LIMITED",
+        "companyType": "Public, Company limited by Shares",
+        "status": "Active",
+        "registeredAgent": null,
+        "registeredAddress": "3rd Floor, Gopal Das Bhawan, 28 Barakhamba Road, Connaught Place, New Delhi, Central Delhi, Delhi, India 110001",
+        "url": "https://www.falconebiz.com/company/CLOUD-ANALOGY-CRM-SPECIALIST-LIMITED-U74999DC2021PLC473576"
+      }
+    ],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://www.cloudanalogy.com/"
+      },
+      {
+        "type": "contact",
+        "url": "https://www.cloudanalogy.com/contact/"
+      },
+      {
+        "type": "about",
+        "url": "https://www.cloudanalogy.com/team/"
+      },
+      {
+        "type": "business-register",
+        "url": "https://www.falconebiz.com/company/CLOUD-ANALOGY-CRM-SPECIALIST-LIMITED-U74999DC2021PLC473576",
+        "id": "U74999DC2021PLC473576",
+        "label": "CIN U74999DC2021PLC473576 (MCA via Falconebiz)"
+      },
+      {
+        "type": "companies-house",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/15772522",
+        "id": "15772522",
+        "label": "CLOUD ANALOGY CRM SPECIALIST LTD (UK, dissolved)"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "MCA master data (via Falconebiz): CLOUD ANALOGY CRM SPECIALIST LIMITED, CIN U74999DC2021PLC473576, Active, public company limited by shares, registered office 3rd Floor, Gopal Das Bhawan, 28 Barakhamba Road, Connaught Place, New Delhi 110001 — the same Delhi address the site lists. Directors: Ajay Kumar Dubedi, plus nominee directors Arjun Nagulapally and Sandeep Kumar Sharma. The team page names Ajay Dubedi as CEO. Contact page also lists Noida, Gurugram, Seattle, Sydney and Singapore offices (UK and Canada headings without addresses in the scraped text) and phones +1, +44, +61, +91. A UK company CLOUD ANALOGY CRM SPECIALIST LTD (15772522, director Ritu Pandey, resident UK) is dissolved; link to the Indian company not confirmed. An unrelated dissolved CLOUD ANALOGY LIMITED (11977708) also exists.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": "2026-12-10"
+  },
+  {
+    "vendorId": 100000116,
+    "name": "Caleidos",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": "Caleidos Media S.A.C.",
+    "contactName": "María Laura Márquez",
+    "contactTitle": "CEO",
+    "alternativeContacts": [
+      {
+        "contactName": "María Claudia Márquez",
+        "contactTitle": "CTO and Co-Founder"
+      }
+    ],
+    "phones": [
+      {
+        "number": "+51 1 643 3046",
+        "label": "Office"
+      }
+    ],
+    "address": {
+      "street": "Av. Antonio Miró Quesada 425, Oficina 303",
+      "city": "Magdalena del Mar, Lima",
+      "region": "Lima",
+      "postalCode": null,
+      "country": "Peru",
+      "countryCode": "PE"
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://caleidos.pe/"
+      },
+      {
+        "type": "legal",
+        "url": "https://caleidos.pe/politica-privacidad"
+      },
+      {
+        "type": "website",
+        "url": "https://kpicolorcard.caleidos.pe/"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "Vendor website is the KPI Color Card product subdomain of caleidos.pe (support email soporte@caleidos.pe); the product subdomain failed TLS so details come from caleidos.pe. Legal name, address, phone and people are from the caleidos.pe footer/privacy policy and about section (CEO and CTO are co-founders, 2013). RUC not published on the site; not checked in SUNAT. OpenCorporates (searched 2026-12-10) has no Peruvian Caleidos entity (no Peru coverage).",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": "2026-12-10"
+  },
+  {
+    "vendorId": 100000075,
+    "name": "Otomo Solutions",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": null,
+    "contactName": null,
+    "contactTitle": null,
+    "alternativeContacts": [],
+    "address": {
+      "street": null,
+      "city": null,
+      "region": null,
+      "postalCode": null,
+      "country": "Austria",
+      "countryCode": "AT"
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://otomosolutions.com/"
+      },
+      {
+        "type": "legal",
+        "url": "https://otomosolutions.com/terms-of-service-json-export/"
+      },
+      {
+        "type": "legal",
+        "url": "https://otomosolutions.com/privacy-policy-json-export/"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "Country inferred only from the governing-law clause of the JSON Export app terms (laws of Austria, courts in Vienna); low confidence. The site (WordPress Neve template) publishes no legal entity, address or people, and the terms still contain a '[Company Name]' placeholder. OpenCorporates (2026-12-10) has OTOMO SOLUTIONS LLC, Delaware (US) no. 4527338 (agent The Corporation Trust Company), but nothing links it to this vendor and the Delaware number predates the 2025 vendor account by many years, so it was not recorded. No Austrian match on OpenCorporates; the Austrian Firmenbuch was not checked. WHOIS shows nothing public. The homepage contained text addressed to automated readers; it was ignored.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": "2026-12-10"
+  },
+  {
+    "vendorId": 100000131,
+    "name": "Asplund Software AB",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": "Asplund Software AB",
+    "contactName": null,
+    "contactTitle": null,
+    "alternativeContacts": [],
+    "address": {
+      "street": "Infanterigatan 19",
+      "city": "Solna",
+      "region": "Stockholm",
+      "postalCode": "171 59",
+      "country": "Sweden",
+      "countryCode": "SE"
+    },
+    "alternativeAddresses": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Sweden)",
+        "jurisdiction": "Sweden",
+        "kind": "domestic",
+        "id": "559429-9108",
+        "name": "Asplund Software AB",
+        "companyType": "Aktiebolag",
+        "status": "Registrerad",
+        "registeredAgent": null,
+        "registeredAddress": "Infanterigatan 19, 1604, SOLNA, 17159, Sweden",
+        "url": "https://opencorporates.com/companies/se/559429-9108"
+      }
+    ],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://asplundsoftware.com/"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/se/559429-9108",
+        "id": "559429-9108",
+        "label": "Sweden org.nr 559429-9108 (OpenCorporates)"
+      },
+      {
+        "type": "directory",
+        "url": "https://www.bolagsfakta.se/5594299108-Asplund_Software_AB"
+      },
+      {
+        "type": "whois",
+        "url": null,
+        "id": "asplundsoftware.com",
+        "label": "WHOIS asplundsoftware.com: registrant Asplund Software AB, SE"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "Stockholm-based software consultancy; the website names the legal entity and org.nr 559429-9108 and introduces Brad Parham (full-stack developer) as the person behind it. Bolagsfakta (seen via search results; page itself returned 403) lists Bradley Parham as board member, and the company took over his former sole proprietorship in 2023; contactTitle 'Board member' rests on that. Registered address from OpenCorporates (Solna municipality); '1604' in the OC address appears to be a flat number. Bolagsverket itself not checked.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": "2026-12-10"
+  },
+  {
+    "vendorId": 10000105,
+    "name": "Asal Tech",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": null,
+    "contactName": null,
+    "contactTitle": null,
+    "alternativeContacts": [],
+    "address": {
+      "street": null,
+      "city": "Ramallah",
+      "region": null,
+      "postalCode": null,
+      "country": "Palestine",
+      "countryCode": "PS"
+    },
+    "alternativeAddresses": [
+      {
+        "label": "Jordan office (job locations)",
+        "street": null,
+        "city": "Amman",
+        "region": null,
+        "postalCode": null,
+        "country": "Jordan",
+        "countryCode": "JO"
+      }
+    ],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://careers.asaltech.com/"
+      },
+      {
+        "type": "linkedin",
+        "url": "https://www.linkedin.com/company/asaltech/"
+      },
+      {
+        "type": "directory",
+        "url": "https://www.chemeurope.com/en/companies/18521/asal-technologies.html"
+      },
+      {
+        "type": "whois",
+        "url": null,
+        "id": "asaltech.com",
+        "label": "WHOIS asaltech.com: registrant city Ramallah"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "ASAL Technologies, a software/IT outsourcing company founded c. 2000. Vendor website is the careers site (Recruitee), which lists jobs in Rawabi/Ramallah/Nablus/Hebron/Gaza (Palestine) and Amman/Irbid/Zarqa (Jordan). Directories place HQ in Ramallah (Hitteen St, Al-Najma Bldg) or Rawabi; WHOIS registrant city Ramallah (country field 'IL'). Main site asaltech.com has a broken TLS certificate and was not read, so no legal entity name; OpenCorporates (2026-12-10) has no 'ASAL Technologies' match; Palestinian registry not checked. CB Insights lists Tel Aviv, which conflicts with all other sources.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": "2026-12-10"
+  },
+  {
+    "vendorId": 100000069,
+    "name": "67 talents",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": null,
+    "contactName": null,
+    "contactTitle": null,
+    "alternativeContacts": [],
+    "address": {
+      "street": "ul. Wesoła 25A",
+      "city": "Michałowice-Wieś",
+      "region": "Mazowieckie",
+      "postalCode": "05-816",
+      "country": "Poland",
+      "countryCode": "PL"
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://www.67talents.com/"
+      },
+      {
+        "type": "marketplace",
+        "url": "https://marketplace.atlassian.com/vendors/1222630/67-talents",
+        "label": "Atlassian Marketplace vendor profile"
+      },
+      {
+        "type": "whois",
+        "url": null,
+        "id": "67talents.com",
+        "label": "WHOIS 67talents.com: registrant country PL"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "Address from the vendor's Atlassian Marketplace profile (also sells Jira apps); WHOIS registrant country PL agrees. Website shows only the brand ('© 2026 67 talents') and links to terms/privacy on Confluence, which could not be read. No legal entity found: OpenCorporates (2026-12-10) has no '67 talents' in Poland and web search found no KRS entry, so it may be a sole proprietorship (CEIDG) - not checked. No named people published.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": "2026-12-10"
   }
 ]
