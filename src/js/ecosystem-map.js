@@ -1,4 +1,4 @@
-// Bubble map of businesses by country on /ecosystem/.
+// Bubble map of businesses, or their app installs, by country on /ecosystem/.
 //
 // Expects d3-array, d3-geo and topojson-client (UMD builds, loaded by the
 // page) and the data in <script type="application/json" id="ecosystem-map-data">.
@@ -15,10 +15,21 @@
   const HEIGHT = 470;
   const MAX_RADIUS = 30;
   const SVG_NS = "http://www.w3.org/2000/svg";
+  const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
 
-  // One size scale across all three views, so switching views compares like with like.
-  const maxCount = Math.max(1, ...Object.values(data.views).flatMap((v) => v.countries.map((c) => c.businesses)));
-  const radius = (n) => Math.max(3, MAX_RADIUS * Math.sqrt(n / maxCount));
+  // Bubbles can be sized by the number of businesses or by the installs of
+  // their apps. One size scale per measure across all views, so switching
+  // views compares like with like.
+  const MEASURES = {
+    businesses: { unit: (n) => plural(n, "business", "businesses"), format: (n) => String(n) },
+    installs: { unit: (n) => `${n.toLocaleString()} installs`, format: (n) => compact.format(n) },
+  };
+  const compact = new Intl.NumberFormat("en", { notation: "compact", maximumFractionDigits: 1 });
+  const maxOf = (m) => Math.max(1, ...Object.values(data.views).flatMap((v) => v.countries.map((c) => c[m])));
+  const maxCount = { businesses: maxOf("businesses"), installs: maxOf("installs") };
+  const radius = (n, m) => Math.max(3, MAX_RADIUS * Math.sqrt(n / maxCount[m]));
+  let measure = "businesses";
+  let currentView = data.initial;
 
   const projection = d3.geoNaturalEarth1().fitExtent([[4, 4], [WIDTH - 4, HEIGHT - 4]], { type: "Sphere" });
   const geoPath = d3.geoPath(projection);
@@ -42,7 +53,6 @@
   root.querySelector("[data-map-canvas]").appendChild(svg);
 
   const tooltip = root.querySelector("[data-map-tooltip]");
-  const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
 
   function showTooltip(event, c) {
     const lines = [
@@ -64,11 +74,12 @@
   const hideTooltip = () => (tooltip.hidden = true);
 
   function draw(viewKey) {
+    currentView = viewKey;
     const view = data.views[viewKey];
-    title.textContent = `${view.label}: businesses by country`;
+    title.textContent = `${view.label}: ${measure === "installs" ? "app installs" : "businesses"} by country`;
     bubbles.replaceChildren();
     // Largest first, so small bubbles sit on top and stay hoverable.
-    const placed = view.countries.filter((c) => c.latlng).sort((a, b) => b.businesses - a.businesses);
+    const placed = view.countries.filter((c) => c.latlng && c[measure] > 0).sort((a, b) => b[measure] - a[measure]);
     for (const c of placed) {
       const [x, y] = projection([c.latlng[1], c.latlng[0]]);
       const circle = el(
@@ -76,13 +87,13 @@
         {
           cx: x.toFixed(1),
           cy: y.toFixed(1),
-          r: radius(c.businesses).toFixed(1),
+          r: radius(c[measure], measure).toFixed(1),
           fill: ACCENT,
           "fill-opacity": "0.75",
           stroke: "#fff",
           "stroke-width": "1.5",
           tabindex: "0",
-          "aria-label": `${c.name}: ${plural(c.businesses, "business", "businesses")}`,
+          "aria-label": `${c.name}: ${MEASURES[measure].unit(c[measure])}`,
         },
         bubbles,
       );
@@ -114,27 +125,48 @@
     root.querySelectorAll("[data-map-note]").forEach((note) => {
       note.hidden = note.dataset.mapNote !== viewKey;
     });
+    drawLegend();
+    root.querySelectorAll("[data-map-caption]").forEach((p) => {
+      p.hidden = p.dataset.mapCaption !== measure;
+    });
   }
 
-  // Size legend.
+  // Size legend for the current measure.
   const legend = root.querySelector("[data-map-legend]");
-  if (legend) {
-    const steps = [1, Math.round(maxCount / 4), maxCount].filter((n, i, a) => n > 0 && a.indexOf(n) === i);
+  function drawLegend() {
+    if (!legend) return;
+    const max = maxCount[measure];
+    const low = measure === "installs" ? Math.round(max / 100) : 1;
+    const steps = [low, Math.round(max / 4), max].filter((n, i, a) => n > 0 && a.indexOf(n) === i);
     const lsvg = el("svg", { width: 2 * MAX_RADIUS * steps.length + 40, height: 2 * MAX_RADIUS + 18, "aria-hidden": "true" });
-    let x = 4;
+    let x = 16;
     for (const n of steps) {
-      const r = radius(n);
+      const r = radius(n, measure);
       el("circle", { cx: x + r, cy: 2 * MAX_RADIUS - r, r, fill: ACCENT, "fill-opacity": "0.75", stroke: "#fff", "stroke-width": 1.5 }, lsvg);
       const label = el("text", { x: x + r, y: 2 * MAX_RADIUS + 14, "text-anchor": "middle", "font-size": 11, fill: "#4b5563" }, lsvg);
-      label.textContent = n;
+      label.textContent = MEASURES[measure].format(n);
       x += 2 * r + 24;
     }
-    legend.appendChild(lsvg);
+    legend.replaceChildren(lsvg);
   }
 
   root.querySelectorAll("[data-map-view]").forEach((button) =>
     button.addEventListener("click", () => draw(button.dataset.mapView)),
   );
+  // Businesses / app installs switch below the map.
+  const measureSwitch = root.querySelector("[data-map-measure-switch]");
+  if (measureSwitch) {
+    const knob = measureSwitch.querySelector("[data-map-measure-knob]");
+    measureSwitch.addEventListener("click", () => {
+      measure = measure === "installs" ? "businesses" : "installs";
+      const on = measure === "installs";
+      measureSwitch.setAttribute("aria-checked", String(on));
+      measureSwitch.style.backgroundColor = on ? ACCENT : "";
+      knob.classList.toggle("translate-x-0.5", !on);
+      knob.classList.toggle("translate-x-[18px]", on);
+      draw(currentView);
+    });
+  }
 
   fetch(data.atlasUrl)
     .then((res) => res.json())

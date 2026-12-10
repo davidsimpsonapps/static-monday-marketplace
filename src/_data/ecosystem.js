@@ -184,7 +184,11 @@ module.exports = async function () {
       const latlng = Array.isArray(info?.latlng) && info.latlng.length === 2 ? info.latlng : EXTRA_LATLNG[code] || null;
       return { name, latlng };
     };
-    const byCountry = (key) => {
+    // The partner and vendor profile views count listings (a business can
+    // hold several), against the number of partner or vendor listings; the
+    // other views count businesses against all businesses.
+    const byCountry = (key, noun = "businesses") => {
+      const perListing = Boolean(derived[0]?.listingCountries?.[key]);
       const rows = new Map();
       for (const c of derived) {
         const code = c.countries[key];
@@ -200,12 +204,14 @@ module.exports = async function () {
       }
       const list = [...rows.values()].sort((a, b) => b.businesses - a.businesses || a.name.localeCompare(b.name));
       const located = list.reduce((s, r) => s + r.businesses, 0);
-      return { located, unknown: total - located, countries: list };
+      const known = perListing ? derived.reduce((s, c) => s + c.listingCountries[key].known, 0) : located;
+      const eligible = perListing ? derived.reduce((s, c) => s + c.listingCountries[key].total, 0) : total;
+      return { located, known, eligible, noun, unknown: eligible - known, countries: list };
     };
     const geography = {
       operational: { label: "Where they operate", ...byCountry("operational") },
-      declared: { label: "Country on the partner profile", ...byCountry("declared") },
-      vendorProfile: { label: "Country on the vendor profile", ...byCountry("vendorProfile") },
+      declared: { label: "Country on the partner profile", ...byCountry("declared", "partners") },
+      vendorProfile: { label: "Country on the vendor profile", ...byCountry("vendorProfile", "vendors") },
       registered: { label: "Where the company is registered", ...byCountry("registered") },
     };
 

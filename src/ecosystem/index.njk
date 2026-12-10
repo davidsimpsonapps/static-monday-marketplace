@@ -111,14 +111,14 @@ permalink: /ecosystem/
     <div class="flex flex-wrap gap-2 mb-2 text-sm" role="group" aria-label="Location shown on the map">
       {% for key, view in e.geography %}
         <button type="button" data-map-view="{{ key }}" aria-pressed="false"
-                class="inline-flex items-center gap-1 rounded-full border border-gray-200 bg-white px-3 py-1.5 text-gray-700 transition">{{ view.label }} <span class="opacity-70">({{ view.located }})</span></button>
+                class="inline-flex items-center gap-1 rounded-full border border-gray-200 bg-white px-3 py-1.5 text-gray-700 transition">{{ view.label }} <span class="opacity-70">({{ view.known }})</span></button>
       {% endfor %}
     </div>
     {% for key, view in e.geography %}
-      {% set known = (100 * view.located / s.businesses) %}
+      {% set known = (100 * view.known / view.eligible) %}
       <div data-map-note="{{ key }}" {{ "hidden" if not loop.first }} class="mb-3 text-sm text-gray-600">
         <div class="flex items-center gap-3">
-          <span class="whitespace-nowrap"><b class="text-gray-900">Known for {{ view.located }} of {{ s.businesses }}</b> businesses ({{ known | percent(0) }}%)</span>
+          <span class="whitespace-nowrap"><b class="text-gray-900">Known for {{ view.known }} of {{ view.eligible }}</b> {{ view.noun }} ({{ known | percent(0) }}%)</span>
           <div class="flex-1 max-w-xs h-1.5 rounded-full bg-gray-100" aria-hidden="true"><div class="h-1.5 rounded-full" style="width: {{ known }}%; background: {{ accent }};"></div></div>
         </div>
         <p class="my-1">
@@ -126,16 +126,27 @@ permalink: /ecosystem/
           {% if key == "vendorProfile" %}The country on the vendor's page on this site, from its researched company address, so only researched app developers are included.{% endif %}
           {% if key == "registered" %}Only businesses with a live company registration we have matched are included. This is a research sample, not a census of where the ecosystem is incorporated.{% endif %}
           {% if key == "operational" %}Based on the address evidence gathered for researched businesses; most unresearched vendors aren't included yet.{% endif %}
-          The other {{ s.businesses - view.located }} businesses are left off the map and the table.
+          {% if view.unknown %}The other {{ view.unknown }} {{ view.noun }} are left off the map and the table.{% endif %}
         </p>
       </div>
     {% endfor %}
     <div data-map-canvas></div>
     <div data-map-tooltip hidden
          class="absolute z-10 pointer-events-none bg-white border border-gray-200 shadow rounded px-2 py-1 text-xs leading-5"></div>
+    <div class="flex items-center justify-center gap-2 mt-2 text-sm text-gray-700">
+      <span id="map-measure-businesses">Businesses</span>
+      <button type="button" role="switch" aria-checked="false" data-map-measure-switch
+              aria-labelledby="map-measure-label" title="Size bubbles by businesses or by app installs"
+              class="relative inline-flex h-5 w-9 shrink-0 items-center rounded-full bg-gray-300 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-gray-900">
+        <span class="sr-only" id="map-measure-label">Size bubbles by app installs instead of businesses</span>
+        <span data-map-measure-knob aria-hidden="true" class="inline-block h-4 w-4 translate-x-0.5 rounded-full bg-white shadow transition-transform"></span>
+      </button>
+      <span id="map-measure-installs">App installs</span>
+    </div>
     <div class="flex items-end justify-between gap-4 mt-1">
       <div data-map-legend class="text-xs text-gray-600"></div>
-      <p class="text-xs text-gray-600 text-right">Bubble area shows the number of businesses. Hover or tab to a bubble for details.</p>
+      <p data-map-caption="businesses" class="text-xs text-gray-600 text-right">Bubble area shows the number of businesses. Hover or tab to a bubble for details.</p>
+      <p data-map-caption="installs" hidden class="text-xs text-gray-600 text-right">Bubble area shows the installs of all apps from the businesses in each country, a rough measure of how successful its app builders are. Countries with partners but no apps have no bubble.</p>
     </div>
   </div>
 
@@ -149,7 +160,8 @@ permalink: /ecosystem/
               <th class="py-2 pr-4 font-semibold text-right">Businesses</th>
               <th class="py-2 pr-4 font-semibold text-right">Partners</th>
               <th class="py-2 pr-4 font-semibold text-right">App developers</th>
-              <th class="py-2 font-semibold text-right">Both</th>
+              <th class="py-2 pr-4 font-semibold text-right">Both</th>
+              <th class="py-2 font-semibold text-right">App installs</th>
             </tr>
           </thead>
           <tbody>
@@ -159,7 +171,8 @@ permalink: /ecosystem/
                 <td class="py-1 pr-4 text-right">{{ c.businesses }}</td>
                 <td class="py-1 pr-4 text-right">{{ c.partners }}</td>
                 <td class="py-1 pr-4 text-right">{{ c.developers }}</td>
-                <td class="py-1 text-right">{{ c.both }}</td>
+                <td class="py-1 pr-4 text-right">{{ c.both }}</td>
+                <td class="py-1 text-right">{{ c.installs | numberFormat if c.installs else "–" }}</td>
               </tr>
             {% endfor %}
           </tbody>

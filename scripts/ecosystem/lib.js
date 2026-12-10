@@ -273,6 +273,12 @@ function derive(company, idx, groupsById) {
     partners: partners.map((p) => ({ id: p.id, slug: p.feed?.slug || p.details?.slug || null, name: p.feed?.name || p.details?.name || p.id, tier: p.feed?.tier || p.details?.tier || null })),
     vendors: vendors.map((v) => ({ id: v.id, name: v.feed?.name || v.details?.name || String(v.id), installs: v.feed?.installs || 0 })),
     listings: partners.length + vendors.length,
+    // Listings with a country of their own, for the partner and vendor
+    // profile views, which count listings rather than businesses.
+    listingCountries: {
+      declared: { total: partners.length, known: partners.filter((p) => p.feed?.countryCode).length },
+      vendorProfile: { total: vendors.length, known: vendors.filter((v) => v.details?.address?.countryCode).length },
+    },
     hasPartner,
     hasVendor,
     bestTier,
