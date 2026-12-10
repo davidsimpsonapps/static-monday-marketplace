@@ -1398,7 +1398,7 @@
     "locationFlag": null,
     "notes": "P.IVA IT03683000271. The contact name comes from the monday.com vendor email (roberto.tremonti@omnidea.it); his role isn't confirmed.",
     "lastVerified": "2026-09-30",
-    "registrationsCheckedAt": "2026-10-07"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "vendorId": 100000048,
@@ -1573,7 +1573,20 @@
       "countryCode": "JP"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Japan)",
+        "jurisdiction": "Japan",
+        "kind": "domestic",
+        "id": "4011401021381",
+        "name": "ＤｅｖＳａｍｕｒａｉ株式会社",
+        "companyType": "Stock Company (株式会社)",
+        "status": "Active",
+        "registeredAgent": null,
+        "registeredAddress": "小茂根３丁目６－２５－２０８, 板橋区, 1730037, 東京都, Japan",
+        "url": "https://opencorporates.com/companies/jp/4011401021381"
+      }
+    ],
     "sources": [
       {
         "type": "about",
@@ -1586,12 +1599,18 @@
       {
         "type": "linkedin",
         "url": "https://www.linkedin.com/company/devsamurai/"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/jp/4011401021381",
+        "id": "4011401021381",
+        "label": "Japan company no. 4011401021381 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": "Established 2018-10-17. No CEO is named on the site. Also has DevSamurai Vietnam JSC in Ho Chi Minh City.",
-    "lastVerified": "2026-09-30",
-    "registrationsCheckedAt": "2026-10-07"
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "vendorId": 10000114,
@@ -1853,7 +1872,7 @@
     "locationFlag": null,
     "notes": "VAT IT06018240876. presago.com prints the CAP as 95052; the Atlassian listing gives 95030 (the Nicolosi CAP). No people are named publicly.",
     "lastVerified": "2026-09-30",
-    "registrationsCheckedAt": "2026-10-07"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "vendorId": 10000034,
@@ -3060,7 +3079,7 @@
     "locationFlag": null,
     "notes": "Nothing beyond the brand name is published.",
     "lastVerified": "2026-09-30",
-    "registrationsCheckedAt": "2026-10-08"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "vendorId": 10000184,
@@ -3224,7 +3243,7 @@
     "locationFlag": null,
     "notes": "VAT RO40242453; Trade Registry J40/17243/2018. Vendor email is diana.angheluta@mediapost-martech.com (role unknown).",
     "lastVerified": "2026-09-30",
-    "registrationsCheckedAt": "2026-10-08"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "vendorId": 10000162,
@@ -3391,7 +3410,7 @@
     "locationFlag": null,
     "notes": "Setup Solution is a Georgian sole proprietorship.",
     "lastVerified": "2026-09-30",
-    "registrationsCheckedAt": "2026-10-08"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "vendorId": 10000158,
@@ -3991,7 +4010,7 @@
     "locationFlag": null,
     "notes": "Full legal entity name not published.",
     "lastVerified": "2026-09-30",
-    "registrationsCheckedAt": "2026-10-08"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "vendorId": 10000102,
@@ -4759,7 +4778,7 @@
     "locationFlag": "offshore-moved",
     "notes": "Eddy Azoulay is based in Thailand - is this really a USA-based company?",
     "lastVerified": "2026-09-30",
-    "registrationsCheckedAt": "2026-10-07"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "vendorId": 10000032,
@@ -4918,7 +4937,7 @@
     "locationFlag": null,
     "notes": "No legal entity or address published.",
     "lastVerified": "2026-09-30",
-    "registrationsCheckedAt": "2026-10-07"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "vendorId": 10000020,
@@ -5278,7 +5297,20 @@
         "countryCode": "US"
       }
     ],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (British Columbia (Canada))",
+        "jurisdiction": "British Columbia (Canada)",
+        "kind": "domestic",
+        "id": "C1500404",
+        "name": "ELIGEO CRM INC.",
+        "companyType": "Continuation In",
+        "status": "Active",
+        "registeredAgent": null,
+        "registeredAddress": null,
+        "url": "https://opencorporates.com/companies/ca_bc/C1500404"
+      }
+    ],
     "sources": [
       {
         "type": "contact",
@@ -5287,12 +5319,18 @@
       {
         "type": "crunchbase",
         "url": "https://www.crunchbase.com/person/derek-major"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/ca_bc/C1500404",
+        "id": "C1500404",
+        "label": "British Columbia (Canada) company no. C1500404 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": "Also has offices in Calgary and Las Vegas. The CEO name comes from Crunchbase, not the company site.",
-    "lastVerified": "2026-09-30",
-    "registrationsCheckedAt": "2026-10-07"
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "vendorId": 28,
@@ -5504,7 +5542,7 @@
     "locationFlag": null,
     "notes": "First name from the vendor email thusitha@serandibsoft.com. No country published; 'Serendib' is a historic name for Sri Lanka, which hints at a Sri Lankan developer, but that's unconfirmed.",
     "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": "2026-10-07"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "vendorId": 20,
@@ -6543,7 +6581,7 @@
     "locationFlag": null,
     "notes": "Product: Checklist for Jira. HeroCoders' legal pages reference Okapya Software Solutions Inc.",
     "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": "2026-10-07"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "vendorId": 21,
@@ -6573,7 +6611,7 @@
     "locationFlag": null,
     "notes": "Jay Choi is listed as Chief Executive Officer on the site.",
     "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": "2026-10-07"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "vendorId": 100000003,
@@ -8203,7 +8241,7 @@
     "locationFlag": null,
     "notes": "Country from the domain's WHOIS registrant record (New Mexico); may be a registered-agent/privacy address. Unconfirmed.",
     "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": "2026-10-08"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "vendorId": 10000002,
@@ -8600,17 +8638,36 @@
       "countryCode": "US"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Wyoming (US))",
+        "jurisdiction": "Wyoming (US)",
+        "kind": "domestic",
+        "id": "2021-001043561",
+        "name": "42nd LLC",
+        "companyType": "Limited Liability Company",
+        "status": "Active",
+        "registeredAgent": "Northwest Registered Agent Service Inc",
+        "registeredAddress": "30 N Gould St Ste N, Sheridan, 82801, WY, USA",
+        "url": "https://opencorporates.com/companies/us_wy/2021-001043561"
+      }
+    ],
     "sources": [
       {
         "type": "contact",
         "url": "https://42nd.co/contact/"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/us_wy/2021-001043561",
+        "id": "2021-001043561",
+        "label": "Wyoming (US) company no. 2021-001043561 (OpenCorporates)"
       }
     ],
     "locationFlag": "possible-offshore",
     "notes": "Possible offshore company: the US address is a registered-agent/virtual-office address (Sheridan, WY); where the team is based wasn't established. Wyoming address (likely registered agent).",
-    "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": "2026-10-06"
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "vendorId": 10000145,
@@ -8811,7 +8868,7 @@
     "locationFlag": null,
     "notes": "Country inferred from the Russian (+7) WhatsApp support number; unconfirmed.",
     "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": "2026-10-08"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "vendorId": 10000133,
@@ -9045,7 +9102,7 @@
     "locationFlag": null,
     "notes": null,
     "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": "2026-10-08"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "vendorId": 10000017,
@@ -13709,7 +13766,7 @@
     "name": "CapabilitySource",
     "tier": null,
     "partnerIds": ["e7831dae-c76a-492f-a5f2-42c14148c93d"],
-    "legalName": "CapabilitySource Inc.",
+    "legalName": "CapabilityBlox Inc.",
     "contactName": "Glenn Coward",
     "contactTitle": null,
     "alternativeContacts": [],
@@ -13722,17 +13779,36 @@
       "countryCode": "US"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Texas (US))",
+        "jurisdiction": "Texas (US)",
+        "kind": "domestic",
+        "id": "801491775",
+        "name": "CapabilityBlox Inc.",
+        "companyType": "Domestic For-Profit Corporation",
+        "status": "In Existence",
+        "registeredAgent": "Glenn A. Coward",
+        "registeredAddress": "913 FRANKLIN AVE STE 201, WACO, 76701-1950, TX, USA",
+        "url": "https://opencorporates.com/companies/us_tx/801491775"
+      }
+    ],
     "sources": [
       {
         "type": "legal",
         "url": "https://capabilitysource.com/privacy-policy/"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/us_tx/801491775",
+        "id": "801491775",
+        "label": "Texas (US) company no. 801491775 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
-    "notes": "Contact name from the vendor email glenn.coward@capabilitysource.com.",
-    "lastVerified": "2026-10-01",
-    "registrationsCheckedAt": "2026-12-09"
+    "notes": "Contact name from the vendor email glenn.coward@capabilitysource.com. Registered as CapabilityBlox Inc. (Texas), trading as CapabilitySource since 2017; same Waco address as the website.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "vendorId": 10000199,
