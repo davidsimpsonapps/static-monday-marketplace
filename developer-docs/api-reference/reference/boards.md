@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-12-01T13:48:50.000Z
+updatedAt: 2026-12-10T08:39:10.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -1534,7 +1534,7 @@ mutation {
       </td>
 
       <td>
-        The role's name.
+        The role's name. `assigned_contributor` is not yet supported. `member` (available from API version 2026-10) can only be set for agent users, so it is not valid as a board's default role.
       </td>
 
       <td>
@@ -1673,7 +1673,7 @@ const response = await mondayApiClient.request(query, variables);
       </td>
 
       <td>
-        The role to assign to the teams. `assigned_contributor` is not yet supported. `member` is agent-user only, so it is not valid for a team.
+        The role to assign to the teams. `assigned_contributor` is not yet supported. `member` (available from API version 2026-10) is agent-user only, so it is not valid for a team.
       </td>
 
       <td>
@@ -1856,7 +1856,7 @@ const response = await mondayApiClient.request(query, variables);
       </td>
 
       <td>
-        The role to assign to the users. `assigned_contributor` is not yet supported. `member` is the default board role and can only be set for agent users.
+        The role to assign to the users. `assigned_contributor` is not yet supported. `member` (available from API version 2026-10) is the default board role and can only be set for agent users.
       </td>
 
       <td>

@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-12-01T13:41:52.000Z
+updatedAt: 2026-12-10T13:20:13.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -105,7 +105,7 @@ query {
 
 Retrieve the current user's Notetaker setup: access, calendar connection and auto-join settings. Call it first when a user asks to set up Notetaker or have it join their meetings, and act on `status`. **Only available in versions `2027-01` and later.**
 
-It answers even when the user has no access, with `reason` saying why. This holds only when `settings` is queried on its own: other fields in the same request are permission-checked and return a 403 for users without access. It returns `null` when the feature is not enabled for the account. Reading never creates settings.
+It answers even when the user has no access, with `reason` saying why. This holds only when `settings` is queried on its own: other fields in the same request are permission-checked and return a 403 for users without access. It returns `null` when the feature is not enabled for the account. Reading never creates settings. To change auto-join, use the `update_notetaker_settings` MCP tool.
 
 ```graphql GraphQL
 query {
@@ -210,7 +210,7 @@ For field-level details on nested types, see [Other types](https://developer.mon
 
 ## `update_notetaker_auto_join_settings`
 
-Update which meetings Notetaker joins automatically for the current user. Omitted arguments are left unchanged. The `instructions` field on [`notetaker.settings`](https://developer.monday.com/api-reference/reference/notetaker#notetakersettings) says when to call this mutation and with which arguments. **Only available in versions `2027-01` and later.**
+Agents should change auto-join with the `update_notetaker_settings` MCP tool instead. Updates which meetings Notetaker joins automatically for the current user; omitted arguments are left unchanged. The `instructions` field on [`notetaker.settings`](https://developer.monday.com/api-reference/reference/notetaker#notetakersettings) says when to call this mutation and with which arguments. **Only available in versions `2027-01` and later.**
 
 Returns [`NotetakerAutoJoinSettings`](https://developer.monday.com/api-reference/reference/notetaker-other-types#notetakerautojoinsettings), the user's effective settings after account-level locks are applied.
 
