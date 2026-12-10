@@ -11,6 +11,25 @@ function formatDate(date) {
   return `${year}-${month}-${day}`;
 }
 
+// Load the installs snapshot for `date`. Snapshots are written by a daily job
+// that occasionally misses a day, so fall back to the nearest earlier snapshot
+// (up to `maxDaysBack` days) instead of failing the build; {} if none exists.
+function loadInstallsSnapshot(date, maxDaysBack = 7) {
+  for (let back = 0; back <= maxDaysBack; back++) {
+    const d = new Date(date);
+    d.setDate(d.getDate() - back);
+    try {
+      const snapshot = require(`../archive/json/installs/apps/historical/${formatDate(d)}.json`);
+      if (back) console.warn(`No installs snapshot for ${formatDate(date)}; using ${formatDate(d)}`);
+      return snapshot;
+    } catch (e) {
+      if (e.code !== 'MODULE_NOT_FOUND') throw e;
+    }
+  }
+  console.warn(`No installs snapshot within ${maxDaysBack} days before ${formatDate(date)}`);
+  return {};
+}
+
 function getHistoricalInstalls() {
       // ****** START: Get the installs data
     // Get current date
@@ -21,9 +40,9 @@ function getHistoricalInstalls() {
     const oneYearAgo    = new Date(today); oneYearAgo.setDate(today.getDate() - 365);
 
     const allInstallsToday        = require('./json/installs/apps/installs.json');
-    const allInstallsSevenDaysAgo = require(`../archive/json/installs/apps/historical/${formatDate(sevenDaysAgo)}.json`);
-    const allInstallsThirtyAgo    = require(`../archive/json/installs/apps/historical/${formatDate(thirtyDaysAgo)}.json`);
-    const allInstallsNinetyAgo    = require(`../archive/json/installs/apps/historical/${formatDate(ninetyDaysAgo)}.json`);
+    const allInstallsSevenDaysAgo = loadInstallsSnapshot(sevenDaysAgo);
+    const allInstallsThirtyAgo    = loadInstallsSnapshot(thirtyDaysAgo);
+    const allInstallsNinetyAgo    = loadInstallsSnapshot(ninetyDaysAgo);
     // const allInstallsOneYearAgo   = require(`../archive/json/installs/apps/historical/${formatDate(oneYearAgo)}.json`);
 
 
