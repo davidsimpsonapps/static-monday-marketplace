@@ -22829,5 +22829,2623 @@
     "notes": "Apps: Board Translator, Translate Updates, TransForm. workflowpolyglots.com no longer resolves (December 2026); archived copies show the brand only, Missouri governing law and arbitration in St. Louis. Matched to WORKFLOW POLYGLOTS LLC (Missouri LC014640446, active), the only registration with that name, whose stated purpose is custom workflow software. Its registered agent is an individual at a residential address in Florissant, MO; the agent's name and street are left out (personal data not published by the company), and only the city is recorded. No contact name is published.",
     "lastVerified": "2026-12-10",
     "registrationsCheckedAt": "2026-12-10"
+  },
+  {
+    "vendorId": 100000242,
+    "name": "Astro Digital Ltd",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": "Astro Digital Ltd",
+    "contactName": "Wayne Michael Thomson",
+    "contactTitle": "Director",
+    "alternativeContacts": [
+      {
+        "contactName": "Aliona Thomson",
+        "contactTitle": "Director"
+      }
+    ],
+    "address": {
+      "street": "71-75 Shelton Street, Covent Garden",
+      "city": "London",
+      "region": null,
+      "postalCode": "WC2H 9JQ",
+      "country": "United Kingdom",
+      "countryCode": "GB"
+    },
+    "alternativeAddresses": [],
+    "registrations": [
+      {
+        "register": "Companies House",
+        "jurisdiction": "United Kingdom",
+        "kind": "domestic",
+        "id": "14096929",
+        "name": "ASTRO DIGITAL LTD",
+        "companyType": null,
+        "status": "Active",
+        "registeredAgent": null,
+        "registeredAddress": "71-75 Shelton Street, Covent Garden, London, United Kingdom, WC2H 9JQ",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/14096929"
+      }
+    ],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://www.astrodigital.ai/"
+      },
+      {
+        "type": "about",
+        "url": "https://www.astrodigital.ai/about"
+      },
+      {
+        "type": "legal",
+        "url": "https://www.astrodigital.ai/terms"
+      },
+      {
+        "type": "legal",
+        "url": "https://www.astrodigital.ai/privacy"
+      },
+      {
+        "type": "companies-house",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/14096929",
+        "id": "14096929"
+      }
+    ],
+    "locationFlag": "registered-agent",
+    "notes": "Apps: SimplyApprove, SimplyTrigger. The site and Companies House both give 71-75 Shelton Street, London WC2H 9JQ, a registered-office/virtual-office service address. Companies House lists two directors, Wayne Michael Thomson and Aliona Thomson, both resident in England and British, and they are also the PSCs; the vendor email matches the first director. So this looks like a genuine UK company using a virtual address; no offshore evidence. The site's About page lists 'Dominick James, Founder and Principal' plus a project manager and two VPs; these don't match the register and may be template placeholders, so they weren't recorded as contacts.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": "2026-12-10"
+  },
+  {
+    "vendorId": 100000177,
+    "name": "WellRiverDev",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": null,
+    "contactName": null,
+    "contactTitle": null,
+    "alternativeContacts": [],
+    "address": {
+      "street": null,
+      "city": null,
+      "region": null,
+      "postalCode": null,
+      "country": "Ukraine",
+      "countryCode": "UA"
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://wellriver.dev/"
+      },
+      {
+        "type": "legal",
+        "url": "https://wellriver.dev/quick-updates/terms-of-use/"
+      },
+      {
+        "type": "other",
+        "url": "https://developer-community.monday.com/share-your-app-6/just-launched-quick-updates-in-the-monday-com-marketplace-reusable-update-templates-for-single-and-bulk-item-updates-5268",
+        "label": "monday.com developer community launch post"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "App: Quick Updates (launched May 2026). Low confidence on country: the only signal is the Quick Updates terms of use, which are governed by the laws of Ukraine with disputes in Ukrainian courts. The site names no legal entity, people or address; the vendor uses a gmail address; WHOIS shows nothing public. No legal entity is known, so no register was searched.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": null
+  },
+  {
+    "vendorId": 100000065,
+    "name": "Woodcat.pro",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": null,
+    "contactName": null,
+    "contactTitle": null,
+    "alternativeContacts": [],
+    "address": {
+      "street": null,
+      "city": null,
+      "region": null,
+      "postalCode": null,
+      "country": null,
+      "countryCode": null
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "legal",
+        "url": "https://sunny-periwinkle-c90.notion.site/Terms-of-Service-1e2ddb0fc0ac80189619c15728957f42"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "App: Wave Accounting for monday.com. Nothing could be established. www.woodcat.pro fails the TLS handshake and plain HTTP returns a Cloudflare 1001 (DNS resolution) error, so the site looks dead; the app's terms are on a Notion page that didn't render for the fetch tool; WHOIS shows nothing public; web searches found no company behind the brand. Legal entity, country and people unknown; no register searched.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": null
+  },
+  {
+    "vendorId": 100000138,
+    "name": "Holistic Data Solutions, SL",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": "Holistic Data Solutions, S.L.",
+    "contactName": null,
+    "contactTitle": null,
+    "alternativeContacts": [],
+    "address": {
+      "street": "C/ Galileu 303, 2a planta",
+      "city": "Barcelona",
+      "region": "Catalonia",
+      "postalCode": "08028",
+      "country": "Spain",
+      "countryCode": "ES"
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://holisticds.com/genietools/"
+      },
+      {
+        "type": "legal",
+        "url": "https://holisticds.com/genietools/genietools-privacy-policy/"
+      },
+      {
+        "type": "legal",
+        "url": "https://holisticds.com/genietools/genietools-terms-of-service/"
+      },
+      {
+        "type": "contact",
+        "url": "https://holisticds.com/contacto/"
+      },
+      {
+        "type": "directory",
+        "url": "https://infonif.economia3.com/ficha-empresa/holistic-data-solutions-sl"
+      },
+      {
+        "type": "other",
+        "url": "https://www.jedox.com/en/partner/holistic-data-solutions-s-l/",
+        "label": "Jedox partner profile"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "App: GenieTools. Barcelona business-intelligence/EPM consultancy (also a Jedox and LucaNet partner). Legal name and address from the GenieTools privacy policy and contact page. A search snippet of the infonif/Informa record said it was incorporated in 2016 and is registered in the Barcelona Mercantile Registry, sheet B 481158; this wasn't confirmed on an official register, so it isn't recorded as a source id. CIF not found. Spain has no register in registers.js; OpenCorporates wasn't reachable (browser-verification page) on 2026-12-10, so no register lookup was made. Contact person not identified.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": null
+  },
+  {
+    "vendorId": 100000240,
+    "name": "Prodactive Software",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": null,
+    "contactName": null,
+    "contactTitle": null,
+    "alternativeContacts": [],
+    "address": {
+      "street": null,
+      "city": null,
+      "region": null,
+      "postalCode": null,
+      "country": null,
+      "countryCode": null
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://prodactive-software.com/"
+      },
+      {
+        "type": "legal",
+        "url": "https://prodactive-software.com/terms/"
+      },
+      {
+        "type": "about",
+        "url": "https://prodactive-software.com/about/"
+      },
+      {
+        "type": "contact",
+        "url": "https://prodactive-software.com/contact/"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "App: Item to Form. The site names only the brand 'Prodactive Software' (no entity type, people, address or phone). Its terms choose Delaware law and AAA arbitration in Delaware, which suggests but doesn't establish a Delaware entity, so no country was recorded. WHOIS registrant is a privacy service (Lewes, DE). OpenCorporates wasn't reachable (browser-verification page) on 2026-12-10, so no register lookup was made.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": null
+  },
+  {
+    "vendorId": 100000178,
+    "name": "STR Desk",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": null,
+    "contactName": null,
+    "contactTitle": null,
+    "alternativeContacts": [],
+    "address": {
+      "street": null,
+      "city": null,
+      "region": null,
+      "postalCode": null,
+      "country": null,
+      "countryCode": null
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://www.strdesk.com"
+      },
+      {
+        "type": "legal",
+        "url": "https://www.strdesk.com/terms"
+      },
+      {
+        "type": "legal",
+        "url": "https://www.strdesk.com/privacy"
+      },
+      {
+        "type": "other",
+        "url": "https://www.ownerrez.com/blog/integration-with-str-desk",
+        "label": "OwnerRez integration page"
+      },
+      {
+        "type": "other",
+        "url": "https://www.hostfully.com/integrations/str-desk/",
+        "label": "Hostfully integration page"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "App: STR Desk (syncs short-term-rental PMS data such as OwnerRez, Hostfully, Hospitable into monday.com, Notion, Airtable). The site, terms and privacy policy name no legal entity, people or address; the terms are 'governed by the laws of the jurisdiction where STR Desk operates'. WHOIS registrant is a privacy service (Domain Protection Services, Denver, CO). Country unknown; no register searched.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": null
+  },
+  {
+    "vendorId": 100000290,
+    "name": "Theodoros Pitsikos",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": null,
+    "contactName": "Theodoros Pitsikos",
+    "contactTitle": "Independent developer",
+    "alternativeContacts": [],
+    "address": {
+      "street": null,
+      "city": null,
+      "region": null,
+      "postalCode": null,
+      "country": "Greece",
+      "countryCode": "GR"
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://ariavel.eu"
+      },
+      {
+        "type": "legal",
+        "url": "https://ariavel.eu/sourcing/terms"
+      },
+      {
+        "type": "legal",
+        "url": "https://ariavel.eu/sourcing/privacy"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "Apps: Ariavel Sourcing, Ariavel Seal. Sole developer, not a company: the terms and privacy policy name the provider as 'Theodoros Pitsikos (independent developer, trading as Ariavel), Greece', with Greek law and courts. legalName left null as there's no registered entity; no register searched.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": null
+  },
+  {
+    "vendorId": 10000191,
+    "name": "Workwize",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": "Workwize B.V.",
+    "contactName": "Michiel Meyer",
+    "contactTitle": "Chief Executive Officer",
+    "alternativeContacts": [
+      {
+        "contactName": "Victor Dik",
+        "contactTitle": "Chief Commercial Officer"
+      },
+      {
+        "contactName": "Sebastiaan Scholten",
+        "contactTitle": "Chief Technology Officer"
+      },
+      {
+        "contactName": "Dirk Kranendijk",
+        "contactTitle": "Co-founder"
+      }
+    ],
+    "address": {
+      "street": "Stadhouderskade 5-6",
+      "city": "Amsterdam",
+      "region": "North Holland",
+      "postalCode": "1054 ES",
+      "country": "Netherlands",
+      "countryCode": "NL"
+    },
+    "alternativeAddresses": [
+      {
+        "label": "US office",
+        "street": "450 Park Ave S, Office 10-112",
+        "city": "New York",
+        "region": "NY",
+        "postalCode": "10016",
+        "country": "United States",
+        "countryCode": "US"
+      }
+    ],
+    "registrations": [
+      {
+        "register": "KvK (Dutch Business Register)",
+        "jurisdiction": "Netherlands",
+        "kind": "domestic",
+        "id": "81053223",
+        "name": "Workwize B.V.",
+        "companyType": "Besloten Vennootschap",
+        "status": "Registered",
+        "registeredAgent": null,
+        "registeredAddress": "Stadhouderskade 5 H, 1054 ES Amsterdam",
+        "url": "https://www.kvk.nl/en/search/?source=all&q=81053223&start=0&site=kvk2014"
+      }
+    ],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://www.goworkwize.com/"
+      },
+      {
+        "type": "about",
+        "url": "https://www.goworkwize.com/about"
+      },
+      {
+        "type": "legal",
+        "url": "https://www.goworkwize.com/terms-and-conditions"
+      },
+      {
+        "type": "business-register",
+        "url": "https://www.kvk.nl/en/search/?source=all&q=81053223&start=0&site=kvk2014",
+        "id": "81053223",
+        "label": "KvK 81053223"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "IT equipment/device-management platform, founded in Amsterdam in 2020 by Michiel Meyer, Victor Dik, Sebastiaan Scholten and Dirk Kranendijk (About page; Dirk Kranendijk's current title isn't given there). The site footer gives KvK 81053223, which matches KvK. The terms define the Workwize Group as Workwize B.V., Workwize LLC and Workwize Technologies Private Limited (an Indian-style name); the contracting entity is whichever is on the order form. The vendor email (sebastiaan@) matches the CTO.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": "2026-12-10"
+  },
+  {
+    "vendorId": 100000278,
+    "name": "Fractional Ops Global Inc.",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": "WorkCurrent AI Inc.",
+    "contactName": null,
+    "contactTitle": null,
+    "alternativeContacts": [],
+    "address": {
+      "street": "150 King St. W, Suite 200",
+      "city": "Toronto",
+      "region": "Ontario",
+      "postalCode": "M5H 1J9",
+      "country": "Canada",
+      "countryCode": "CA"
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://workcurrent.ai"
+      },
+      {
+        "type": "legal",
+        "url": "https://workcurrent.ai/privacy"
+      },
+      {
+        "type": "legal",
+        "url": "https://workcurrent.ai/termsofservice"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "App: Super CRM. The privacy policy and terms say the service is provided by WorkCurrent AI Inc., 'a Canadian federal corporation' at 150 King St. W, Suite 200, Toronto (Ontario law). The marketplace account name is Fractional Ops Global Inc., which isn't mentioned on the site or found in web searches; how the two relate is unconfirmed. 150 King St W Suite 200 is a shared/flexible office building; this was not treated as a registered-agent address. Only a 'corey-peck' demo-booking slug names a person, with no role, so no contact recorded. Canada's federal register isn't in registers.js; OpenCorporates wasn't reachable (browser-verification page) on 2026-12-10, so no register lookup was made.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": null
+  },
+  {
+    "vendorId": 100000254,
+    "name": "Aisly Apps",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": "Aisly Software and Solutions (OPC) Private Limited",
+    "contactName": "Shubham Mourya",
+    "contactTitle": "Director",
+    "alternativeContacts": [],
+    "address": {
+      "street": null,
+      "city": "Fatehpur",
+      "region": "Uttar Pradesh",
+      "postalCode": "212601",
+      "country": "India",
+      "countryCode": "IN"
+    },
+    "alternativeAddresses": [],
+    "registrations": [
+      {
+        "register": "MCA company master data (via Falconebiz)",
+        "jurisdiction": "India",
+        "kind": "domestic",
+        "id": "U62013UP2024OPC205909",
+        "name": "AISLY SOFTWARE AND SOLUTIONS (OPC) PRIVATE LIMITED",
+        "companyType": "One Person Company, Company limited by Shares",
+        "status": "Active",
+        "registeredAgent": null,
+        "registeredAddress": "Fatehpur, Uttar Pradesh, India 212601",
+        "url": "https://www.falconebiz.com/company/AISLY-SOFTWARE-AND-SOLUTIONS-OPC-PRIVATE-LIMITED-U62013UP2024OPC205909"
+      }
+    ],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://aisly.co"
+      },
+      {
+        "type": "about",
+        "url": "https://aisly.co/about"
+      },
+      {
+        "type": "legal",
+        "url": "https://testboard.co/terms"
+      },
+      {
+        "type": "business-register",
+        "url": "https://www.falconebiz.com/company/AISLY-SOFTWARE-AND-SOLUTIONS-OPC-PRIVATE-LIMITED-U62013UP2024OPC205909",
+        "id": "U62013UP2024OPC205909",
+        "label": "CIN U62013UP2024OPC205909 (MCA)"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "App: TestBoard. The About page says Aisly was founded in 2024 and is based in India; the TestBoard terms name Aisly Software and Solutions (OPC) Private Limited with an Andauli Road, Fatehpur 212601 address and Indian law (Uttar Pradesh courts). MCA lists it as an active one-person company with sole director Shubham Mourya (his name also appears in the site's booking link). The registered and terms address is a 'C/o' private individual's address, so only city/state/postcode were recorded.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": "2026-12-10"
+  },
+  {
+    "vendorId": 100000229,
+    "name": "lmtify",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": null,
+    "contactName": null,
+    "contactTitle": null,
+    "alternativeContacts": [],
+    "address": {
+      "street": null,
+      "city": null,
+      "region": null,
+      "postalCode": null,
+      "country": null,
+      "countryCode": null
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://lmtify.com/"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "The site (a JS single-page app) is a product showcase only: no legal entity, address or people are published, and its /privacy, /terms, /imprint and /contact routes show no company details. WHOIS for lmtify.com shows nothing public, Companies House has no LMTIFY company, and web searches found nothing about the vendor. Country unknown. OpenCorporates wasn't reachable (browser-verification page), so no registers were searched.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": null
+  },
+  {
+    "vendorId": 100000279,
+    "name": "Singers Apps",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": null,
+    "contactName": null,
+    "contactTitle": null,
+    "alternativeContacts": [],
+    "address": {
+      "street": null,
+      "city": null,
+      "region": "England",
+      "postalCode": null,
+      "country": "United Kingdom",
+      "countryCode": "GB"
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://www.singersapps.com/"
+      },
+      {
+        "type": "contact",
+        "url": "https://www.singersapps.com/contact"
+      },
+      {
+        "type": "whois",
+        "url": null,
+        "id": "singersapps.com",
+        "label": "WHOIS singersapps.com: registrant an individual, England, GB"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "Brand shown on the site as \"Singer's Apps\" (© 2026 Singer's Apps); the site lists only contact@singersapps.com and publishes no legal entity, address or people. Country from WHOIS only (last resort): the registrant is a private individual in England, GB (name not recorded, as it isn't published by the vendor). Companies House has no SINGERS APPS / SINGER'S APPS company, so it is probably a sole trader; low confidence.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": "2026-12-10"
+  },
+  {
+    "vendorId": 100000271,
+    "name": "Pera People Science B.V.",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": "Pera People Science B.V.",
+    "contactName": "Rina Joosten-Rabou",
+    "contactTitle": "Co-founder & CEO",
+    "alternativeContacts": [],
+    "address": {
+      "street": "Parallelweg 27 Unit HA0.06",
+      "city": "'s-Hertogenbosch",
+      "region": "North Brabant",
+      "postalCode": "5223 AL",
+      "country": "Netherlands",
+      "countryCode": "NL"
+    },
+    "alternativeAddresses": [],
+    "registrations": [
+      {
+        "register": "KvK (Dutch Business Register)",
+        "jurisdiction": "Netherlands",
+        "kind": "domestic",
+        "id": "68983298",
+        "name": "Pera People Science B.V.",
+        "companyType": "Besloten Vennootschap",
+        "status": "Registered",
+        "registeredAgent": null,
+        "registeredAddress": "Parallelweg 27 Unit HA0.06, 5223 AL 's-Hertogenbosch",
+        "url": "https://www.kvk.nl/en/search/?source=all&q=68983298&start=0&site=kvk2014"
+      }
+    ],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://www.getpera.com/en/"
+      },
+      {
+        "type": "business-register",
+        "url": "https://www.kvk.nl/en/search/?source=all&q=68983298&start=0&site=kvk2014",
+        "id": "68983298",
+        "label": "KvK 68983298"
+      },
+      {
+        "type": "press",
+        "url": "https://ioplus.nl/en/posts/from-playground-conversations-in-shanghai-to-ai-powered-recruitment-rina-joosten-rabous-journey-to-impact"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "Product: Pera (getpera.com), AI candidate assessment; formerly Seedlink Technology per Crunchbase-style listings. The website names Pera People Science B.V. and shows +31 phone numbers; the KvK register gives the 's-Hertogenbosch (Den Bosch) address. CEO from an ioplus.nl press interview (co-founder and CEO). getpera.com returned HTTP 403 to the fetch tool, so the address comes from KvK only.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": "2026-12-10"
+  },
+  {
+    "vendorId": 100000265,
+    "name": "DIGITALFLOW CO. LTD",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": "DIGITALFLOW COMPANY LIMITED",
+    "contactName": "Dmitriy (Matt) Raskladka",
+    "contactTitle": "Co-Founder & CEO",
+    "alternativeContacts": [
+      {
+        "contactName": "Cao Hoang Anh",
+        "contactTitle": "Co-Founder & Design Director"
+      }
+    ],
+    "address": {
+      "street": "No. 1, Alley 22, Lane 163 Khuyen Luong Street, Linh Nam Ward, Hoang Mai District",
+      "city": "Hanoi",
+      "region": null,
+      "postalCode": null,
+      "country": "Vietnam",
+      "countryCode": "VN"
+    },
+    "alternativeAddresses": [
+      {
+        "label": "US office",
+        "street": "10000 Washington Boulevard",
+        "city": "Culver City",
+        "region": "CA",
+        "postalCode": "90232",
+        "country": "United States",
+        "countryCode": "US"
+      }
+    ],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://www.extraflowdoc.com/"
+      },
+      {
+        "type": "legal",
+        "url": "https://www.extraflowdoc.com/privacy-policy"
+      },
+      {
+        "type": "contact",
+        "url": "https://www.extraflowdoc.com/contacts"
+      },
+      {
+        "type": "about",
+        "url": "https://www.extraflowdoc.com/about-us"
+      },
+      {
+        "type": "business-register",
+        "url": null,
+        "id": "0111219245",
+        "label": "Company no. 0111219245 (as given with the entity name in the privacy policy)"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "Product: ExtraflowDoc. The privacy policy says the site is operated by DIGITALFLOW COMPANY LIMITED, 0111219245, at the Hanoi address; the footer shows \"DIGITALFLOW CO. LTD 0111219245\". The number is not labelled; its 10-digit form looks like a Vietnamese enterprise code but that was not confirmed in a register (no Vietnamese register script; OpenCorporates wasn't reachable, browser-verification page). The contacts page lists a USA office at 10000 Washington Boulevard, Culver City, CA (a multi-tenant office building; not verified as a real team office) and a Vietnam office (\"No. 1, Group 8, Alley 22/163 Khuyen Luong\"). Paddle.com Market Ltd (London) is only the merchant of record. People from the about-us page; the CTO is listed by first name only (Alex).",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": null
+  },
+  {
+    "vendorId": 100000246,
+    "name": "Hellotracks LLC",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": "Hellotracks LLC",
+    "contactName": "Mariana Frese",
+    "contactTitle": "Co-founder",
+    "alternativeContacts": [
+      {
+        "contactName": "Mario Bertschler",
+        "contactTitle": "Co-founder"
+      }
+    ],
+    "address": {
+      "street": null,
+      "city": null,
+      "region": null,
+      "postalCode": null,
+      "country": "United States",
+      "countryCode": "US"
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://hellotracks.com/en/"
+      },
+      {
+        "type": "about",
+        "url": "https://hellotracks.com/en/about/"
+      },
+      {
+        "type": "linkedin",
+        "url": "https://linkedin.com/company/hellotracks"
+      },
+      {
+        "type": "business-register",
+        "url": "https://sg.chregister.ch/cr-portal/auszug/auszug.xhtml?uid=CHE-358.123.727",
+        "id": "CHE-358.123.727",
+        "label": "Zefix UID CHE-358.123.727 (Hellotracks KLG, Diepoldsau)"
+      }
+    ],
+    "locationFlag": "possible-offshore",
+    "notes": "Possible offshore company: the about page says Hellotracks LLC was set up in the USA in 2015 (when Mariana Frese joined co-founder Mario Bertschler) but gives no US address, while it has a Switzerland office and LinkedIn (per search snippet) lists St. Gallen as HQ. Zefix has a Swiss partnership \"Hellotracks KLG\" (UID CHE-358.123.727, seat Diepoldsau, SG, status existing); it shares the brand but is a different entity from the LLC, so it is not recorded as a registration; a human should decide whether to add it or move the address to Switzerland. The LLC's US state is unknown: OpenCorporates wasn't reachable (browser-verification page), so no US registration was checked.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": null
+  },
+  {
+    "vendorId": 100000238,
+    "name": "BustBrain Labs, Corp",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": "BustBrain Labs, Corp.",
+    "contactName": null,
+    "contactTitle": null,
+    "alternativeContacts": [],
+    "address": {
+      "street": "1111B S Governors Ave STE 40441",
+      "city": "Dover",
+      "region": "DE",
+      "postalCode": "19904",
+      "country": "United States",
+      "countryCode": "US"
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://www.clientlybase.com/"
+      },
+      {
+        "type": "legal",
+        "url": "https://www.clientlybase.com/privacy-policy"
+      },
+      {
+        "type": "legal",
+        "url": "https://www.clientlybase.com/terms-of-service"
+      },
+      {
+        "type": "website",
+        "url": "https://bustbrainlabs.com/"
+      }
+    ],
+    "locationFlag": "registered-agent",
+    "notes": "Products: ClientlyBase, ShareMyBase and PDF Maker (acquired), per bustbrainlabs.com. The privacy policy and terms give only an \"operational address\" at 1111B S Governors Ave STE 40441, Dover, DE, a virtual-office/registered-agent style suite address; no people, phones or other offices are published and the domain WHOIS is privacy-protected (Lewes, DE). Where the team is was not established. OpenCorporates wasn't reachable (browser-verification page), so the Delaware registration was not checked.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": null
+  },
+  {
+    "vendorId": 100000087,
+    "name": "Outgrow",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": null,
+    "contactName": "Randy Rayess",
+    "contactTitle": "Co-Founder",
+    "alternativeContacts": [
+      {
+        "contactName": "Pratham Mittal",
+        "contactTitle": "Co-Founder"
+      }
+    ],
+    "address": {
+      "street": null,
+      "city": null,
+      "region": "Florida",
+      "postalCode": null,
+      "country": "United States",
+      "countryCode": "US"
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://outgrow.co/"
+      },
+      {
+        "type": "about",
+        "url": "https://outgrow.co/about-us/"
+      },
+      {
+        "type": "legal",
+        "url": "https://outgrow.co/privacy-policy/"
+      },
+      {
+        "type": "legal",
+        "url": "https://outgrow.co/tos/"
+      },
+      {
+        "type": "crunchbase",
+        "url": "https://www.crunchbase.com/person/randy-rayess"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "Outgrow is part of VenturePact: the privacy policy's Data Privacy Framework section lists VenturePact, Outgrow, Omniengage and Chatbot builder as U.S. entities/subsidiaries of VenturePact, but no exact registered name is given, so legalName is null. The site gives only \"Florida, USA\"; the terms are governed by Delaware law (JAMS arbitration in Delaware). Co-founders from the about page. OpenCorporates wasn't reachable (browser-verification page), so no US registration was checked.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": null
+  },
+  {
+    "vendorId": 100000055,
+    "name": "Adaca",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": "Adaca Projects Pty Ltd",
+    "contactName": null,
+    "contactTitle": null,
+    "alternativeContacts": [],
+    "address": {
+      "street": "Suite 2.03, Level 2, 55 Holt Street",
+      "city": "Surry Hills",
+      "region": "NSW",
+      "postalCode": "2010",
+      "country": "Australia",
+      "countryCode": "AU"
+    },
+    "alternativeAddresses": [
+      {
+        "label": "Melbourne office",
+        "street": "Level 4/152 Elizabeth St",
+        "city": "Melbourne",
+        "region": "VIC",
+        "postalCode": "3000",
+        "country": "Australia",
+        "countryCode": "AU"
+      },
+      {
+        "label": "Auckland office",
+        "street": "Suite 15793, Unit A Level G, 26 Hobson Street",
+        "city": "Auckland",
+        "region": null,
+        "postalCode": "1010",
+        "country": "New Zealand",
+        "countryCode": "NZ"
+      },
+      {
+        "label": "Manila office",
+        "street": "Level 10-1 One Global Place, 25th cor 5th Street, Bonifacio Global City",
+        "city": "Taguig City",
+        "region": null,
+        "postalCode": null,
+        "country": "Philippines",
+        "countryCode": "PH"
+      }
+    ],
+    "registrations": [
+      {
+        "register": "ABN Lookup (Australian Business Register)",
+        "jurisdiction": "ABN Lookup (Australian Business Register)",
+        "kind": "domestic",
+        "id": "81 169 440 859",
+        "name": "ADACA PROJECTS PTY LTD",
+        "companyType": null,
+        "status": "Active",
+        "registeredAgent": null,
+        "registeredAddress": "2000 NSW",
+        "url": "https://abr.business.gov.au/ABN/View/81169440859"
+      }
+    ],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://www.adaca.com/"
+      },
+      {
+        "type": "contact",
+        "url": "https://www.adaca.com/contact"
+      },
+      {
+        "type": "legal",
+        "url": "https://www.adaca.com/privacy"
+      },
+      {
+        "type": "business-register",
+        "url": "https://abr.business.gov.au/ABN/View/81169440859",
+        "id": "81 169 440 859",
+        "label": "ABN 81 169 440 859"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "Sydney software/AI consultancy (formerly Station Five, per directory listings). The privacy policy names Adaca Projects Pty Ltd, ABN 81 169 440 859, at the Surry Hills address; ABN Lookup confirms it as active (postcode 2000 NSW). ABN Lookup also lists ADACA GROUP PTY LTD (ABN 56 653 939 407) and ADACA ONE PTY LTD (ABN 63 671 335 792), probably group entities; not recorded. Other offices from the contact page. No named leader found on the company's own pages.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": "2026-12-10"
+  },
+  {
+    "vendorId": 100000277,
+    "name": "Storydoc Technologies Ltd.",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": "Storydoc Technologies Ltd",
+    "contactName": "Itai Amoza",
+    "contactTitle": "Co-Founder & CEO",
+    "alternativeContacts": [],
+    "address": {
+      "street": "Portzei Haderech 63",
+      "city": "Herzliya",
+      "region": null,
+      "postalCode": "4627470",
+      "country": "Israel",
+      "countryCode": "IL"
+    },
+    "alternativeAddresses": [
+      {
+        "label": "Subsidiary (Storydoc Poland Sp. z o.o.)",
+        "street": null,
+        "city": "Warsaw",
+        "region": null,
+        "postalCode": null,
+        "country": "Poland",
+        "countryCode": "PL"
+      }
+    ],
+    "registrations": [
+      {
+        "register": "Israeli Registrar of Companies (data.gov.il)",
+        "jurisdiction": "Israeli Registrar of Companies (data.gov.il)",
+        "kind": "domestic",
+        "id": "516298700",
+        "name": "STORYDOC TECHNOLOGIES LTD",
+        "companyType": null,
+        "status": "Active",
+        "registeredAgent": null,
+        "registeredAddress": "Portzei HaDerech 63, Herzliya 4627470",
+        "url": "https://data.gov.il/dataset/ica_companies/resource/f004176c-b85f-4542-8901-7b3176f9a054?filters=%7B%22%D7%9E%D7%A1%D7%A4%D7%A8%20%D7%97%D7%91%D7%A8%D7%94%22%3A%22516298700%22%7D"
+      }
+    ],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://www.storydoc.com/"
+      },
+      {
+        "type": "legal",
+        "url": "https://www.storydoc.com/terms-and-co"
+      },
+      {
+        "type": "business-register",
+        "url": "https://data.gov.il/dataset/ica_companies/resource/f004176c-b85f-4542-8901-7b3176f9a054?filters=%7B%22%D7%9E%D7%A1%D7%A4%D7%A8%20%D7%97%D7%91%D7%A8%D7%94%22%3A%22516298700%22%7D",
+        "id": "516298700",
+        "label": "Israeli company no. 516298700"
+      },
+      {
+        "type": "crunchbase",
+        "url": "https://crunchbase.com/person/itai-amoza"
+      },
+      {
+        "type": "linkedin",
+        "url": "https://linkedin.com/company/storydocltd"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "The terms name Storydoc Technologies Ltd of Herzliya, Israel (notice address Portzei Haderech 63, Herzliya 4627470), governed by Israeli law with Tel Aviv courts, and a subsidiary Storydoc Poland Sp. z o.o. in Warsaw. The Israeli register (company no. 516298700, active; registered name has a double space, \"STORYDOC TECHNOLOGIES  LTD\") gives the same Herzliya address (transliterated from Hebrew). CEO from Crunchbase.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": "2026-12-10"
+  },
+  {
+    "vendorId": 100000245,
+    "name": "WebSprites",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": null,
+    "contactName": "Rodney Earl Zanoria",
+    "contactTitle": null,
+    "alternativeContacts": [],
+    "address": {
+      "street": null,
+      "city": null,
+      "region": null,
+      "postalCode": null,
+      "country": "Philippines",
+      "countryCode": "PH"
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://websprites.com/external-approval-links/"
+      },
+      {
+        "type": "legal",
+        "url": "https://websprites.com/external-approval-links/privacy/"
+      },
+      {
+        "type": "legal",
+        "url": "https://websprites.com/external-approval-links/terms/"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "Product: External Approval Links. The privacy page says the app \"is operated by WebSprites, by Rodney Earl Zanoria, based in the Philippines\"; no legal entity, address or governing law is published (WebSprites looks like a trading name of an individual developer, so legalName is null and no title is given). websprites.com itself shows only a 'Coming Soon' page. No Philippine register is available to the scripts and OpenCorporates wasn't reachable (browser-verification page).",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": null
+  },
+  {
+    "vendorId": 100000233,
+    "name": "LUO XIAODONG",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": null,
+    "contactName": null,
+    "contactTitle": null,
+    "alternativeContacts": [],
+    "address": {
+      "street": null,
+      "city": null,
+      "region": "AL",
+      "postalCode": null,
+      "country": "United States",
+      "countryCode": "US"
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://board-pdf-reports.aiyut.com/"
+      },
+      {
+        "type": "website",
+        "url": "https://aiyut.com/"
+      },
+      {
+        "type": "whois",
+        "url": null,
+        "id": "aiyut.com",
+        "label": "WHOIS aiyut.com"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "Vendor account is in the name of an individual (Luo Xiaodong). The app site (board-pdf-reports.aiyut.com) shows only the app name, and aiyut.com is a Japanese-language audio-transcription site; neither names a company, person, address or legal pages. Country is low confidence: it comes only from the WHOIS registrant for aiyut.com (country US, state AL), which isn't a known privacy service. No legal entity found. OpenCorporates wasn't reachable (browser verification page) on 2026-12-10, so no register lookup was made.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": null
+  },
+  {
+    "vendorId": 100000142,
+    "name": "Teketik",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": null,
+    "contactName": null,
+    "contactTitle": null,
+    "alternativeContacts": [],
+    "address": {
+      "street": null,
+      "city": null,
+      "region": null,
+      "postalCode": null,
+      "country": null,
+      "countryCode": null
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://www.wyapy.com"
+      },
+      {
+        "type": "legal",
+        "url": "https://www.wyapy.com/terms"
+      },
+      {
+        "type": "legal",
+        "url": "https://www.wyapy.com/privacy"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "Vendor name Teketik; website and email are wyapy.com. The site, terms and privacy policy name only the brand \"Wyapy\" (contact info@wyapy.com) and no legal entity, address or people; the terms' governing-law clause refers to \"the jurisdiction in which Wyapy operates\" without naming it. WHOIS for wyapy.com shows nothing public, and web searches found nothing about Teketik or Wyapy. Country unknown. OpenCorporates wasn't reachable (browser verification page) on 2026-12-10, so no register lookup was made.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": null
+  },
+  {
+    "vendorId": 100000124,
+    "name": "Borgware AB",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": "Borgware AB",
+    "contactName": "Nils Kristofer Borg",
+    "contactTitle": "Board member (ledamot)",
+    "alternativeContacts": [],
+    "address": {
+      "street": null,
+      "city": "Uppsala",
+      "region": null,
+      "postalCode": "756 53",
+      "country": "Sweden",
+      "countryCode": "SE"
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://meetvista.io"
+      },
+      {
+        "type": "legal",
+        "url": "https://meetvista.io/terms-of-service/"
+      },
+      {
+        "type": "legal",
+        "url": "https://meetvista.io/privacy-policy/"
+      },
+      {
+        "type": "directory",
+        "url": "https://www.allabolag.se/what/Borgware%20AB",
+        "id": "559127-0953",
+        "label": "Swedish org. no. 559127-0953 (allabolag.se)"
+      },
+      {
+        "type": "directory",
+        "url": "https://funnelfeedr.com/en/company/se/borgware-ab-5591270953"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "Product: MeetVista. The terms name Borgware AB and are governed by the laws of Sweden; the privacy policy says MeetVista is \"a product operated by Borgware AB\". Org. no. 559127-0953, registered address in Uppsala (street omitted, likely residential) and board member Nils Kristofer Borg come from allabolag.se (a directory mirroring Bolagsverket), not from Bolagsverket itself. Sweden has no register in registers.js; registrations are left empty. OpenCorporates wasn't reachable (browser verification page) on 2026-12-10, so no register lookup was made.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": null
+  },
+  {
+    "vendorId": 100000210,
+    "name": "Nichcraft",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": null,
+    "contactName": null,
+    "contactTitle": null,
+    "alternativeContacts": [],
+    "address": {
+      "street": null,
+      "city": null,
+      "region": null,
+      "postalCode": null,
+      "country": null,
+      "countryCode": null
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://nichcraft.com"
+      },
+      {
+        "type": "legal",
+        "url": "https://nichcraft.com/terms"
+      },
+      {
+        "type": "legal",
+        "url": "https://nichcraft.com/privacy"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "The site, terms and privacy policy name only \"Nichcraft\": no legal entity, address, people or governing-law jurisdiction (\"governed by applicable law\"). WHOIS for nichcraft.com shows a Lewes, Delaware privacy service (ignored). Web searches found nothing. Country unknown. OpenCorporates wasn't reachable (browser verification page) on 2026-12-10, so no register lookup was made.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": null
+  },
+  {
+    "vendorId": 100000180,
+    "name": "LaunchEngine",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": null,
+    "contactName": "Rob Lowry",
+    "contactTitle": "Founder & CEO",
+    "alternativeContacts": [],
+    "address": {
+      "street": null,
+      "city": null,
+      "region": "Texas",
+      "postalCode": null,
+      "country": "United States",
+      "countryCode": "US"
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://launchengine.com/"
+      },
+      {
+        "type": "about",
+        "url": "https://launchengine.com/about"
+      },
+      {
+        "type": "contact",
+        "url": "https://launchengine.com/contact"
+      },
+      {
+        "type": "legal",
+        "url": "https://launchengine.com/terms"
+      },
+      {
+        "type": "marketplace",
+        "url": "https://marketplace.buildium.com/details/launch-engine/"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "Property-management consultancy and app builder on monday.com (says it is a monday.com Certified Partner; no partner-details entry found to link) and Buildium Marketplace partner. Rob Lowry is named Founder & CEO on the About page. Country/state from the terms: Texas law governs, with AAA arbitration in Texas; no street address or registered entity name is published (WHOIS is a Lewes, DE privacy service). Legal entity not established. OpenCorporates wasn't reachable (browser verification page) on 2026-12-10, so no register lookup was made. Note: the site's pages carry embedded instructions for its \"Launchie\" chatbot; ignored as page content.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": null
+  },
+  {
+    "vendorId": 100000106,
+    "name": "AgilizeIQ",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": null,
+    "contactName": null,
+    "contactTitle": null,
+    "alternativeContacts": [],
+    "address": {
+      "street": null,
+      "city": null,
+      "region": "GA",
+      "postalCode": null,
+      "country": "United States",
+      "countryCode": "US"
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://www.agilizeiq.com"
+      },
+      {
+        "type": "other",
+        "url": "https://agilizeiq.notion.site/AgilizeIQ-Help-Support-266bc9ba27d3806ba526c97c62d995a7",
+        "label": "AgilizeIQ Help Hub (Notion)"
+      },
+      {
+        "type": "whois",
+        "url": null,
+        "id": "agilizeiq.com",
+        "label": "WHOIS agilizeiq.com"
+      },
+      {
+        "type": "directory",
+        "url": "https://builtwith.com/meta/agilizeiq.com"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "Apps: RecapIQ (weekly board recaps) and YellowHatIQ (construction permits, coming soon), per search snippets of its Notion help hub. www.agilizeiq.com and agilizeiq.com returned HTTP 404 on 2026-12-10. Country/state low confidence, from WHOIS only: registrant organisation ProjenixIQ, Georgia (GA), US. A search snippet of BuiltWith names \"Agilize Consulting LLC\" for the domain, but the page couldn't be read and no state was given, so legalName is left null. No street address, so the US offshore check couldn't be done. OpenCorporates wasn't reachable (browser verification page) on 2026-12-10, so no register lookup was made.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": null
+  },
+  {
+    "vendorId": 100000082,
+    "name": "Mage Software",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": "Elena Levanova trading as Mage Software",
+    "contactName": "Elena Levanova",
+    "contactTitle": "Owner",
+    "alternativeContacts": [
+      {
+        "contactName": "Matt Tsugawa",
+        "contactTitle": "Atlassian Marketplace vendor contact"
+      }
+    ],
+    "address": {
+      "street": null,
+      "city": null,
+      "region": null,
+      "postalCode": null,
+      "country": "United Kingdom",
+      "countryCode": "GB"
+    },
+    "alternativeAddresses": [
+      {
+        "label": "Address on Atlassian Marketplace vendor profile",
+        "street": "117 Morris St., Suite 100",
+        "city": "Sebastopol",
+        "region": "CA",
+        "postalCode": "95472",
+        "country": "United States",
+        "countryCode": "US"
+      }
+    ],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://magesoftware.com/"
+      },
+      {
+        "type": "legal",
+        "url": "https://magesoftware.com/terms"
+      },
+      {
+        "type": "legal",
+        "url": "https://magesoftware.com/privacy-policy"
+      },
+      {
+        "type": "contact",
+        "url": "https://magesoftware.com/contact-us"
+      },
+      {
+        "type": "marketplace",
+        "url": "https://marketplace.atlassian.com/vendors/1219498/mage-software"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "Sole trader: the terms say the site is \"owned and operated by Elena Levanova, trading as Mage Software\" and are governed by the laws of England and Wales, the basis for the UK country (no UK address published; no Companies House company of that name). Conflict for a human to check: the Atlassian Marketplace vendor profile (linked from the site) gives Matt Tsugawa and a Sebastopol, CA address with a personal gmail contact (phone and email not copied). Products: Git Listener apps for Jira and monday.com.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": null
+  },
+  {
+    "vendorId": 100000212,
+    "name": "MyDeveloper",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": null,
+    "contactName": null,
+    "contactTitle": null,
+    "alternativeContacts": [],
+    "address": {
+      "street": "Center D'affaire Menara, Rue Abdellah Ben Yassine N°5, Etage 1, Bureau N°4",
+      "city": "Marrakech",
+      "region": null,
+      "postalCode": null,
+      "country": "Morocco",
+      "countryCode": "MA"
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://www.mydeveloper.ma"
+      },
+      {
+        "type": "legal",
+        "url": "https://www.mydeveloper.ma/terms-conditions"
+      },
+      {
+        "type": "about",
+        "url": "https://www.mydeveloper.ma/about-us"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "Moroccan web/app development agency. The terms give the main office in Marrakech, Moroccan law and the Commercial Court of Marrakesh; the site publishes +212 639 61 15 33 and support@mydeveloper.ma. No legal entity name, ICE or RC number is published, so legalName is null. Morocco has no register in registers.js. OpenCorporates wasn't reachable (browser verification page) on 2026-12-10, so no register lookup was made.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": null
+  },
+  {
+    "vendorId": 100000166,
+    "name": "Maxim Lutsan",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": "Maxim Lutsan",
+    "contactName": "Maxim Lutsan",
+    "contactTitle": "Owner",
+    "alternativeContacts": [],
+    "address": {
+      "street": null,
+      "city": null,
+      "region": null,
+      "postalCode": null,
+      "country": "Germany",
+      "countryCode": "DE"
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://customer-voice.app"
+      },
+      {
+        "type": "legal",
+        "url": "https://customer-voice.app/privacy"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "Product: Customer Voice (customer-voice.app). The privacy policy names Maxim Lutsan, an individual, as controller, located in Germany; no postal address or company. Not looked up in a register (an individual, not a registered company).",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": null
+  },
+  {
+    "vendorId": 100000155,
+    "name": "NoSpareTime AB",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": "NoSpareTime AB",
+    "contactName": "Per Staffan Persson",
+    "contactTitle": "Board member (ledamot)",
+    "alternativeContacts": [],
+    "address": {
+      "street": null,
+      "city": "Solna",
+      "region": null,
+      "postalCode": "169 37",
+      "country": "Sweden",
+      "countryCode": "SE"
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://sequencediagram.org"
+      },
+      {
+        "type": "legal",
+        "url": "https://sequencediagram.org/privacypolicy.html"
+      },
+      {
+        "type": "directory",
+        "url": "https://www.allabolag.se/what/NoSpareTime%20AB",
+        "id": "559450-0463",
+        "label": "Swedish org. no. 559450-0463 (allabolag.se)"
+      },
+      {
+        "type": "directory",
+        "url": "https://www.ratsit.se/5594500463-NoSpareTime_AB"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "Product: SequenceDiagram.org, which says it is provided by NoSpareTime AB, a private limited company. Org. no. 559450-0463, registered address in Solna (street omitted, an apartment address) and board member Per Staffan Persson come from allabolag.se (a directory mirroring Bolagsverket); a search snippet of its 2024 annual report says it develops and sells a sequence-diagram app, first financial year from 2023-09-27. Sweden has no register in registers.js; registrations are left empty. OpenCorporates wasn't reachable (browser verification page) on 2026-12-10, so no register lookup was made.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": null
+  },
+  {
+    "vendorId": 100000282,
+    "name": "RVDH Interim Management B.V.",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": "RVDH Interim Management B.V.",
+    "contactName": null,
+    "contactTitle": null,
+    "alternativeContacts": [],
+    "address": {
+      "street": "Linnaeuslaan 26",
+      "city": "Veenendaal",
+      "region": null,
+      "postalCode": "3903 GS",
+      "country": "Netherlands",
+      "countryCode": "NL"
+    },
+    "alternativeAddresses": [],
+    "registrations": [
+      {
+        "register": "KvK (Dutch Business Register)",
+        "jurisdiction": "Netherlands",
+        "kind": "domestic",
+        "id": "95274545",
+        "name": "RVDH Interim Management B.V.",
+        "companyType": "Besloten Vennootschap",
+        "status": "Registered",
+        "registeredAgent": null,
+        "registeredAddress": "Linnaeuslaan 26, 3903 GS Veenendaal",
+        "url": "https://www.kvk.nl/en/search/?source=all&q=95274545&start=0&site=kvk2014"
+      }
+    ],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://www.getcompliant.nl/"
+      },
+      {
+        "type": "legal",
+        "url": "https://www.getcompliant.nl/privacy/"
+      },
+      {
+        "type": "business-register",
+        "url": "https://www.kvk.nl/en/search/?source=all&q=95274545&start=0&site=kvk2014",
+        "id": "95274545",
+        "label": "KvK 95274545"
+      },
+      {
+        "type": "vat",
+        "url": null,
+        "id": "NL867068802B01"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "Product: GetCompliant. The privacy page says GetCompliant is a trade name (handelsnaam) of RVDH Interim Management B.V., based in Veenendaal, and gives KvK 95274545 and VAT NL867068802B01; KvK confirms the name and address. No named person is published on the site.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": "2026-12-10"
+  },
+  {
+    "vendorId": 100000274,
+    "name": "Cazi Media",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": null,
+    "contactName": null,
+    "contactTitle": null,
+    "alternativeContacts": [],
+    "address": {
+      "street": null,
+      "city": null,
+      "region": null,
+      "postalCode": null,
+      "country": "United States",
+      "countryCode": "US"
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://cazimedia.com/"
+      },
+      {
+        "type": "legal",
+        "url": "https://cazimedia.com/terms.html"
+      },
+      {
+        "type": "legal",
+        "url": "https://cazimedia.com/privacy.html"
+      },
+      {
+        "type": "whois",
+        "url": "https://rdap.org/domain/cazimedia.com",
+        "label": "WHOIS cazimedia.com (registrant CA, US)"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "Country is low confidence: from WHOIS only (registrant state CA, country US). The imprint, terms and privacy pages name only \"Cazi Media\" (no legal form, address, company number or person), and the terms' governing-law clause points to the user's own jurisdiction. Builds micro-SaaS apps for monday.com, Shopify and others. OpenCorporates (which this country needs) was not reachable (browser verification), so no register was searched; registrationsCheckedAt left null.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": null
+  },
+  {
+    "vendorId": 100000270,
+    "name": "Ninja media",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": "Ninja Media",
+    "contactName": "Alon Rozenberg",
+    "contactTitle": "Owner",
+    "alternativeContacts": [],
+    "address": {
+      "street": null,
+      "city": null,
+      "region": null,
+      "postalCode": null,
+      "country": "Israel",
+      "countryCode": "IL"
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://agent7d.com/"
+      },
+      {
+        "type": "legal",
+        "url": "https://agent7d.com/products/docuai/privacy/"
+      },
+      {
+        "type": "legal",
+        "url": "https://agent7d.com/products/docuai/terms/"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "Brand: agent7d (DocuAI for monday.com). The DocuAI privacy policy says Ninja Media is a licensed sole proprietorship (osek murshe) registered in Israel, owned by Alon Rozenberg; the terms are governed by Israeli law with Tel Aviv courts. No address or business number is published. The Israeli Registrar of Companies search for \"Ninja Media\" returned nothing, as expected for a sole proprietorship (not a company).",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": "2026-12-10"
+  },
+  {
+    "vendorId": 100000266,
+    "name": "Lucas REYGROBELLET",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": null,
+    "contactName": "Lucas Reygrobellet",
+    "contactTitle": "Developer",
+    "alternativeContacts": [],
+    "address": {
+      "street": null,
+      "city": "Lyon",
+      "region": null,
+      "postalCode": null,
+      "country": "France",
+      "countryCode": "FR"
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://statustrail.io/"
+      },
+      {
+        "type": "legal",
+        "url": "https://statustrail.io/terms.html"
+      },
+      {
+        "type": "legal",
+        "url": "https://statustrail.io/privacy.html"
+      },
+      {
+        "type": "about",
+        "url": "https://reygrobellet.dev/"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "Product: StatusTrail. The terms and privacy policy name the provider as the individual Lucas REYGROBELLET, with no legal form, address, company number or governing law. His own site (reygrobellet.dev, the domain of the vendor email) describes him in French as an independent developer in Lyon; the country France is inferred from that (the site does not state it). The French register (Annuaire des Entreprises) search for his name and for StatusTrail found nothing, so legalName is null.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": "2026-12-10"
+  },
+  {
+    "vendorId": 100000244,
+    "name": "Kainabinoids GmbH",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": "Kainabinoids GmbH",
+    "contactName": "Kai Juszko",
+    "contactTitle": "Managing Director (Geschäftsführer)",
+    "alternativeContacts": [],
+    "phones": [
+      {
+        "number": "+43 699 199 333 53",
+        "label": "Imprint"
+      }
+    ],
+    "address": {
+      "street": "Carabelligasse 5/Haus 56",
+      "city": "Wien",
+      "region": "Wien",
+      "postalCode": "1210",
+      "country": "Austria",
+      "countryCode": "AT"
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://sitething.at/"
+      },
+      {
+        "type": "imprint",
+        "url": "https://sitething.at/impressum"
+      },
+      {
+        "type": "legal",
+        "url": "https://sitething.at/datenschutz"
+      },
+      {
+        "type": "business-register",
+        "url": null,
+        "id": "FN 607246i",
+        "label": "FN 607246i (Handelsgericht Wien)"
+      },
+      {
+        "type": "vat",
+        "url": null,
+        "id": "ATU80796845"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "Brand: SiteThing (web development and IT services of Kainabinoids GmbH, per the imprint). Imprint gives the address, Firmenbuch FN 607246i (Handelsgericht Wien), UID ATU80796845 and managing director Kai Juszko. Austria has no register script here; OpenCorporates (which this country needs) was not reachable (browser verification), so no register was searched; registrationsCheckedAt left null.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": null
+  },
+  {
+    "vendorId": 100000239,
+    "name": "ElixApps",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": null,
+    "contactName": null,
+    "contactTitle": null,
+    "alternativeContacts": [],
+    "address": {
+      "street": null,
+      "city": null,
+      "region": null,
+      "postalCode": null,
+      "country": null,
+      "countryCode": null
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://elixapps.com/"
+      },
+      {
+        "type": "legal",
+        "url": "https://elixapps.com/terms/"
+      },
+      {
+        "type": "about",
+        "url": "https://elixapps.com/about/"
+      },
+      {
+        "type": "other",
+        "url": "https://wordpress.org/plugins/?p=369899",
+        "label": "WordPress.org plugin \"Elix Forms to monday.com\""
+      }
+    ],
+    "locationFlag": null,
+    "notes": "Country unknown. The site footer says \"ElixApps Studio\"; the terms, about and contact pages give no legal entity, address, person, company number or governing law (the terms skip section 13), and support uses a Gmail address. WHOIS shows nothing public. The same developer publishes the WordPress plugin \"Elix Forms to monday.com\" (no location). No register searched because no country is known; OpenCorporates was not reachable anyway.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": null
+  },
+  {
+    "vendorId": 100000219,
+    "name": "Chad Enterprises Inc.",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": "Chad Enterprises Inc.",
+    "contactName": null,
+    "contactTitle": null,
+    "alternativeContacts": [],
+    "address": {
+      "street": null,
+      "city": null,
+      "region": null,
+      "postalCode": null,
+      "country": "United States",
+      "countryCode": "US"
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://trychad.com/"
+      },
+      {
+        "type": "legal",
+        "url": "https://trychad.com/legal/master-subscription-agreement"
+      },
+      {
+        "type": "legal",
+        "url": "https://trychad.com/legal/privacy"
+      },
+      {
+        "type": "whois",
+        "url": "https://rdap.org/domain/trychad.com",
+        "label": "WHOIS trychad.com (registrant CA, US)"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "Product: Chad (AI agents for support, lead qualification, orders). The subscription agreement contracts with Chad Enterprises Inc. under Delaware law and Delaware courts; the privacy policy refers to US law and the EU-US Data Privacy Framework and names an EU/UK GDPR representative (Euverify Ltd). No address or people are published. WHOIS registrant is CA, US, so the state of incorporation (possibly Delaware) and location are unconfirmed. OpenCorporates (which this country needs) was not reachable (browser verification), so no register was searched; registrationsCheckedAt left null.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": null
+  },
+  {
+    "vendorId": 100000202,
+    "name": "IMIRT.work",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": "IMIRT.WORK LTD",
+    "contactName": "Kieran Neeson",
+    "contactTitle": "Director",
+    "alternativeContacts": [
+      {
+        "contactName": "Shauna Neeson",
+        "contactTitle": "Director (Companies House)"
+      }
+    ],
+    "address": {
+      "street": "7 Owen Roe, Mayobridge",
+      "city": "Newry",
+      "region": "Northern Ireland",
+      "postalCode": "BT34 2TJ",
+      "country": "United Kingdom",
+      "countryCode": "GB"
+    },
+    "alternativeAddresses": [],
+    "registrations": [
+      {
+        "register": "Companies House",
+        "jurisdiction": "Companies House",
+        "kind": "domestic",
+        "id": "NI734940",
+        "name": "IMIRT.WORK LTD",
+        "companyType": null,
+        "status": "Active",
+        "registeredAgent": null,
+        "registeredAddress": "7 Owen Roe, Mayobridge, Newry, Northern Ireland, BT34 2TJ",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/NI734940"
+      }
+    ],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://www.imirt.work/"
+      },
+      {
+        "type": "legal",
+        "url": "https://www.imirt.work/privacy"
+      },
+      {
+        "type": "companies-house",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/NI734940",
+        "id": "NI734940"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "Brand IMIRT.work (behavioural performance software). The site names no entity; Companies House has IMIRT.WORK LTD (NI734940, active), whose directors Kieran Joseph Neeson and Shauna Marie Neeson both live in Northern Ireland (British). Kieran Neeson is the contact because the site's contact email is kieran@imirt.work and its LinkedIn link is kieran-neeson. The vendor email domain whatifwe.ai was not investigated further.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": "2026-12-10"
+  },
+  {
+    "vendorId": 100000169,
+    "name": "Tivio IT",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": "Tivio IT, Timi Vovk s.p.",
+    "contactName": "Timi Vovk",
+    "contactTitle": "Owner (sole proprietor)",
+    "alternativeContacts": [],
+    "address": {
+      "street": null,
+      "city": null,
+      "region": null,
+      "postalCode": null,
+      "country": "Slovenia",
+      "countryCode": "SI"
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://www.tivioit.com/"
+      },
+      {
+        "type": "legal",
+        "url": "https://www.tivioit.com/legal/terms.html"
+      },
+      {
+        "type": "legal",
+        "url": "https://www.tivioit.com/legal/privacy.html"
+      },
+      {
+        "type": "directory",
+        "url": "https://www.bizi.si/TIVIO-IT-TIMI-VOVK-S-P/maticno-podjetje/",
+        "id": "9726829000",
+        "label": "bizi.si: matična številka 9726829000"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "The terms and privacy policy say Tivio IT is operated by Timi Vovk s.p., Slovenia, under Slovenian law; no street address is published. The bizi.si directory lists \"Tivio IT, razvoj programske opreme in svetovanje, Timi Vovk s.p.\" (sole proprietor, registered 2024-09-01, active, registration no. 9726829000, tax no. 22640401, not VAT-registered, software programming) with a registered address in Makole; the street isn't recorded because the business publishes only \"Slovenia\". The official AJPES register was not checked; OpenCorporates (which this country needs) was not reachable (browser verification), so no register was searched; registrationsCheckedAt left null.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": null
+  },
+  {
+    "vendorId": 100000144,
+    "name": "Lanceops",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": null,
+    "contactName": null,
+    "contactTitle": null,
+    "alternativeContacts": [],
+    "address": {
+      "street": null,
+      "city": null,
+      "region": null,
+      "postalCode": null,
+      "country": null,
+      "countryCode": null
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://lanceops.com"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "Nothing found. lanceops.com redirects to /lander, a domain-parking page (no content), and WHOIS shows nothing public. A web search found no Lanceops monday.com app or company. No register searched because no country or entity is known.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": null
+  },
+  {
+    "vendorId": 100000223,
+    "name": "Puffly App",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": null,
+    "contactName": null,
+    "contactTitle": null,
+    "alternativeContacts": [],
+    "address": {
+      "street": null,
+      "city": null,
+      "region": null,
+      "postalCode": null,
+      "country": null,
+      "countryCode": null
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://introducepuffly.pufflyapp.workers.dev/"
+      },
+      {
+        "type": "legal",
+        "url": "https://introducepuffly.pufflyapp.workers.dev/privacy.html"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "Product: Mirror Copy Booster. The site (a Cloudflare workers.dev page) and its privacy policy name only the brand \"Puffly\" and a Gmail address (pufflyapp@gmail.com); no legal entity, person, address, country or governing law is published. Country unknown, so no register was searched.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": null
+  },
+  {
+    "vendorId": 100000284,
+    "name": "Acorn Globus",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": "Acorn Globus",
+    "contactName": "Ankit Singhaniya",
+    "contactTitle": "Founder",
+    "alternativeContacts": [
+      {
+        "contactName": "Tarun Bhukya",
+        "contactTitle": "Co-founder"
+      }
+    ],
+    "address": {
+      "street": null,
+      "city": null,
+      "region": null,
+      "postalCode": null,
+      "country": "India",
+      "countryCode": "IN"
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://formester.com/"
+      },
+      {
+        "type": "legal",
+        "url": "https://formester.com/terms-of-service/"
+      },
+      {
+        "type": "about",
+        "url": "https://formester.com/about-us/"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "Product: Formester (form builder). The terms say \"Formester is run by Acorn Globus\" and \"We're based in India, so Indian law applies\"; the site footer says \"© 2026 Formester, Inc.\", which suggests a separate (possibly US) Formester, Inc. entity whose jurisdiction isn't stated. The about page names Ankit Singhaniya as founder and Tarun Bhukya as the fellow engineer who joined in 2021 (no formal title given). India MCA lookup (registers.js IN, via Falconebiz) for \"Acorn Globus\", \"Acorn Globus Private Limited\" and \"Acorn Globus LLP\" found nothing, so the legal form of Acorn Globus is unconfirmed (it may be a trading name). Formester, Inc. was not checked: OpenCorporates wasn't reachable (browser-verification page). The scraper's \"Deanna Bugalski / Founder/CEO\" and \"Dr. Michele Ross / Founder\" lines are customer testimonials, not Formester staff.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": "2026-12-10"
+  },
+  {
+    "vendorId": 100000281,
+    "name": "Heymarket",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": "Common Sun, Inc.",
+    "contactName": null,
+    "contactTitle": null,
+    "alternativeContacts": [],
+    "address": {
+      "street": "38350 Fremont Blvd., #203",
+      "city": "Fremont",
+      "region": "California",
+      "postalCode": "94536-6060",
+      "country": "United States",
+      "countryCode": "US"
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://www.heymarket.com/"
+      },
+      {
+        "type": "legal",
+        "url": "https://www.heymarket.com/privacy/"
+      },
+      {
+        "type": "legal",
+        "url": "https://www.heymarket.com/tos/"
+      },
+      {
+        "type": "directory",
+        "url": "https://hackernoon.com/company/heymarket/about"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "Heymarket is the d/b/a of Common Sun, Inc. (privacy policy). The Fremont, CA address is the privacy and DMCA contact address in the privacy policy and terms; the terms are governed by California law. A HackerNoon directory profile (unverified) says founded 2016, headquartered in San Francisco, and names Amit Kulkarni and Manav Monga as founders; not used as contact. The \"#203\" unit may be a mailbox; not established. OpenCorporates wasn't reachable (browser-verification page on 2026-12-10), so no register was searched.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": null
+  },
+  {
+    "vendorId": 100000206,
+    "name": "Nicholas Millward",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": null,
+    "contactName": "Nicholas Millward",
+    "contactTitle": "Founder",
+    "alternativeContacts": [],
+    "address": {
+      "street": null,
+      "city": null,
+      "region": "California",
+      "postalCode": null,
+      "country": "United States",
+      "countryCode": "US"
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://www.taskloops.com/"
+      },
+      {
+        "type": "about",
+        "url": "https://www.taskloops.com/about"
+      },
+      {
+        "type": "contact",
+        "url": "https://www.taskloops.com/contact"
+      },
+      {
+        "type": "whois",
+        "url": null,
+        "id": "taskloops.com",
+        "label": "WHOIS taskloops.com (registrant CA, US)"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "Product: TaskLoops (bulk operations for monday.com). Appears to be a one-person business: the about page is signed \"Nick\", who says he spent 15 years in operations in New York and California; the full name comes from the monday.com vendor account name, and \"Founder\" is inferred from the about page (he built the product). No legal entity, address or governing law is published (the terms and privacy pages have no text). Country/state from WHOIS only (registrant state CA, US): low confidence. No register searched (no entity named; OpenCorporates wasn't reachable).",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": null
+  },
+  {
+    "vendorId": 100000112,
+    "name": "LogoDesignGuru.com Inc",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": "Remote Retrieval LLC",
+    "contactName": null,
+    "contactTitle": null,
+    "alternativeContacts": [],
+    "address": {
+      "street": "668 Stony Hill Road, Suite 11",
+      "city": "Yardley",
+      "region": "Pennsylvania",
+      "postalCode": "19067",
+      "country": "United States",
+      "countryCode": "US"
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://www.remoteretrieval.com"
+      },
+      {
+        "type": "legal",
+        "url": "https://www.remoteretrieval.com/terms-of-services"
+      },
+      {
+        "type": "legal",
+        "url": "https://www.remoteretrieval.com/privacy-policy"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "Product: Remote Retrieval (laptop/device return service). The terms name \"Remote Retrieval LLC d/b/a RemoteRetrieval.com\" and choose Delaware law, so the LLC may be a Delaware company; the Yardley, PA address and +1 888 phone are in the site footer. The monday.com vendor account is named \"LogoDesignGuru.com Inc\"; no source found linking that company to Remote Retrieval, so the relationship (parent, former name or account owner) is unconfirmed. OpenCorporates wasn't reachable (browser-verification page on 2026-12-10), so no register was searched.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": null
+  },
+  {
+    "vendorId": 100000268,
+    "name": "Michael Eddins",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": null,
+    "contactName": "Michael Eddins",
+    "contactTitle": "Sole proprietor",
+    "alternativeContacts": [],
+    "address": {
+      "street": null,
+      "city": null,
+      "region": "Texas",
+      "postalCode": null,
+      "country": "United States",
+      "countryCode": "US"
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://getreadycheck.com/"
+      },
+      {
+        "type": "legal",
+        "url": "https://getreadycheck.com/terms/"
+      },
+      {
+        "type": "legal",
+        "url": "https://getreadycheck.com/privacy/"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "Product: ReadyCheck. The terms (section 16) name \"Michael Eddins, sole proprietor, operating ReadyCheck\", with Texas governing law, and the footer says \"based in Texas, United States\". No legal entity (sole proprietorship), so no register was searched; no street address published.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": null
+  },
+  {
+    "vendorId": 100000259,
+    "name": "Alicorn Hub",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": null,
+    "contactName": null,
+    "contactTitle": null,
+    "alternativeContacts": [],
+    "address": {
+      "street": null,
+      "city": null,
+      "region": null,
+      "postalCode": null,
+      "country": null,
+      "countryCode": null
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://alicornhub.com"
+      },
+      {
+        "type": "whois",
+        "url": null,
+        "id": "alicornhub.com",
+        "label": "WHOIS alicornhub.com (privacy service)"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "Product: Achievement Hub (monday.com app). The site (a JavaScript app; its privacy and terms text was read from the site bundle) names only the brand \"AlicornHub\" and support@alicornhub.com; no legal entity, person, address, country or governing law. WHOIS shows a privacy service (Lewes, DE), which is ignored. Country unknown, so no register was searched.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": null
+  },
+  {
+    "vendorId": 100000228,
+    "name": "Redpepper Apps",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": "Pepware LLC",
+    "contactName": null,
+    "contactTitle": null,
+    "alternativeContacts": [],
+    "address": {
+      "street": null,
+      "city": null,
+      "region": null,
+      "postalCode": null,
+      "country": null,
+      "countryCode": null
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://redpepperapps.com/"
+      },
+      {
+        "type": "about",
+        "url": "https://redpepperapps.com/about"
+      },
+      {
+        "type": "legal",
+        "url": "https://redpepperapps.com/terms-of-service"
+      },
+      {
+        "type": "whois",
+        "url": null,
+        "id": "redpepperapps.com",
+        "label": "WHOIS redpepperapps.com (registrant Toronto, ON, CA)"
+      },
+      {
+        "type": "whois",
+        "url": null,
+        "id": "pepware.io",
+        "label": "WHOIS pepware.io (registrant OH, US)"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "The footer says Redpepper Apps is \"a division of Pepware LLC\" (parent site pepware.io, which returned no content). No address, people or governing law is published. Country not established: WHOIS for redpepperapps.com gives Toronto, Ontario, Canada, while pepware.io gives Ohio, US, and the LLC form suggests a US company; left null. A web search found only an unrelated PepWear, LLC (Cedar Hill, TX, apparel). OpenCorporates wasn't reachable (browser-verification page on 2026-12-10), so no register was searched.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": null
+  },
+  {
+    "vendorId": 100000176,
+    "name": "Iulian-Andrei Oana",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": null,
+    "contactName": "Iulian-Andrei Oana",
+    "contactTitle": "Owner",
+    "alternativeContacts": [],
+    "address": {
+      "street": null,
+      "city": null,
+      "region": null,
+      "postalCode": null,
+      "country": "Spain",
+      "countryCode": "ES"
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://reporthero.app"
+      },
+      {
+        "type": "legal",
+        "url": "https://app.reporthero.app/docs/terms-of-service"
+      },
+      {
+        "type": "legal",
+        "url": "https://app.reporthero.app/docs/privacy-policy"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "Product: ReportHero. The terms name \"Iulian-Andrei Oana, operating as ReportHero\" (an individual, no company) and are governed by the laws of Spain with Spanish courts; the country is inferred from that clause (no address published). \"Owner\" is inferred from \"operating as\". No register searched: no entity, and Spain is not covered by registers.js (OpenCorporates wasn't reachable).",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": null
+  },
+  {
+    "vendorId": 100000285,
+    "name": "MB Onro Technologies",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": "MB Onro Technologies",
+    "contactName": null,
+    "contactTitle": null,
+    "alternativeContacts": [],
+    "address": {
+      "street": "Draugystės g. 17-1",
+      "city": "Kaunas",
+      "region": "Kaunas County",
+      "postalCode": "LT-51229",
+      "country": "Lithuania",
+      "countryCode": "LT"
+    },
+    "alternativeAddresses": [
+      {
+        "label": "UK address",
+        "street": "Office 3977, 182-184 High Street North",
+        "city": "London",
+        "region": "East Ham",
+        "postalCode": "E6 2JA",
+        "country": "United Kingdom",
+        "countryCode": "GB"
+      },
+      {
+        "label": "North America address",
+        "street": "1201 Bond St.",
+        "city": "Herndon",
+        "region": "VA",
+        "postalCode": "20170",
+        "country": "United States",
+        "countryCode": "US"
+      }
+    ],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://onro.io/"
+      },
+      {
+        "type": "contact",
+        "url": "https://onro.io/contact-us/"
+      },
+      {
+        "type": "legal",
+        "url": "https://onro.io/privacy-policy/"
+      },
+      {
+        "type": "marketplace",
+        "url": "https://marketplace.atlassian.com/vendors/385471873",
+        "label": "Atlassian Marketplace vendor profile"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "Product: Onro (courier/delivery management software). Legal name from the privacy policy (\"MB Onro Technologies\"; MB = mažoji bendrija, Lithuanian small partnership). HQ address from the contact page (\"Europe\") and the Atlassian Marketplace vendor profile (with postcode); phone +370 published. The UK \"Office 3977\" address in East Ham looks like a virtual-office/mailbox address. Companies House has no Onro Technologies company; ONRO UK LTD. (12218270, 12 New Fetter Lane, directors resident in the UAE) is not linked to Onro and was not used. A Product Hunt profile (unverified) lists Hojat Delfan as co-founder; not used as contact. The Lithuanian Register of Legal Entities is not covered by registers.js and OpenCorporates wasn't reachable, so the company code is unconfirmed.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": null
+  },
+  {
+    "vendorId": 100000269,
+    "name": "67 Labs (Mokksh Bhat)",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": null,
+    "contactName": "Mokksh Bhat",
+    "contactTitle": null,
+    "alternativeContacts": [],
+    "address": {
+      "street": null,
+      "city": null,
+      "region": "Gujarat",
+      "postalCode": null,
+      "country": "India",
+      "countryCode": "IN"
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://67-labs.com/"
+      },
+      {
+        "type": "whois",
+        "url": null,
+        "id": "67-labs.com",
+        "label": "WHOIS 67-labs.com: registrant 67 Labs, Gujarat, IN"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "Country and region come only from the WHOIS registrant (organisation 67 Labs, Gujarat, IN); the site (a JS single-page app, footer \"© 67Labs\") names no legal entity, address or governing law. contactName is from the marketplace vendor account name and the vendor email; the site's product links point to the GitHub account Mokksh-bhatt, so the surname may be spelled Bhatt. The Indian MCA register (via Falconebiz) has no company named 67 Labs, so this looks like an unregistered sole trader.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": "2026-12-10"
+  },
+  {
+    "vendorId": 100000249,
+    "name": "Harry Ayre",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": null,
+    "contactName": "Harry Ayre",
+    "contactTitle": null,
+    "alternativeContacts": [],
+    "address": {
+      "street": null,
+      "city": null,
+      "region": null,
+      "postalCode": null,
+      "country": null,
+      "countryCode": null
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://hookflow.app/"
+      },
+      {
+        "type": "legal",
+        "url": "https://hookflow.app/privacy"
+      },
+      {
+        "type": "legal",
+        "url": "https://hookflow.app/terms"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "Product: HookFlow. The site, privacy policy and terms name only \"HookFlow\" (no legal entity, address, governing law or named founders), and WHOIS for hookflow.app shows nothing public, so the country is unknown. contactName is the marketplace vendor account name. Companies House has no company named HookFlow. OpenCorporates wasn't reachable (browser verification), so no other register was searched.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": null
+  },
+  {
+    "vendorId": 100000211,
+    "name": "Bulltehead lifestyle pvt. ltd.",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": "Bullethead Lifestyle Private Limited",
+    "contactName": "Deepa Mangal Swaroop",
+    "contactTitle": "Director",
+    "alternativeContacts": [
+      {
+        "contactName": "Atul Santosh Tirkey",
+        "contactTitle": "Director"
+      }
+    ],
+    "address": {
+      "street": "2nd Floor, Shop No 2A2, Heera Panna Shopping Centre, Shankaracharya Road, CTS No. 7/3, Off Vill Ko Pan, Powai",
+      "city": "Mumbai",
+      "region": "Maharashtra",
+      "postalCode": "400078",
+      "country": "India",
+      "countryCode": "IN"
+    },
+    "alternativeAddresses": [],
+    "registrations": [
+      {
+        "register": "MCA company master data (via Falconebiz)",
+        "jurisdiction": "India",
+        "kind": "domestic",
+        "id": "U74120MH2015PTC269793",
+        "name": "BULLETHEAD LIFESTYLE PRIVATE LIMITED",
+        "companyType": "Company limited by Shares",
+        "status": "Active",
+        "registeredAgent": null,
+        "registeredAddress": "2nd Flr, Shop No 2a2, Heera Panna Shopping Shankaracharya Rd,cts No.7/3 Off Vill Ko, Pan Powai, Mumbai, Mumbai City, Maharashtra, India 400078",
+        "url": "https://www.falconebiz.com/company/BULLETHEAD-LIFESTYLE-PRIVATE-LIMITED-U74120MH2015PTC269793"
+      }
+    ],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://www.getsetsync.com"
+      },
+      {
+        "type": "legal",
+        "url": "https://www.getsetsync.com/privacy"
+      },
+      {
+        "type": "legal",
+        "url": "https://www.getsetsync.com/terms"
+      },
+      {
+        "type": "business-register",
+        "url": "https://www.falconebiz.com/company/BULLETHEAD-LIFESTYLE-PRIVATE-LIMITED-U74120MH2015PTC269793",
+        "id": "U74120MH2015PTC269793",
+        "label": "CIN U74120MH2015PTC269793"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "Product: GetSetSync. The marketplace account name misspells the company (\"Bulltehead\"); the site footer, privacy policy and terms name BULLETHEAD LIFESTYLE PRIVATE LIMITED at the Powai, Mumbai address, with terms governed by Indian law and arbitration in Mumbai. The MCA register (via Falconebiz) confirms the name, the same registered address and Active status. Its directors are listed there; no CEO or founder is named on the site.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": "2026-12-10"
+  },
+  {
+    "vendorId": 100000256,
+    "name": "OOMOL",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": "Oomol Studio Limited",
+    "contactName": "Shaun",
+    "contactTitle": "CEO",
+    "alternativeContacts": [],
+    "address": {
+      "street": "26 Harbour Road",
+      "city": "Wan Chai",
+      "region": null,
+      "postalCode": null,
+      "country": "Hong Kong",
+      "countryCode": "HK"
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://oomol.com/"
+      },
+      {
+        "type": "legal",
+        "url": "https://oomol.com/terms"
+      },
+      {
+        "type": "legal",
+        "url": "https://oomol.com/privacy"
+      },
+      {
+        "type": "about",
+        "url": "https://oomol.com/about/"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "The terms and privacy policy name Oomol Studio Limited (\"Service Provider\") with its registered address at 26 Harbour Road, Wan Chai, Hong Kong; the terms are governed by Hong Kong law. The About page names the CEO by first name only (Shaun) and calls the team globally distributed and remote. No company number is published. OpenCorporates wasn't reachable (browser verification), so the Hong Kong registration wasn't checked; a human could check the Hong Kong Companies Registry (ICRIS).",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": null
+  },
+  {
+    "vendorId": 100000227,
+    "name": "MatchFlow, LLC",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": null,
+    "contactName": null,
+    "contactTitle": null,
+    "alternativeContacts": [],
+    "address": {
+      "street": null,
+      "city": null,
+      "region": null,
+      "postalCode": null,
+      "country": null,
+      "countryCode": null
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "whois",
+        "url": null,
+        "id": "matchflowhq.com",
+        "label": "WHOIS matchflowhq.com: registered 2026-03-26 via Porkbun, no public registrant"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "Its website matchflowhq.com does not resolve (no DNS records). The domain was registered on 2026-03-26 through Porkbun and shows no public registrant. The marketplace account name says \"MatchFlow, LLC\", but no source confirms that entity or its state, so legalName is null. A web search found nothing about the company. OpenCorporates wasn't reachable (browser verification), so no US register was searched.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": null
+  },
+  {
+    "vendorId": 100000220,
+    "name": "Arcpulse Labs",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": null,
+    "contactName": null,
+    "contactTitle": null,
+    "alternativeContacts": [],
+    "address": {
+      "street": null,
+      "city": null,
+      "region": "Valencia",
+      "postalCode": null,
+      "country": "Spain",
+      "countryCode": "ES"
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://arcpulselabs.com/"
+      },
+      {
+        "type": "legal",
+        "url": "https://arcpulselabs.com/privacy.html"
+      },
+      {
+        "type": "legal",
+        "url": "https://arcpulselabs.com/terms.html"
+      },
+      {
+        "type": "whois",
+        "url": null,
+        "id": "arcpulselabs.com",
+        "label": "WHOIS arcpulselabs.com: registrant Valencia, ES"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "Country and region come only from the WHOIS registrant (Valencia, ES). The site, privacy policy and terms name only \"ArcPulseLabs\", described as a software studio with a small senior team, with no legal entity, address, governing law or named people. A web search found nothing more. OpenCorporates wasn't reachable (browser verification), so no Spanish registration was searched.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": null
+  },
+  {
+    "vendorId": 100000018,
+    "name": "make.com",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": "Celonis, Inc.",
+    "contactName": null,
+    "contactTitle": null,
+    "alternativeContacts": [],
+    "address": {
+      "street": "One World Trade Center, 87th Floor",
+      "city": "New York",
+      "region": "NY",
+      "postalCode": "10007",
+      "country": "United States",
+      "countryCode": "US"
+    },
+    "alternativeAddresses": [],
+    "registrations": [],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://www.make.com/"
+      },
+      {
+        "type": "legal",
+        "url": "https://www.make.com/en/privacy-notice"
+      },
+      {
+        "type": "legal",
+        "url": "https://www.make.com/en/terms-and-conditions"
+      },
+      {
+        "type": "business-register",
+        "url": "https://www.unternehmensregister.de/en/search/register-information?companyEuid=DED2601V.HRB225439",
+        "id": "HRB 225439",
+        "label": "Celonis SE, HRB 225439 (Amtsgericht München)"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "Make (formerly Integromat) is part of Celonis. Make's privacy notice names Celonis Inc. (One World Trade Center, 87th Floor, New York, NY 10007) as controller, \"and/or the Celonis subsidiary\" responsible, and refers to Celonis SE as headquarters. The terms page footer reads \"© 2026 Celonis, Inc.\" The contracting entity is in the Master Services Agreement, which wasn't read. Celonis SE is registered in Munich (HRB 225439). The Czech register (ARES) also lists Celonis s.r.o. (IČO 29152861, Menclova 2538/2, Praha 8), but no source links it to Make, so it isn't recorded. The vendor account uses a personal make.com email; no contact is named. OpenCorporates wasn't reachable (browser verification), so Celonis Inc.'s US registration wasn't checked.",
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": null
   }
 ]
