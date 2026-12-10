@@ -12,6 +12,21 @@ const { vendorBlockList } = require("./data-filters");
 const VENDORS_URL =
   "https://marketplace-ms.monday.com/marketplace_ms/public/marketplace-developers?includeEnrichment=true";
 const PARTNERS_URL = "https://monday.com/gotopartners/api/partners?sortOrder=DESC&limit=10000000";
+const APPS_URL = "https://cdn.monday.com/public_marketplace_apps";
+
+// Vendors with at least one app, all of them delisted (no categories): the
+// same rule as the `isFormerVendor` filter behind the vendors page.
+function formerVendorIds(apps) {
+  const byVendor = new Map();
+  for (const app of apps || []) {
+    const list = byVendor.get(app.marketplace_developer_id) || [];
+    list.push(app);
+    byVendor.set(app.marketplace_developer_id, list);
+  }
+  return [...byVendor.entries()]
+    .filter(([, list]) => list.every((app) => !(app.marketplace_category_ids || []).length))
+    .map(([id]) => id);
+}
 
 // Map positions for countries countryjs doesn't know.
 const EXTRA_LATLNG = { RS: [44, 21], ME: [42.5, 19.3], XK: [42.6, 20.9] };
@@ -65,9 +80,10 @@ function relatedListings(companies) {
 
 module.exports = async function () {
   try {
-    const [vendorData, partnerData] = await Promise.all([
+    const [vendorData, partnerData, appData] = await Promise.all([
       EleventyFetch(VENDORS_URL, { duration: "1d", type: "json" }),
       EleventyFetch(PARTNERS_URL, { duration: "1d", type: "json" }),
+      EleventyFetch(APPS_URL, { duration: "1d", type: "json" }),
     ]);
     const { companies, groups } = E.load();
     if (!companies.length) return null;
@@ -78,20 +94,30 @@ module.exports = async function () {
     const partnerFeed = partnerData.partners;
     const idx = E.indexSources({ vendorFeed, partnerFeed, vendorDetails, partnerDetails });
 
+    // Former vendors (every app delisted, as on the vendors page) aren't part
+    // of the ecosystem being researched: leave them out and only count them.
+    const formerVendors = new Set(formerVendorIds(appData.marketplace_apps).filter((id) => !vendorBlockList.includes(id)));
+
     // Only count listings that are live today: a company whose listings have
     // all gone from both directories drops out.
-    const liveVendors = new Set(vendorFeed.filter((v) => v.installs).map((v) => v.id));
+    const listedVendors = new Set(vendorFeed.filter((v) => v.installs).map((v) => v.id));
+    const liveVendors = new Set([...listedVendors].filter((id) => !formerVendors.has(id)));
     const livePartners = new Set(partnerFeed.map((p) => p.id));
     const groupsById = E.groupIndex(companies, groups, idx);
 
-    const derived = companies
-      .map((c) => ({
-        ...c,
-        partnerIds: c.partnerIds.filter((id) => livePartners.has(id)),
-        vendorIds: c.vendorIds.filter((id) => liveVendors.has(id)),
-      }))
-      .filter((c) => c.partnerIds.length + c.vendorIds.length > 0)
-      .map((c) => E.derive(c, idx, groupsById));
+    const deriveWith = (vendorIds) =>
+      companies
+        .map((c) => ({
+          ...c,
+          partnerIds: c.partnerIds.filter((id) => livePartners.has(id)),
+          vendorIds: c.vendorIds.filter((id) => vendorIds.has(id)),
+        }))
+        .filter((c) => c.partnerIds.length + c.vendorIds.length > 0)
+        .map((c) => E.derive(c, idx, groupsById));
+    const derived = deriveWith(liveVendors);
+    // Cross-links between a business's listings still include its former
+    // vendor accounts, so those pages keep their links.
+    const linked = deriveWith(listedVendors);
 
     const total = derived.length;
     const totalInstalls = derived.reduce((s, c) => s + c.installs, 0);
@@ -254,6 +280,7 @@ module.exports = async function () {
         partners: livePartners.size,
         vendors: liveVendors.size,
         total: livePartners.size + liveVendors.size,
+        formerVendors: formerVendors.size,
       },
       summary: {
         businesses: total,
@@ -296,7 +323,7 @@ module.exports = async function () {
           enterprise: c.enterprise,
         })),
       companies: derived,
-      related: relatedListings(derived),
+      related: relatedListings(linked),
     };
 
     console.log(

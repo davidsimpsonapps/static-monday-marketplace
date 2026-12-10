@@ -89,6 +89,7 @@ permalink: /ecosystem/
     We have researched <b>{{ e.coverage.researched }}</b> of the {{ s.businesses }} businesses ({{ (100 * e.coverage.researched / s.businesses) | percent(0) }}%)
     using the <a href="/about/company-verification/">company verification method</a>, starting with the largest.
     Each one is checked against official company registers in the countries it appears to operate from.
+    {% if e.listings.formerVendors %}The {{ e.listings.formerVendors }} <a href="/vendors/">former vendors</a>, whose apps have all been delisted, are left out of these figures.{% endif %}
   </p>
 
   {% include "partials/ecosystem-research-bar.njk" %}
