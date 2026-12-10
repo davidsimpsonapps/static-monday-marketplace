@@ -315,7 +315,7 @@
     "locationFlag": null,
     "notes": "The monday.com profile says US, but the site (.ca, French-language) says Agence Gro is a Québec channel partner, so the country is Canada. Contact from the monday.com partner profile's team list.",
     "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": "2026-10-06"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "eafcf1a7-cc1c-4ea7-84a3-1d5a4881e7ba",
@@ -874,7 +874,7 @@
     "locationFlag": null,
     "notes": "Contact from the monday.com partner profile's team list.",
     "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": "2026-10-07"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "aa848b93-7648-4610-a195-3b35a36f9e49",
@@ -919,7 +919,7 @@
     "locationFlag": null,
     "notes": "Registered address from the privacy notice. Cloud Concept built the DocuGen app (vendor 10); the site also mentions South Africa heavily.",
     "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": "2026-10-07"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "3cb2aa16-af9f-40a3-af95-cd3ed3456672",
@@ -1006,7 +1006,7 @@
     "email": "tanner@elevateops.io",
     "isMicrosoftPartner": false,
     "vendorIds": [],
-    "legalName": null,
+    "legalName": "Elevate Business Operations LLC",
     "contactName": "Tanner Nelson",
     "contactTitle": "CEO",
     "alternativeContacts": [
@@ -1028,7 +1028,20 @@
       "countryCode": "US"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Utah (US))",
+        "jurisdiction": "Utah (US)",
+        "kind": "domestic",
+        "id": "13120551-0160",
+        "name": "ELEVATE BUSINESS OPERATIONS LLC",
+        "companyType": "Domestic Limited Liability Company",
+        "status": "Active",
+        "registeredAgent": "Jason Nelson",
+        "registeredAddress": "3323 S Burkhill Ln, Syracuse, 84075, UT, United States",
+        "url": "https://opencorporates.com/companies/us_ut/13120551-0160"
+      }
+    ],
     "sources": [
       {
         "type": "website",
@@ -1042,12 +1055,18 @@
         "type": "marketplace",
         "url": "https://monday.com/gotopartners/directory/tanner-nelson",
         "label": "monday.com partner profile"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/us_ut/13120551-0160",
+        "id": "13120551-0160",
+        "label": "Utah (US) company no. 13120551-0160 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": "No address published. Country self-reported on the monday.com partner profile. Contact from the monday.com partner profile's team list.",
-    "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": "2026-10-06"
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "d95d171a-ef1e-4c62-bb24-4ff38e9dc2d9",
@@ -1092,7 +1111,20 @@
         "countryCode": "US"
       }
     ],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (British Columbia (Canada))",
+        "jurisdiction": "British Columbia (Canada)",
+        "kind": "domestic",
+        "id": "C1500404",
+        "name": "ELIGEO CRM INC.",
+        "companyType": "Continuation In",
+        "status": "Active",
+        "registeredAgent": null,
+        "registeredAddress": null,
+        "url": "https://opencorporates.com/companies/ca_bc/C1500404"
+      }
+    ],
     "sources": [
       {
         "type": "website",
@@ -1110,12 +1142,18 @@
         "type": "marketplace",
         "url": "https://monday.com/gotopartners/directory/eligeo-business-solutions",
         "label": "monday.com partner profile"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/ca_bc/C1500404",
+        "id": "C1500404",
+        "label": "British Columbia (Canada) company no. C1500404 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": "The monday.com profile says US, but Eligeo is headquartered in Vancouver, Canada. CEO from Crunchbase.",
-    "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": "2026-10-06"
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "709f6933-e6fa-4ff7-af61-9a091f7c20b8",
@@ -1387,7 +1425,7 @@
     "locationFlag": null,
     "notes": "Site could not be scraped; legal name from the partner name. Country self-reported on the monday.com partner profile.",
     "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": "2026-10-07"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "f41cbc1d-9501-4342-91f9-3fd742d34b55",
@@ -1583,7 +1621,7 @@
     "locationFlag": null,
     "notes": "Puerto Rico per the monday.com profile; no address published. Country self-reported on the monday.com partner profile. Contact from the monday.com partner profile's team list.",
     "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": "2026-10-06"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "024675e0-a5be-4aef-8275-3cf4a6abcbdc",
@@ -1680,7 +1718,7 @@
     "locationFlag": null,
     "notes": "Mexican arm of hiberus (Spanish group); no Mexican address published. Country self-reported on the monday.com partner profile.",
     "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": "2026-10-07"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "8788c9d5-47e5-4216-9fdc-001dc07f8913",
@@ -1725,7 +1763,7 @@
     "locationFlag": null,
     "notes": "South Korea per the monday.com profile. Country self-reported on the monday.com partner profile.",
     "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": "2026-10-07"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "4acd2b4c-d5d6-4216-a68e-0a59b013aded",
@@ -1764,7 +1802,7 @@
     "locationFlag": null,
     "notes": "Registered and administrative office (Sede Legale e Amministrativa).",
     "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": "2026-10-06"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "f21c6c80-552f-48af-9909-dbbde9f4ac9f",
@@ -1803,7 +1841,7 @@
     "locationFlag": null,
     "notes": "African arm of the Dutch Incentro group; no address published. Country self-reported on the monday.com partner profile.",
     "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": "2026-10-07"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "80c95b30-a445-4efd-a066-0997c5de40e4",
@@ -1890,7 +1928,7 @@
     "vendorIds": [
       10000261
     ],
-    "legalName": null,
+    "legalName": "Inteli-K LLC",
     "contactName": "Javier Vazquez",
     "contactTitle": "Founder and CEO",
     "alternativeContacts": [
@@ -1908,7 +1946,20 @@
       "countryCode": "MX"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Delaware (US))",
+        "jurisdiction": "Delaware (US)",
+        "kind": "domestic",
+        "id": "7636652",
+        "name": "INTELI-K LLC",
+        "companyType": "Domestic Limited Liability Company",
+        "status": null,
+        "registeredAgent": "REGISTERED AGENT SOLUTIONS, INC",
+        "registeredAddress": "Kent, DE, United States",
+        "url": "https://opencorporates.com/companies/us_de/7636652"
+      }
+    ],
     "sources": [
       {
         "type": "website",
@@ -1918,12 +1969,18 @@
         "type": "marketplace",
         "url": "https://monday.com/gotopartners/directory/inteli-k",
         "label": "monday.com partner profile"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/us_de/7636652",
+        "id": "7636652",
+        "label": "Delaware (US) company no. 7636652 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": "No address published. Country self-reported on the monday.com partner profile. Contact from the monday.com partner profile's team list.",
-    "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": "2026-10-07"
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "158b0042-3499-41d1-8529-145fb4cb606a",
@@ -2136,7 +2193,7 @@
     "locationFlag": null,
     "notes": "Site could not be scraped; UAE per the monday.com profile. Country self-reported on the monday.com partner profile. Contact from the monday.com partner profile's team list.",
     "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": "2026-10-07"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "721a355c-03c8-4a7f-a298-bf3d2d97a8ce",
@@ -2282,7 +2339,7 @@
     "locationFlag": null,
     "notes": "Mexican arm of Nortrez (Brazil); no Mexican address published. Country self-reported on the monday.com partner profile. Contact from the monday.com partner profile's team list.",
     "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": "2026-10-07"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "58d49bd9-6e08-4200-9ceb-e3d2a8ac0893",
@@ -2333,7 +2390,7 @@
     "locationFlag": null,
     "notes": null,
     "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": "2026-10-06"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "88d6b78f-912a-432d-b71b-68ffe8b2a4c0",
@@ -2797,7 +2854,7 @@
     "locationFlag": null,
     "notes": "Argentine company (profile and site content); only Mexico and Miami office addresses are published. Country self-reported on the monday.com partner profile. Contact from the monday.com partner profile's team list.",
     "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": "2026-10-07"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "0f1dd31a-ece9-44bc-a608-f2a22e820c02",
@@ -2870,7 +2927,7 @@
     "email": "sales@purpleplumtech.com",
     "isMicrosoftPartner": false,
     "vendorIds": [],
-    "legalName": null,
+    "legalName": "Purple Plum Consulting, Inc.",
     "contactName": "Gidon Sobel",
     "contactTitle": "President",
     "alternativeContacts": [
@@ -2888,7 +2945,68 @@
       "countryCode": "US"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Georgia (US))",
+        "jurisdiction": "Georgia (US)",
+        "kind": "domestic",
+        "id": "18002476",
+        "name": "Purple Plum Consulting, Inc.",
+        "companyType": "Domestic Profit Corporation",
+        "status": "Active/Compliance",
+        "registeredAgent": "C T Corporation System",
+        "registeredAddress": "1285 Biltmore Dr. NE, Atlanta, 30329, GA, United States",
+        "url": "https://opencorporates.com/companies/us_ga/18002476"
+      },
+      {
+        "register": "OpenCorporates (District of Columbia (US))",
+        "jurisdiction": "District of Columbia (US)",
+        "kind": "foreign",
+        "id": "C00007825769",
+        "name": "Purple Plum Consulting, Inc.",
+        "companyType": "Foreign Business Corporation",
+        "status": "Active In Good Standing",
+        "registeredAgent": "C T CORPORATION SYSTEM",
+        "registeredAddress": "1285 Biltmore Dr. NE, Atlanta, 30329, GA, USA",
+        "url": "https://opencorporates.com/companies/us_dc/C00007825769"
+      },
+      {
+        "register": "OpenCorporates (Michigan (US))",
+        "jurisdiction": "Michigan (US)",
+        "kind": "foreign",
+        "id": "803322825",
+        "name": "PURPLE PLUM CONSULTING, INC.",
+        "companyType": "Foreign Profit Corporation",
+        "status": "Active",
+        "registeredAgent": "C T CORPORATION SYSTEM",
+        "registeredAddress": "40600 ANN ARBOR RD E STE 201, PLYMOUTH, 48170, MI, United States",
+        "url": "https://opencorporates.com/companies/us_mi/803322825"
+      },
+      {
+        "register": "OpenCorporates (Arkansas (US))",
+        "jurisdiction": "Arkansas (US)",
+        "kind": "foreign",
+        "id": "811565991",
+        "name": "PURPLE PLUM CONSULTING, INC.",
+        "companyType": "Foreign For Profit Corporation",
+        "status": "Good Standing",
+        "registeredAgent": "C T CORPORATION SYSTEM",
+        "registeredAddress": null,
+        "url": "https://opencorporates.com/companies/us_ar/811565991"
+      },
+      {
+        "register": "OpenCorporates (Colorado (US))",
+        "jurisdiction": "Colorado (US)",
+        "kind": "foreign",
+        "id": "20261676273",
+        "name": "Purple Plum Consulting, Inc.",
+        "companyType": "Foreign profit corporation",
+        "status": "Good Standing",
+        "registeredAgent": "C T CORPORATION SYSTEM",
+        "registeredAddress": null,
+        "url": "https://opencorporates.com/companies/us_co/20261676273"
+      }
+    ],
     "sources": [
       {
         "type": "website",
@@ -2902,12 +3020,18 @@
         "type": "marketplace",
         "url": "https://monday.com/gotopartners/directory/purple-plum-consulting",
         "label": "monday.com partner profile"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/us_ga/18002476",
+        "id": "18002476",
+        "label": "Georgia (US) company no. 18002476 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": "No address published. Country self-reported on the monday.com partner profile. Mike Vinson, previously listed as Director of Sales, is from Riley Smith Group, a client quoted in a testimonial on the homepage.",
-    "lastVerified": "2026-12-04",
-    "registrationsCheckedAt": "2026-10-06"
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "1043a9dc-7d2a-4ec8-8970-f40bec48559b",
@@ -3021,7 +3145,7 @@
     "locationFlag": null,
     "notes": "Mexican (+52) phone numbers; no address published. Country self-reported on the monday.com partner profile. Contact from the monday.com partner profile's team list.",
     "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": "2026-10-07"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "fa90c2bb-99cf-42a1-a8a7-097d8f7f085d",
@@ -3711,7 +3835,20 @@
       "countryCode": "NZ"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (New Zealand)",
+        "jurisdiction": "New Zealand",
+        "kind": "domestic",
+        "id": "8222885",
+        "name": "WISELY LIMITED",
+        "companyType": "NZ Limited Company",
+        "status": "Registered",
+        "registeredAgent": null,
+        "registeredAddress": "464 Lake Road, Takapuna, Auckland, 0622, NZ",
+        "url": "https://opencorporates.com/companies/nz/8222885"
+      }
+    ],
     "sources": [
       {
         "type": "website",
@@ -3725,12 +3862,18 @@
         "type": "marketplace",
         "url": "https://monday.com/gotopartners/directory/wisely",
         "label": "monday.com partner profile"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/nz/8222885",
+        "id": "8222885",
+        "label": "New Zealand company no. 8222885 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": "New Zealand (+64) phone numbers; no address published. Country self-reported on the monday.com partner profile. Contact from the monday.com partner profile's team list.",
-    "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": "2026-10-07"
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "d09f2b86-6ab2-40df-858a-3039139ae967",
@@ -3852,7 +3995,7 @@
     "locationFlag": null,
     "notes": "No address published; the site mentions Ireland. Country self-reported on the monday.com partner profile. Contact from the monday.com partner profile's team list.",
     "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": "2026-10-06"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "022b83c5-e2f2-43fa-89b0-96dc7ad0aac6",
@@ -4807,7 +4950,20 @@
         "countryCode": "GB"
       }
     ],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "Companies House",
+        "jurisdiction": "Companies House",
+        "kind": "domestic",
+        "id": "06878779",
+        "name": "ADAPTAVIST GROUP LTD",
+        "companyType": null,
+        "status": "Active",
+        "registeredAgent": null,
+        "registeredAddress": "Adaptavist 25 Wilton Road, Victoria, London, United Kingdom, SW1V 1LW",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/06878779"
+      }
+    ],
     "sources": [
       {
         "type": "website",
@@ -4821,12 +4977,17 @@
         "type": "marketplace",
         "url": "https://monday.com/gotopartners/directory/adaptavist-spain",
         "label": "monday.com partner profile"
+      },
+      {
+        "type": "companies-house",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/06878779",
+        "id": "06878779"
       }
     ],
     "locationFlag": null,
     "notes": "Spanish arm of The Adaptavist Group; no Spanish address published. Country self-reported on the monday.com partner profile.",
-    "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": "2026-10-07"
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "e7831dae-c76a-492f-a5f2-42c14148c93d",
@@ -4880,7 +5041,7 @@
     "locationFlag": null,
     "notes": "Contact from the monday.com partner profile's team list.",
     "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": "2026-10-06"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "55c7e2e3-be39-4946-ac7e-17d9d520fc61",
@@ -4917,7 +5078,20 @@
         "countryCode": "US"
       }
     ],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Ohio (US))",
+        "jurisdiction": "Ohio (US)",
+        "kind": "domestic",
+        "id": "3966090",
+        "name": "CARBON WEB PRINT, LLC",
+        "companyType": "DOMESTIC LIMITED LIABILITY COMPANY",
+        "status": "Active",
+        "registeredAgent": "CORPORATE AGENTS, INC",
+        "registeredAddress": null,
+        "url": "https://opencorporates.com/companies/us_oh/3966090"
+      }
+    ],
     "sources": [
       {
         "type": "website",
@@ -4931,12 +5105,18 @@
         "type": "marketplace",
         "url": "https://monday.com/gotopartners/directory/carbonweblatam",
         "label": "monday.com partner profile"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/us_oh/3966090",
+        "id": "3966090",
+        "label": "Ohio (US) company no. 3966090 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": "Latin American arm of CarbonWeb (US); Costa Rica per the monday.com profile; Ecuador (+593) phone numbers on the site. Country self-reported on the monday.com partner profile.",
-    "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": "2026-10-07"
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "11c61ec8-ebeb-4166-8d01-da24df107537",
@@ -5427,7 +5607,7 @@
     "locationFlag": null,
     "notes": "Taiwanese company (.com.tw); no address published. Country self-reported on the monday.com partner profile.",
     "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": "2026-10-07"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "52b03c3b-03c4-4937-a54b-24098d3c9d77",
@@ -5968,7 +6148,7 @@
     "locationFlag": null,
     "notes": "Philippines per the profile; no address published. Country self-reported on the monday.com partner profile.",
     "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": "2026-10-07"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "50266c20-6079-480e-8279-bdb15f48b93d",
@@ -6021,7 +6201,7 @@
     "locationFlag": null,
     "notes": "Street names truncated on the site.",
     "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": "2026-10-07"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "7ba6f835-6e8c-4821-bc9d-8e09644e6024",
@@ -6064,7 +6244,7 @@
     "locationFlag": null,
     "notes": null,
     "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": "2026-10-07"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "2309c7b0-887c-4b2f-ada6-4862def819c0",
@@ -6219,7 +6399,7 @@
     "locationFlag": null,
     "notes": "Country self-reported on the monday.com partner profile.",
     "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": "2026-10-07"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "f829e556-27dd-4b7c-a1af-8ab7cc63ec66",
@@ -6262,7 +6442,7 @@
     "locationFlag": null,
     "notes": "The site also lists Uruguay, Paraguay, Argentina and Chile phone numbers. Contact from the monday.com partner profile's team list.",
     "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": "2026-10-07"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "d1c12786-ad59-4ae4-bdd8-1c876a9244d5",
@@ -6395,7 +6575,7 @@
     "locationFlag": null,
     "notes": "Contact from the monday.com partner profile's team list.",
     "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": "2026-10-07"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "636ab73f-f5ed-4f30-8fa6-fa385d75c629",
@@ -6496,7 +6676,7 @@
     "locationFlag": null,
     "notes": "Country self-reported on the monday.com partner profile.",
     "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": "2026-10-07"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "ec6fec7c-2ab2-460a-a002-86eb2847ed2c",
@@ -6535,7 +6715,7 @@
     "locationFlag": null,
     "notes": "Country self-reported on the monday.com partner profile.",
     "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": "2026-10-07"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "f6af4686-be15-468e-ad3c-8c78691fde82",
@@ -6584,7 +6764,7 @@
     "locationFlag": null,
     "notes": "South Korean company. Country self-reported on the monday.com partner profile.",
     "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": "2026-10-07"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "ae01ba2c-bbf5-47bd-a155-6a979e005cdf",
@@ -6633,7 +6813,7 @@
     "locationFlag": null,
     "notes": "Contact from the monday.com partner profile's team list.",
     "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": "2026-10-07"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "396b5f1a-28ea-49f0-ad7a-c08982016fe0",
@@ -6732,7 +6912,7 @@
     "locationFlag": null,
     "notes": "Chilean arm of SEIDOR (Spain); no Chilean address published. Country self-reported on the monday.com partner profile.",
     "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": "2026-10-07"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "a7f0436b-89a0-47a2-8418-d63c4de7ec59",
@@ -6854,7 +7034,7 @@
     "locationFlag": null,
     "notes": "Country self-reported on the monday.com partner profile. Contact from the monday.com partner profile's team list.",
     "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": "2026-10-07"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "0f8e22ad-fee6-4d08-9060-7a3abeb99bf5",
@@ -7133,7 +7313,20 @@
       "countryCode": "JP"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Japan)",
+        "jurisdiction": "Japan",
+        "kind": "domestic",
+        "id": "2013303002189",
+        "name": "合同会社アクセスラボ",
+        "companyType": "Amalgamated Company (合同会社)",
+        "status": "Active",
+        "registeredAgent": null,
+        "registeredAddress": "池袋２丁目３６番１号ＩＮＦＩＮＩＴＹＩＫＥＢＵＫＵＲＯ６Ｆ, 豊島区, 1710014, 東京都, Japan",
+        "url": "https://opencorporates.com/companies/jp/2013303002189"
+      }
+    ],
     "sources": [
       {
         "type": "website",
@@ -7147,12 +7340,18 @@
         "type": "marketplace",
         "url": "https://monday.com/gotopartners/directory/access-lab",
         "label": "monday.com partner profile"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/jp/2013303002189",
+        "id": "2013303002189",
+        "label": "Japan company no. 2013303002189 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": "Japanese LLC (gōdō kaisha). Country self-reported on the monday.com partner profile.",
-    "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": "2026-10-07"
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "8f50e2b5-03a0-4b58-a099-4fba07d533f9",
@@ -7165,7 +7364,7 @@
     "vendorIds": [
       100000066
     ],
-    "legalName": null,
+    "legalName": "Execute Strategy Inc.",
     "contactName": "Amin Panjwani",
     "contactTitle": "Partner",
     "alternativeContacts": [],
@@ -7178,7 +7377,20 @@
       "countryCode": "CA"
     },
     "alternativeAddresses": [],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Ontario (Canada))",
+        "jurisdiction": "Ontario (Canada)",
+        "kind": "domestic",
+        "id": "2215773",
+        "name": "EXECUTE STRATEGY INC.",
+        "companyType": "Ontario Business Corporation",
+        "status": "Active",
+        "registeredAgent": null,
+        "registeredAddress": "Richmond Hill, Ontario, Canada",
+        "url": "https://opencorporates.com/companies/ca_on/2215773"
+      }
+    ],
     "sources": [
       {
         "type": "website",
@@ -7192,12 +7404,18 @@
         "type": "marketplace",
         "url": "https://monday.com/gotopartners/directory/achievan",
         "label": "monday.com partner profile"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/ca_on/2215773",
+        "id": "2215773",
+        "label": "Ontario (Canada) company no. 2215773 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": "The site footer also mentions Execute Strategy, Inc. Contact from the monday.com partner profile's team list.",
-    "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": "2026-10-07"
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "05cfda6e-d97b-4391-b93f-3c6fca8dd278",
@@ -7317,7 +7535,7 @@
     "locationFlag": null,
     "notes": "AllReady is a trading name of a sole proprietorship.",
     "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": "2026-10-07"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "8d068c2d-5e84-4334-a61b-44a615fe8c77",
@@ -7404,7 +7622,7 @@
     "locationFlag": null,
     "notes": "Country self-reported on the monday.com partner profile. Contact from the monday.com partner profile's team list.",
     "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": "2026-10-07"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "0f45b1b8-ab48-4227-bc7c-56f498d0cabe",
@@ -7560,7 +7778,7 @@
     "locationFlag": null,
     "notes": "Ukrainian (+380) phone numbers; no address published. Country self-reported on the monday.com partner profile.",
     "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": "2026-10-07"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "47799713-4779-4ba5-82a7-8581b2b5148a",
@@ -7613,7 +7831,7 @@
     "locationFlag": null,
     "notes": "South African arm of Cloud Concept (Dubai). Country self-reported on the monday.com partner profile.",
     "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": "2026-10-07"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "ebd28261-2d3b-4e98-b563-f00a4fc73fd5",
@@ -7711,7 +7929,7 @@
     "locationFlag": null,
     "notes": null,
     "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": "2026-10-07"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "ca5c3a1f-1a0f-4117-9a5b-b8fc56a3ceb5",
@@ -7952,7 +8170,7 @@
     "locationFlag": null,
     "notes": "Registered office (sede legale). The site footer also names Tecnostudi Ambiente S.r.l. Contact from the monday.com partner profile's team list.",
     "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": "2026-10-07"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "6df41033-7fa1-485f-b2f8-0026d64d8886",
@@ -8218,7 +8436,20 @@
         "countryCode": "VN"
       }
     ],
-    "registrations": [],
+    "registrations": [
+      {
+        "register": "OpenCorporates (Thailand)",
+        "jurisdiction": "Thailand",
+        "kind": "domestic",
+        "id": "0105551082783",
+        "name": "โกโพเมโล จำกัด",
+        "companyType": "Limited Company (บริษัทจำกัด)",
+        "status": "Process (ยังดำเนินกิจการอยู่)",
+        "registeredAgent": null,
+        "registeredAddress": "6/1 อาคารแคมปัส 101 ชั้นที่ 1 ซอยปุณณวิถี 11, บางจาก, กรุงเทพมหานคร, เขตพระโขนง, Thailand",
+        "url": "https://opencorporates.com/companies/th/0105551082783"
+      }
+    ],
     "sources": [
       {
         "type": "website",
@@ -8236,12 +8467,18 @@
         "type": "marketplace",
         "url": "https://monday.com/gotopartners/directory/gopomelo",
         "label": "monday.com partner profile"
+      },
+      {
+        "type": "opencorporates",
+        "url": "https://opencorporates.com/companies/th/0105551082783",
+        "id": "0105551082783",
+        "label": "Thailand company no. 0105551082783 (OpenCorporates)"
       }
     ],
     "locationFlag": null,
     "notes": "Group holding company: GoPomelo Holding Pte. Ltd. (Singapore).",
-    "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": "2026-10-07"
+    "lastVerified": "2026-12-10",
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "49695e06-a663-45fc-a4c7-86915a0d595c",
@@ -8288,7 +8525,7 @@
     "locationFlag": null,
     "notes": "Founder surname from the profile slug (mark-anley).",
     "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": "2026-10-07"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "68e5151d-ef36-42b6-ad5c-3e0b7d6ee6c4",
@@ -8327,7 +8564,7 @@
     "locationFlag": null,
     "notes": "hiberus is headquartered in Zaragoza, Spain; no address scraped. Country self-reported on the monday.com partner profile.",
     "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": "2026-10-07"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "5edc6aef-2b38-42d5-b84d-2da2f9c52243",
@@ -8442,7 +8679,7 @@
     "locationFlag": null,
     "notes": "Asia-Pacific arm of the Dutch Incentro group; no address scraped. Country self-reported on the monday.com partner profile. Contact from the monday.com partner profile's team list.",
     "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": "2026-10-07"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "bb0091ad-1d94-49b9-b3e8-88c0aecd9675",
@@ -8538,7 +8775,7 @@
     "locationFlag": null,
     "notes": "Taiwan per the monday.com profile (igrouptaiwan.com email); only the Hong Kong address is published. Country self-reported on the monday.com partner profile.",
     "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": "2026-10-07"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "82d327f7-26bb-4a11-b76f-94098fc81020",
@@ -8581,7 +8818,7 @@
     "locationFlag": null,
     "notes": "Address transliterated from Thai (เลขที่ 635-637 ถนนเจริญรัถ แขวงคลองสาน เขตคลองสาน กรุงเทพมหานคร). Contact from the monday.com partner profile's team list.",
     "lastVerified": "2026-10-06",
-    "registrationsCheckedAt": "2026-10-07"
+    "registrationsCheckedAt": "2026-12-10"
   },
   {
     "id": "87ea1f46-d934-4633-b682-87ea172a9408",
