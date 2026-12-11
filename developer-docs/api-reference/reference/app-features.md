@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-09-23T16:42:43.000Z
+updatedAt: 2026-12-01T14:14:26.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -51,6 +51,8 @@ query {
 | updated\_at | `Date`   | The app feature's last updated date.                                                                                                                    |
 
 # Mutations
+
+* **Required scope: `apps:write`**
 
 ## Create app feature
 

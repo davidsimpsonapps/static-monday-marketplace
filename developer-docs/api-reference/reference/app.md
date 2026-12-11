@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-11-06T10:09:27.000Z
+updatedAt: 2026-12-01T14:14:26.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -17,6 +17,7 @@ Apps can be shared directly with select accounts, listed in the app marketplace 
 
 ## Get app
 
+* **Required scope: `apps:read`**
 * Returns an object containing metadata about an app
 * Can be queried directly at the root or nested within a [`daily_analytics`](https://developer.monday.com/api-reference/reference/other-types#platform-api-daily-analytics) query
 
@@ -482,6 +483,8 @@ const response = await mondayApiClient.request(query, variables);
 </Table>
 
 # Mutations
+
+* **Required scope: `apps:write`**
 
 ## Create app
 

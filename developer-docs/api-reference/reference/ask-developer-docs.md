@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-10-15T07:12:12.000Z
+updatedAt: 2026-12-01T14:14:26.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -20,6 +20,8 @@ Query monday.com's developer documentation using AI to get answers about app dev
 # Queries
 
 ## `ask_developer_docs`
+
+* **Required scope: `ai:consume`**
 
 Returns an AI-generated answer based on monday.com developer documentation.
 

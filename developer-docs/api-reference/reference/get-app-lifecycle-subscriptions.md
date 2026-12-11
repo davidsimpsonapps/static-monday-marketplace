@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-09-06T08:33:59.000Z
+updatedAt: 2026-12-03T08:18:43.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -55,6 +55,7 @@ Learn how to read, update, and delete app feature-level lifecycle event subscrip
 
 ## Get  app lifecycle subscriptions
 
+* **Required scope: `apps:read`**
 * Only works for **app collaborators**
 * Returns an array containing metadata about an app's feature-level lifecycle event subscriptions
 * Can only be queried directly at the root; can't be nested within another query
@@ -93,12 +94,13 @@ query {
 
 # Mutations
 
+* **Required scope: `apps:write`**
 * Event types must match the app feature type. For example, you cannot subscribe to `AppFeatureObject:create` events on a board view app feature.
 * :construction: You can't delete subscriptions for live app versions.
 
 ## Update app lifecycle subscription
 
-Updates all existing subscriptions' configurations. Returns [`[LifecycleSubscriptionKind!]`](https://developer.monday.com/api-reference/reference/app-lifecycle-subscriptions#fields).
+Updates all existing subscriptions' configurations. Returns [`[LifecycleSubscriptionKind!]`](#fields).
 
 ```graphql
 mutation {
@@ -144,9 +146,9 @@ mutation {
 <Callout icon="💡" theme="default">
   When using a full app slug, the API automatically resolves which app version the request applies to.
 
-  * If the active version is a draft, the request is applied to that draft version.
-  * If the active version is not opted in (i.e., not draft-enabled), the request is applied to the live version.
-  * If there is no live version, the request is applied to the latest draft version.
+* If the active version is a draft, the request is applied to that draft version.
+* If the active version is not opted in (i.e., not draft-enabled), the request is applied to the live version.
+* If there is no live version, the request is applied to the latest draft version.
 </Callout>
 
 ## Delete app lifecycle subscription
@@ -238,7 +240,7 @@ To ensure the request was sent by monday.com:
 2. Verify the JWT signature using your app’s signing secret.
 3. Reject the request if verification fails.
 
-Read more about the `Authorization` header [here](https://developer.monday.com/apps/docs/authorization-header).
+Read more about the `Authorization` header [authorization header](https://developer.monday.com/apps/docs/authorization-header).
 
 ## Synchronous vs asynchronous mode
 
