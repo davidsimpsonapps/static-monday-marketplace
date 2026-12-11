@@ -224,7 +224,11 @@ module.exports = async function () {
       for (const k of items) m.set(k, (m.get(k) || 0) + 1);
       return [...m.entries()].map(([key, n]) => ({ key, businesses: n })).sort((a, b) => b.businesses - a.businesses || a.key.localeCompare(b.key));
     };
-    const usStates = tally(registeredCos.map((c) => c.registration.usState).filter(Boolean));
+    const usStates = tally(registeredCos.map((c) => c.registration.usState).filter(Boolean)).map((r) => ({
+      ...r,
+      name: r.key,
+      installs: registeredCos.filter((c) => c.registration.usState === r.key).reduce((sum, c) => sum + c.installs, 0),
+    }));
     const LOCATION_LABELS = {
       declared: "the partner profile",
       vendorProfile: "the vendor profile",

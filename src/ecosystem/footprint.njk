@@ -19,6 +19,31 @@ permalink: /ecosystem/footprint/
   </div>
 {% endmacro %}
 
+{# A bubble map with a businesses / app installs switch, drawn by /js/bubble-map.js. #}
+{% macro bubbleMap(id, mapKind, label, rows, noun) %}
+  <div data-bubble-map id="{{ id }}" class="relative my-4 not-prose" hidden>
+    <script type="application/json">{{ { "map": mapKind, "label": label, "rows": rows } | dump | safe }}</script>
+    <div data-map-canvas></div>
+    <div data-map-tooltip hidden
+         class="absolute z-10 pointer-events-none bg-white border border-gray-200 shadow rounded px-2 py-1 text-xs leading-5"></div>
+    <div class="flex items-center justify-center gap-2 mt-2 text-sm text-gray-700">
+      <span>Businesses</span>
+      <button type="button" role="switch" aria-checked="false" data-map-measure-switch
+              aria-labelledby="{{ id }}-measure" title="Size bubbles by businesses or by app installs"
+              class="relative inline-flex h-5 w-9 shrink-0 items-center rounded-full bg-gray-300 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-gray-900">
+        <span class="sr-only" id="{{ id }}-measure">Size bubbles by app installs instead of businesses</span>
+        <span data-map-measure-knob aria-hidden="true" class="inline-block h-4 w-4 translate-x-0.5 rounded-full bg-white shadow transition-transform"></span>
+      </button>
+      <span>App installs</span>
+    </div>
+    <div class="flex items-end justify-between gap-4 mt-1">
+      <div data-map-legend class="text-xs text-gray-600"></div>
+      <p data-map-caption="businesses" class="text-xs text-gray-600 text-right">Bubble area shows the number of businesses incorporated in each {{ noun }}. Hover or tab to a bubble for details.</p>
+      <p data-map-caption="installs" hidden class="text-xs text-gray-600 text-right">Bubble area shows the installs of all apps from the businesses incorporated in each {{ noun }}. A {{ noun }} whose businesses have no apps has no bubble.</p>
+    </div>
+  </div>
+{% endmacro %}
+
   <div class="breadcrumb">
     <span>
       <a href="/" title="Home">
@@ -103,6 +128,8 @@ permalink: /ecosystem/footprint/
 
   <p>Where the {{ f.registered }} businesses with a matched registration are incorporated. For a business with entities in several countries, its main entity is used.</p>
 
+  {{ bubbleMap("countries-map", "world", "Countries of incorporation", e.geography.registered.countries, "country") }}
+
   <div class="overflow-x-auto max-h-96 overflow-y-auto border-b border-gray-200 my-4">
     <table class="text-sm w-full border-collapse">
       <thead class="sticky top-0 bg-white">
@@ -132,6 +159,8 @@ permalink: /ecosystem/footprint/
     {{ f.usStates[0].businesses }} are incorporated in {{ f.usStates[0].key }}, which many companies choose for its company law
     whether or not they have staff there.
   </p>
+
+  {{ bubbleMap("us-states-map", "us", "US states of incorporation", f.usStates, "state") }}
 
   <div class="overflow-x-auto my-4">
     <table class="text-sm w-full border-collapse">
@@ -238,5 +267,10 @@ permalink: /ecosystem/footprint/
     <li><b>Country comparisons</b> use the same four countries as the <a href="/ecosystem/#map">map on the overview</a>. Rows only count businesses where both countries are known, so the samples differ in size.</li>
   </ul>
 
+
+  <script src="https://cdn.jsdelivr.net/npm/d3-array@3"></script>
+  <script src="https://cdn.jsdelivr.net/npm/d3-geo@3"></script>
+  <script src="https://cdn.jsdelivr.net/npm/topojson-client@3"></script>
+  <script src="/js/bubble-map.js?_={{ '' | cacheBusterTimestamp }}" defer></script>
 </div>
 {% endif %}
