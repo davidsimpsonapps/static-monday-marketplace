@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-12-01T15:26:56.000Z
+updatedAt: 2026-12-09T14:36:27.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -148,7 +148,7 @@ The test shows the stage that failed and what monday.com answered. Most problems
 | `Enterprise managed auth grants the full monday scope set: select all monday scopes or none`                     | On the **Scopes** step in Claude, select all monday.com scopes or none.                                                                                                                                                                                                                                      |
 | `Couldn't check the monday user. Try again later`                                                                | A temporary problem on our side. Run the test again in a few minutes.                                                                                                                                                                                                                                        |
 
-An `invalid_grant` or `invalid_scope` error code alone doesn't tell you what's wrong. Read the message next to it.
+An `invalid_grant`, `access_denied` or `invalid_scope` error code alone doesn't tell you what's wrong. Read the message next to it. `access_denied` means the assertion is valid but monday.com won't let this member sign in. Fix it on the monday.com side as the row for that message says, then run the test again.
 
 ## A member still sees a Connect button for monday.com
 
