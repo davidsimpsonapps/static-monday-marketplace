@@ -9490,7 +9490,7 @@
       {
         "countryCode": "US",
         "createdAt": "2025-08-21T14:15:36.356Z",
-        "description": "Zachary Weller leads Fruition’s strategic US expansion and monday.com Partnership, Empowering AI Automation transformation capabilities for US businesses.\n\nhttps://www.fruitionservices.io/monday-partner-us",
+        "description": "Zach leads Fruition's North America team and its monday.com partnership, helping US and Canadian companies put monday.com, automation and AI to work.\n\nwww.fruitionservices.io/monday-partner-us",
         "id": "9e8001b6-d9f3-4cb7-bb4e-881571e98c97",
         "imageUrl": "assets/partners/16290fb6-4637-41d5-a7f3-5bd9e0ccd31e/members/9e8001b6-d9f3-4cb7-bb4e-881571e98c97/profile/profile_1755785737316.png",
         "languages": [
@@ -9498,7 +9498,7 @@
         ],
         "name": "Zachary Weller",
         "title": "Director, North America",
-        "updatedAt": "2025-11-30T15:03:50.068Z"
+        "updatedAt": "2026-12-14T03:44:19.470Z"
       },
       {
         "countryCode": "CO",
@@ -9511,9 +9511,9 @@
           "pt",
           "en"
         ],
-        "name": "Valeria",
-        "title": "Marín",
-        "updatedAt": "2025-11-30T15:03:50.068Z"
+        "name": "Valeria Marín",
+        "title": "AI & Implementation Manager",
+        "updatedAt": "2026-12-14T03:43:25.588Z"
       },
       {
         "countryCode": "PT",
@@ -9558,7 +9558,7 @@
       {
         "countryCode": "AU",
         "createdAt": "2025-11-20T14:26:14.486Z",
-        "description": "Josh spent 4 years at monday.com directly before founding Fruition, now a Gold Advanced Partner. \nStarting in Sydney, we've grown to 40+ team members serving clients across Australia, the US, and UK. \n\nWe've helped over 600 organisations build and optimise their Monday.com systems.\n\nwww.fruitionservices.io",
+        "description": "I spent six years at monday.com before founding Fruition in 2023. Today we're a Platinum and Advanced Delivery Partner in APAC and a Gold partner in North America, and I've led more than 900 implementations worldwide.\n\nWe work deep in construction, manufacturing and professional services. Our rule is process before platform: we map how your business should run first, then build it in monday.com so your team uses it.\n\nwww.fruitionservices.io",
         "id": "caaa654a-1970-46f3-8041-430a73c4690e",
         "imageUrl": "assets/partners/16290fb6-4637-41d5-a7f3-5bd9e0ccd31e/members/caaa654a-1970-46f3-8041-430a73c4690e/profile/profile_1763648774778.jpeg",
         "languages": [
@@ -9566,7 +9566,7 @@
         ],
         "name": "Josh Jebathilak",
         "title": "Director, APAC",
-        "updatedAt": "2025-11-30T15:03:50.068Z"
+        "updatedAt": "2026-12-14T03:47:30.420Z"
       },
       {
         "countryCode": "AU",
@@ -9596,7 +9596,7 @@
         "updatedAt": "2025-11-30T15:03:50.068Z"
       }
     ],
-    "expertiseAndFocus": "CRM implementation, workflow automation, and enterprise integrations. We specialise in construction, manufacturing, and professional services - building systems that connect your tools, visualise your data, and scale with your growth.\n\n",
+    "expertiseAndFocus": "monday CRM, work management, service and dev: implementation, migrations from Salesforce and HubSpot, integrations (QuickBooks, Slack, Make, n8n), automation, training, monday AI and AI agents. Construction, manufacturing, professional services.",
     "foundedYear": 2024,
     "hourlyRate": 175,
     "id": "16290fb6-4637-41d5-a7f3-5bd9e0ccd31e",
@@ -9606,12 +9606,16 @@
         "name": "Retail"
       },
       {
-        "id": "9ea3b891-a709-4fa2-b845-c6cdfc3dc76d",
-        "name": "Technology"
-      },
-      {
         "id": "d3b79a4a-5530-4453-9356-4213e130f76d",
         "name": "Manufacturing & Warehousing"
+      },
+      {
+        "id": "c596e008-8455-419f-aa60-4f54765d15b1",
+        "name": "Construction"
+      },
+      {
+        "id": "9ea3b891-a709-4fa2-b845-c6cdfc3dc76d",
+        "name": "Technology"
       },
       {
         "id": "a6ac4545-2842-40a6-8dc6-f1509a819ccf",
@@ -9637,10 +9641,10 @@
     "partnerSince": 2024,
     "price": 1750,
     "productExpertise": [
-      "MONDAY_WORK_MANAGEMENT",
       "MONDAY_SALES_CRM",
+      "MONDAY_SERVICE",
       "MONDAY_DEV",
-      "MONDAY_SERVICE"
+      "MONDAY_AI"
     ],
     "profilePictureUrl": "assets/partners/16290fb6-4637-41d5-a7f3-5bd9e0ccd31e/profile/profile_1763648278330.png",
     "projectsTimeframeMonths": 12,
@@ -9699,8 +9703,8 @@
         "name": "Training & Enablement"
       }
     ],
-    "shortDescription": "monday CRM & Service Experts | Gold monday.com partner  | Make & n8n Integrations",
-    "shortIntro": "We're a monday.com Advanced Delivery Partner based in New York, we help businesses work smarter through CRM systems and workflow automation. Our global team turns complex processes into simple, powerful solutions that actually get used.\n",
+    "shortDescription": "monday.com consultants for the US and Canada. Implementation, monday CRM, integrations, training and AI.",
+    "shortIntro": "monday.com consultants based in New York, working with teams across the US and Canada. Fruition is a Gold partner in North America and a Platinum, Advanced Delivery Partner in APAC, with 900+ implementations worldwide.",
     "slug": "fruition-us",
     "smartTags": [
       {
@@ -9821,11 +9825,112 @@
     ],
     "tier": "GOLD",
     "type": "PARTNER",
-    "updatedAt": "2026-07-29T09:39:59.487Z",
-    "useCases": [],
+    "updatedAt": "2026-12-14T03:39:59.143Z",
+    "useCases": [
+      {
+        "clientLogoUrl": "https://placehold.co/200",
+        "clientName": "Promotify Canada",
+        "createdAt": "2026-12-14T03:16:43.980Z",
+        "description": "<p>Fruition implemented monday CRM for Promotify Canada, with project management, sales pipeline automation and automated workflow templates. Live in three weeks. Promotify Canada reports 1,440 hours and $72,000 saved a year, a 14x return on licences and services.</p><p>The challenge: Onboarding clients was difficult because they could not track progress in real time. Without a way to present weekly updates, visibility of work in progress was limited.</p><p>The solution: Clients now join a secure workspace with real-time access to project updates, timelines and deliverables, where they can give feedback and request changes as the work happens. Leads and projects are managed in one place.</p><p>More Fruition case studies: <a rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"https://www.fruitionservices.io/customer-testimonials#case-studies\">https://www.fruitionservices.io/customer-testimonials#case-studies</a> </p>",
+        "id": "6fcd3679-258d-4c9e-b417-9b5898840fdb",
+        "impact": "14x ROI, 1,440 hours and $72,000 saved a year",
+        "industries": [
+          {
+            "id": "2c916e3b-6ffd-4b70-bf8a-bf0c35bfa744",
+            "name": "Marketing"
+          }
+        ],
+        "media": [],
+        "mondayProducts": [
+          "MONDAY_SALES_CRM"
+        ],
+        "name": "How Promotify Canada gave clients real-time project visibility with monday CRM",
+        "order": 0,
+        "partnerId": "16290fb6-4637-41d5-a7f3-5bd9e0ccd31e",
+        "price": null,
+        "priceCurrency": "USD",
+        "projectDuration": 1,
+        "projectDurationType": "MONTH",
+        "published": true,
+        "services": [
+          {
+            "description": "Optimize and streamline your existing workflows for maximum efficiency.",
+            "id": "ac493459-186f-44c6-bdad-9bfa57384180",
+            "name": "Workflow Optimization"
+          },
+          {
+            "description": "Automated workflows that reduce manual work and increase efficiency.",
+            "id": "dace6a06-c21d-4e98-853a-70c656dcad4c",
+            "name": "Automations"
+          },
+          {
+            "description": "Full setup of monday.com, tailored by experts to your unique business needs.",
+            "id": "52a46142-7f71-4d69-9770-9aea043980a9",
+            "name": "Setup & Configuration"
+          }
+        ],
+        "testimonials": [
+          {
+            "clientName": "Robinson",
+            "clientTitle": "CEO and Founder",
+            "createdAt": "2026-12-14T03:16:43.980Z",
+            "id": "911a6cf7-9183-4f70-a104-9c5889bfa35f",
+            "quote": "We successfully aligned clients and projects in an organized and seamless manner, resolving a key operational challenge. This has allowed us to manage leads and projects more efficiently, improving our overall workflow.",
+            "updatedAt": "2026-12-14T03:16:43.980Z",
+            "useCaseId": "6fcd3679-258d-4c9e-b417-9b5898840fdb"
+          }
+        ],
+        "updatedAt": "2026-12-14T03:16:43.980Z"
+      },
+      {
+        "clientLogoUrl": "https://placehold.co/200",
+        "clientName": "MCAG, Inc.",
+        "createdAt": "2026-12-14T03:17:38.220Z",
+        "description": "<p>Fruition ran live training on monday work management for MCAG, Inc., so the whole team could start using the platform rather than only the few who had already taken it up.</p><p>The challenge: A few team members had fully embraced the platform on their own, and everyone else needed to be brought on board.</p><p>The solution: Two live webinars that walked the team through onboarding and the basics, with guidance on how to get the most from the project management features.</p><p>More Fruition case studies: <a rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"https://www.fruitionservices.io/customer-testimonials#case-studies\">https://www.fruitionservices.io/customer-testimonials#case-studies</a> </p>",
+        "id": "cfa64950-6de1-4b73-b9a0-ed2a53dffb6c",
+        "impact": "Whole team onboarded through two live training webinars",
+        "industries": [
+          {
+            "id": "f2ce3ff5-9795-417b-a48c-c5ecc1b349f5",
+            "name": "Professional Services / Agency"
+          }
+        ],
+        "media": [],
+        "mondayProducts": [
+          "MONDAY_WORK_MANAGEMENT"
+        ],
+        "name": "How MCAG onboarded its whole team to monday.com with live training",
+        "order": 1,
+        "partnerId": "16290fb6-4637-41d5-a7f3-5bd9e0ccd31e",
+        "price": null,
+        "priceCurrency": "USD",
+        "projectDuration": null,
+        "projectDurationType": "MONTH",
+        "published": true,
+        "services": [
+          {
+            "description": "Comprehensive programs and guidance to ensure your team adopts monday.com effectively.",
+            "id": "fb316229-792d-4dac-9239-437dc8fc6b7d",
+            "name": "Training & Enablement"
+          }
+        ],
+        "testimonials": [
+          {
+            "clientName": "Tedd Long",
+            "clientTitle": "COO",
+            "createdAt": "2026-12-14T03:17:38.220Z",
+            "id": "d12198aa-b3f9-40ed-b324-cf027ec9019a",
+            "quote": "Zach provided excellent training on Monday.com and he included some great insights on how we can best use the project management features. Thank you!",
+            "updatedAt": "2026-12-14T03:17:38.220Z",
+            "useCaseId": "cfa64950-6de1-4b73-b9a0-ed2a53dffb6c"
+          }
+        ],
+        "updatedAt": "2026-12-14T03:17:38.220Z"
+      }
+    ],
     "videos": [],
     "websiteUrl": "",
-    "whyWorkWithUs": "Fruition was founded by ex-monday.com staff. Our team brings monday.com best practice knowledge and real-world business experience. We listen first and deliver solutions your team will love using. \n\nhttps://www.fruitionservices.io/"
+    "whyWorkWithUs": "Process before platform. Founded by ex-monday.com staff, we map how your business should run, then build it, train your team and support you after go-live. Fixed-fee scopes, typical go-live in 2 to 4 weeks, and a free 30-minute audit to start."
   },
   {
     "advancedDelivery": false,
@@ -15771,7 +15876,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Abra-it",
-    "numOfProjects": 25,
+    "numOfProjects": 24,
     "partnerSince": 2025,
     "price": 2000,
     "productExpertise": [
@@ -31947,7 +32052,7 @@
     "longDescription": "<p>YEP Solutions - a team of experts and certified monday.com partners ready to help you get the most out of your platform. We specialize in: Making your onboarding process super smooth, creating custom workflows that actually make sense for your business, setting up smart automations that save you time, and building dashboards that show you what really matters connecting monday.com with your existing organizational systems. We've helped all kinds of organizations implement monday.com successfully. Need integrations? We've got you covered with Make, Zapier, WhatsApp, Jotform, QuickBooks, Facebook, and plenty more. YEP Solutions will transform the way your team works with monday.com.</p>",
     "mondayUserId": null,
     "name": "YEP Solutions",
-    "numOfProjects": 34,
+    "numOfProjects": 26,
     "partnerSince": 2023,
     "price": 2500,
     "productExpertise": [
@@ -38883,7 +38988,7 @@
     "longDescription": "Meet Tanner Nelson, the driving force behind Elevate Operations. With over 9 years of hands-on experience in business operations, Tanner knows a thing or two about what it takes to succeed in today's fast-paced world. From evaluating the most effective software tools to streamlining processes across a wide range of industries, Tanner's expertise knows no bounds. He’s an expert at streamlining processes for maximum efficiency and effectiveness through creating simple and user-friendly solutions.",
     "mondayUserId": null,
     "name": "Elevate Operations",
-    "numOfProjects": 151,
+    "numOfProjects": 150,
     "partnerSince": 2023,
     "price": 150,
     "productExpertise": [
@@ -44461,20 +44566,20 @@
         "name": "Financial Services"
       },
       {
-        "id": "d3b79a4a-5530-4453-9356-4213e130f76d",
-        "name": "Manufacturing & Warehousing"
-      },
-      {
-        "id": "66345976-9dc1-4a0c-a656-7848a933cfae",
-        "name": "Retail"
-      },
-      {
         "id": "2c916e3b-6ffd-4b70-bf8a-bf0c35bfa744",
         "name": "Marketing"
       },
       {
         "id": "5b4bb299-0e1e-4eb7-8969-9b024dc50404",
         "name": "Government"
+      },
+      {
+        "id": "66345976-9dc1-4a0c-a656-7848a933cfae",
+        "name": "Retail"
+      },
+      {
+        "id": "d3b79a4a-5530-4453-9356-4213e130f76d",
+        "name": "Manufacturing & Warehousing"
       }
     ],
     "isInMatchmaker": false,
@@ -44482,7 +44587,8 @@
     "languages": [
       "en",
       "pt",
-      "es"
+      "es",
+      "nl"
     ],
     "leadMaxCompanySize": "VERY_LARGE",
     "leadMinCompanySize": "VERY_SMALL",
@@ -44679,7 +44785,7 @@
     ],
     "tier": "SILVER",
     "type": "PARTNER",
-    "updatedAt": "2026-04-30T12:06:56.767Z",
+    "updatedAt": "2026-12-14T04:18:54.333Z",
     "useCases": [
       {
         "clientLogoUrl": "assets/partners/6df41033-7fa1-485f-b2f8-0026d64d8886/usecases/fa06b701-6232-4c61-b881-b01e2704b258/media/media_1770226979911.webp",
@@ -44735,6 +44841,486 @@
         ],
         "testimonials": [],
         "updatedAt": "2026-07-31T16:16:52.643Z"
+      },
+      {
+        "clientLogoUrl": "https://placehold.co/200",
+        "clientName": "Givergy",
+        "createdAt": "2026-12-14T04:28:00.719Z",
+        "description": "<p>Fruition migrated the Givergy development workflow from Jira and Bitbucket to monday dev and GitHub, with sprint planning, bug tracking and release management in one place. Givergy reports 1,300 hours and £66,820 saved a year, a 10x return on its licence investment.</p><p>The challenge: The team found its previous tools glitchy and hard to use. Fixed bugs and upcoming releases were poorly communicated, external teams and clients had no view of progress, and information was handled twice between systems.</p><p>The solution: Sprint planning, task management, branch creation across multiple repositories and developer workload views now run in monday dev. Kanban views cover active sprints, Gantt charts cover planning, and developers are assigned automatically when a branch is created. Shareable boards let internal teams and clients follow bugs and the roadmap.</p><p>More Fruition case studies: <a rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"https://www.fruitionservices.io/customer-testimonials#case-studies\">https://www.fruitionservices.io/customer-testimonials#case-studies</a> </p>",
+        "id": "32a1d05d-272b-458a-96b2-f038c7206b75",
+        "impact": "10x ROI, 1,300 hours and £66,820 saved a year",
+        "industries": [
+          {
+            "id": "9ea3b891-a709-4fa2-b845-c6cdfc3dc76d",
+            "name": "Technology"
+          }
+        ],
+        "media": [],
+        "mondayProducts": [
+          "MONDAY_DEV"
+        ],
+        "name": "How Givergy moved its development team from Jira to monday dev",
+        "order": 1,
+        "partnerId": "6df41033-7fa1-485f-b2f8-0026d64d8886",
+        "price": null,
+        "priceCurrency": "USD",
+        "projectDuration": null,
+        "projectDurationType": "MONTH",
+        "published": true,
+        "services": [
+          {
+            "description": "Optimize and streamline your existing workflows for maximum efficiency.",
+            "id": "ac493459-186f-44c6-bdad-9bfa57384180",
+            "name": "Workflow Optimization"
+          },
+          {
+            "description": "Full setup of monday.com, tailored by experts to your unique business needs.",
+            "id": "52a46142-7f71-4d69-9770-9aea043980a9",
+            "name": "Setup & Configuration"
+          },
+          {
+            "description": "Seamlessly migrate your existing data from other platforms to monday.com.",
+            "id": "83c61fc7-0789-414e-8bf1-6d1f11ab0658",
+            "name": "Data Migration"
+          }
+        ],
+        "testimonials": [
+          {
+            "clientName": "Mairhead McKinley",
+            "clientTitle": "Delivery Manager",
+            "createdAt": "2026-12-14T04:28:00.719Z",
+            "id": "cf570ae1-9a16-426a-a029-0c8f6123b702",
+            "quote": "We found Monday to be more customizable and transparent for both internal and external stakeholders. It also reduces double handling of issues, as the Monday boards provide clear, accessible information—eliminating the need for viewers to email around for updates.",
+            "updatedAt": "2026-12-14T04:28:00.719Z",
+            "useCaseId": "32a1d05d-272b-458a-96b2-f038c7206b75"
+          }
+        ],
+        "updatedAt": "2026-12-14T04:28:00.719Z"
+      },
+      {
+        "clientLogoUrl": "https://placehold.co/200",
+        "clientName": "CLSQ",
+        "createdAt": "2026-12-14T04:29:09.665Z",
+        "description": "<p>Fruition implemented monday work management for CLSQ, bringing project tracking, task assignment and team communication into one platform. CLSQ reports 260 hours and $13,000 saved a year, a 3x return on licences and services.</p><p>The challenge: Projects and workflows ran on a mix of spreadsheets, emails and manual tracking. There was no real-time view of project status, work was miscommunicated or duplicated, and status meetings and manual reports took up time.</p><p>The solution: Recurring tasks now run on automated workflows, real-time dashboards show project health, and boards are tailored to each department, including project pipelines, product launches and HR onboarding.</p><p>More Fruition case studies: <a rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"https://www.fruitionservices.io/customer-testimonials#case-studies\">https://www.fruitionservices.io/customer-testimonials#case-studies</a> </p>",
+        "id": "660e6c7f-4256-4289-9fd7-ce193cf70da8",
+        "impact": "3x ROI, 260 hours and $13,000 saved a year",
+        "industries": [
+          {
+            "id": "c7792e86-4439-4965-b42a-4d8fe8b946fb",
+            "name": "Other"
+          }
+        ],
+        "media": [],
+        "mondayProducts": [
+          "MONDAY_WORK_MANAGEMENT"
+        ],
+        "name": "How CLSQ replaced spreadsheets and status meetings with monday work management",
+        "order": 2,
+        "partnerId": "6df41033-7fa1-485f-b2f8-0026d64d8886",
+        "price": null,
+        "priceCurrency": "USD",
+        "projectDuration": null,
+        "projectDurationType": "MONTH",
+        "published": true,
+        "services": [
+          {
+            "description": "Optimize and streamline your existing workflows for maximum efficiency.",
+            "id": "ac493459-186f-44c6-bdad-9bfa57384180",
+            "name": "Workflow Optimization"
+          },
+          {
+            "description": "Automated workflows that reduce manual work and increase efficiency.",
+            "id": "dace6a06-c21d-4e98-853a-70c656dcad4c",
+            "name": "Automations"
+          },
+          {
+            "description": "Full setup of monday.com, tailored by experts to your unique business needs.",
+            "id": "52a46142-7f71-4d69-9770-9aea043980a9",
+            "name": "Setup & Configuration"
+          }
+        ],
+        "testimonials": [
+          {
+            "clientName": "Lorenzo Tejada-Orrell",
+            "clientTitle": "Chief Innovation Officer",
+            "createdAt": "2026-12-14T04:29:09.665Z",
+            "id": "127bf74a-0945-48bf-b09e-d4e2a3be9eff",
+            "quote": "The platform has streamlined project management, automated recurring workflows, and enhanced cross-departmental visibility. This has led to quicker decision-making, fewer delays, and a clearer picture of team responsibilities and timelines.",
+            "updatedAt": "2026-12-14T04:29:09.665Z",
+            "useCaseId": "660e6c7f-4256-4289-9fd7-ce193cf70da8"
+          }
+        ],
+        "updatedAt": "2026-12-14T04:29:09.665Z"
+      },
+      {
+        "clientLogoUrl": "https://placehold.co/200",
+        "clientName": "Letchworth Garden City Heritage Foundation",
+        "createdAt": "2026-12-14T04:30:14.234Z",
+        "description": "<p>Fruition designed and implemented a monday work management system for Letchworth Garden City Heritage Foundation that brings project, asset and financial tracking into one structured platform. The Foundation estimates it saves about 5 hours a week.</p><p>The challenge: There was no central system. Projects and asset activities were managed in multiple spreadsheets, which made it hard to track progress in real time, assign clear accountability or keep reliable financial oversight as the portfolio grew.</p><p>The solution: Standardised workflows, clear task ownership, automated status updates and real-time dashboards for performance and budget monitoring. Teams now have full visibility of live projects and consistent reporting, with less reliance on manual spreadsheets.</p><p>More Fruition case studies: <a rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"https://www.fruitionservices.io/customer-testimonials#case-studies\">https://www.fruitionservices.io/customer-testimonials#case-studies</a> </p>",
+        "id": "73710bb7-1e01-47eb-9148-3840e8b75fb8",
+        "impact": "One system for projects, assets and budgets, saving about 5 hours a week",
+        "industries": [
+          {
+            "id": "37882bf0-a74c-4fdf-ba03-c316d7f771d4",
+            "name": "Non profit"
+          }
+        ],
+        "media": [],
+        "mondayProducts": [
+          "MONDAY_WORK_MANAGEMENT"
+        ],
+        "name": "How Letchworth Garden City Heritage Foundation centralised projects, assets and budgets",
+        "order": 3,
+        "partnerId": "6df41033-7fa1-485f-b2f8-0026d64d8886",
+        "price": null,
+        "priceCurrency": "USD",
+        "projectDuration": null,
+        "projectDurationType": "MONTH",
+        "published": true,
+        "services": [
+          {
+            "description": "Optimize and streamline your existing workflows for maximum efficiency.",
+            "id": "ac493459-186f-44c6-bdad-9bfa57384180",
+            "name": "Workflow Optimization"
+          },
+          {
+            "description": "Automated workflows that reduce manual work and increase efficiency.",
+            "id": "dace6a06-c21d-4e98-853a-70c656dcad4c",
+            "name": "Automations"
+          },
+          {
+            "description": "Full setup of monday.com, tailored by experts to your unique business needs.",
+            "id": "52a46142-7f71-4d69-9770-9aea043980a9",
+            "name": "Setup & Configuration"
+          }
+        ],
+        "testimonials": [
+          {
+            "clientName": "Maria Yiangou",
+            "clientTitle": "Letchworth Garden City Heritage Foundation",
+            "createdAt": "2026-12-14T04:30:14.234Z",
+            "id": "a9d968d1-f0d2-49f4-816e-aa7542b9bf97",
+            "quote": "Working with Fruition, and particularly Prakriti, we streamlined our project and asset management workflows within Monday.com to create clearer visibility, accountability and reporting across teams.",
+            "updatedAt": "2026-12-14T04:30:14.234Z",
+            "useCaseId": "73710bb7-1e01-47eb-9148-3840e8b75fb8"
+          }
+        ],
+        "updatedAt": "2026-12-14T04:30:14.234Z"
+      },
+      {
+        "clientLogoUrl": "https://placehold.co/200",
+        "clientName": "Roofclad Systems Ltd",
+        "createdAt": "2026-12-14T04:31:08.412Z",
+        "description": "<p>Fruition implemented monday work management around the way Roofclad Systems already manages its roofing contracts and projects, from commencement through to completion. Roofclad estimates the system saves about 20 hours a week.</p><p>The challenge: Processes ran on emails, spreadsheets and individual task lists. As projects grew in volume and complexity it became hard to see where each one stood, steps could be overlooked, and RAMS needed to be prepared and submitted on time.</p><p>The solution: Each project now has a central view with clear stages, responsibilities, deadlines and outstanding actions. The team can see what is done, what needs attention and what comes next, compliance steps such as RAMS have more structure, and subcontractor training and qualifications are tracked in the same system.</p><p>More Fruition case studies: <a rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"https://www.fruitionservices.io/customer-testimonials#case-studies\">https://www.fruitionservices.io/customer-testimonials#case-studies</a> </p>",
+        "id": "9521273c-e508-452d-80ce-886dc346b3b4",
+        "impact": "About 20 hours a week saved and tighter control of RAMS",
+        "industries": [
+          {
+            "id": "c596e008-8455-419f-aa60-4f54765d15b1",
+            "name": "Construction"
+          }
+        ],
+        "media": [],
+        "mondayProducts": [
+          "MONDAY_WORK_MANAGEMENT"
+        ],
+        "name": "How Roofclad Systems brought contracts, projects and RAMS into monday work management",
+        "order": 4,
+        "partnerId": "6df41033-7fa1-485f-b2f8-0026d64d8886",
+        "price": null,
+        "priceCurrency": "USD",
+        "projectDuration": null,
+        "projectDurationType": "MONTH",
+        "published": true,
+        "services": [
+          {
+            "description": "Optimize and streamline your existing workflows for maximum efficiency.",
+            "id": "ac493459-186f-44c6-bdad-9bfa57384180",
+            "name": "Workflow Optimization"
+          },
+          {
+            "description": "Full setup of monday.com, tailored by experts to your unique business needs.",
+            "id": "52a46142-7f71-4d69-9770-9aea043980a9",
+            "name": "Setup & Configuration"
+          }
+        ],
+        "testimonials": [],
+        "updatedAt": "2026-12-14T04:31:08.412Z"
+      },
+      {
+        "clientLogoUrl": "https://placehold.co/200",
+        "clientName": "Pineapple",
+        "createdAt": "2026-12-14T04:32:09.709Z",
+        "description": "<p>Fruition moved Pineapple from Excel-based project tracking to monday work management, giving the business real-time updates, automated workflows and centralised reporting. Pineapple estimates it saves about 10 hours a week.</p><p>The challenge: One Excel file tracked multiple projects and relied on manual input, which meant errors and outdated information. Status, ownership, deadlines and risks were hard to see, and reporting meant consolidating data by hand.</p><p>The solution: Project progress, ownership and key deadlines are now visible in one place, with a central platform for collaboration and reporting. Automations and dashboards cut manual administration and remove version control issues.</p><p>More Fruition case studies: <a rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"https://www.fruitionservices.io/customer-testimonials#case-studies\">https://www.fruitionservices.io/customer-testimonials#case-studies</a> </p>",
+        "id": "044aa862-e023-424a-bef4-a196c3ce37c0",
+        "impact": "A single source of truth for projects, saving about 10 hours a week",
+        "industries": [
+          {
+            "id": "d3b79a4a-5530-4453-9356-4213e130f76d",
+            "name": "Manufacturing & Warehousing"
+          }
+        ],
+        "media": [],
+        "mondayProducts": [
+          "MONDAY_WORK_MANAGEMENT"
+        ],
+        "name": "How Pineapple moved project tracking from Excel to monday work management",
+        "order": 5,
+        "partnerId": "6df41033-7fa1-485f-b2f8-0026d64d8886",
+        "price": null,
+        "priceCurrency": "USD",
+        "projectDuration": null,
+        "projectDurationType": "MONTH",
+        "published": true,
+        "services": [
+          {
+            "description": "Optimize and streamline your existing workflows for maximum efficiency.",
+            "id": "ac493459-186f-44c6-bdad-9bfa57384180",
+            "name": "Workflow Optimization"
+          },
+          {
+            "description": "Automated workflows that reduce manual work and increase efficiency.",
+            "id": "dace6a06-c21d-4e98-853a-70c656dcad4c",
+            "name": "Automations"
+          },
+          {
+            "description": "Full setup of monday.com, tailored by experts to your unique business needs.",
+            "id": "52a46142-7f71-4d69-9770-9aea043980a9",
+            "name": "Setup & Configuration"
+          }
+        ],
+        "testimonials": [
+          {
+            "clientName": "Mark Jarman",
+            "clientTitle": "Head of Supply Chain",
+            "createdAt": "2026-12-14T04:32:09.709Z",
+            "id": "eef82532-2b22-4a51-a3df-b8baaddfa7a7",
+            "quote": "Moving from Excel-based project tracking to Monday.com has improved visibility, collaboration, and accountability across projects.",
+            "updatedAt": "2026-12-14T04:32:09.709Z",
+            "useCaseId": "044aa862-e023-424a-bef4-a196c3ce37c0"
+          }
+        ],
+        "updatedAt": "2026-12-14T04:32:09.709Z"
+      },
+      {
+        "clientLogoUrl": "https://placehold.co/200",
+        "clientName": "S&B Automotive Academy",
+        "createdAt": "2026-12-14T12:13:45.521Z",
+        "description": "<p>Fruition built a strategy board in monday work management for S&amp;B Automotive Academy, linking the strategic plan to measurable actions, owners, deadlines and KPIs, with supporting boards for KPIs, Ofsted preparation, capacity planning and the academic year planner.</p><p>The challenge: Strategic objectives and operational actions were tracked across spreadsheets, emails, meeting minutes and separate departmental systems. A reliable picture of performance meant reviewing several sources and speaking with several managers before a decision could be made.</p><p>The solution: Managers now update progress directly against their own areas, so directors see it without asking. Automations, notifications, dashboards and RAG status reporting flag overdue actions and emerging risks, and management meetings start from information that is already visible.</p><p>More Fruition case studies: <a rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"https://www.fruitionservices.io/customer-testimonials#case-studies\">https://www.fruitionservices.io/customer-testimonials#case-studies</a> </p>",
+        "id": "d7cd11b1-86bf-4bbf-a55a-10cc66ef626e",
+        "impact": "One live view of objectives, KPIs, risks and actions for the leadership team",
+        "industries": [
+          {
+            "id": "97b7658e-b0dd-4b98-a63b-2e0e0b58e135",
+            "name": "Education"
+          }
+        ],
+        "media": [],
+        "mondayProducts": [
+          "MONDAY_WORK_MANAGEMENT"
+        ],
+        "name": "How S&B Automotive Academy runs its strategic plan in monday work management",
+        "order": 6,
+        "partnerId": "6df41033-7fa1-485f-b2f8-0026d64d8886",
+        "price": null,
+        "priceCurrency": "USD",
+        "projectDuration": null,
+        "projectDurationType": "MONTH",
+        "published": true,
+        "services": [
+          {
+            "description": "Full setup of monday.com, tailored by experts to your unique business needs.",
+            "id": "52a46142-7f71-4d69-9770-9aea043980a9",
+            "name": "Setup & Configuration"
+          },
+          {
+            "description": "Automated workflows that reduce manual work and increase efficiency.",
+            "id": "dace6a06-c21d-4e98-853a-70c656dcad4c",
+            "name": "Automations"
+          },
+          {
+            "description": "Strategic consulting and planning to optimize your processes.",
+            "id": "dc4061d3-57a0-4b07-a499-4849e44ff234",
+            "name": "Strategy & Planning"
+          }
+        ],
+        "testimonials": [
+          {
+            "clientName": "Aaron",
+            "clientTitle": "Operations Director",
+            "createdAt": "2026-12-14T12:13:45.521Z",
+            "id": "ae0df762-db63-49e8-b9c0-07e8b43f2717",
+            "quote": "The Monday Strategy Board has created a single, visible management system for tracking strategic objectives, KPIs, projects, actions, risks and accountability across the organisation.",
+            "updatedAt": "2026-12-14T12:13:45.521Z",
+            "useCaseId": "d7cd11b1-86bf-4bbf-a55a-10cc66ef626e"
+          }
+        ],
+        "updatedAt": "2026-12-14T12:13:45.521Z"
+      },
+      {
+        "clientLogoUrl": "https://placehold.co/200",
+        "clientName": "ZooLab Ltd",
+        "createdAt": "2026-12-14T12:14:48.629Z",
+        "description": "<p>Fruition onboarded ZooLab onto monday CRM and set up its sales pipeline, automations, email integration, AI use and workflows. ZooLab estimates the new system saves about 5 hours a week and expects it to lift sales, revenue and productivity.</p><p>The challenge: The developer of ZooLab's previous customer CRM was unresponsive for a long period, so the system could not be developed further, reporting could not improve and new integrations were out of reach. Relying on a sole trader for the CRM was also a significant business risk.</p><p>The solution: A monday CRM build with custom reports, email integration, automations and AI in the daily workflow, supported by Fruition through onboarding and implementation.</p><p>More Fruition case studies: <a rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"https://www.fruitionservices.io/customer-testimonials#case-studies\">https://www.fruitionservices.io/customer-testimonials#case-studies</a> </p>",
+        "id": "5494b6c3-ea90-4188-89b1-7d4b592f13f6",
+        "impact": "Custom reporting, email integration and AI in daily workflows",
+        "industries": [
+          {
+            "id": "c7792e86-4439-4965-b42a-4d8fe8b946fb",
+            "name": "Other"
+          }
+        ],
+        "media": [],
+        "mondayProducts": [
+          "MONDAY_SALES_CRM"
+        ],
+        "name": "How ZooLab replaced an unsupported CRM with monday CRM",
+        "order": 7,
+        "partnerId": "6df41033-7fa1-485f-b2f8-0026d64d8886",
+        "price": null,
+        "priceCurrency": "USD",
+        "projectDuration": null,
+        "projectDurationType": "MONTH",
+        "published": true,
+        "services": [
+          {
+            "description": "Connect monday.com with your existing tools and third-party applications.",
+            "id": "045b33ae-2f4a-42f1-b508-129895d0bd75",
+            "name": "Integrations"
+          },
+          {
+            "description": "Leverage AI to enhance your workflows and automate complex processes.",
+            "id": "e1411071-77bd-4f8b-9ebe-cd624f5dfe7d",
+            "name": "AI Enhancement"
+          },
+          {
+            "description": "Automated workflows that reduce manual work and increase efficiency.",
+            "id": "dace6a06-c21d-4e98-853a-70c656dcad4c",
+            "name": "Automations"
+          },
+          {
+            "description": "Full setup of monday.com, tailored by experts to your unique business needs.",
+            "id": "52a46142-7f71-4d69-9770-9aea043980a9",
+            "name": "Setup & Configuration"
+          }
+        ],
+        "testimonials": [
+          {
+            "clientName": "Grant Scobbie",
+            "clientTitle": "Director of Business Operations",
+            "createdAt": "2026-12-14T12:14:48.629Z",
+            "id": "47a5ff47-c6a6-4851-b2da-935b37e46ab8",
+            "quote": "Monday and Fruition have improved our reporting by being able to deliver more custom based reports. It has improved our productivity through integrations with emails.",
+            "updatedAt": "2026-12-14T12:14:48.629Z",
+            "useCaseId": "5494b6c3-ea90-4188-89b1-7d4b592f13f6"
+          }
+        ],
+        "updatedAt": "2026-12-14T12:14:48.629Z"
+      },
+      {
+        "clientLogoUrl": "https://placehold.co/200",
+        "clientName": "Market Halls",
+        "createdAt": "2026-12-14T12:15:39.740Z",
+        "description": "<p>Fruition built Market Halls a new, aligned monday work management workspace so the whole business works one way. Market Halls estimates it saves about 5 hours a week.</p><p>The challenge: There were no aligned ways of working and no shared spaces to work in, so information did not flow and monday had become just another system to check.</p><p>The solution: A simple workspace that feeds into multiple boards and is visible to everyone, improving how teams communicate about workflows and initiatives.</p><p>More Fruition case studies: <a rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"https://www.fruitionservices.io/customer-testimonials#case-studies\">https://www.fruitionservices.io/customer-testimonials#case-studies</a> </p>",
+        "id": "2d15305f-1dad-4755-9a42-4b34a5c68f67",
+        "impact": "One shared way of working, saving about 5 hours a week",
+        "industries": [
+          {
+            "id": "547556ae-65f1-4ccd-9499-841520b863d9",
+            "name": "Hospitality"
+          }
+        ],
+        "media": [],
+        "mondayProducts": [
+          "MONDAY_WORK_MANAGEMENT"
+        ],
+        "name": "How Market Halls aligned the business on one monday workspace",
+        "order": 8,
+        "partnerId": "6df41033-7fa1-485f-b2f8-0026d64d8886",
+        "price": null,
+        "priceCurrency": "USD",
+        "projectDuration": null,
+        "projectDurationType": "MONTH",
+        "published": true,
+        "services": [
+          {
+            "description": "Optimize and streamline your existing workflows for maximum efficiency.",
+            "id": "ac493459-186f-44c6-bdad-9bfa57384180",
+            "name": "Workflow Optimization"
+          },
+          {
+            "description": "Full setup of monday.com, tailored by experts to your unique business needs.",
+            "id": "52a46142-7f71-4d69-9770-9aea043980a9",
+            "name": "Setup & Configuration"
+          }
+        ],
+        "testimonials": [
+          {
+            "clientName": "Tim Maguire",
+            "clientTitle": "Head of People",
+            "createdAt": "2026-12-14T12:15:39.740Z",
+            "id": "65ad7d63-2f6e-402c-9f88-b10c9323eb9a",
+            "quote": "Thana and Harshit created a simple to follow, workspace that feed into multiple boards and visible to all. It improved how we communicate about workflows and initiatives.",
+            "updatedAt": "2026-12-14T12:15:39.740Z",
+            "useCaseId": "2d15305f-1dad-4755-9a42-4b34a5c68f67"
+          }
+        ],
+        "updatedAt": "2026-12-14T12:15:39.740Z"
+      },
+      {
+        "clientLogoUrl": "https://placehold.co/200",
+        "clientName": "TSP (Third Sector Property)",
+        "createdAt": "2026-12-14T12:16:39.878Z",
+        "description": "<p>Fruition led TSP's move from HubSpot to monday CRM from start to finish, then optimised the boards around how the property management team works. The new CRM is in its final testing phase, and TSP is using additional advisory hours to take it further.</p><p>The challenge: The CRM is central to how TSP tracks new business, leads and client relationships. The migration was more technically complex than expected, the new CRM had to fit the way the team works, and there was a firm deadline before HubSpot access ended.</p><p>The solution: Fruition migrated the data, translated TSP's requirements into a monday CRM setup and explained each step along the way, so the team understood what was being built and why. Inputting data and tracking leads is already simpler for the team.</p><p>More Fruition case studies: <a rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"https://www.fruitionservices.io/customer-testimonials#case-studies\">https://www.fruitionservices.io/customer-testimonials#case-studies</a> </p>",
+        "id": "1cb667fc-1a94-4b9e-acad-49509d98b3c5",
+        "impact": "HubSpot data migrated to a CRM built around how the team works",
+        "industries": [
+          {
+            "id": "afeedee6-22ed-40f4-b851-c565fca23304",
+            "name": "Real Estate"
+          }
+        ],
+        "media": [],
+        "mondayProducts": [
+          "MONDAY_SALES_CRM"
+        ],
+        "name": "How TSP moved its CRM from HubSpot to monday CRM",
+        "order": 9,
+        "partnerId": "6df41033-7fa1-485f-b2f8-0026d64d8886",
+        "price": null,
+        "priceCurrency": "USD",
+        "projectDuration": null,
+        "projectDurationType": "MONTH",
+        "published": true,
+        "services": [
+          {
+            "description": "Optimize and streamline your existing workflows for maximum efficiency.",
+            "id": "ac493459-186f-44c6-bdad-9bfa57384180",
+            "name": "Workflow Optimization"
+          },
+          {
+            "description": "Full setup of monday.com, tailored by experts to your unique business needs.",
+            "id": "52a46142-7f71-4d69-9770-9aea043980a9",
+            "name": "Setup & Configuration"
+          },
+          {
+            "description": "Seamlessly migrate your existing data from other platforms to monday.com.",
+            "id": "83c61fc7-0789-414e-8bf1-6d1f11ab0658",
+            "name": "Data Migration"
+          }
+        ],
+        "testimonials": [
+          {
+            "clientName": "Anyaa Coutts",
+            "clientTitle": "Head of Marketing",
+            "createdAt": "2026-12-14T12:16:39.878Z",
+            "id": "094a0eb3-6fe4-45dc-adf1-3fa16b1bd17d",
+            "quote": "Appointing Fruition was the best decision we made on this project. They took our move from HubSpot to monday.com from something I didn’t know how to start, to a CRM that’s set up around how TSP actually works.",
+            "updatedAt": "2026-12-14T12:16:39.878Z",
+            "useCaseId": "1cb667fc-1a94-4b9e-acad-49509d98b3c5"
+          }
+        ],
+        "updatedAt": "2026-12-14T12:16:39.878Z"
       }
     ],
     "videos": [],
@@ -50401,22 +50987,8 @@
           "en"
         ],
         "name": "Abdallah El Hassan",
-        "title": "Head of Operations",
-        "updatedAt": "2026-07-05T17:16:11.081Z"
-      },
-      {
-        "countryCode": "EG",
-        "createdAt": "2025-11-14T09:34:49.576Z",
-        "description": "",
-        "id": "5ffd86a1-6288-440c-a40b-71fa483611c5",
-        "imageUrl": "assets/partners/794625c9-19b7-4216-96a1-33e7f23bf8b0/members/5ffd86a1-6288-440c-a40b-71fa483611c5/profile/profile_1764084314766.svg",
-        "languages": [
-          "ar",
-          "en"
-        ],
-        "name": "Maged Basem",
-        "title": "Account Executive",
-        "updatedAt": "2025-11-25T15:25:16.830Z"
+        "title": "General Manager",
+        "updatedAt": "2026-12-14T10:36:26.218Z"
       },
       {
         "countryCode": "AE",
@@ -50430,7 +51002,7 @@
         ],
         "name": "Hossam Ibrahim",
         "title": "Account Manager",
-        "updatedAt": "2026-07-05T17:17:14.889Z"
+        "updatedAt": "2026-12-14T10:36:48.655Z"
       },
       {
         "countryCode": "AE",
@@ -50444,21 +51016,7 @@
         ],
         "name": "Jessica D'silva",
         "title": "Marketing Executive",
-        "updatedAt": "2026-07-05T17:17:14.890Z"
-      },
-      {
-        "countryCode": "PK",
-        "createdAt": "2025-11-14T09:47:01.025Z",
-        "description": "",
-        "id": "1f179385-4854-4268-bf3c-701fed9b5654",
-        "imageUrl": "assets/partners/794625c9-19b7-4216-96a1-33e7f23bf8b0/members/1f179385-4854-4268-bf3c-701fed9b5654/profile/profile_1764084386974.svg",
-        "languages": [
-          "ur",
-          "en"
-        ],
-        "name": "Shoaib Ali",
-        "title": "Implementation Consultant / Senior Project Manager",
-        "updatedAt": "2026-07-05T17:17:14.890Z"
+        "updatedAt": "2026-12-14T10:36:48.656Z"
       },
       {
         "countryCode": "PK",
@@ -50472,7 +51030,7 @@
         ],
         "name": "Usama Sarwar",
         "title": "Implementation Consultant / Senior Project Manager",
-        "updatedAt": "2026-07-05T17:17:14.891Z"
+        "updatedAt": "2026-12-14T10:36:48.656Z"
       },
       {
         "countryCode": "AE",
@@ -50486,7 +51044,7 @@
         ],
         "name": "Mugiebelrahman Awad",
         "title": "Customer Success Manager",
-        "updatedAt": "2026-07-05T17:17:14.891Z"
+        "updatedAt": "2026-12-14T10:36:48.656Z"
       },
       {
         "countryCode": "PK",
@@ -50500,7 +51058,7 @@
         ],
         "name": "Samson Victor",
         "title": "Customer Success Manager",
-        "updatedAt": "2026-07-05T17:17:14.891Z"
+        "updatedAt": "2026-12-14T10:36:48.656Z"
       },
       {
         "countryCode": "AE",
@@ -50514,7 +51072,7 @@
         ],
         "name": "Raquel Pancho",
         "title": "Office Manager/Accounts Assistant",
-        "updatedAt": "2026-07-05T17:17:14.891Z"
+        "updatedAt": "2026-12-14T10:36:48.657Z"
       }
     ],
     "expertiseAndFocus": "Our team of certified consultants combines deep platform knowledge with real-world business experience, delivering tailored solutions in CRM, project management, marketing automation, and operations.",
@@ -63956,7 +64514,7 @@
       {
         "countryCode": "AU",
         "createdAt": "2025-12-02T23:10:17.090Z",
-        "description": "Prior to starting Fruition I worked directly at monday.com for 4 years gain invaluable industry and technical best practices monday.com knowledge to start Fruition in 2023 - We are now a proud Gold monday.com partner.\n\nThe Fruition team has grown to 40+ team members serving clients across Australia, the US, and UK. Specialising in Construction, Manufacturing Retail and Public sector clients.\n\nI have has the opportunity to be directly involved in over 600 organisations build and optimise their Monday.com systems.\n\nwww.fruitionservices.io",
+        "description": "I spent six years at monday.com before founding Fruition in 2023. Today we're a Platinum and Advanced Delivery Partner, and I've led more than 900 implementations for teams across Australia, the US and the UK.\n\nWe work deep in construction, manufacturing, government and professional services. Our rule is process before platform: we map how your business should run first, then build it in monday.com so your team uses it.\n\nwww.fruitionservices.io",
         "id": "90eeced1-afaf-46b4-b9bb-ccb3da202f17",
         "imageUrl": "assets/partners/a30470c3-554a-44ed-8401-2c7b37514414/members/90eeced1-afaf-46b4-b9bb-ccb3da202f17/profile/profile_1764717017400.jpeg",
         "languages": [
@@ -63964,7 +64522,7 @@
         ],
         "name": "Josh Jebathilak 🥭",
         "title": "Director",
-        "updatedAt": "2025-12-02T23:46:25.899Z"
+        "updatedAt": "2026-12-14T01:06:55.669Z"
       },
       {
         "countryCode": "PH",
@@ -64074,23 +64632,11 @@
         "updatedAt": "2025-12-02T23:41:38.549Z"
       }
     ],
-    "expertiseAndFocus": "monday CRM, Work Management, Service & AI Experts with Claude & OpenAI - Industries include Construction, Manufacturing, Government and Professional Services building systems that connect your tools, visualise your data, and scale with your growth. ",
+    "expertiseAndFocus": "monday CRM, work management, service and dev: implementation, integrations, data migration, automation, dashboards, training, monday AI and AI agents on Claude and OpenAI. Construction, manufacturing, government, professional and financial services.",
     "foundedYear": 2020,
     "hourlyRate": 180,
     "id": "a30470c3-554a-44ed-8401-2c7b37514414",
     "industries": [
-      {
-        "id": "9ea3b891-a709-4fa2-b845-c6cdfc3dc76d",
-        "name": "Technology"
-      },
-      {
-        "id": "66345976-9dc1-4a0c-a656-7848a933cfae",
-        "name": "Retail"
-      },
-      {
-        "id": "b4ef7924-9a07-4815-ba2b-608d8948eb46",
-        "name": "Financial Services"
-      },
       {
         "id": "5b4bb299-0e1e-4eb7-8969-9b024dc50404",
         "name": "Government"
@@ -64098,6 +64644,18 @@
       {
         "id": "d3b79a4a-5530-4453-9356-4213e130f76d",
         "name": "Manufacturing & Warehousing"
+      },
+      {
+        "id": "c596e008-8455-419f-aa60-4f54765d15b1",
+        "name": "Construction"
+      },
+      {
+        "id": "b4ef7924-9a07-4815-ba2b-608d8948eb46",
+        "name": "Financial Services"
+      },
+      {
+        "id": "66345976-9dc1-4a0c-a656-7848a933cfae",
+        "name": "Retail"
       }
     ],
     "isInMatchmaker": true,
@@ -64119,9 +64677,9 @@
     "price": 1500,
     "productExpertise": [
       "MONDAY_SALES_CRM",
-      "MONDAY_DEV",
       "MONDAY_SERVICE",
-      "MONDAY_WORK_MANAGEMENT"
+      "MONDAY_DEV",
+      "MONDAY_AI"
     ],
     "profilePictureUrl": "assets/partners/a30470c3-554a-44ed-8401-2c7b37514414/profile/profile_1763647884929.png",
     "projectsTimeframeMonths": 12,
@@ -64180,8 +64738,8 @@
         "name": "Training & Enablement"
       }
     ],
-    "shortDescription": "Monday.com pros who speak business, not tech - transforming how companies manage projects, sales, and workflows.",
-    "shortIntro": "We're a monday.com Platinum Advanced Delivery Partner, our implementation consultants have over 900+ project experience under their belt - locally based in Sydney, Brisbane, Melbourne & Perth.",
+    "shortDescription": "Platinum monday.com consultants who speak business, not tech. Implementation, monday CRM, integrations and AI in APAC.",
+    "shortIntro": "Australian monday.com consultants based in Sydney, Melbourne, Brisbane, Adelaide and Perth. Fruition is a Platinum and Advanced Delivery Partner with 900+ implementations, delivering monday.com across Australia, New Zealand and Singapore.",
     "slug": "fruition-apac",
     "smartTags": [
       {
@@ -64303,11 +64861,565 @@
     ],
     "tier": "PLATINUM",
     "type": "PARTNER",
-    "updatedAt": "2026-09-09T14:49:36.964Z",
-    "useCases": [],
+    "updatedAt": "2026-12-14T01:06:11.411Z",
+    "useCases": [
+      {
+        "clientLogoUrl": "https://placehold.co/200",
+        "clientName": "BL Air Conditioning",
+        "createdAt": "2026-12-14T01:11:08.153Z",
+        "description": "<p>Fruition implemented monday work management for BL Air Conditioning, covering project management, automated checklist management and industrial quality assurance workflows used on site. The build went live in three weeks. BL Air reports 540 hours and $125,000 saved a year, a 17x return on licences and services.</p><p>The challenge: Installation progress was tracked by hand across hundreds of units per project. Quality assurance records and photos sat in different systems, and client progress reports took a long time to prepare.</p><p>The solution: Project templates for each job type, unit-level quality control checklists with photo evidence, a mobile-friendly view for on-site updates, and progress reports generated automatically as PDFs for clients.</p><p>More Fruition case studies: <a rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"https://www.fruitionservices.io/customer-testimonials#case-studies\">https://www.fruitionservices.io/customer-testimonials#case-studies</a> </p>",
+        "id": "12afb1a6-1020-4690-b285-183a4d781780",
+        "impact": "17x ROI, 540 hours and $125,000 saved a year",
+        "industries": [
+          {
+            "id": "c596e008-8455-419f-aa60-4f54765d15b1",
+            "name": "Construction"
+          }
+        ],
+        "media": [
+          {
+            "createdAt": "2026-12-14T03:09:06.450Z",
+            "id": "612817e8-b7d6-46f4-b968-69223775fb3f",
+            "type": "IMAGE",
+            "useCaseId": "12afb1a6-1020-4690-b285-183a4d781780",
+            "value": "assets/partners/a30470c3-554a-44ed-8401-2c7b37514414/usecases/12afb1a6-1020-4690-b285-183a4d781780/media/media_1797217699568.png"
+          }
+        ],
+        "mondayProducts": [
+          "MONDAY_WORK_MANAGEMENT"
+        ],
+        "name": "How BL Air Conditioning runs projects and on-site quality checks in monday.com",
+        "order": 0,
+        "partnerId": "a30470c3-554a-44ed-8401-2c7b37514414",
+        "price": null,
+        "priceCurrency": "USD",
+        "projectDuration": 1,
+        "projectDurationType": "MONTH",
+        "published": true,
+        "services": [
+          {
+            "description": "Optimize and streamline your existing workflows for maximum efficiency.",
+            "id": "ac493459-186f-44c6-bdad-9bfa57384180",
+            "name": "Workflow Optimization"
+          },
+          {
+            "description": "Automated workflows that reduce manual work and increase efficiency.",
+            "id": "dace6a06-c21d-4e98-853a-70c656dcad4c",
+            "name": "Automations"
+          },
+          {
+            "description": "Full setup of monday.com, tailored by experts to your unique business needs.",
+            "id": "52a46142-7f71-4d69-9770-9aea043980a9",
+            "name": "Setup & Configuration"
+          }
+        ],
+        "testimonials": [
+          {
+            "clientName": "Brandon-Lee Horridge",
+            "clientTitle": "Managing Director",
+            "createdAt": "2026-12-14T03:09:06.450Z",
+            "id": "284f3971-4f77-4d3d-9b81-9fd288067c38",
+            "quote": "This system will save hundreds of thousands of dollars a year guaranteed.",
+            "updatedAt": "2026-12-14T03:09:06.450Z",
+            "useCaseId": "12afb1a6-1020-4690-b285-183a4d781780"
+          }
+        ],
+        "updatedAt": "2026-12-14T03:09:06.450Z"
+      },
+      {
+        "clientLogoUrl": "https://placehold.co/200",
+        "clientName": "Risk 2 Solutions",
+        "createdAt": "2026-12-14T01:13:27.264Z",
+        "description": "<p>Fruition implemented monday CRM with project management for Risk 2 Solutions and migrated its data from Microsoft Dynamics, giving the business a single source of truth for sales and projects. Live in four weeks. Risk 2 Solutions reports 780 hours and $117,000 saved a year, an 11x return on licences and services.</p><p>The challenge: Several legacy systems made it hard to see where each client and project was up to. Unless someone had worked on a client from the start, stepping into a project meant a lot of time spent looking for information.</p><p>The solution: One system that tracks work from the first lead through the sales pipeline, turns won opportunities into projects, and manages them through to completion and renewal, with automations and clear process steps.</p><p>More Fruition case studies: <a rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"https://www.fruitionservices.io/customer-testimonials#case-studies\">https://www.fruitionservices.io/customer-testimonials#case-studies</a> </p>",
+        "id": "7a8445dc-ee73-4998-94a7-4d01bbef8353",
+        "impact": "11x ROI, 780 hours and $117,000 saved a year",
+        "industries": [
+          {
+            "id": "f2ce3ff5-9795-417b-a48c-c5ecc1b349f5",
+            "name": "Professional Services / Agency"
+          }
+        ],
+        "media": [],
+        "mondayProducts": [
+          "MONDAY_SALES_CRM",
+          "MONDAY_WORK_MANAGEMENT"
+        ],
+        "name": "How Risk 2 Solutions moved from Microsoft Dynamics to monday CRM in four weeks",
+        "order": 1,
+        "partnerId": "a30470c3-554a-44ed-8401-2c7b37514414",
+        "price": null,
+        "priceCurrency": "USD",
+        "projectDuration": 1,
+        "projectDurationType": "MONTH",
+        "published": true,
+        "services": [
+          {
+            "description": "Seamlessly migrate your existing data from other platforms to monday.com.",
+            "id": "83c61fc7-0789-414e-8bf1-6d1f11ab0658",
+            "name": "Data Migration"
+          },
+          {
+            "description": "Full setup of monday.com, tailored by experts to your unique business needs.",
+            "id": "52a46142-7f71-4d69-9770-9aea043980a9",
+            "name": "Setup & Configuration"
+          },
+          {
+            "description": "Optimize and streamline your existing workflows for maximum efficiency.",
+            "id": "ac493459-186f-44c6-bdad-9bfa57384180",
+            "name": "Workflow Optimization"
+          }
+        ],
+        "testimonials": [
+          {
+            "clientName": "Ron Amram",
+            "clientTitle": "General Manager",
+            "createdAt": "2026-12-14T01:51:51.499Z",
+            "id": "c37147a6-b339-4cb8-8e9e-5abe31bb6a03",
+            "quote": "Fruition have been instrumental in moving us to a 'single source of truth' system for managing sales and projects.",
+            "updatedAt": "2026-12-14T01:51:51.499Z",
+            "useCaseId": "7a8445dc-ee73-4998-94a7-4d01bbef8353"
+          }
+        ],
+        "updatedAt": "2026-12-14T01:51:51.499Z"
+      },
+      {
+        "clientLogoUrl": "https://placehold.co/200",
+        "clientName": "Tourism NT",
+        "createdAt": "2026-12-14T01:14:55.490Z",
+        "description": "<p>Fruition implemented monday work management for Tourism NT, with automated project approval and reporting processes. Live in nine weeks. Tourism NT reports 1,020 hours and $50,000 saved a year, a 4x return on licences and services.</p><p>The challenge: Tourism NT works with agencies around the world. Project approvals, campaign activity and reporting were managed by hand in Word documents and Google Drive, and teams on different networks duplicated work.</p><p>The solution: Approval forms that complete with one click and fill the boards automatically, KPI data that flows from forms into reports with no manual entry, and dashboards that give a global view of budget and campaign activity.</p><p>More Fruition case studies: <a rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"https://www.fruitionservices.io/customer-testimonials#case-studies\">https://www.fruitionservices.io/customer-testimonials#case-studies</a> </p>",
+        "id": "b89a0f4f-0732-47f1-a566-0462b0b13d7f",
+        "impact": "4x ROI, 1,020 hours and $50,000 saved a year",
+        "industries": [
+          {
+            "id": "5b4bb299-0e1e-4eb7-8969-9b024dc50404",
+            "name": "Government"
+          }
+        ],
+        "media": [],
+        "mondayProducts": [
+          "MONDAY_WORK_MANAGEMENT"
+        ],
+        "name": "How Tourism NT automated project approvals and reporting",
+        "order": 2,
+        "partnerId": "a30470c3-554a-44ed-8401-2c7b37514414",
+        "price": null,
+        "priceCurrency": "USD",
+        "projectDuration": 2,
+        "projectDurationType": "MONTH",
+        "published": true,
+        "services": [
+          {
+            "description": "Full setup of monday.com, tailored by experts to your unique business needs.",
+            "id": "52a46142-7f71-4d69-9770-9aea043980a9",
+            "name": "Setup & Configuration"
+          },
+          {
+            "description": "Automated workflows that reduce manual work and increase efficiency.",
+            "id": "dace6a06-c21d-4e98-853a-70c656dcad4c",
+            "name": "Automations"
+          },
+          {
+            "description": "Solutions for data organization, analytics, and reporting that enable better decisions.",
+            "id": "8ef29f7a-3945-4c70-9704-01fabc9e5f5b",
+            "name": "Data Services"
+          }
+        ],
+        "testimonials": [
+          {
+            "clientName": "Emily Hill",
+            "clientTitle": "International Markets Manager",
+            "createdAt": "2026-12-14T01:52:51.034Z",
+            "id": "564b5275-247f-46bb-8b2b-e5a9f3c7862b",
+            "quote": "Process automation across campaign management, budget management and project approvals has saved significant amounts of time for staff globally and also improved collaboration across global teams.",
+            "updatedAt": "2026-12-14T01:52:51.034Z",
+            "useCaseId": "b89a0f4f-0732-47f1-a566-0462b0b13d7f"
+          }
+        ],
+        "updatedAt": "2026-12-14T01:52:51.034Z"
+      },
+      {
+        "clientLogoUrl": "https://placehold.co/200",
+        "clientName": "HVAC Australia",
+        "createdAt": "2026-12-14T01:16:49.701Z",
+        "description": "<p>Fruition built project tracking and workflow management for HVAC Australia in monday work management, with automated task dependencies, date calculations and inventory management. Live in four weeks. HVAC Australia reports 1,056 hours and $52,000 saved a year, a 10x return on licences and services.</p><p>The challenge: Too much raw data was entered by hand, which took attention away from the critical risks on each project.</p><p>The solution: Automation now handles much of that data entry, and tasks are assigned to the right person quickly.</p><p>More Fruition case studies: <a rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"https://www.fruitionservices.io/customer-testimonials#case-studies\">https://www.fruitionservices.io/customer-testimonials#case-studies</a> </p>",
+        "id": "99e0514c-de76-42cc-b3f1-561083a3e2ac",
+        "impact": "10x ROI, 1,056 hours and $52,000 saved a year",
+        "industries": [
+          {
+            "id": "d3b79a4a-5530-4453-9356-4213e130f76d",
+            "name": "Manufacturing & Warehousing"
+          }
+        ],
+        "media": [],
+        "mondayProducts": [
+          "MONDAY_WORK_MANAGEMENT"
+        ],
+        "name": "How HVAC Australia automated project tracking and inventory",
+        "order": 3,
+        "partnerId": "a30470c3-554a-44ed-8401-2c7b37514414",
+        "price": null,
+        "priceCurrency": "USD",
+        "projectDuration": 1,
+        "projectDurationType": "MONTH",
+        "published": true,
+        "services": [
+          {
+            "description": "Full setup of monday.com, tailored by experts to your unique business needs.",
+            "id": "52a46142-7f71-4d69-9770-9aea043980a9",
+            "name": "Setup & Configuration"
+          },
+          {
+            "description": "Automated workflows that reduce manual work and increase efficiency.",
+            "id": "dace6a06-c21d-4e98-853a-70c656dcad4c",
+            "name": "Automations"
+          },
+          {
+            "description": "Optimize and streamline your existing workflows for maximum efficiency.",
+            "id": "ac493459-186f-44c6-bdad-9bfa57384180",
+            "name": "Workflow Optimization"
+          }
+        ],
+        "testimonials": [],
+        "updatedAt": "2026-12-14T01:53:02.442Z"
+      },
+      {
+        "clientLogoUrl": "https://placehold.co/200",
+        "clientName": "Popology",
+        "createdAt": "2026-12-14T01:56:35.951Z",
+        "description": "<p>Fruition implemented monday CRM for Popology, a creative and events business, with project management and production workflow automation. The client estimates 20 hours a week saved and a $50,000 benefit in costs saved or revenue gained.</p><p>The challenge: The business was not systemised. How the work ran was held in the heads of the team rather than in a system.</p><p>The solution: One system that runs from first lead through design to production, so everyone knows what stage each project is in, what comes next and what the process is.</p><p>More Fruition case studies: <a rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"https://www.fruitionservices.io/customer-testimonials#case-studies\">https://www.fruitionservices.io/customer-testimonials#case-studies</a> </p>",
+        "id": "a5927032-f191-4409-ad9a-7ac29d0ca942",
+        "impact": "20 hours a week saved, $50,000 estimated benefit",
+        "industries": [
+          {
+            "id": "fde6a817-8e0c-4c6b-8b97-79b03afda88e",
+            "name": "Media & Entertainment"
+          }
+        ],
+        "media": [],
+        "mondayProducts": [
+          "MONDAY_SALES_CRM"
+        ],
+        "name": "How Popology systemised its work from first lead to production",
+        "order": 4,
+        "partnerId": "a30470c3-554a-44ed-8401-2c7b37514414",
+        "price": null,
+        "priceCurrency": "USD",
+        "projectDuration": 1,
+        "projectDurationType": "MONTH",
+        "published": true,
+        "services": [
+          {
+            "description": "Optimize and streamline your existing workflows for maximum efficiency.",
+            "id": "ac493459-186f-44c6-bdad-9bfa57384180",
+            "name": "Workflow Optimization"
+          },
+          {
+            "description": "Automated workflows that reduce manual work and increase efficiency.",
+            "id": "dace6a06-c21d-4e98-853a-70c656dcad4c",
+            "name": "Automations"
+          },
+          {
+            "description": "Full setup of monday.com, tailored by experts to your unique business needs.",
+            "id": "52a46142-7f71-4d69-9770-9aea043980a9",
+            "name": "Setup & Configuration"
+          }
+        ],
+        "testimonials": [
+          {
+            "clientName": "Jade Wood",
+            "clientTitle": "Managing Director",
+            "createdAt": "2026-12-14T01:56:35.951Z",
+            "id": "c33ca88f-5cab-4e9d-88cc-d3cdaf8723ea",
+            "quote": "We are now utilising monday.com to its full potential, from lead through design and production teams - everyone knows what stage our projects are in, what's next and what our process is.",
+            "updatedAt": "2026-12-14T01:56:35.951Z",
+            "useCaseId": "a5927032-f191-4409-ad9a-7ac29d0ca942"
+          }
+        ],
+        "updatedAt": "2026-12-14T01:56:35.951Z"
+      },
+      {
+        "clientLogoUrl": "https://placehold.co/200",
+        "clientName": "Co-Lab",
+        "createdAt": "2026-12-14T01:56:58.204Z",
+        "description": "<p>Fruition built a request portal in monday service for Co-Lab, the shared services company for Waikato councils in New Zealand. Requests for the Waikato Regional Transport Model (WRTM) now run through an automated workflow. The client estimates 4 hours a week saved and a $40,000 benefit in costs saved or revenue gained.</p><p>The challenge: Every model request was handled by email. There was no central record to track requests, measure performance or make sure replies were consistent and on time.</p><p>The solution: One platform that receives, processes and tracks every request, sends automated notifications, and gives suppliers, clients and stakeholders a real-time view of status and progress.</p><p>More Fruition case studies: <a rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"https://www.fruitionservices.io/customer-testimonials#case-studies\">https://www.fruitionservices.io/customer-testimonials#case-studies</a> </p>",
+        "id": "a7bc62eb-84de-47c0-8977-64d7e5a6073f",
+        "impact": "4 hours a week saved, $40,000 estimated benefit",
+        "industries": [
+          {
+            "id": "5b4bb299-0e1e-4eb7-8969-9b024dc50404",
+            "name": "Government"
+          }
+        ],
+        "media": [],
+        "mondayProducts": [
+          "MONDAY_SERVICE"
+        ],
+        "name": "How Co-Lab automated transport model requests with monday service",
+        "order": 5,
+        "partnerId": "a30470c3-554a-44ed-8401-2c7b37514414",
+        "price": null,
+        "priceCurrency": "USD",
+        "projectDuration": null,
+        "projectDurationType": "MONTH",
+        "published": true,
+        "services": [
+          {
+            "description": "Optimize and streamline your existing workflows for maximum efficiency.",
+            "id": "ac493459-186f-44c6-bdad-9bfa57384180",
+            "name": "Workflow Optimization"
+          },
+          {
+            "description": "Automated workflows that reduce manual work and increase efficiency.",
+            "id": "dace6a06-c21d-4e98-853a-70c656dcad4c",
+            "name": "Automations"
+          },
+          {
+            "description": "Full setup of monday.com, tailored by experts to your unique business needs.",
+            "id": "52a46142-7f71-4d69-9770-9aea043980a9",
+            "name": "Setup & Configuration"
+          }
+        ],
+        "testimonials": [
+          {
+            "clientName": "Saeid Adli",
+            "clientTitle": "WRTM Program Manager",
+            "createdAt": "2026-12-14T01:56:58.204Z",
+            "id": "30d7a8d5-8e66-4699-942f-401f7a918d96",
+            "quote": "The new portal streamlines requests, triggers automated notifications, and provides real-time visibility for WRTM stakeholders on the status and progress of their model requests.",
+            "updatedAt": "2026-12-14T01:56:58.204Z",
+            "useCaseId": "a7bc62eb-84de-47c0-8977-64d7e5a6073f"
+          }
+        ],
+        "updatedAt": "2026-12-14T01:56:58.204Z"
+      },
+      {
+        "clientLogoUrl": "https://placehold.co/200",
+        "clientName": "Office Furniture Company",
+        "createdAt": "2026-12-14T01:59:40.154Z",
+        "description": "<p>Fruition implemented monday CRM and monday work management as the sales and operations engine for Office Furniture Company, an Australian office furniture supplier. The business reports about 180 hours saved a month, more than $75,000 saved a year, and an owner freed from day-to-day operations.</p><p>The challenge: The business had no CRM or operational systems beyond a Shopify storefront. Large B2B and offline sales ran through a shared inbox, quotes were built by hand in Excel, and there was no view of supplier purchase orders or fulfilment.</p><p>The solution: Automated quotes that pull live product data synced from Shopify, a one-click draft cart link to Shopify checkout, a fulfilment pipeline with purchase order tracking and 24-hour supplier follow-ups, automated delivery updates for customers, Google Ads offline conversion tracking, SLA reporting and dashboards.</p><p>The result: Since go-live the business has won its first government tenders and been selected as a supplier for the Harvey Norman and Bunnings marketplaces.</p><p>More Fruition case studies: <a rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"https://www.fruitionservices.io/customer-testimonials#case-studies\">https://www.fruitionservices.io/customer-testimonials#case-studies</a> </p>",
+        "id": "fcf8a3c3-f2d2-46b2-8db5-2eae4396b19a",
+        "impact": "180 hours a month and $75,000+ a year saved",
+        "industries": [
+          {
+            "id": "66345976-9dc1-4a0c-a656-7848a933cfae",
+            "name": "Retail"
+          }
+        ],
+        "media": [
+          {
+            "createdAt": "2026-12-14T04:44:09.142Z",
+            "id": "b3286e15-7cf6-436c-aef5-ba5a601ad2c1",
+            "type": "IMAGE",
+            "useCaseId": "fcf8a3c3-f2d2-46b2-8db5-2eae4396b19a",
+            "value": "assets/partners/a30470c3-554a-44ed-8401-2c7b37514414/usecases/fcf8a3c3-f2d2-46b2-8db5-2eae4396b19a/media/media_1797222541058.png"
+          }
+        ],
+        "mondayProducts": [
+          "MONDAY_SALES_CRM",
+          "MONDAY_WORK_MANAGEMENT"
+        ],
+        "name": "How Office Furniture Company runs sales and fulfilment in monday.com with Shopify",
+        "order": 6,
+        "partnerId": "a30470c3-554a-44ed-8401-2c7b37514414",
+        "price": null,
+        "priceCurrency": "USD",
+        "projectDuration": null,
+        "projectDurationType": "MONTH",
+        "published": true,
+        "services": [
+          {
+            "description": "Full setup of monday.com, tailored by experts to your unique business needs.",
+            "id": "52a46142-7f71-4d69-9770-9aea043980a9",
+            "name": "Setup & Configuration"
+          },
+          {
+            "description": "Connect monday.com with your existing tools and third-party applications.",
+            "id": "045b33ae-2f4a-42f1-b508-129895d0bd75",
+            "name": "Integrations"
+          },
+          {
+            "description": "Automated workflows that reduce manual work and increase efficiency.",
+            "id": "dace6a06-c21d-4e98-853a-70c656dcad4c",
+            "name": "Automations"
+          }
+        ],
+        "testimonials": [
+          {
+            "clientName": "Kelli Pointing ",
+            "clientTitle": "Managing Director",
+            "createdAt": "2026-12-14T04:44:09.142Z",
+            "id": "834a1f42-e154-4997-a5dc-8272ac2eb95d",
+            "quote": "The systems we've build with Fruition deliver demonstrated SLA and KPI Compliance, driving government tender winds and contracted partnerships with Bunnings and Harvey Norman",
+            "updatedAt": "2026-12-14T04:44:09.142Z",
+            "useCaseId": "fcf8a3c3-f2d2-46b2-8db5-2eae4396b19a"
+          }
+        ],
+        "updatedAt": "2026-12-14T04:44:09.142Z"
+      },
+      {
+        "clientLogoUrl": "https://placehold.co/200",
+        "clientName": "Patties Foods",
+        "createdAt": "2026-12-14T02:00:03.236Z",
+        "description": "<p>Fruition built a portfolio view and a set of automations in monday work management for Patties Foods, so the project team can track more than 90 project boards in one place. The client estimates about 5 hours a week saved.</p><p>The challenge: To see where a project stood, the team had to open each board one by one. People also had to be told by hand when their task was due.</p><p>The solution: Task dependencies built into the timeline notify each person as soon as their task is ready to start. A portfolio view marks every board as On Track, At Risk or Off Track, so the team sees at once which boards need attention.</p><p>More Fruition case studies: <a rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"https://www.fruitionservices.io/customer-testimonials#case-studies\">https://www.fruitionservices.io/customer-testimonials#case-studies</a> </p>",
+        "id": "d9f0cca0-c13d-48b1-b17c-690e207e66ae",
+        "impact": "90+ project boards in one view, about 5 hours a week saved",
+        "industries": [
+          {
+            "id": "d3b79a4a-5530-4453-9356-4213e130f76d",
+            "name": "Manufacturing & Warehousing"
+          }
+        ],
+        "media": [],
+        "mondayProducts": [
+          "MONDAY_WORK_MANAGEMENT"
+        ],
+        "name": "How Patties Foods tracks 90+ project boards in one portfolio view",
+        "order": 7,
+        "partnerId": "a30470c3-554a-44ed-8401-2c7b37514414",
+        "price": null,
+        "priceCurrency": "USD",
+        "projectDuration": null,
+        "projectDurationType": "MONTH",
+        "published": true,
+        "services": [
+          {
+            "description": "Optimize and streamline your existing workflows for maximum efficiency.",
+            "id": "ac493459-186f-44c6-bdad-9bfa57384180",
+            "name": "Workflow Optimization"
+          },
+          {
+            "description": "Automated workflows that reduce manual work and increase efficiency.",
+            "id": "dace6a06-c21d-4e98-853a-70c656dcad4c",
+            "name": "Automations"
+          }
+        ],
+        "testimonials": [
+          {
+            "clientName": "Stuart Faulks",
+            "clientTitle": "Project Manager",
+            "createdAt": "2026-12-14T02:00:03.236Z",
+            "id": "8858a8e2-2eec-4654-ad0e-457448a1edc8",
+            "quote": "A series of automations that allows us to build and track more boards than we ever have.",
+            "updatedAt": "2026-12-14T02:00:03.236Z",
+            "useCaseId": "d9f0cca0-c13d-48b1-b17c-690e207e66ae"
+          }
+        ],
+        "updatedAt": "2026-12-14T02:00:03.236Z"
+      },
+      {
+        "clientLogoUrl": "https://placehold.co/200",
+        "clientName": "True Steel Frames",
+        "createdAt": "2026-12-14T02:01:39.938Z",
+        "description": "<p>Fruition built a project tracking system in monday work management for True Steel Frames, bringing project and task tracking into one place. The client estimates 40 hours a week saved and a $50,000 benefit in costs saved or revenue gained.</p><p>The challenge: The team was losing a lot of time logging data across multiple spreadsheets.</p><p>The solution: All work now sits in one central place, with automations that set up the next step for the next person. Manual effort is down and the whole team can see progress.</p><p>More Fruition case studies: <a rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"https://www.fruitionservices.io/customer-testimonials#case-studies\">https://www.fruitionservices.io/customer-testimonials#case-studies</a> </p>",
+        "id": "1ff23d81-6972-4e63-b61e-e48278525778",
+        "impact": "40 hours a week saved, $50,000 estimated benefit",
+        "industries": [
+          {
+            "id": "c596e008-8455-419f-aa60-4f54765d15b1",
+            "name": "Construction"
+          }
+        ],
+        "media": [],
+        "mondayProducts": [
+          "MONDAY_WORK_MANAGEMENT"
+        ],
+        "name": "How True Steel Frames replaced spreadsheets with one project tracking system",
+        "order": 8,
+        "partnerId": "a30470c3-554a-44ed-8401-2c7b37514414",
+        "price": null,
+        "priceCurrency": "USD",
+        "projectDuration": null,
+        "projectDurationType": "MONTH",
+        "published": true,
+        "services": [
+          {
+            "description": "Optimize and streamline your existing workflows for maximum efficiency.",
+            "id": "ac493459-186f-44c6-bdad-9bfa57384180",
+            "name": "Workflow Optimization"
+          },
+          {
+            "description": "Automated workflows that reduce manual work and increase efficiency.",
+            "id": "dace6a06-c21d-4e98-853a-70c656dcad4c",
+            "name": "Automations"
+          },
+          {
+            "description": "Full setup of monday.com, tailored by experts to your unique business needs.",
+            "id": "52a46142-7f71-4d69-9770-9aea043980a9",
+            "name": "Setup & Configuration"
+          }
+        ],
+        "testimonials": [
+          {
+            "clientName": "Anthony D'Argenio",
+            "clientTitle": "Drafting Manager",
+            "createdAt": "2026-12-14T02:01:39.938Z",
+            "id": "9bbef468-73e7-47d6-a13c-5ff42ae8c78d",
+            "quote": "The system that Fruition has built us has made tracking and project management much more efficient allowing us to spend more time on other tasks.",
+            "updatedAt": "2026-12-14T02:01:39.938Z",
+            "useCaseId": "1ff23d81-6972-4e63-b61e-e48278525778"
+          }
+        ],
+        "updatedAt": "2026-12-14T02:01:39.938Z"
+      },
+      {
+        "clientLogoUrl": "https://placehold.co/200",
+        "clientName": "Double Tap Agency",
+        "createdAt": "2026-12-14T02:02:02.044Z",
+        "description": "<p>Fruition set up automation, a clear board structure, task allocation and clean processes in monday work management for Double Tap Agency.</p><p>The challenge: The team spent a lot of time creating tasks by hand, changing their status and filling in the details. It was hard to see where each task was up to and who was next in line.</p><p>The result: Task creation and updates are now fully automated. Everyone is on the same page, deadlines are met and tasks are actioned in order.</p><p>More Fruition case studies: <a rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"https://www.fruitionservices.io/customer-testimonials#case-studies\">https://www.fruitionservices.io/customer-testimonials#case-studies</a> </p>",
+        "id": "e103e079-a12d-440f-8ed8-ad9d432e07f9",
+        "impact": "Task creation and status updates fully automated",
+        "industries": [
+          {
+            "id": "f2ce3ff5-9795-417b-a48c-c5ecc1b349f5",
+            "name": "Professional Services / Agency"
+          }
+        ],
+        "media": [],
+        "mondayProducts": [
+          "MONDAY_WORK_MANAGEMENT"
+        ],
+        "name": "How Double Tap Agency automated task creation and hand-offs",
+        "order": 9,
+        "partnerId": "a30470c3-554a-44ed-8401-2c7b37514414",
+        "price": null,
+        "priceCurrency": "USD",
+        "projectDuration": null,
+        "projectDurationType": "MONTH",
+        "published": true,
+        "services": [
+          {
+            "description": "Optimize and streamline your existing workflows for maximum efficiency.",
+            "id": "ac493459-186f-44c6-bdad-9bfa57384180",
+            "name": "Workflow Optimization"
+          },
+          {
+            "description": "Automated workflows that reduce manual work and increase efficiency.",
+            "id": "dace6a06-c21d-4e98-853a-70c656dcad4c",
+            "name": "Automations"
+          },
+          {
+            "description": "Full setup of monday.com, tailored by experts to your unique business needs.",
+            "id": "52a46142-7f71-4d69-9770-9aea043980a9",
+            "name": "Setup & Configuration"
+          }
+        ],
+        "testimonials": [
+          {
+            "clientName": "Sammi",
+            "clientTitle": "Owner",
+            "createdAt": "2026-12-14T02:02:02.044Z",
+            "id": "5becfd84-5266-4232-a340-0cd2acf27444",
+            "quote": "Everyone within the team is now on the same page, systems are efficient, deadlines are met and tasks are actioned in order.",
+            "updatedAt": "2026-12-14T02:02:02.044Z",
+            "useCaseId": "e103e079-a12d-440f-8ed8-ad9d432e07f9"
+          }
+        ],
+        "updatedAt": "2026-12-14T02:02:02.044Z"
+      }
+    ],
     "videos": [],
     "websiteUrl": "https://example.com",
-    "whyWorkWithUs": "Fruition was founded by ex-monday.com staff. Our team brings monday.com insider knowledge with real-world business experience. We listen first and deliver solutions your team will love using. https://www.fruitionservices.io/"
+    "whyWorkWithUs": "Process before platform. Founded by ex-monday.com staff, we map how your business should run, then build it, train your team and support you after go-live. Fixed-fee packages, with on-site workshops when you want us in the room."
   },
   {
     "advancedDelivery": false,
@@ -75864,20 +76976,6 @@
         "name": "Nils Brägger",
         "title": "Junior Solution Consultant / Make specialist",
         "updatedAt": "2026-09-23T08:42:35.345Z"
-      },
-      {
-        "countryCode": "CH",
-        "createdAt": "2026-07-02T11:40:23.281Z",
-        "description": "",
-        "id": "631251a4-a727-4e6d-b1de-d132da360c9a",
-        "imageUrl": "assets/partners/c579cf25-d8de-4962-a6a0-0e66ed6fb1c7/members/631251a4-a727-4e6d-b1de-d132da360c9a/profile/profile_1782992423533.jpg",
-        "languages": [
-          "de",
-          "en"
-        ],
-        "name": "Tobias Schär",
-        "title": "Junior Solution Consultant / Make specialist",
-        "updatedAt": "2026-09-23T08:42:35.346Z"
       }
     ],
     "expertiseAndFocus": "Our expertise: no-code consulting and strategy, full monday.com implementation with automations and integrations, custom apps, dashboards and AI, plus training and support. We are empowering your team to work efficiently and independently.",
@@ -85906,7 +87004,7 @@
     "longDescription": "Hello, I'm a monday.com Certified Partner and Project Management Professional (PMP) with over 20 years of experience in Business Process Optimization, including extensive work with the Big 4 in the US.\r\n\r\nI specialize in helping businesses streamline complex workflows by leveraging simplified processes and cutting-edge AI-powered automations using monday.com and Make. From replacing platforms like Salesforce and industry-specific CRMs to enhancing project management systems, I help teams unlock efficiency and scale operations seamlessly.\r\n\r\nHow My Team Can Help You:\r\n✅ End-to-End Automation with AI-powered workflows\r\n✅ User Experience (UX) Optimization for streamlined processes\r\n✅ Advanced Data Reporting & AI-Driven Visualizations\r\n✅ Lead Conversion Optimization\r\n✅ Cost Reduction Strategies",
     "mondayUserId": null,
     "name": "Get Efficient",
-    "numOfProjects": 23,
+    "numOfProjects": 22,
     "partnerSince": 2024,
     "price": 233,
     "productExpertise": [
@@ -92548,7 +93646,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Wisely",
-    "numOfProjects": 9,
+    "numOfProjects": 8,
     "partnerSince": 2022,
     "price": 2000,
     "productExpertise": [
