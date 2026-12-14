@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-12-10T13:20:13.000Z
+updatedAt: 2026-12-14T07:19:47.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -21,15 +21,15 @@ The notetaker API provides access to meeting recordings, transcripts, summaries,
 
 ## `notetaker.meetings`
 
-The top-level `notetaker` field returns a `NotetakerQueries` object. The `meetings` query on that namespace retrieves paginated meetings that have completed recordings.
+The top-level `notetaker` field returns a `NotetakerQueries` object. The `meetings` query on that namespace retrieves paginated meetings that have completed recordings. In versions `2027-01` and later, set `filters.include_unrecorded` to `true` to also list meetings the notetaker did not record, and read `recording_status` on each meeting to tell them apart.
 
 ### Arguments
 
-| Argument  | Type                                                                                                                    | Description                                                                |
-| :-------- | :---------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------- |
-| `limit`   | `Int`                                                                                                                   | Maximum number of meetings to return. Default: `10`. Allowed range: 1–100. |
-| `cursor`  | `String`                                                                                                                | Pagination cursor from the previous response's `page_info.cursor`.         |
-| `filters` | [`MeetingsFilterInput`](https://developer.monday.com/api-reference/reference/notetaker-other-types#meetingsfilterinput) | Optional. Filter by meeting IDs, search text, or access level.             |
+| Argument  | Type                                                                                                                    | Description                                                                                                                              |
+| :-------- | :---------------------------------------------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------- |
+| `limit`   | `Int`                                                                                                                   | Maximum number of meetings to return. Default: `10`. Allowed range: 1–100.                                                               |
+| `cursor`  | `String`                                                                                                                | Pagination cursor from the previous response's `page_info.cursor`.                                                                       |
+| `filters` | [`MeetingsFilterInput`](https://developer.monday.com/api-reference/reference/notetaker-other-types#meetingsfilterinput) | Optional. Filter by meeting IDs, search text, access level, or (in versions `2027-01` and later) whether to include unrecorded meetings. |
 
 ### Returns
 
@@ -138,23 +138,25 @@ query {
 
 ## Fields on `Meeting`
 
-| Field                | Type                                                                                                                  | Description                                                                                                                                                                                                                                                                                                                                                                         |
-| :------------------- | :-------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `title`              | `String`                                                                                                              | Meeting title.                                                                                                                                                                                                                                                                                                                                                                      |
-| `start_time`         | `String`                                                                                                              | Meeting start time.                                                                                                                                                                                                                                                                                                                                                                 |
-| `end_time`           | `String`                                                                                                              | Meeting end time.                                                                                                                                                                                                                                                                                                                                                                   |
-| `recording_duration` | `Int`                                                                                                                 | Recording length in milliseconds.                                                                                                                                                                                                                                                                                                                                                   |
-| `recording`          | [`MeetingRecording`](https://developer.monday.com/api-reference/reference/notetaker-other-types#meetingrecording)     | A temporary download link for the meeting recording: video for bot and desktop recordings, audio for mobile recordings and phone calls. `null` when the meeting has no recording. Only a limited number of recordings can be requested per query, so request `recording` for a few meetings at a time or use a smaller `limit`. **Only available in versions `2027-01` and later.** |
-| `summary`            | `String`                                                                                                              | Meeting summary (markdown).                                                                                                                                                                                                                                                                                                                                                         |
-| `access_type`        | [`MeetingAccess`](https://developer.monday.com/api-reference/reference/notetaker-other-types#meetingaccess)           | How the current user relates to the meeting.                                                                                                                                                                                                                                                                                                                                        |
-| `meeting_link`       | `String`                                                                                                              | Link to the meeting.                                                                                                                                                                                                                                                                                                                                                                |
-| `series_id`          | `ID`                                                                                                                  | ID of the recurring calendar series the meeting belongs to. `null` for one-off meetings and meetings without a calendar event. **Only available in versions `2027-01` and later.**                                                                                                                                                                                                  |
-| `participants`       | [`[Participant]`](https://developer.monday.com/api-reference/reference/notetaker-other-types#participant)             | People associated with the meeting.                                                                                                                                                                                                                                                                                                                                                 |
-| `topics`             | [`[Topic]`](https://developer.monday.com/api-reference/reference/notetaker-other-types#topic)                         | Discussion topics and talking points.                                                                                                                                                                                                                                                                                                                                               |
-| `action_items`       | [`[ActionItem]`](https://developer.monday.com/api-reference/reference/notetaker-other-types#actionitem)               | Action items captured from the meeting.                                                                                                                                                                                                                                                                                                                                             |
-| `transcript`         | [`[TranscriptEntry]`](https://developer.monday.com/api-reference/reference/notetaker-other-types#transcriptentry)     | Transcript segments with timing and speaker metadata.                                                                                                                                                                                                                                                                                                                               |
-| `dynamics`           | [`MeetingDynamics`](https://developer.monday.com/api-reference/reference/notetaker-other-types#meetingdynamics)       | Speaker and turn-taking statistics computed from the transcript. `null` when the meeting has no transcript or the statistics have not been computed yet. **Only available in versions `2027-01` and later.**                                                                                                                                                                        |
-| `workspaces`         | [`[MeetingWorkspace!]!`](https://developer.monday.com/api-reference/reference/notetaker-other-types#meetingworkspace) | The workspaces this meeting is linked to that the current user can open. **Only available in versions `2027-01` and later.**                                                                                                                                                                                                                                                        |
+| Field                      | Type                                                                                                                                        | Description                                                                                                                                                                                                                                                                                                                                                                         |
+| :------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------ | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `title`                    | `String`                                                                                                                                    | Meeting title.                                                                                                                                                                                                                                                                                                                                                                      |
+| `start_time`               | `String`                                                                                                                                    | Meeting start time.                                                                                                                                                                                                                                                                                                                                                                 |
+| `end_time`                 | `String`                                                                                                                                    | Meeting end time.                                                                                                                                                                                                                                                                                                                                                                   |
+| `recording_duration`       | `Int`                                                                                                                                       | Recording length in milliseconds.                                                                                                                                                                                                                                                                                                                                                   |
+| `recording`                | [`MeetingRecording`](https://developer.monday.com/api-reference/reference/notetaker-other-types#meetingrecording)                           | A temporary download link for the meeting recording: video for bot and desktop recordings, audio for mobile recordings and phone calls. `null` when the meeting has no recording. Only a limited number of recordings can be requested per query, so request `recording` for a few meetings at a time or use a smaller `limit`. **Only available in versions `2027-01` and later.** |
+| `summary`                  | `String`                                                                                                                                    | Meeting summary (markdown).                                                                                                                                                                                                                                                                                                                                                         |
+| `access_type`              | [`MeetingAccess`](https://developer.monday.com/api-reference/reference/notetaker-other-types#meetingaccess)                                 | How the current user relates to the meeting.                                                                                                                                                                                                                                                                                                                                        |
+| `meeting_link`             | `String`                                                                                                                                    | Link to the meeting.                                                                                                                                                                                                                                                                                                                                                                |
+| `series_id`                | `ID`                                                                                                                                        | ID of the recurring calendar series the meeting belongs to. `null` for one-off meetings and meetings without a calendar event. **Only available in versions `2027-01` and later.**                                                                                                                                                                                                  |
+| `participants`             | [`[Participant]`](https://developer.monday.com/api-reference/reference/notetaker-other-types#participant)                                   | People associated with the meeting.                                                                                                                                                                                                                                                                                                                                                 |
+| `topics`                   | [`[Topic]`](https://developer.monday.com/api-reference/reference/notetaker-other-types#topic)                                               | Discussion topics and talking points.                                                                                                                                                                                                                                                                                                                                               |
+| `action_items`             | [`[ActionItem]`](https://developer.monday.com/api-reference/reference/notetaker-other-types#actionitem)                                     | Action items captured from the meeting.                                                                                                                                                                                                                                                                                                                                             |
+| `transcript`               | [`[TranscriptEntry]`](https://developer.monday.com/api-reference/reference/notetaker-other-types#transcriptentry)                           | Transcript segments with timing and speaker metadata.                                                                                                                                                                                                                                                                                                                               |
+| `dynamics`                 | [`MeetingDynamics`](https://developer.monday.com/api-reference/reference/notetaker-other-types#meetingdynamics)                             | Speaker and turn-taking statistics computed from the transcript. `null` when the meeting has no transcript or the statistics have not been computed yet. **Only available in versions `2027-01` and later.**                                                                                                                                                                        |
+| `workspaces`               | [`[MeetingWorkspace!]!`](https://developer.monday.com/api-reference/reference/notetaker-other-types#meetingworkspace)                       | The workspaces this meeting is linked to that the current user can open. **Only available in versions `2027-01` and later.**                                                                                                                                                                                                                                                        |
+| `recording_status`         | [`MeetingRecordingStatus!`](https://developer.monday.com/api-reference/reference/notetaker-other-types#meetingrecordingstatus)              | Whether the notetaker recorded the meeting. Only `RECORDED` meetings have a summary, topics, action items and a transcript; for any other status those fields are empty. **Only available in versions `2027-01` and later.**                                                                                                                                                        |
+| `recording_failure_reason` | [`MeetingRecordingFailureReason`](https://developer.monday.com/api-reference/reference/notetaker-other-types#meetingrecordingfailurereason) | Why the notetaker could not record the meeting. `null` unless `recording_status` is `FAILED`. **Only available in versions `2027-01` and later.**                                                                                                                                                                                                                                   |
 
 ### Example: request a meeting recording
 
@@ -199,6 +201,60 @@ query {
 ```
 
 `TalkingPoint` objects under `topics` expose **`content` only** — they do **not** include a `start_time` field (confirmed via API testing).
+
+### Example: find a meeting that was not recorded
+
+By default, `meetings` returns only recorded meetings. If a meeting you expect is missing, query again with `include_unrecorded: true` and a `start_time_from` / `start_time_to` window around it, without `search`. Then read `recording_status`. This example works in versions `2027-01` and later.
+
+```graphql GraphQL
+query {
+  notetaker {
+    meetings(
+      limit: 10
+      filters: {
+        access: ALL
+        include_unrecorded: true
+        start_time_from: "2027-01-12T00:00:00Z"
+        start_time_to: "2027-01-13T00:00:00Z"
+      }
+    ) {
+      meetings {
+        title
+        start_time
+        recording_status
+        recording_failure_reason
+      }
+    }
+  }
+}
+```
+
+```json
+{
+  "data": {
+    "notetaker": {
+      "meetings": {
+        "meetings": [
+          {
+            "title": "Weekly sync",
+            "start_time": "2027-01-12T09:00:00Z",
+            "recording_status": "RECORDED",
+            "recording_failure_reason": null
+          },
+          {
+            "title": "Customer call",
+            "start_time": "2027-01-12T14:00:00Z",
+            "recording_status": "FAILED",
+            "recording_failure_reason": "WAITING_ROOM_NOT_ADMITTED"
+          }
+        ]
+      }
+    }
+  }
+}
+```
+
+Only `RECORDED` meetings have a summary, topics, action items and a transcript. For `IN_PROGRESS`, the notetaker is still recording or saving the meeting, and the summary follows once the recording is saved. For `FAILED` or `NOT_RECORDED`, the meeting was not recorded; for `FAILED`, `recording_failure_reason` says why.
 
 For field-level details on nested types, see [Other types](https://developer.monday.com/api-reference/reference/notetaker-other-types).
 
