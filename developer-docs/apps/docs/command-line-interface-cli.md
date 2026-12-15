@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-11-04T14:58:34.000Z
+updatedAt: 2026-12-15T11:59:01.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/apps/llms.txt
@@ -729,13 +729,20 @@ $ mapps storage:export -a 12345678790 -c 9876543210
 
 ## `mapps storage:remove-data`
 
-The `mapps storage:remove-data` command removes all storage data for a specific customer account.
+The `mapps storage:remove-data` command removes all key-value storage data for a specific customer account.
 
-| Short Flag | Long Flag           | Description                |
-| :--------- | :------------------ | :------------------------- |
-| `-a`       | `--appId`           | The app's ID.              |
-| `-c`       | `--clientAccountId` | The client account number. |
-| `-f`       | `--force`           | Skip the confirmation step |
+### Scope
+
+* **Removes:** Client global [`monday.storage`](https://developer.monday.com/apps/docs/mondaystorage#global-level), client instance [`monday.storage`](https://developer.monday.com/apps/docs/mondaystorage#instance-level) (across all feature versions), and server-side [Storage](https://developer.monday.com/apps/docs/monday-code-javascript-sdk#storage) (`shared: true` and `shared: false`).
+* **Does not remove:** [Secure storage](https://developer.monday.com/apps/docs/monday-code-javascript-sdk#secure-storage), [Document DB](https://developer.monday.com/apps/docs/document-db), or [Object storage](https://developer.monday.com/apps/docs/object-storage). Your app must delete customer data from those services separately.
+
+### Flags
+
+| Short Flag | Long Flag           | Description                 |
+| :--------- | :------------------ | :-------------------------- |
+| `-a`       | `--appId`           | The app's ID.               |
+| `-c`       | `--clientAccountId` | The client account number.  |
+| `-f`       | `--force`           | Skip the confirmation step. |
 
 ### Example
 

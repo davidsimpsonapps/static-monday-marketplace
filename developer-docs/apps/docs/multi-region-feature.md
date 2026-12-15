@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-11-04T14:58:34.000Z
+updatedAt: 2026-12-15T11:59:01.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/apps/llms.txt
@@ -127,12 +127,14 @@ When your monday code app runs in a user's account, it receives a context object
 
 ## Determining the correct regional endpoint
 
-You can use the URL provided by the app version metadata to retrieve the correct region-specific monday code hosting base URL. You don’t need to use context.region (e.g., use1, eu1, ap1) to manually determine the endpoint.
+You can use the URL provided by the app version metadata to retrieve the correct region-specific monday code hosting base URL. You don’t need to use `context.region` (e.g., `use1`, `eu1`, `ap1`) to manually determine the endpoint.
 
 ```javascript
 const context = await monday.get("context");
 const url = context.appVersion.mondayCodeHostingUrl;
 ```
+
+`context.appVersion.mondayCodeHostingUrl` returns the region-specific deployment URL for the **active app version**—draft versions route to the draft deployment and live installations route to the live deployment (it does not always return the live URL).
 
 This ensures that you don’t need to maintain region-mapping logic, your app continues to work if new regions are introduced, and requests always route to the correct deployment of your monday code backend.
 
@@ -177,7 +179,7 @@ This ensures that you don’t need to maintain region-mapping logic, your app co
       "name": "Monday SDK Mobile Dev Playground",
       "status": "live",
       "type": "minor",
-			"mondayCodeHostingUrl": "https://b325b-service-25854030-b5796b91.us.monday.app", // used only for monday code apps; specifies the region-based hosting URL for server-side code
+			"mondayCodeHostingUrl": "https://b325b-service-25854030-b5796b91.us.monday.app", // used only for monday code apps; specifies the region-based hosting URL for the active app version's server-side code (draft or live)
       "versionData": {
         "major": 1,
         "minor": 0,

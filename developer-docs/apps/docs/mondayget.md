@@ -1,5 +1,5 @@
 ---
-updatedAt: 2025-12-02T20:58:34.000Z
+updatedAt: 2026-12-15T11:59:01.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/apps/llms.txt
@@ -181,7 +181,7 @@ monday.get("context").then(res => ...);
     "status": "draft",
     "type": "major",
     "versionData": { "major": 1, "minor": 0, "patch": 0, "type": "major" },
-  	"mondayCodeHostingUrl": "https://b325b-service-25854030-b5796b91.us.monday.app" // used only for monday code apps; specifies the region-based hosting URL for server-side code
+  	"mondayCodeHostingUrl": "https://b325b-service-25854030-b5796b91.us.monday.app" // used only for monday code apps; specifies the region-based hosting URL for the active app version's server-side code (draft or live)
     }, 
   "appFeature": {
     "type": "AppFeatureAiBoardMainMenuHeader",
@@ -261,7 +261,7 @@ monday.get("context").then(res => ...);
     "status": "draft",
     "type": "major",
     "versionData": { "major": 1, "minor": 0, "patch": 0, "type": "major" },
-    "mondayCodeHostingUrl": "https://b325b-service-25854030-b5796b91.us.monday.app" // used only for monday code apps; specifies the region-based hosting URL for server-side code
+    "mondayCodeHostingUrl": "https://b325b-service-25854030-b5796b91.us.monday.app" // used only for monday code apps; specifies the region-based hosting URL for the active app version's server-side code (draft or live)
     }, 
   "appFeature": {
     "type": "AppFeatureItemMenuAction",
@@ -308,7 +308,7 @@ monday.get("context").then(res => ...);
       "name": "Monday SDK Mobile Dev Playground",
       "status": "live",
       "type": "minor",
-			"mondayCodeHostingUrl": "https://b325b-service-25854030-b5796b91.us.monday.app", // used only for monday code apps; specifies the region-based hosting URL for server-side code
+			"mondayCodeHostingUrl": "https://b325b-service-25854030-b5796b91.us.monday.app", // used only for monday code apps; specifies the region-based hosting URL for the active app version's server-side code (draft or live)
       "versionData": {
         "major": 1,
         "minor": 0,
@@ -451,7 +451,7 @@ monday.get("context").then(res => ...);
     "status": "draft",
     "type": "major",
     "versionData": { "major": 1, "minor": 0, "patch": 0, "type": "major" },
-    "mondayCodeHostingUrl": "https://b325b-service-25854030-b5796b91.us.monday.app" // used only for monday code apps; specifies the region-based hosting URL for server-side code
+    "mondayCodeHostingUrl": "https://b325b-service-25854030-b5796b91.us.monday.app" // used only for monday code apps; specifies the region-based hosting URL for the active app version's server-side code (draft or live)
   },
   "appFeature": {
     "type": "AppFeatureObject",
@@ -534,7 +534,7 @@ monday.get("context").then(res => ...);
     "status": "draft", // or "live"
     "type": "major", // or "minor"
     "versionData": { "major": 1, "minor": 0, "patch": 0, "type": "major" },
-    "mondayCodeHostingUrl": "https://b325b-service-25854030-b5796b91.us.monday.app" // used only for monday code apps; specifies the region-based hosting URL for server-side code
+    "mondayCodeHostingUrl": "https://b325b-service-25854030-b5796b91.us.monday.app" // used only for monday code apps; specifies the region-based hosting URL for the active app version's server-side code (draft or live)
   },
   "appFeature": {
     "type": "AppFeatureDashboardWidget",
@@ -625,7 +625,7 @@ monday.get("context").then(res => ...);
     "status": "draft",
     "type": "major",
     "versionData": { "major": 1, "minor": 0, "patch": 0, "type": "major" },
-    "mondayCodeHostingUrl": "https://b325b-service-25854030-b5796b91.us.monday.app" // used only for monday code apps; specifies the region-based hosting URL for server-side code
+    "mondayCodeHostingUrl": "https://b325b-service-25854030-b5796b91.us.monday.app" // used only for monday code apps; specifies the region-based hosting URL for the active app version's server-side code (draft or live)
   },
   "appFeature": {
     "type": "AppFeatureAiDocQuickStart",
@@ -675,7 +675,7 @@ monday.get("context").then(res => ...);
       "patch": 0, // patch number 
       "type": "major" // or "minor"
     },
-    "mondayCodeHostingUrl": "https://b325b-service-25854030-b5796b91.us.monday.app" // used only for monday code apps; specifies the region-based hosting URL for server-side code
+    "mondayCodeHostingUrl": "https://b325b-service-25854030-b5796b91.us.monday.app" // used only for monday code apps; specifies the region-based hosting URL for the active app version's server-side code (draft or live)
   },
   "workspaceId": 1350535, // unique workspace ID
   "boardId": 6456619824, // unique board ID

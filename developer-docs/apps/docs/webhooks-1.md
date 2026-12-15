@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-05-11T13:13:40.000Z
+updatedAt: 2026-12-15T11:59:01.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/apps/llms.txt
@@ -15,7 +15,7 @@ Webhooks are automated requests sent from monday.com containing event data whene
 
 # Supported webhook events
 
-We currently support 13 webhook events to monitor your app's installation and subscription events.
+We currently support the following webhook events to monitor your app's installation and subscription events.
 
 ## Installations
 
@@ -213,7 +213,7 @@ You can create webhooks for your app in the Developer Center:
 
 1. Open your app in the [Developer Center](https://developer.monday.com/apps/docs/the-developer-center#access-the-developer-center).
 2. Navigate to the *Webhooks* tab on the left-side menu.
-3. Enter your URL endpoint in the *All events* box to subscribe to all 12 webhook events. If your app is hosted on monday code, we recommend using your [live URL](https://developer.monday.com/apps/docs/manage-monday-code-in-the-developer-center#general).
+3. Enter your URL endpoint in the *All events* box to subscribe to all webhook events. If your app is hosted on monday code, we recommend using your [live URL](https://developer.monday.com/apps/docs/manage-monday-code-in-the-developer-center#general).
 
 <Image align="center" border={true} width="750px" src="https://files.readme.io/4a764f3ca0a07ef624b0b4cfc1a7e3dd7c766d62b9e18eb4a8579e863a3140a3-Webhooks_Tab.png" className="border" />
 
@@ -283,6 +283,7 @@ The request body contains the following metadata about the event:
     },
     "user_country": "IL"
   }
+}
 ```
 ```json Subscription Created
 {

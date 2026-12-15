@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-10-01T09:05:01.000Z
+updatedAt: 2026-12-15T11:59:01.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/apps/llms.txt
@@ -41,7 +41,7 @@ Object storage is subject to the following limits:
       </td>
 
       <td>
-        No SDK-enforced hard limit; practical limits depend on GCS and runtime constraints
+        Maximum file size of 500 MB
       </td>
     </tr>
 
@@ -65,8 +65,24 @@ Object storage is subject to the following limits:
         **Maximum:** 7 days
       </td>
     </tr>
+
+    <tr>
+      <td>
+        Custom metadata
+      </td>
+
+      <td>
+        Up to **1 KiB** per key name, **4 KiB** per value, and **8 KiB** combined per object
+      </td>
+    </tr>
   </tbody>
 </Table>
+
+## Behavior and limitations
+
+* **Overwrite behavior:** Uploading a file with an existing filename silently overwrites the existing object. Bucket versioning is not enabled.
+* **Conditional writes:** Not supported. Neither ETag nor generation-match preconditions are supported on `uploadFile`, presigned uploads, or `deleteFile`.
+* **Local development:** No local mock is available for Object storage. It requires a deployed monday code runtime environment where `OBJECT_STORAGE_BUCKET` is configured.
 
 # Initialization
 

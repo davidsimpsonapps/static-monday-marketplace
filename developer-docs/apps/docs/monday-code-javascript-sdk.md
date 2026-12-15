@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-01-30T15:19:24.000Z
+updatedAt: 2026-12-15T11:59:01.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/apps/llms.txt
@@ -34,9 +34,11 @@ This method can be used in **every backend app**, not only those hosted on monda
 
 The following limits apply to the `storage` methods:
 
-* Key length limit: 256
-* Storage limit per key: 6MB
+* Key length limit: 256 characters
+* Storage limit per key: 6 MB
+* Maximum TTL: 30 days
 * Concurrency limit per JWT token: 12 requests per second
+* There is currently no total storage size limit, key-count limit, or daily quota.
 
 ## Parameters
 
@@ -97,11 +99,11 @@ The following limits apply to the `storage` methods:
       </td>
 
       <td>
-        Any serializable object
+        String (non-empty)
       </td>
 
       <td>
-        The value to store.
+        The value to store. Values must be non-empty strings—the API converts values using `toString()`, so plain objects become `"[object Object]"` and falsy values (`0`, `false`, `""`) are rejected. Use `JSON.stringify()` to store objects, numbers, or booleans, and `JSON.parse()` when reading them back.
       </td>
 
       <td>
@@ -124,9 +126,11 @@ The following limits apply to the `storage` methods:
 
       <td>
         <ul>
-          <li>`False` if data is not shared between integrations and views. It is only accessible from backend-oriented apps. This is the default.</li>
-          <li>`True` if stored data is accessible from both frontend and backend-oriented apps.</li>
+          <li><code>false</code> if data is only accessible from backend apps. This is the default.</li>
+          <li><code>true</code> if data is shared with client-side <strong>global</strong> <a href="https://developer.monday.com/apps/docs/mondaystorage#global-level"><code>monday.storage</code></a> (not instance storage, which is separate and inaccessible from the server SDK).</li>
         </ul>
+
+        Using the same key name across backend-only (`shared: false`) and shared/client global (`shared: true`) storage returns `409 Conflict`—delete the existing key first before writing with a different `shared` setting.
       </td>
 
       <td>
@@ -232,9 +236,9 @@ The following limits apply to the `storage` methods:
 
 ## Initialize
 
-| Parameter     | Description                                                                                                                                       |
-| :------------ | :------------------------------------------------------------------------------------------------------------------------------------------------ |
-| ACCESS\_TOKEN | The access token of the user/account the app works for (obtained from the OAuth flow). The `sessionToken` passed from the frontend will not work. |
+| Parameter     | Description                                                                                                                   |
+| :------------ | :---------------------------------------------------------------------------------------------------------------------------- |
+| ACCESS\_TOKEN | An OAuth access token or `shortLivedToken` for the user/account the app works for. The frontend `sessionToken` will not work. |
 
 ```javascript
 import { Storage } from '@mondaycom/apps-sdk';
@@ -278,9 +282,18 @@ The `storage.delete` method deletes a stored value under `key` from the database
 const { success, error } = await storage.delete(key, { shared });
 ```
 
+## Limitations
+
+* **No instance storage API:** The server SDK only accesses backend-only (`shared: false`) and global (`shared: true`) storage. Client-side instance storage (`monday.storage.instance`) is separate and cannot be read or deleted from the server SDK.
+* **No bulk delete:** There is no bulk-delete method in the server SDK. To delete multiple keys programmatically while an account still has the app installed, paginate through keys with `storage.search()` and remove them key-by-key with `storage.delete()`.
+
 # Secure storage
 
 The `secureStorage` method stores sensitive customer data for monday-code projects. The data is stored securely and logically segregated, meaning it is stored in smaller categories on the same device to easily grant or block access. It is segregated for your specific app, so data stored by one app is inaccessible by other apps to provide an additional layer of security.
+
+<Callout icon="🚧" theme="warn">
+  `SecureStorage` is only available from backend code running on monday code. It cannot be used in client-only views or externally hosted backends.
+</Callout>
 
 This method will automatically utilize the real secure storage if your monday-code project is deployed. If you use the SDK locally, it will utilize the local secure storage, or a local mock database that mimics the API exposed by the real secure storage. The local secure storage will not be retained if you don't have permissions to write files on the disk.
 

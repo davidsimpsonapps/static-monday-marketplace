@@ -1,5 +1,5 @@
 ---
-updatedAt: 2025-10-23T05:05:04.000Z
+updatedAt: 2026-12-15T11:59:01.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/apps/llms.txt
@@ -13,9 +13,11 @@ The monday apps infrastructure includes a persistent, key-value storage that dev
 
 The following limits apply to both the instance and global-level methods:
 
-* Key length limit: **256**
-
-* Storage limit per key: **6MB**
+* Key length limit: **256 characters**
+* Storage limit per key: **6 MB**
+* Maximum TTL: **30 days**
+* Values must be non-empty strings (use `JSON.stringify()` and `JSON.parse()` to store objects, numbers, or booleans).
+* Rate limits apply. There is currently no total storage size limit, key-count limit, or daily quota.
 
 # Methods
 
@@ -35,6 +37,11 @@ All methods return a `Promise` which will be `resolved` to the Storage API's res
 With instance-level storage, each application instance (i.e. a single board view or a dashboard widget) maintains its own storage. Apps cannot share storage across accounts or even across apps installed in the same location. Instance-level storage doesn't work for all app feature types, just those with instances.
 
 The storage resets each time you introduce a new major version since each version has its own instances, and storage management occurs on the server side. Instance-level storage is also compartmentalized according to the `accountId`, `app`, and `instance`.
+
+## Segregation and permissions
+
+* **No per-user isolation:** Instance storage is shared across all users of that view instance. Store private per-user data on a backend and verify authorization using `sessionToken`.
+* **Viewer permissions:** Viewer (view-only) users can read keys, while write requests return `403 Unauthorized`.
 
 ## Versioning
 
@@ -153,6 +160,13 @@ With global-level storage, each application maintains its own storage and shares
 
 Developers are the ones who manage how items are stored on the client side - not monday. We add the instance as another layer of compartmentalization for instance-level storage, but the global storage does not have this. It is compartmentalized according to the `accountId` and `app`, so data from one account is not accessible from others.
 
+Global `monday.storage` shares its key namespace with the server-side [Storage SDK](https://developer.monday.com/apps/docs/monday-code-javascript-sdk#storage) when `shared: true` is passed. Attempting to write a global key whose name collides with a backend-only (`shared: false`) key returns `409 Conflict`.
+
+## Segregation and permissions
+
+* **No per-user isolation:** Global storage is scoped per `accountId` and `app`, so any user in the account with write access can read or overwrite any global key. Store private per-user data on a backend and verify authorization using `sessionToken`.
+* **Viewer permissions:** Viewer (view-only) users can read keys, while write requests return `403 Unauthorized`.
+
 ## Versioning
 
 Just like instance-level storage, global-level storage also supports versions.
@@ -198,16 +212,6 @@ monday.storage.getItem('mykey').then(res => {
 });
 ```
 
-### Search for a value
-
-#### Request
-
-```javascript
-monday.storage.searchItem('mykey').then(res => {
-  console.log(res.data);
-}
-```
-
 ### Delete an item
 
 #### Request
@@ -215,7 +219,7 @@ monday.storage.searchItem('mykey').then(res => {
 ```javascript
 monday.storage.deleteItem('mykey').then(res => {
   console.log(res.data);
-}
+});
 ```
 
 > 📘 Join our developer community!

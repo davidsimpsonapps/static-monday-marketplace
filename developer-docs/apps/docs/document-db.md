@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-10-01T09:05:01.000Z
+updatedAt: 2026-12-15T11:59:01.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/apps/llms.txt
@@ -11,7 +11,9 @@ The monday code Document DB is a persistent storage solution fully hosted on mon
 
 # Introduction
 
-The monday code Document DB is a [MongoDB-compatible](https://www.mongodb.com/) database layer built on [Firebase's](https://firebase.google.com/) infrastructure. It's designed to provide secure, scalable storage within monday.com’s environment. You can use any MongoDB-compatible client library to connect directly from your app.
+The monday code Document DB is a [MongoDB-compatible](https://www.mongodb.com/) database layer built on Google Cloud Firestore Enterprise with MongoDB compatibility. It's designed to provide secure, scalable storage within monday.com’s environment. You can connect directly from your app using any standard MongoDB client library and create your own indexes using standard MongoDB index commands.
+
+For details on supported operators, queries, and indexing capabilities, see Google's [Firestore with MongoDB compatibility — Supported features](https://docs.cloud.google.com/firestore/mongodb-compatibility/docs/supported-features-80).
 
 ## Multi-Region
 
@@ -23,18 +25,28 @@ For this reason, we recommend enabling [multi-region](https://developer.monday.c
 
 # Limits
 
-All apps using the Document DB are subject to the following per-region daily limits:
+All apps using the Document DB are subject to the following per-region limits:
 
-| Category          | Daily Limit (Per Region) |
-| :---------------- | :----------------------- |
-| Max database size | 1 GiB                    |
-| Entity reads      | 50,000 per day           |
-| Entity writes     | 20,000 per day           |
-| Entity deletes    | 20,000 per day           |
+| Category          | Limit (Per Region)                            |
+| :---------------- | :-------------------------------------------- |
+| Max database size | 1 GiB                                         |
+| Max document size | 16 MiB (field value limit: 16 MiB − 89 bytes) |
+| Entity reads      | 50,000 per day                                |
+| Entity writes     | 20,000 per day                                |
+| Entity deletes    | 20,000 per day                                |
+
+## How entity operations are counted
+
+Entity reads and writes are measured in Firestore Enterprise data units rather than 1:1 per document:
+
+* **Reads:** 1 read unit per **4 KiB** of document and index data scanned. An empty query still counts as 1 read unit.
+* **Writes:** 1 write unit per **1 KiB** of data written across documents and index entries. Upserts count the larger of the before or after size, and delete operations also consume write units.
+
+For full details on unit calculations, see Google's [Firestore Enterprise pricing](https://cloud.google.com/firestore/enterprise/pricing).
 
 ## Resets
 
-Daily limits reset in all regions at midnight Pacific Time.
+Daily operation limits are evaluated over a **rolling 24-hour window** in each region rather than resetting at a fixed time of day.
 
 ## Recalculation
 

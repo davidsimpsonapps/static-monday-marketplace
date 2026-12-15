@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-02-25T16:45:02.000Z
+updatedAt: 2026-12-15T11:59:01.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/apps/llms.txt
@@ -30,7 +30,7 @@ Allowlist changes are global and affect all deployments in all regions.
 
 ## Static IPs
 
-Once networking is enabled, monday code will communicate with external services using a fixed set of outbound IP addresses. These static IPs allow other services to securely interact with monday code.
+Once networking is enabled, monday code communicates with external services using a fixed set of outbound IP addresses. These static IPs allow other services to securely interact with monday code. When networking is disabled, outbound traffic uses default dynamic egress IPs.
 
 | Name                 | IP Address     | Region               |
 | -------------------- | -------------- | -------------------- |
@@ -46,9 +46,12 @@ Once networking is enabled, monday code will communicate with external services 
 
 ## Network allowlist
 
-Enabling monday code networking also enables you to configure a network allowlist. The allowlist specifies IP addresses, IP ranges, and domains where outgoing communication is approved. Connections on the list are allowed, while connections not on the list are blocked.
+Enabling monday code networking also enables you to configure a network allowlist. The allowlist specifies IP addresses, IP ranges (CIDR), and domains (FQDN, no wildcards) where outgoing communication is approved. Connections on the list are allowed, while connections not on the list are blocked.
 
-If the allowlist is activated and no destinations are added, all outbound communication will be blocked. You can manage destinations by adding, editing, or deleting them as needed.
+* **When the allowlist is off:** If monday code networking is enabled and **Activate allowlist** is turned off, outbound traffic remains open to all destinations and still routes through the regional static IPs.
+* **When the allowlist is on with no destinations:** All outbound communication is blocked.
+* **Maximum destinations:** You can configure up to **11 destinations** (IP addresses, CIDR ranges, or FQDNs; wildcards are not supported).
+* **Supported protocols and ports (including non-HTTP TCP):** All protocols and ports are allowed to allowlisted destinations, including outbound non-HTTP TCP connections such as PostgreSQL (`5432`), MySQL (`3306`), and SQL Server (`1433`).
 
 <div style={{ backgroundColor: "#f1f9f5", borderLeft: "4px solid #08844c", padding: "16px 20px", margin: "24px 0", fontSize: "16px", color: "#08844c" }}>
   💡 monday.com resources are within the same network and will always be available.
@@ -82,14 +85,14 @@ To enable and configure a monday code network allowlist:
 
 <Image align="center" border={true} width="700px" src="https://files.readme.io/02f9b0281230c0ec088ccfab2eac96c8c62f3dffc197f2863315a6068aba3e8f-Screenshot_2025-04-03_at_4.06.39_PM.png" className="border" />
 
-7. Create new destinations for your approved IP addresses, IP ranges (CIDR format), and domains (FQDN format, no wildcards).
+3. Create up to 11 destinations for your approved IP addresses, IP ranges (CIDR format), and domains (FQDN format, no wildcards).
 
 <div style={{ backgroundColor: "#fff8e1", borderLeft: "4px solid #fbc02d", padding: "16px 20px", margin: "24px 0", fontSize: "16px", color: "#f9a825" }}>
   🚧 Each destination and its description will eventually appear in your app's marketplace listing (for public apps only), so take care while naming and explaining them.
 </div>
 
-8. Click **Save**.
-9. Once all relevant changes are made to the version, promote it to live.
+4. Click **Save**.
+5. Once all relevant changes are made to the version, promote it to live.
 
 # Troubleshooting and logging
 
