@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-12-09T10:16:22.000Z
+updatedAt: 2026-12-16T09:43:25.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -73,6 +73,11 @@ Versions earlier than `2025-04` are deprecated and no longer supported, but we�
   * New typed item results and column values — return groups, linked items, subitems, parent items, metadata, capabilities, and structured values through inline fragments
 * **Search:**
   * New `person_ids`, `team_ids`, `status_labels`, `tag_names`, and `creator_ids` arguments on `search.items` — filter results to items assigned to given users or teams in any people column, with given status labels in any status column, with given tags in any tags column, or created by given users. Each list is a set of alternatives (any of), and all filters you provide must match. `person_ids` and `team_ids` accept at most 50 unique IDs combined, and `status_labels` and `tag_names` accept at most 10 values of up to 64 characters each
+  * New `cursor` argument on `search.items` and `next_cursor` field on `SearchItemResults` — page through item search results. To get the next page, send the same query with the same arguments and set `cursor` to the `next_cursor` from the previous response, unchanged. `next_cursor` is `null` when there are no more results. A page can hold fewer results than `limit` while `next_cursor` is not `null`, so de-duplicate results by `id`
+* **Columns:**
+  * New `rich_text` field on `LongTextValue` — returns a long text column's rich text value. Its `format` argument takes the new `RichTextFormat` enum: `html` (the default) or `markdown`. Reading as `markdown` converts the stored HTML and drops underline, text alignment, and line breaks inside headings. To keep the formatting when you write the column, send `rich_text` without `text` in the column value JSON of `change_multiple_column_values`: a write that sends both keeps `text` and clears `rich_text`. See [Long text](https://developer.monday.com/api-reference/reference/long-text#update-value)
+* **Users:**
+  * New `VIBE_EXTERNAL_USER` value on `UserKindFilter` — filter `users` to vibe external users with `user_kind: { in: [VIBE_EXTERNAL_USER] }`
 * **Replies:**
   * New `ids` argument on `replies` — fetch up to 100 replies by ID. It can't be combined with `board_ids`, and `limit`, `page`, and the date filters don't apply to it. `board_ids` is now optional
   * New `item_id` and `parent_id` fields on `Reply` — return the ID of the item the reply's update belongs to and the ID of the update the reply belongs to

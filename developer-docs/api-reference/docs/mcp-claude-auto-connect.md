@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-12-09T14:36:27.000Z
+updatedAt: 2026-12-16T13:44:32.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -53,11 +53,11 @@ Keep this screen open in its own tab. You come back to it in Step 3.
 
 # Step 2: Turn it on in monday.com
 
-1. In monday.com, go to **Administration** > **Connections** > **Dynamic connectors** and open the **Advanced** tab. If your account shows **AI connectors** there instead, go to **AI connectors** > **Dynamic connectors** > **Advanced**. You can also go straight to `https://<your-account>.monday.com/admin/integrations/third-party-apps?tab=advanced`.
+1. In monday.com, go to **Administration** > **Connections** > **AI connectors** > **Official connectors** and open **Claude**. You can also go straight to `https://<your-account>.monday.com/admin/integrations/third-party-apps?section=official&connector=Claude`.
 
-2. Next to **Claude auto-connect**, click **Set up**.
+2. Under **Claude auto-connect**, click **Set up**.
 
-   <Image src="https://files.readme.io/afcf8354f9b6ef8f9ced42d29c227caca1e2ad8a88fc78107ed442fb1973f537-docs-autoconnect-card-1x.png" align="center" />
+   <Image src="https://files.readme.io/341b490f72a79a1ab8c1c9658520a4f1d3fbe3f42208da06d99dba6571ce2754-docs-autoconnect-claude-page-1x.png" align="center" />
 
 3. Copy the **Tenant ID** with the copy button. It's your monday.com account ID. You paste it in Claude in Step 3.
 
@@ -65,7 +65,7 @@ Keep this screen open in its own tab. You come back to it in Step 3.
 
 5. Click **Turn on**.
 
-<Image src="https://files.readme.io/65f25b16a9915341bd0d398e72ad4e3c8e86eabe02076ce9a22ca5435397bf64-docs-autoconnect-modal-1x.png" align="center" />
+<Image src="https://files.readme.io/15a882df6edc7d553770a0c535945ad44ef5ac649fb35125293d4b222f2ac3ba-docs-autoconnect-claude-modal-1x.png" align="center" />
 
 The setting now shows **On** and the Issuer URL you saved.
 
@@ -106,7 +106,7 @@ Once that works, let your organization know.
 
 You can turn it off on either side:
 
-* **In monday.com:** on the **Advanced** tab, click the edit button next to **Claude auto-connect**, click **Turn off**, and confirm.
+* **In monday.com:** on the **Claude** page under **AI connectors** > **Official connectors**, click **Edit** under **Claude auto-connect**, click **Turn off**, and confirm.
 * **In Claude:** open the monday.com connector's **Auto-connect** settings and click **Disable**.
 
 Turning it off in monday.com stops new automatic connections right away and ends the connections members already have within a few minutes. Members then connect monday.com in Claude themselves.
@@ -117,14 +117,14 @@ Turning it off only in Claude stops new automatic connections, but connections m
 
 # Troubleshooting
 
-## The Advanced tab or the setting isn't there
+## The setting isn't on the Claude page
 
-* Check that you're in **Administration** > **Connections** > **Dynamic connectors** (or **AI connectors** > **Dynamic connectors**), as an account admin.
+* Check that you're in **Administration** > **Connections** > **AI connectors** > **Official connectors** > **Claude**, as an account admin.
 * If it's still missing, contact monday.com support.
 
 ## Set up is disabled
 
-Your custom role can open Dynamic connectors but doesn't have the **Access the Security section** permission. Ask an account admin to turn it on, or to add that permission to your role under **Administration** > **Permissions**.
+Your custom role can open AI connectors but doesn't have the **Access the Security section** permission. Ask an account admin to turn it on, or to add that permission to your role under **Administration** > **Permissions**.
 
 ## "This isn't a Claude Issuer URL. Copy it from Auto-connect in Claude."
 

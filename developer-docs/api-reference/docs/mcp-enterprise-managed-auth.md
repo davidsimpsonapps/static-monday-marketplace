@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-12-01T15:26:56.000Z
+updatedAt: 2026-12-09T15:24:45.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -30,7 +30,7 @@ Other identity providers and AI clients aren't supported yet.
 
 ## Claude-issued
 
-An account admin registers your Claude organization's Issuer URL in **Administration** > **Connections** > **Dynamic connectors** > **Advanced**. monday.com accepts an assertion only when its Issuer URL is the one registered by the account it names (the Tenant ID). monday.com then finds the member in that account by email. The email must be on a domain the account claimed and verified.
+An account admin registers your Claude organization's Issuer URL on the Claude page in **Administration** > **Connections** > **AI connectors** > **Official connectors**. monday.com accepts an assertion only when its Issuer URL is the one registered by the account it names (the Tenant ID). monday.com then finds the member in that account by email. The email must be on a domain the account claimed and verified.
 
 ## Okta
 
