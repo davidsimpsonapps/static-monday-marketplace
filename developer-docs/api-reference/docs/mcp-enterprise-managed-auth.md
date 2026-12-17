@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-12-09T15:24:45.000Z
+updatedAt: 2026-12-16T14:23:40.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -17,10 +17,10 @@ EMA changes how a connection is approved, not what it can do. Every tool call ru
 
 The assertion is signed by one of two identity sources:
 
-| Identity source | Signed by                                                                                           | AI clients | Setup guide                                                                      |
-| :-------------- | :-------------------------------------------------------------------------------------------------- | :--------- | :------------------------------------------------------------------------------- |
-| Claude-issued   | Claude, under an Issuer URL unique to your Claude organization. No identity provider or SSO needed. | Claude     | [Set up Claude auto-connect](https://developer.monday.com/api-reference/docs/mcp-claude-auto-connect)                        |
-| Okta            | Your Okta org, through the Okta app that runs your monday.com SSO                                   | Claude     | [Set up enterprise managed auth with Okta](https://developer.monday.com/api-reference/docs/mcp-enterprise-managed-auth-okta) |
+| Identity source | Signed by                                                                                           | AI clients      | Setup guide                                                                      |
+| :-------------- | :-------------------------------------------------------------------------------------------------- | :-------------- | :------------------------------------------------------------------------------- |
+| Claude-issued   | Claude, under an Issuer URL unique to your Claude organization. No identity provider or SSO needed. | Claude          | [Set up Claude auto-connect](https://developer.monday.com/api-reference/docs/mcp-claude-auto-connect)                        |
+| Okta            | Your Okta org, through the Okta app that runs your monday.com SSO                                   | Claude, ChatGPT | [Set up enterprise managed auth with Okta](https://developer.monday.com/api-reference/docs/mcp-enterprise-managed-auth-okta) |
 
 Other identity providers and AI clients aren't supported yet.
 

@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-10-19T07:46:29.000Z
+updatedAt: 2026-12-16T14:23:40.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -37,7 +37,7 @@ How you authenticate depends on what you're building:
 | Private / org-controlled access (who connects, which client, and **which scopes** limit MCP actions) | [Control MCP access with your own OAuth app](https://developer.monday.com/api-reference/docs/control-mcp-access-with-oauth-app) | You issue your own client credentials.                                                                                       |
 | Pre-approved third-party agents                                                                      | [Compatible MCP clients](https://developer.monday.com/api-reference/docs/compatible-mcp-clients)                                | Enabled by the hosted MCP permission. Usual connection flow.                                                                 |
 | Additional MCP client for other monday.com accounts                                                  | [Dynamic client registration](https://developer.monday.com/api-reference/docs/mcp-dynamic-client-registration)                  | The customer's admin approves the connection and its redirect URIs through [dynamic connectors](https://developer.monday.com/api-reference/docs/mcp-dynamic-connectors). |
-| Org-wide access through your identity provider (currently Claude with Okta)                          | [Enterprise managed auth](https://developer.monday.com/api-reference/docs/mcp-enterprise-managed-auth)                          | Your IdP admin and AI client admin set it up once. Members connect with no consent screen.                                   |
+| Org-wide access through your identity provider (currently Claude and ChatGPT with Okta)              | [Enterprise managed auth](https://developer.monday.com/api-reference/docs/mcp-enterprise-managed-auth)                          | Your IdP admin and AI client admin set it up once. Members connect with no consent screen.                                   |
 
 The hosted MCP permission covers the pre-approved third-party agents. Dynamic connectors let an account admin approve any additional connection and its redirect URIs.
 

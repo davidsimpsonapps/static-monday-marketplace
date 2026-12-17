@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-12-01T12:27:23.000Z
+updatedAt: 2026-12-17T01:11:10.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -60,6 +60,7 @@ Repeat this step for each AI client.
 | AI client | Client ID registered in monday.com                  |
 | :-------- | :-------------------------------------------------- |
 | Claude    | `https://claude.ai/oauth/mcp-oauth-client-metadata` |
+| ChatGPT   | `zAaY6ogk7-GFDb4b`                                  |
 
 # Step 3: Turn on enterprise managed auth in the AI client
 
@@ -68,6 +69,7 @@ An admin of the AI client turns on EMA for the monday.com connector (`https://mc
 | AI client                          | Guide                                                                                                                                              | monday.com notes                                                                                                   |
 | :--------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------- |
 | Claude (Team and Enterprise plans) | [Auto-connect your organization's apps to Claude](https://support.claude.com/en/articles/15537633-auto-connect-your-organization-s-apps-to-claude) | Set up **Auto-connect** on the monday.com connector. On the **Scopes** step, select all monday.com scopes or none. |
+| ChatGPT                            | In ChatGPT, **Workspace settings** > **Plugins** > **monday.com** > **Managed authorization**                                                      | Under **Choose identity source**, select **Okta**, then run the test.                                              |
 
 Members covered by your Okta assignments can then use monday.com in the AI client after they sign in with SSO. They don't need to connect it themselves.
 
