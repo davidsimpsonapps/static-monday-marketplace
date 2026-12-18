@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-10-08T17:25:18.000Z
+updatedAt: 2026-12-17T10:44:32.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -13,21 +13,13 @@ Connect Claude to monday.com through your own OAuth app so you control who conne
   **Prefer a simpler setup?** Claude supports a native monday.com integration. Add it from Claude's connectors / marketplace (AI connectors) and authenticate when prompted — no OAuth app required. See [Connect monday MCP with Claude](https://support.monday.com/hc/en-us/articles/28515704603666-Connect-monday-MCP-with-Claude).
 </Callout>
 
-Use this guide when you want Claude connected to monday.com through **your own OAuth app**, instead of the hosted one-click connector. You get the same MCP tools in Claude, with tighter control over who can connect and what the connection is allowed to do.
+Use this guide to connect Claude to monday.com with **your own OAuth app**.
 
 For the full organization-wide pattern (any MCP client, authorization flow details, and approach comparison), see [Control MCP access with your own OAuth app](https://developer.monday.com/api-reference/docs/control-mcp-access-with-oauth-app).
 
 # Why use a custom app with Claude
 
-By default, Claude (and other AI assistants) can connect via monday.com's **hosted MCP connector**: users click **Connect**, sign in, and they're done. That path is fastest, but it's all-or-nothing — once enabled, any user who can log in, from any MCP-compatible client, can connect, and the connection inherits that user's full monday.com permissions.
-
-A custom OAuth app is the right choice when you need to:
-
-* **Limit scopes** — Cap MCP actions with app-level [permission scopes](https://developer.monday.com/apps/docs/oauth#set-up-permission-scopes) (for example `boards:read` only), even if the user has broader permissions in monday.com
-* **Choose who connects** — Share Client ID and Client Secret only with approved users; everyone else stays locked out
-* **Prefer Claude specifically** — Route access through credentials you control, rather than leaving the hosted connector open to any MCP client
-* **Revoke cleanly** — Remove one user, or rotate the Client Secret to cut off everyone, without disrupting unrelated integrations
-* **Keep a separate audit trail** — Authorized users and activity appear under *your* app in the developer platform
+Start with [Official connectors](https://developer.monday.com/api-reference/docs/mcp-official-connectors) to control Claude access for your account. Use a custom OAuth app when you need to limit MCP actions with app-level [permission scopes](https://developer.monday.com/apps/docs/oauth#set-up-permission-scopes), such as `boards:read` for read-only board access within the signed-in user's existing permissions.
 
 <Callout icon="⚠️" theme="warn">
   **Tradeoff:** Each user adds a custom connector and enters credentials. You're responsible for storing and rotating the Client Secret securely.
@@ -41,8 +33,8 @@ This path is also appropriate while you're **developing** a private or org-inter
 
 You'll need:
 
-1. Permission to create an app in the [monday.com Developer Center](https://monday.com/developers)
-2. Admin access to turn off the hosted MCP connector for your account (so users can't bypass your app)
+1. Permission to [create an app](https://developer.monday.com/apps/docs/create-an-app) in the monday.com Developer Center
+2. Account admin access to turn off the official Claude connector
 3. A Claude account that can add **custom connectors**
 
 ***
@@ -79,26 +71,25 @@ The monday MCP server uses the standard **OAuth 2.0 Authorization Code Grant**, 
   Your client secret is a _secret_. Never share it or add it to source code others can access. You can regenerate it from the app's settings if it's ever compromised.
 </Callout>
 
-# Step 2: Turn off the hosted MCP connector
+# Step 2: Turn off the official Claude connector
 
-In your monday.com admin settings, disable the built-in hosted MCP connector. This step matters: as long as it's on, users can bypass your app and connect the old way.
+In monday.com, go to **Administration** > **Connections** > **AI connectors** > **Official connectors** and turn off **Claude**. See [Step 2 in the custom OAuth app guide](https://developer.monday.com/api-reference/docs/control-mcp-access-with-oauth-app#step-2-turn-off-built-in-connectors-you-want-to-replace) for what happens to existing sessions and how to review other ways users can connect.
 
 # Step 3: Add monday.com as a custom connector in Claude
 
 1. In Claude, go to **Settings → Connectors → Add**
 
-![](https://files.readme.io/73c423a31bc455c3665c17321c908d778329cf84b892bdc958c463d3b17820fc-Screenshot_2026-08-13_at_16.23.32.png)
+   ![Claude's Connectors settings with the option to add a connector](https://files.readme.io/73c423a31bc455c3665c17321c908d778329cf84b892bdc958c463d3b17820fc-Screenshot_2026-08-13_at_16.23.32.png)
 
 2. Choose the option to add a custom connector
+
 3. Enter:
 
-* **Name:** `monday.com`
-* **MCP server URL:** `https://mcp.monday.com/mcp`
-* Under **Advanced settings:** your OAuth Client ID and OAuth Client Secret from Step 1
+   * **Name:** `monday.com`
+   * **MCP server URL:** `https://mcp.monday.com/mcp`
+   * Under **Advanced settings:** your OAuth Client ID and OAuth Client Secret from Step 1
 
-![](https://files.readme.io/439c491a3871f1b88604cd71d721b39b161a1be51c39bb7b40254c4484d938c7-Screenshot_2026-08-13_at_16.24.31.png)
-
-<br />
+   ![Claude's custom connector form with the server URL and OAuth settings](https://files.readme.io/439c491a3871f1b88604cd71d721b39b161a1be51c39bb7b40254c4484d938c7-Screenshot_2026-08-13_at_16.24.31.png)
 
 4. Click **Add**. The first connection attempt will trigger monday.com's OAuth authorization screen, using your app.
 

@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-10-08T17:25:18.000Z
+updatedAt: 2026-12-17T10:36:14.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -7,11 +7,13 @@ agentTools:
 
 # Control MCP access with your own OAuth app
 
-Replace the hosted MCP connector with your own OAuth app to control who connects, which clients can connect, and which permission scopes the MCP connection can use
+Use your own OAuth app when you need MCP access controls beyond AI connectors, such as app-level permission scopes or private client development
 
-By default, connecting an AI assistant (like Claude) to monday.com uses our hosted MCP connector — your users click **Connect**, sign in, and they're done. It's the fastest way to get started, but it's all-or-nothing: once it's enabled, any user who can log in, from any MCP-compatible client, can connect — and the connection inherits that user's full monday.com permissions.
+<Callout icon="📘" theme="info">
+  **Start with AI connectors.** [Manage MCP access via AI connectors](https://developer.monday.com/api-reference/docs/mcp-connectors-governance) to turn individual [official connectors](https://developer.monday.com/api-reference/docs/mcp-official-connectors) on or off, choose allowed roles on Enterprise, limit workspace access where supported, review [dynamic connectors](https://developer.monday.com/api-reference/docs/mcp-dynamic-connectors), and track events in the account audit log. Use a custom OAuth app only if you need controls that AI connectors don't provide.
+</Callout>
 
-If your organization needs tighter control — for example, allowing only Claude (not other AI tools), limiting access to a specific group of users, or restricting what the MCP connection is allowed to do — you can replace the hosted connector with your own OAuth app. This gives you the same MCP functionality, but with control over who connects, what connects, and which [permission scopes](https://developer.monday.com/apps/docs/oauth#set-up-permission-scopes) apply to the connection.
+When you need capabilities beyond what **AI connectors** provide — for example, capping MCP actions with app-level [permission scopes](https://developer.monday.com/apps/docs/oauth#set-up-permission-scopes) (such as read-only access) or distributing credentials only to specific individuals — you can connect through your own OAuth app instead of the built-in connectors. You get the same MCP functionality, governed by your own app credentials and scopes.
 
 This is also the right path while you're **developing** a user-facing MCP integration or distributing it privately inside your organization. To let other monday.com accounts connect your client, use [dynamic client registration](https://developer.monday.com/api-reference/docs/mcp-dynamic-client-registration). The customer's admin approves the additional connection and its redirect URIs through [dynamic connectors](https://developer.monday.com/api-reference/docs/mcp-dynamic-connectors).
 
@@ -24,25 +26,28 @@ The same credentials work with other MCP clients that support custom OAuth conne
 
 # How it works
 
-Instead of relying on monday.com's shared hosted connector, you:
+Instead of relying on monday.com's built-in connectors, you:
 
 1. Register your own OAuth app in the monday.com developer platform and get a Client ID and Client Secret
 2. Turn on **New OAuth flow** under **Build → OAuth & Permissions** — required to connect to MCP with a custom app
-3. Turn off the hosted MCP connector for your account
+3. Turn off the official connectors you want to replace under **Administration** > **Connections** > **AI connectors** > **Official connectors**
 4. Give the app's credentials only to your approved users, who add monday.com as a custom connector in their AI agent, pointing at the same MCP endpoint
 
-Your app now controls the connection — not the shared hosted integration.
+Your app now controls the connection — not the built-in connector.
 
-# Why do this
+# When to use a custom OAuth app
 
-* **Control scopes.** Set the OAuth permission scopes on your app — for example `boards:read` only, or no write access. Those scopes limit what the MCP connection can do, even if the authenticated user has broader permissions in monday.com.
-* **Choose who connects.** Only users you've given your Client ID and Client Secret to can authorize the connection. Everyone else is locked out, even if they're logged in to monday.com.
-* **Choose what connects.** Restrict access to a specific AI client rather than any MCP-compatible tool.
-* **Revoke without disruption.** Remove a single user's access, or rotate your Client Secret to cut off everyone at once — without affecting your other integrations.
-* **Get your own audit trail.** Your app has its own list of authorized users and activity in the developer platform, separate from the shared hosted connector.
+[Manage MCP access via AI connectors](https://developer.monday.com/api-reference/docs/mcp-connectors-governance) when you want to allow or block specific AI tools, restrict access by role (Enterprise), limit workspace reach, approve dynamic connectors, or review connector activity in the account audit log.
+
+Resort to your own OAuth app when you need something AI connectors don't provide:
+
+* **Cap actions with OAuth scopes.** Set the OAuth permission scopes on your app — for example `boards:read` only, or no write access. Those scopes limit what the MCP connection can do, even if the authenticated user has broader permissions in monday.com.
+* **Gate access to specific individuals.** Only users you've given your Client ID and Client Secret to can authorize the connection, independent of account roles.
+* **Rotate or revoke credentials independently.** Remove a single user's access, or rotate your Client Secret to cut off everyone using that app at once — without affecting your other integrations.
+* **Build or test a private MCP client.** Develop an internal or unreleased MCP client before distributing it more broadly via [dynamic client registration](https://developer.monday.com/api-reference/docs/mcp-dynamic-client-registration).
 
 <Callout icon="💡" theme="info">
-  **Tradeoff:** Setup takes a few extra steps per user compared to one-click connect, and you're responsible for storing and rotating your Client Secret securely.
+  **Tradeoff:** Setup takes extra steps per user compared to built-in connectors, and you're responsible for storing and rotating your Client Secret securely.
 </Callout>
 
 ***
@@ -81,13 +86,15 @@ The monday MCP server uses the standard **OAuth 2.0 Authorization Code Grant**, 
   Your client secret is a _secret_. Never share it or add it to source code others can access. You can regenerate it from the app's settings if it's ever compromised.
 </Callout>
 
-## Step 2: Turn off the hosted MCP connector
+## Step 2: Turn off built-in connectors you want to replace
 
-In your monday.com admin settings, disable the built-in hosted MCP connector. This step matters: as long as it's on, users can bypass your app and connect the old way.
+Open **Administration** > **Connections** > **AI connectors** > **Official connectors**. [Turn off each official connector](https://developer.monday.com/api-reference/docs/mcp-official-connectors#turn-a-connector-on-or-off) you want to replace with your custom app. This blocks new connections through that official connector. Some existing sessions can continue until token refresh or expiry.
+
+To restrict other connection paths, turn off any other official connectors your users should stop using. Under [Dynamic connectors](https://developer.monday.com/api-reference/docs/mcp-dynamic-connectors), review approved connections and turn off automatic approval or locally hosted connectors as needed.
 
 ## Step 3: Add a custom connector to your agent
 
-Point your AI agent at the monday MCP server using your OAuth app credentials — not the hosted one-click connector.
+Point your AI agent at the monday MCP server using your OAuth app credentials — not the built-in connector.
 
 You can do this in either of two ways:
 
@@ -110,7 +117,7 @@ For Copilot Studio MCP tool setup (OAuth URLs, redirect URI, naming rules), see 
 
 ## Step 4: Verify
 
-Have one user complete the OAuth flow and confirm the connection appears under your app (not the hosted connector) in the monday.com developer platform.
+Have one user complete the OAuth flow and confirm the connection appears under your app (not a built-in connector) in the monday.com developer platform.
 
 ***
 
@@ -123,7 +130,7 @@ If you're building your own MCP client (rather than using a product's custom con
 3. Your client exchanges the authorization code for an access token
 4. Include the access token in the `Authorization` header of your MCP requests:
 
-```
+```http
 Authorization: Bearer YOUR_ACCESS_TOKEN
 ```
 
@@ -131,27 +138,27 @@ All MCP tool calls execute in the context of the authenticated user, limited by 
 
 ***
 
-***
-
 # Which approach should you use?
 
-| Approach             | Best when                                                                                                                                               |
-| :------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| **Hosted connector** | You want a fast rollout and any authenticated user, from any AI client, with that user's full permissions, is an acceptable level of access             |
-| **Custom OAuth app** | You need to limit MCP actions with app scopes, name exactly who can connect, restrict it to a specific client, or need independent audit and revocation |
+| Approach                                                         | Best when                                                                                                                                                                                                                                                                                                                        |
+| :--------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **[AI connectors](https://developer.monday.com/api-reference/docs/mcp-connectors-governance) (recommended)** | You want built-in admin governance without managing OAuth secrets — turning [official connectors](https://developer.monday.com/api-reference/docs/mcp-official-connectors) on or off, controlling allowed roles (Enterprise), limiting workspace access, reviewing [dynamic connectors](https://developer.monday.com/api-reference/docs/mcp-dynamic-connectors), and reviewing connector events in the account audit log |
+| **Custom OAuth app**                                             | You need controls AI connectors don't provide — capping MCP actions with app-level OAuth permission scopes (such as read-only), gating access to specific individuals via credentials, rotating/revoking a dedicated Client Secret, or developing a private MCP client                                                           |
 
-You can use both across your organization — for example, hosted for general workspaces, and a custom app for workspaces with sensitive data.
+You can use both across your organization — for example, AI connectors for standard access and a custom app when you need a read-only scope cap.
 
 ***
 
 **Related resources:**
 
+* [Manage MCP access via AI connectors](https://developer.monday.com/api-reference/docs/mcp-connectors-governance)
+* [Official connectors](https://developer.monday.com/api-reference/docs/mcp-official-connectors)
+* [Dynamic connectors](https://developer.monday.com/api-reference/docs/mcp-dynamic-connectors)
 * [Integrating monday MCP with Claude using a Custom App](https://developer.monday.com/api-reference/docs/integrating-monday-mcp-with-claude-custom-app)
 * [Integrating monday MCP with Copilot Studio using a Custom App](https://developer.monday.com/api-reference/docs/integrating-monday-mcp-with-copilot-studio-custom-app)
 * [Integrate with the monday MCP server](https://developer.monday.com/api-reference/docs/integrate-with-monday-mcp)
 * [Authenticate with an API token](https://developer.monday.com/api-reference/docs/mcp-api-token)
 * [Make your integration publicly available (DCR)](https://developer.monday.com/api-reference/docs/mcp-dynamic-client-registration)
-* [Dynamic connectors](https://developer.monday.com/api-reference/docs/mcp-dynamic-connectors)
 * [Compatible MCP clients](https://developer.monday.com/api-reference/docs/compatible-mcp-clients)
 * [MCP security overview](https://developer.monday.com/api-reference/docs/monday-mcp-security-overview)
 * [OAuth documentation](https://developer.monday.com/apps/docs/oauth)

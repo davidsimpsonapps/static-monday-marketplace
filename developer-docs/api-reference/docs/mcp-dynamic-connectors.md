@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-10-22T13:30:31.000Z
+updatedAt: 2026-12-17T10:36:14.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -11,17 +11,13 @@ Let account admins approve additional MCP connections and their redirect URIs, b
 
 Let users request admin approval when an external service tries to connect to their monday.com account as an additional connection. When admin approval is required, nothing is connected until an admin approves the request.
 
-<Callout icon="🚧" theme="warn">
-  **Early access.** This flow is in early access. Existing access tokens may continue working for up to **24 hours** after an admin revokes approval.
-</Callout>
-
 # Overview
 
 The monday MCP server lets AI assistants, agents, and other MCP clients work with monday.com data on behalf of an authenticated user.
 
-The **hosted MCP permission** enables a set of pre-approved third-party agents, such as Claude and ChatGPT. Those agents connect through their usual flow. See [Compatible MCP clients](https://developer.monday.com/api-reference/docs/compatible-mcp-clients).
+Verified integrations such as Claude and ChatGPT connect through their usual flow. Account admins manage them under [Official connectors](https://developer.monday.com/api-reference/docs/mcp-official-connectors).
 
-![](https://files.readme.io/066a1829991554809e1952d3cb32a6942da4f0abebe41e33999be91615d84ebb-image.png)
+![Dynamic connectors settings in monday.com Administration showing request permissions, automatic approval, local connector access, and the connections list](https://files.readme.io/066a1829991554809e1952d3cb32a6942da4f0abebe41e33999be91615d84ebb-image.png)
 
 **Dynamic connectors** let an account admin approve additional connections and their redirect URIs. Some of these clients use **dynamic client registration (DCR)** to register an OAuth client automatically when connecting.&#x20;
 
@@ -46,7 +42,7 @@ Connector approval and MCP access are separate controls. Approving a dynamic con
 * Click 'connect' to monday.com from your MCP client.
 * If the source has not been previously approved by ad admin as a dynamic connection, the connection needs approval, the authorization screen displays **Admin approval required**. Review the displayed redirect URLs.
 
-![](https://files.readme.io/95ae668cd8b3888c8c7bca79b298b102b42216e11071c23651c3d9cce48da29b-image.png)
+![OAuth authorization screen showing the redirect URL, an Admin approval required notice, and the Request approval button](https://files.readme.io/95ae668cd8b3888c8c7bca79b298b102b42216e11071c23651c3d9cce48da29b-image.png)
 
 Select **Request approval**.
 
@@ -56,7 +52,7 @@ After your admin approves the request, start the connection again from your MCP 
 
 Review the authorization screen and select **Authorize** to finish connecting.
 
-![](https://files.readme.io/23ac44822a07b9c50eef9dc0b586c9a5f22152cc50c69ac08add0ea3d2bf8d61-image.png)
+![OAuth authorization screen showing the Authorize button after connector approval](https://files.readme.io/23ac44822a07b9c50eef9dc0b586c9a5f22152cc50c69ac08add0ea3d2bf8d61-image.png)
 
 Nothing is connected while the request is pending. After an admin approves it, reconnect and complete authorization.
 
@@ -64,7 +60,7 @@ If **Request approval** is unavailable for your role, contact your admin. Your r
 
 For accounts with no user request approval, the screen will look like below<br />
 
-![](https://files.readme.io/56801e58d8fcc9ddc87df82fa37d90272ff95d5baedb0989facd5312d67c6b8f-image.png)
+![OAuth authorization screen showing Not available for your role without a Request approval button](https://files.readme.io/56801e58d8fcc9ddc87df82fa37d90272ff95d5baedb0989facd5312d67c6b8f-image.png)
 
 ## Connect as an account admin
 
@@ -72,11 +68,11 @@ An account admin can approve a new connector directly from the authorization scr
 
 Review the connector and its redirect URL before authorizing. If an admin previously rejected the connector, reopen its request in administration before trying again.
 
-![](https://files.readme.io/3c789ab58381b31596895a3a93d31591686583f49bc761c1cf933ee9d7ae640d-image.png)
+![OAuth authorization screen showing the account admin notice and the Authorize button that approves the connector for the account](https://files.readme.io/3c789ab58381b31596895a3a93d31591686583f49bc761c1cf933ee9d7ae640d-image.png)
 
 # Review and manage connectors
 
-Open **monday administration → Connectors → Dynamic Connectors**. Admins also receive an email notification for any new connector requests.
+Open **Administration** > **Connections** > **AI connectors** > **Dynamic connectors**. Admins also receive an email notification for any new connector requests.
 
 ## Review pending requests
 
@@ -99,8 +95,6 @@ The **Connections** tab shows resolved requests and their status. Use a connecto
 | Approved connector with additional callback URLs | **Approve new URLs**                     |
 
 Approval applies to the exact callback URLs listed for the connector in your account. A new callback URL needs approval even if the domain was previously approved. New URLs are marked **New**, and the connection can display **New URL pending**.
-
-![]()
 
 Existing approved callback URLs remain approved while additional URLs await review.
 
@@ -158,12 +152,15 @@ Account approval and user authorization must still complete before access tokens
 
 Keep callback URLs stable. Adding or changing a URL can trigger another approval review. If token refresh returns `invalid_grant` because the connector is no longer approved, ask the user to contact their account admin.
 
-Account approval allows that additional connection and its redirect URIs for the account. Pre-approved third-party agents are covered by the hosted MCP permission and use their usual connection flow.
+Account approval allows that additional connection and its redirect URIs for the account.
 
 ***
 
 **Related resources:**
 
+* [Manage MCP access via AI connectors](https://developer.monday.com/api-reference/docs/mcp-connectors-governance)
+* [Official connectors](https://developer.monday.com/api-reference/docs/mcp-official-connectors)
+* [Account audit log](https://developer.monday.com/api-reference/docs/mcp-connectors-governance#account-audit-log)
 * [Integrate with the monday MCP server](https://developer.monday.com/api-reference/docs/integrate-with-monday-mcp)
 * [Make your MCP integration publicly available](https://developer.monday.com/api-reference/docs/mcp-dynamic-client-registration)
 * [Compatible MCP clients](https://developer.monday.com/api-reference/docs/compatible-mcp-clients)

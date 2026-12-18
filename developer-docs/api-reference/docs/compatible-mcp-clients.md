@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-11-03T09:00:30.000Z
+updatedAt: 2026-12-17T10:36:14.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -7,7 +7,7 @@ agentTools:
 
 # Compatible MCP clients
 
-Connect monday.com to pre-approved third-party agents through the hosted MCP permission, or approve additional clients as dynamic connectors
+Connect monday.com through official connectors or approve additional clients as dynamic connectors
 
 The [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) is an open standard that enables AI assistants to securely connect to external data sources and tools. The monday.com hosted MCP server lets you interact with your monday.com account through natural language — create items, query boards, build dashboards, and more — from your preferred AI platform.
 
@@ -23,7 +23,7 @@ The [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) is an open 
 
 # Featured integrations
 
-The hosted MCP permission enables these pre-approved third-party agents. If your tool is listed here, follow the corresponding setup guide.
+If your tool is listed here, follow the corresponding setup guide. Account admins manage verified integrations under [Official connectors](https://developer.monday.com/api-reference/docs/mcp-official-connectors).
 
 | Client                       | Description                                                                  | Setup                                                                                                                                                                              |
 | :--------------------------- | :--------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -69,12 +69,12 @@ Any other coding tool connects through [dynamic connectors](https://developer.mo
 
 ## For end users
 
-You can connect an MCP client that is not listed above. Start the connection from the client. Your account admin approves the additional connection and its redirect URIs under **monday administration → Connectors → Dynamic Connectors**. See [Dynamic connectors](https://developer.monday.com/api-reference/docs/mcp-dynamic-connectors).
+You can connect an MCP client that is not listed above. Start the connection from the client. Your account admin approves the additional connection and its redirect URIs under **Administration** > **Connections** > **AI connectors** > **Dynamic connectors**. See [Dynamic connectors](https://developer.monday.com/api-reference/docs/mcp-dynamic-connectors).
 
 ## For developers and partners
 
 You can develop and test against the hosted MCP server right away using an [API token](https://developer.monday.com/api-reference/docs/mcp-api-token) or [your own OAuth app](https://developer.monday.com/api-reference/docs/control-mcp-access-with-oauth-app).
 
-To let other monday.com accounts connect your client, authenticate with [dynamic client registration](https://developer.monday.com/api-reference/docs/mcp-dynamic-client-registration). Each customer's admin approves the connection and its redirect URIs through [dynamic connectors](https://developer.monday.com/api-reference/docs/mcp-dynamic-connectors). The clients listed above are the pre-approved third-party agents enabled by the hosted MCP permission.
+To let other monday.com accounts connect your client, follow [Make your MCP integration publicly available](https://developer.monday.com/api-reference/docs/mcp-dynamic-client-registration). Each customer's admin approves the connection and its redirect URIs through [dynamic connectors](https://developer.monday.com/api-reference/docs/mcp-dynamic-connectors).
 
 > 📘 This list is updated periodically as new MCP clients are verified and approved. Company logos and names are trademarks of their respective owners.

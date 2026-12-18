@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-10-19T11:11:12.000Z
+updatedAt: 2026-12-17T10:36:14.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -13,7 +13,7 @@ A personal API token or an OAuth app is enough for personal use, internal tools,
 
 Any developer can use this path. Customers add your connection through [dynamic connectors](https://developer.monday.com/api-reference/docs/mcp-dynamic-connectors): their account admin approves the connection and its redirect URIs before the connection is created.
 
-The **hosted MCP permission** enables a separate set of pre-approved third-party agents, including Claude, ChatGPT, and the other [compatible MCP clients](https://developer.monday.com/api-reference/docs/compatible-mcp-clients). Those agents use the standard authorization screen.
+Verified integrations such as Claude and ChatGPT use the standard authorization screen. Account admins manage them under [Official connectors](https://developer.monday.com/api-reference/docs/mcp-official-connectors).
 
 <Callout icon="🚧" theme="warn">
   **Building only for yourself or your organization?** Use an [API token](https://developer.monday.com/api-reference/docs/mcp-api-token) or [your own OAuth app](https://developer.monday.com/api-reference/docs/control-mcp-access-with-oauth-app). Those paths do not use dynamic connector approval.

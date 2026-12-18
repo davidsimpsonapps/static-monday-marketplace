@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-11-19T16:36:56.000Z
+updatedAt: 2026-12-09T14:58:42.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -55,16 +55,17 @@ const response = await mondayApiClient.request(query, variables);
 
 ### Arguments
 
-| Argument    | Type              | Description                                                     |
-| :---------- | :---------------- | :-------------------------------------------------------------- |
-| column\_ids | `[String]`        | The specific columns to return events for.                      |
-| from        | `ISO8601DateTime` | From timestamp (ISO8601).                                       |
-| group\_ids  | `[String]`        | The specific groups to return events for.                       |
-| item\_ids   | `[ID!]`           | The specific items to return events for.                        |
-| limit       | `Int`             | The number of activity log events to return. The default is 25. |
-| page        | `Int`             | The page number to return. Starts at 1.                         |
-| to          | `ISO8601DateTime` | To timestamp (ISO8601).                                         |
-| user\_ids   | `[ID!]`           | The specific users to return events for.                        |
+| Argument     | Type              | Description                                                                                                                                  |
+| :----------- | :---------------- | :------------------------------------------------------------------------------------------------------------------------------------------- |
+| column\_ids  | `[String]`        | The specific columns to return events for.                                                                                                   |
+| event\_types | `[String!]`       | The specific event types to return events for, such as `create_pulse` or `delete_pulse`. **Only available in versions `2027-01` and later.** |
+| from         | `ISO8601DateTime` | From timestamp (ISO8601).                                                                                                                    |
+| group\_ids   | `[String]`        | The specific groups to return events for.                                                                                                    |
+| item\_ids    | `[ID!]`           | The specific items to return events for.                                                                                                     |
+| limit        | `Int`             | The number of activity log events to return. The default is 25.                                                                              |
+| page         | `Int`             | The page number to return. Starts at 1.                                                                                                      |
+| to           | `ISO8601DateTime` | To timestamp (ISO8601).                                                                                                                      |
+| user\_ids    | `[ID!]`           | The specific users to return events for.                                                                                                     |
 
 ### Fields
 

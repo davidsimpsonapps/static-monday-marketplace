@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-10-08T17:25:18.000Z
+updatedAt: 2026-12-17T10:44:32.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -15,21 +15,13 @@ Connect Microsoft Copilot Studio to monday.com through your own OAuth app so you
   Copilot Studio supports a default monday.com connector. Use that path when you want the fastest connection — no custom OAuth app required. See [Connect monday MCP with Microsoft Copilot Studio](https://support.monday.com/hc/en-us/articles/28584426338322-Connect-monday-MCP-with-Microsoft-Copilot-Studio).
 </Callout>
 
-Use this guide when you want Copilot Studio connected to monday.com through **your own OAuth app**, instead of the hosted one-click / default connector. You get the same MCP tools in your agent, with tighter control over who can connect and what the connection is allowed to do.
+Use this guide to connect Copilot Studio to monday.com with **your own OAuth app**.
 
 For the full organization-wide pattern (any MCP client, authorization flow details, and approach comparison), see [Control MCP access with your own OAuth app](https://developer.monday.com/api-reference/docs/control-mcp-access-with-oauth-app).
 
 # Why use a custom app with Copilot Studio
 
-By default, AI assistants can connect via monday.com's **hosted MCP connector**: users click **Connect**, sign in, and they're done. That path is fastest, but it's all-or-nothing — once enabled, any user who can log in, from any MCP-compatible client, can connect, and the connection inherits that user's full monday.com permissions.
-
-A custom OAuth app is the right choice when you need to:
-
-* **Limit scopes** — Cap MCP actions with app-level [permission scopes](https://developer.monday.com/apps/docs/oauth#set-up-permission-scopes) (for example `boards:read` only), even if the user has broader permissions in monday.com
-* **Choose who connects** — Share Client ID and Client Secret only with approved builders/users; everyone else stays locked out
-* **Prefer Copilot Studio specifically** — Route access through credentials you control, rather than leaving the hosted connector open to any MCP client
-* **Revoke cleanly** — Remove one user, or rotate the Client Secret to cut off everyone, without disrupting unrelated integrations
-* **Keep a separate audit trail** — Authorized users and activity appear under *your* app in the developer platform
+Start with [Official connectors](https://developer.monday.com/api-reference/docs/mcp-official-connectors) to control Copilot Studio access for your account. Use a custom OAuth app when you need to limit MCP actions with app-level [permission scopes](https://developer.monday.com/apps/docs/oauth#set-up-permission-scopes), such as `boards:read` for read-only board access within the signed-in user's existing permissions.
 
 This path is also appropriate while you're **developing** a private or org-internal MCP setup. To let other monday.com accounts connect your client, use [dynamic client registration](https://developer.monday.com/api-reference/docs/mcp-dynamic-client-registration). The customer's admin approves the additional connection and its redirect URIs through [dynamic connectors](https://developer.monday.com/api-reference/docs/mcp-dynamic-connectors).
 
@@ -39,8 +31,8 @@ This path is also appropriate while you're **developing** a private or org-inter
 
 You'll need:
 
-1. Permission to create an app in the [monday.com Developer Center](https://monday.com/developers)
-2. Admin access to turn off the hosted MCP connector for your account (so users can't bypass your app)
+1. Permission to [create an app](https://developer.monday.com/apps/docs/create-an-app) in the monday.com Developer Center
+2. Account admin access to turn off the official Microsoft Copilot Studio connector
 3. A Copilot Studio agent where you can add tools
 
 ***
@@ -77,42 +69,45 @@ The monday MCP server uses the standard **OAuth 2.0 Authorization Code Grant**, 
   Your client secret is a _secret_. Never share it or add it to source code others can access. You can regenerate it from the app's settings if it's ever compromised.
 </Callout>
 
-# Step 2: Turn off the hosted MCP connector
+# Step 2: Turn off the official Microsoft Copilot Studio connector
 
-In your monday.com admin settings, disable the built-in hosted MCP connector. This step matters: as long as it's on, users can bypass your app and connect the old way.
+In monday.com, go to **Administration** > **Connections** > **AI connectors** > **Official connectors** and turn off **Microsoft Copilot Studio**. See [Step 2 in the custom OAuth app guide](https://developer.monday.com/api-reference/docs/control-mcp-access-with-oauth-app#step-2-turn-off-built-in-connectors-you-want-to-replace) for what happens to existing sessions and how to review other ways users can connect.
 
 # Step 3: Add a Model Context Protocol tool in Copilot Studio
 
 1. Open your agent in **Copilot Studio**
+
 2. Go to the **Tools** tab and click **Add a tool**
+
 3. Choose **Model Context Protocol**
 
-   ![](https://files.readme.io/93b952ca1ce45bd85db04f2a0c3852df98c713fc7761228f20eb3bf8dd85dea1-Screenshot_2026-09-07_at_11.40.59.png)
+   ![Model Context Protocol option in Copilot Studio's Add a tool dialog](https://files.readme.io/93b952ca1ce45bd85db04f2a0c3852df98c713fc7761228f20eb3bf8dd85dea1-Screenshot_2026-09-07_at_11.40.59.png)
+
 4. Enter the server details:
 
-| Field                  | Value                                                                                                                                                                                      |
-| :--------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Server name**        | `monday MCP` *(names can't include a period)*                                                                                                                                              |
-| **Server description** | `monday.com project management & CRM for projects, tasks, portfolios, boards, workflows, milestones, dependencies, forms, dashboards, cross-project portfolio status, and critical paths.` |
-| **Server URL**         | `https://mcp.monday.com/mcp` *(the common hosted monday MCP endpoint)*                                                                                                                     |
+   | Field                  | Value                                                                                                                                                                                      |
+   | :--------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+   | **Server name**        | `monday MCP` *(names can't include a period)*                                                                                                                                              |
+   | **Server description** | `monday.com project management & CRM for projects, tasks, portfolios, boards, workflows, milestones, dependencies, forms, dashboards, cross-project portfolio status, and critical paths.` |
+   | **Server URL**         | `https://mcp.monday.com/mcp` *(the common hosted monday MCP endpoint)*                                                                                                                     |
 
 5. Under **Authentication**, select **OAuth 2.0**, then set **Type** to **Manual**
 
-6) Fill in the OAuth fields. Use values like the examples below — replace the Client ID with yours:
+6. Fill in the OAuth fields. Use values like the examples below — replace the Client ID with yours:
 
-| Field                 | What to enter                                            | Example                                                                               |
-| :-------------------- | :------------------------------------------------------- | :------------------------------------------------------------------------------------ |
-| **Authorization URL** | monday authorize endpoint with your Client ID            | `https://auth.monday.com/oauth2/authorize?client_id=38143d6bd05d57a74ed5e99942b24ttt` |
-| **Token URL**         | monday token endpoint                                    | `https://auth.monday.com/oauth2/token`                                                |
-| **Refresh URL**       | No separate refresh endpoint today — reuse the token URL | `https://auth.monday.com/oauth2/token`                                                |
+   | Field                 | What to enter                                            | Example                                                                               |
+   | :-------------------- | :------------------------------------------------------- | :------------------------------------------------------------------------------------ |
+   | **Authorization URL** | monday authorize endpoint with your Client ID            | `https://auth.monday.com/oauth2/authorize?client_id=38143d6bd05d57a74ed5e99942b24ttt` |
+   | **Token URL**         | monday token endpoint                                    | `https://auth.monday.com/oauth2/token`                                                |
+   | **Refresh URL**       | No separate refresh endpoint today — reuse the token URL | `https://auth.monday.com/oauth2/token`                                                |
 
-![](https://files.readme.io/4921882a87e1f807dc3f766ce162f972371400dca1f8c0af00477f81b964779e-Screenshot_2026-09-07_at_11.43.39.png)
+   ![Copilot Studio's manual OAuth setup with authorization, token, and refresh URL fields](https://files.readme.io/4921882a87e1f807dc3f766ce162f972371400dca1f8c0af00477f81b964779e-Screenshot_2026-09-07_at_11.43.39.png)
 
 7. After submitting, copy the **Redirect URI** Copilot Studio shows for this connector. It looks similar to:
 
-```
-https://global.consent.azure-apim.net/redirect/cr7d9-5fmonday-20mcp-20test-2077-5f0f516cbecf05asda
-```
+   ```text
+   https://global.consent.azure-apim.net/redirect/cr7d9-5fmonday-20mcp-20test-2077-5f0f516cbecf05asda
+   ```
 
 Your URI will be unique to your connector — use the one Copilot Studio provides, not this example string as-is.
 

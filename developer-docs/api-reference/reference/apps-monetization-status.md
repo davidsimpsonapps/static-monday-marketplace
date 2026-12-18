@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-09-06T08:37:17.000Z
+updatedAt: 2026-12-01T14:35:32.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -15,6 +15,7 @@ The monday.com apps framework utilizes [monetization](https://developer.monday.c
 
 ## Get apps monetization status
 
+* **Required scope: `account:read`**
 * Returns a boolean representing whether an account supports monetization
 * Can only be queried directly at the root; can't be nested within another query
 
