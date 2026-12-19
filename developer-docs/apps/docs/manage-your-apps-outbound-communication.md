@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-12-15T11:59:01.000Z
+updatedAt: 2026-12-18T10:34:56.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/apps/llms.txt
@@ -10,7 +10,7 @@ agentTools:
 Enabling monday code networking provides developers with the following capabilities:
 
 * **Static IPs:** monday code communicates with external services using a fixed range of IP addresses, allowing those services to permit traffic only from those known, trusted sources.
-* **Network allowlist:** Developers can manage and restrict outbound traffic from the app’s backend. This feature allows you to define specific destination IP addresses, IP ranges, or domains the app can connect to, or block all outbound connections entirely.
+* **Network allowlist:** Developers can manage and restrict outbound traffic from the app’s backend. This feature allows you to define specific destination IP addresses, IP ranges, or domains the app can connect to, or block all external outbound connections entirely.
 
 These features help apps securely integrate with external APIs, databases, or third-party services by ensuring communication only with trusted destinations.
 
@@ -49,12 +49,12 @@ Once networking is enabled, monday code communicates with external services usin
 Enabling monday code networking also enables you to configure a network allowlist. The allowlist specifies IP addresses, IP ranges (CIDR), and domains (FQDN, no wildcards) where outgoing communication is approved. Connections on the list are allowed, while connections not on the list are blocked.
 
 * **When the allowlist is off:** If monday code networking is enabled and **Activate allowlist** is turned off, outbound traffic remains open to all destinations and still routes through the regional static IPs.
-* **When the allowlist is on with no destinations:** All outbound communication is blocked.
+* **When the allowlist is on with no destinations:** All external outbound communication is blocked. Communication with monday.com and monday code resources  remains available automatically.
 * **Maximum destinations:** You can configure up to **11 destinations** (IP addresses, CIDR ranges, or FQDNs; wildcards are not supported).
 * **Supported protocols and ports (including non-HTTP TCP):** All protocols and ports are allowed to allowlisted destinations, including outbound non-HTTP TCP connections such as PostgreSQL (`5432`), MySQL (`3306`), and SQL Server (`1433`).
 
 <div style={{ backgroundColor: "#f1f9f5", borderLeft: "4px solid #08844c", padding: "16px 20px", margin: "24px 0", fontSize: "16px", color: "#08844c" }}>
-  💡 monday.com resources are within the same network and will always be available.
+  💡 monday.com APIs and monday code resources are within the same network and are always available—even when the allowlist is active with no destinations. You do not need to add them to your allowlist.
 </div>
 
 ### Inbound requests
