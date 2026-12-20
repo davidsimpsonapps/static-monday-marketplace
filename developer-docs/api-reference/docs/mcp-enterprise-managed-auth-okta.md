@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-12-17T01:11:10.000Z
+updatedAt: 2026-12-20T08:24:47.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -66,10 +66,10 @@ Repeat this step for each AI client.
 
 An admin of the AI client turns on EMA for the monday.com connector (`https://mcp.monday.com/mcp`). Follow the client's own guide:
 
-| AI client                          | Guide                                                                                                                                              | monday.com notes                                                                                                   |
-| :--------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------- |
-| Claude (Team and Enterprise plans) | [Auto-connect your organization's apps to Claude](https://support.claude.com/en/articles/15537633-auto-connect-your-organization-s-apps-to-claude) | Set up **Auto-connect** on the monday.com connector. On the **Scopes** step, select all monday.com scopes or none. |
-| ChatGPT                            | In ChatGPT, **Workspace settings** > **Plugins** > **monday.com** > **Managed authorization**                                                      | Under **Choose identity source**, select **Okta**, then run the test.                                              |
+| AI client                          | Guide                                                                                                                                                                                                | monday.com notes                                                                                                   |
+| :--------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------- |
+| Claude (Team and Enterprise plans) | [Auto-connect your organization's apps to Claude](https://support.claude.com/en/articles/15537633-auto-connect-your-organization-s-apps-to-claude)                                                   | Set up **Auto-connect** on the monday.com connector. On the **Scopes** step, select all monday.com scopes or none. |
+| ChatGPT                            | [Setting up Managed Authorization with Okta in ChatGPT](https://help.openai.com/en/articles/20001752). In ChatGPT, **Workspace settings** > **Plugins** > **monday.com** > **Managed authorization** | Under **Choose identity source**, select **Okta**, then run the test.                                              |
 
 Members covered by your Okta assignments can then use monday.com in the AI client after they sign in with SSO. They don't need to connect it themselves.
 

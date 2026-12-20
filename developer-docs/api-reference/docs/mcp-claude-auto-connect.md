@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-12-16T13:50:12.000Z
+updatedAt: 2026-12-20T08:24:47.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -165,5 +165,6 @@ If you contact support, include the member's email, the error message, and the t
 
 * [Enterprise managed auth](https://developer.monday.com/api-reference/docs/mcp-enterprise-managed-auth)
 * [Auto-connect your organization's apps to Claude (Claude Help Center)](https://support.claude.com/en/articles/15537633-auto-connect-your-organization-s-apps-to-claude)
+* [Set up ChatGPT managed authorization](https://developer.monday.com/api-reference/docs/mcp-chatgpt-managed-authorization)
 * [Integrate with the monday MCP server](https://developer.monday.com/api-reference/docs/integrate-with-monday-mcp)
 * [MCP security overview](https://developer.monday.com/api-reference/docs/monday-mcp-security-overview)
