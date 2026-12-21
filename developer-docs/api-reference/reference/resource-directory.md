@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-09-06T08:36:41.000Z
+updatedAt: 2026-12-01T14:02:43.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -21,6 +21,7 @@ The monday.com [Resource Directory](https://support.monday.com/hc/en-us/articles
 
 ## Get directory resources
 
+* **Required scope: `resource_management:read`**
 * 🚧 Only available for **Enterprise plans**
 * Returns an array containing metadata about an account's resources
 * Can only be queried directly at the root; can't be nested within another query
@@ -96,6 +97,7 @@ query {
 
 # Mutations
 
+* **Required scope: `resource_management:write`**
 * 🚧 Only available for **Enterprise plans**
 
 ## Update directory resources attributes

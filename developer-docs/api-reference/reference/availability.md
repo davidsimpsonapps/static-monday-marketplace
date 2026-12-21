@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-09-14T07:25:29.000Z
+updatedAt: 2026-12-01T14:02:28.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -24,7 +24,7 @@ Input types, result types, and enums used below are documented in [Availability 
 
 # Permissions
 
-These are account-level permissions (not OAuth scopes). Personal API tokens follow the caller's monday.com permissions. App tokens also require the matching account permission on the acting user.
+These are account-level permissions, separate from OAuth scopes. Personal API tokens follow the caller's monday.com permissions. App tokens also require the matching account permission on the acting user.
 
 | Permission                     | Required for                                                                                                                                 |
 | :----------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -38,12 +38,12 @@ Without `edit_schedules`, `user_pto` returns only the caller's own entries regar
 # Queries
 
 * 🚧 Only available for **Pro and Enterprise** plans
-* **Required scope:** none — this API uses [account-level permissions](#permissions), not OAuth scopes
+* **Required scope: `resource_management:read`**
 * **Account-level permission:** `view_schedules`
 
 ## Get work schedules
 
-* **Required scope:** none
+* **Required scope: `resource_management:read`**
 * **Account-level permission:** `view_schedules`
 * Returns [`WorkSchedulePage`](https://developer.monday.com/api-reference/reference/availability-other-types#workschedulepage)
 * Can be queried directly at the root; can't be nested within another query
@@ -94,7 +94,7 @@ const response = await mondayApiClient.request(query);
 
 ## Get time off schedules
 
-* **Required scope:** none
+* **Required scope: `resource_management:read`**
 * **Account-level permission:** `view_schedules`
 * Returns [`TimesOffPage`](https://developer.monday.com/api-reference/reference/availability-other-types#timesoffpage)
 * Can be queried directly at the root; can't be nested within another query
@@ -140,7 +140,7 @@ All entries for a schedule are returned inline. There is no separate pagination 
 
 ## Get resource availability
 
-* **Required scope:** none
+* **Required scope: `resource_management:read`**
 * **Account-level permission:** `view_schedules`
 * Returns [`ResourcesAvailability`](https://developer.monday.com/api-reference/reference/availability-other-types#resourcesavailability)
 * Can be queried directly at the root; can't be nested within another query
@@ -213,7 +213,7 @@ This query is not paginated. At least one of `user_ids` or `team_ids` is require
 
 ## Get account availability defaults
 
-* **Required scope:** none
+* **Required scope: `resource_management:read`**
 * **Account-level permission:** `view_schedules`
 * Returns [`AccountAvailabilityDefaults`](https://developer.monday.com/api-reference/reference/availability-other-types#accountavailabilitydefaults)
 * Can be queried directly at the root; can't be nested within another query
@@ -258,7 +258,7 @@ This query always returns a result. Default schedules are created automatically 
 
 ## Get user PTO
 
-* **Required scope:** none
+* **Required scope: `resource_management:read`**
 * **Account-level permission:** `view_schedules`
 * Returns [`[UserPto!]`](https://developer.monday.com/api-reference/reference/availability-other-types#userpto)
 * Can be queried directly at the root; can't be nested within another query
@@ -296,7 +296,7 @@ A user with no PTO entries still appears in the response with an empty `entries`
 # Mutations
 
 * 🚧 Only available for **Pro and Enterprise** plans
-* **Required scope:** none — this API uses [account-level permissions](#permissions), not OAuth scopes
+* **Required scope: `resource_management:write`**
 * Failed items in a batch do not abort the rest of the batch. Check `success` on each result.
 
 Date arguments use `YYYY-MM-DD`. Time arguments use `HH:MM` (24-hour). Time off and PTO dates must fall within **1 year in the past** and **20 years in the future**. Names are 1–255 characters.
