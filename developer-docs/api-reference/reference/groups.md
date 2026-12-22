@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-09-06T08:36:01.000Z
+updatedAt: 2026-12-21T19:30:49.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -50,11 +50,11 @@ query {
 
 # Mutations
 
-**Required scope:`boards:write`**
-
 ## Create group
 
 Creates a new empty group. Returns [`Group`](https://developer.monday.com/api-reference/docs/groups#fields).
+
+* **Required scope: `boards:update` or `boards:write`**
 
 ```graphql GraphQL
 mutation {
@@ -64,7 +64,7 @@ mutation {
     relative_to: "test_group", 
     group_color: "#ff642e", 
     position_relative_method: before_at
-	) {
+  ) {
     id
   }
 }
@@ -215,6 +215,8 @@ mutation {
 
 Updates a group. Returns [`Group`](https://developer.monday.com/api-reference/docs/groups#fields).
 
+* **Required scope: `boards:update` or `boards:write`**
+
 ```graphql GraphQL
 mutation {
   update_group(
@@ -222,7 +224,7 @@ mutation {
     group_id: "test group id", 
     group_attribute: relative_position_before, 
     new_value: "test_group"
-	) { 
+  ) { 
     id
   } 
 }
@@ -336,6 +338,8 @@ mutation {
 
 Duplicates a group and all of its items. Returns [`Group`](https://developer.monday.com/api-reference/docs/groups#fields).
 
+* **Required scope: `boards:update` or `boards:write`**
+
 <Callout icon="🚧" theme="warn">
   This mutation has an additional rate limit of **40** mutations per minute.
 </Callout>
@@ -346,7 +350,7 @@ mutation {
     board_id: 1234567890, 
     group_id: "test group id", 
     add_to_top: true
-	) {
+  ) {
     id
   }
 }
@@ -365,12 +369,14 @@ mutation {
 
 Moves an item between groups on the same board. Returns [`Group`](https://developer.monday.com/api-reference/docs/groups#fields).
 
+* **Required scope: `boards:write` or `items:update`**
+
 ```graphql GraphQL
 mutation {
   move_item_to_group(
     item_id: 1234567890, 
     group_id: "test group id"
-	) {
+  ) {
     id
   }
 }
@@ -387,12 +393,14 @@ mutation {
 
 Archives a group and all of its items. Returns [`Group`](https://developer.monday.com/api-reference/docs/groups#fields).
 
+* **Required scope: `boards:delete` or `boards:write`**
+
 ```graphql GraphQL
 mutation {
   archive_group(
     board_id: 1234567890, 
     group_id: "test group id"
-	) {
+  ) {
     id
     archived
   }
@@ -411,6 +419,8 @@ You can use the following arguments to specify which group to archive.
 ## Delete group
 
 Deletes a group and all of its items. Returns [`Group`](https://developer.monday.com/api-reference/docs/groups#fields).
+
+* **Required scope: `boards:delete` or `boards:write`**
 
 ```graphql GraphQL
 mutation {

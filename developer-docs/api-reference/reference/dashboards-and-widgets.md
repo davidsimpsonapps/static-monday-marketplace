@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-11-27T13:23:42.000Z
+updatedAt: 2026-12-21T16:57:20.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -407,6 +407,8 @@ mutation {
 ## Update overview hierarchy
 
 Updates a dashboard's position or location. Returns [`UpdateOverviewHierarchy`](https://developer.monday.com/api-reference/reference/dashboards-and-widgets-other-types#updateoverviewhierarchy).
+
+* **Required scope: `workspaces:update` or `workspaces:write`**
 
 ```graphql GraphQL
 mutation {

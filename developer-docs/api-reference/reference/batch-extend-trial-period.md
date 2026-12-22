@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-09-06T08:37:17.000Z
+updatedAt: 2026-12-21T16:56:10.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -12,6 +12,8 @@ Trial periods allow users to explore your app and experience all its features co
 # Mutations
 
 ## Batch extend trial period
+
+* **Required scope: `apps:write`**
 
 Enables apps monetized by monday to extend trials for up to five accounts. Returns [`BatchExtendTrialPeriod`](https://developer.monday.com/api-reference/reference/batch-extend-trial-period-other-types#batchextendtrialperiod).
 

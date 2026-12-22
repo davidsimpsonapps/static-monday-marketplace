@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-11-03T12:19:28.000Z
+updatedAt: 2026-12-21T16:55:53.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -72,11 +72,11 @@ query {
 
 # Mutations
 
-* **Required scope:`updates:write`**
-
 ## Create update
 
 Creates and adds a new update to an item. Returns [`Update`](https://developer.monday.com/api-reference/docs/updates#fields).
+
+* **Required scope: `updates:create` or `updates:write`**
 
 ```graphql GraphQL
 mutation {
@@ -109,6 +109,8 @@ mutation {
 
 Likes an update. Returns [`Update`](https://developer.monday.com/api-reference/docs/updates#fields).
 
+* **Required scope: `updates:update` or `updates:write`**
+
 ```graphql GraphQL
 mutation {
   like_update(update_id: 1234567890) {
@@ -126,6 +128,8 @@ mutation {
 ## Unlike update
 
 Unlikes an update. Returns [`Update`](https://developer.monday.com/api-reference/docs/updates#fields).
+
+* **Required scope: `updates:update` or `updates:write`**
 
 ```graphql GraphQL
 mutation {
@@ -145,6 +149,8 @@ mutation {
 ## Edit update
 
 Edits an update. Returns [`Update`](https://developer.monday.com/api-reference/docs/updates#fields).
+
+* **Required scope: `updates:update` or `updates:write`**
 
 ```graphql GraphQL
 mutation {
@@ -169,6 +175,8 @@ mutation {
 
 Pins an update to the top of an item. Returns [`Update`](https://developer.monday.com/api-reference/docs/updates#fields).
 
+* **Required scope: `updates:update` or `updates:write`**
+
 ```graphql GraphQL
 mutation {
   pin_to_top(
@@ -191,6 +199,8 @@ mutation {
 ## Unpin from top
 
 Unpins an update from the top of an item. Returns [`Update`](https://developer.monday.com/api-reference/docs/updates#fields).
+
+* **Required scope: `updates:update` or `updates:write`**
 
 ```graphql GraphQL
 mutation {
@@ -215,6 +225,8 @@ mutation {
 
 Clears all updates on a specific item, including replies and likes. Returns [`Update`](https://developer.monday.com/api-reference/docs/updates#fields).
 
+* **Required scope: `boards:write` or `updates:delete`**
+
 ```graphql GraphQL
 mutation {
   clear_item_updates(item_id: 1234567890) {
@@ -232,6 +244,8 @@ mutation {
 ## Delete update
 
 Deletes an item's updates. Returns [`Update`](https://developer.monday.com/api-reference/docs/updates#fields).
+
+* **Required scope: `updates:delete` or `updates:write`**
 
 ```graphql GraphQL
 mutation {

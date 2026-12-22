@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-10-30T13:39:18.000Z
+updatedAt: 2026-12-08T07:08:11.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -31,9 +31,10 @@ The object returned by the `search` query. Each field is a separate entity searc
 
 Contains the results of an item search.
 
-| Field   | Type                                        | Description                  |
-| :------ | :------------------------------------------ | :--------------------------- |
-| results | [`[SearchItemResult!]!`](#searchitemresult) | List of item search results. |
+| Field        | Type                                        | Description                                                                                                                                                                                                                                                                                            |
+| :----------- | :------------------------------------------ | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| results      | [`[SearchItemResult!]!`](#searchitemresult) | List of item search results.                                                                                                                                                                                                                                                                           |
+| next\_cursor | `String`                                    | Cursor for the next page. `null` when there are no more results. A page may hold fewer results than `limit` while `next_cursor` is not `null`, so de-duplicate results by `id`. Pass it back unchanged as the `cursor` argument of `search.items`. **Only available in versions `2027-04` and later.** |
 
 ***
 

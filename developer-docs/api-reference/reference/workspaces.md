@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-09-06T08:37:05.000Z
+updatedAt: 2026-12-21T19:30:19.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -508,6 +508,8 @@ If you query the workspaces on your account, the main workspace will appear in t
 
 ## Create workspace
 
+* **Required scope: `workspaces:create` or `workspaces:write`**
+
 Creates a new workspace. Returns [`Workspace`](https://developer.monday.com/api-reference/docs/workspaces#fields).
 
 ```graphql GraphQL
@@ -517,7 +519,7 @@ mutation {
     kind: open
     description: "This is a cool description"
     account_product_id: 505616
-	) {
+  ) {
     id
     description
   }
@@ -535,6 +537,8 @@ mutation {
 
 ## Update workspace
 
+* **Required scope: `workspaces:update` or `workspaces:write`**
+
 Updates a workspace. Returns [`Workspace`](https://developer.monday.com/api-reference/docs/workspaces#fields).
 
 ```graphql GraphQL
@@ -546,7 +550,7 @@ mutation {
       name:"Marketing team"
       description: "This workspace is for the marketing team." 
     }
-	) {
+  ) {
     id
   }
 }
@@ -572,7 +576,7 @@ mutation {
       87654321
       56789012
     ]
-	) {
+  ) {
     id
   }
 }
@@ -673,7 +677,7 @@ mutation {
       56789012
     ]
     kind: subscriber
-	) {
+  ) {
     id
   }
 }
@@ -762,6 +766,8 @@ mutation {
 
 ## Delete workspace
 
+* **Required scope: `workspaces:delete` or `workspaces:write`**
+
 Deletes a workspace. Returns [`Workspace`](https://developer.monday.com/api-reference/docs/workspaces#fields).
 
 ```graphql GraphQL
@@ -791,7 +797,7 @@ mutation {
       87654321
       56789012
     ]
-	) {
+  ) {
     id
   }
 }
@@ -817,7 +823,7 @@ mutation {
       87654321
       56789012
     ]
-	) {
+  ) {
     id
   }
 }

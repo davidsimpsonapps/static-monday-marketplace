@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-12-09T14:58:42.000Z
+updatedAt: 2026-12-17T15:07:16.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -55,17 +55,17 @@ const response = await mondayApiClient.request(query, variables);
 
 ### Arguments
 
-| Argument     | Type              | Description                                                                                                                                  |
-| :----------- | :---------------- | :------------------------------------------------------------------------------------------------------------------------------------------- |
-| column\_ids  | `[String]`        | The specific columns to return events for.                                                                                                   |
-| event\_types | `[String!]`       | The specific event types to return events for, such as `create_pulse` or `delete_pulse`. **Only available in versions `2027-01` and later.** |
-| from         | `ISO8601DateTime` | From timestamp (ISO8601).                                                                                                                    |
-| group\_ids   | `[String]`        | The specific groups to return events for.                                                                                                    |
-| item\_ids    | `[ID!]`           | The specific items to return events for.                                                                                                     |
-| limit        | `Int`             | The number of activity log events to return. The default is 25.                                                                              |
-| page         | `Int`             | The page number to return. Starts at 1.                                                                                                      |
-| to           | `ISO8601DateTime` | To timestamp (ISO8601).                                                                                                                      |
-| user\_ids    | `[ID!]`           | The specific users to return events for.                                                                                                     |
+| Argument     | Type              | Description                                                                                                                                                                                                     |
+| :----------- | :---------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| column\_ids  | `[String]`        | The specific columns to return events for.                                                                                                                                                                      |
+| event\_types | `[String!]`       | The specific event types to return events for, such as `create_pulse` or `delete_pulse`. See [Event types](#event-types) below for the full list of values. **Only available in versions `2027-01` and later.** |
+| from         | `ISO8601DateTime` | From timestamp (ISO8601).                                                                                                                                                                                       |
+| group\_ids   | `[String]`        | The specific groups to return events for.                                                                                                                                                                       |
+| item\_ids    | `[ID!]`           | The specific items to return events for.                                                                                                                                                                        |
+| limit        | `Int`             | The number of activity log events to return. The default is 25.                                                                                                                                                 |
+| page         | `Int`             | The page number to return. Starts at 1.                                                                                                                                                                         |
+| to           | `ISO8601DateTime` | To timestamp (ISO8601).                                                                                                                                                                                         |
+| user\_ids    | `[ID!]`           | The specific users to return events for.                                                                                                                                                                        |
 
 ### Fields
 
@@ -160,7 +160,7 @@ const response = await mondayApiClient.request(query, variables);
       </td>
 
       <td>
-
+        See [Event types](#event-types) below for the full list of values.
       </td>
     </tr>
 
@@ -215,6 +215,546 @@ const response = await mondayApiClient.request(query, variables);
 
       <td>
 
+      </td>
+    </tr>
+  </tbody>
+</Table>
+
+# Event types
+
+Every activity log entry has an `event` field that tells you which action took place. The table below lists the event types that can appear in a board's activity log, with a short description of what each one means. New event types may be added over time.
+
+<Table align={["left","left"]}>
+  <thead>
+    <tr>
+      <th>
+        Event
+      </th>
+
+      <th>
+        Description
+      </th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>
+        `add_owner`
+      </td>
+
+      <td>
+        A user was made an owner of an item or board.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `archive_group`
+      </td>
+
+      <td>
+        A group on a board was archived.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `archive_group_pulse`
+      </td>
+
+      <td>
+        An item was archived because its group was archived.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `archive_pulse`
+      </td>
+
+      <td>
+        An item was archived.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `batch_change_pulses_column_value`
+      </td>
+
+      <td>
+        The value of one column was changed on several items at once.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `batch_delete_pulses`
+      </td>
+
+      <td>
+        Several items were deleted or archived in a single action.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `board_archived`
+      </td>
+
+      <td>
+        A board was archived.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `board_button_click`
+      </td>
+
+      <td>
+        A built-in button on a board, such as the button that starts or completes a sprint, was clicked.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `board_deleted`
+      </td>
+
+      <td>
+        A board was deleted and moved to the trash.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `board_disconnect`
+      </td>
+
+      <td>
+        A board was disconnected from another board through a board relation column.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `board_restored`
+      </td>
+
+      <td>
+        A board was restored after being archived or deleted.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `board_state_changed`
+      </td>
+
+      <td>
+        A board’s state was changed, for example from active to archived or deleted.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `board_view_added`
+      </td>
+
+      <td>
+        A view was added to a board.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `board_view_changed`
+      </td>
+
+      <td>
+        A board view’s name or settings were changed.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `board_view_deleted`
+      </td>
+
+      <td>
+        A board view was deleted.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `board_view_disabled`
+      </td>
+
+      <td>
+        Public sharing of a board view was turned off.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `board_view_duplicated`
+      </td>
+
+      <td>
+        A board view was duplicated.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `board_view_enabled`
+      </td>
+
+      <td>
+        Public sharing of a board view was turned on.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `board_view_locked`
+      </td>
+
+      <td>
+        A board view was locked.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `board_view_regenerate_token`
+      </td>
+
+      <td>
+        The public link of a form or shared board view was regenerated.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `board_view_unlocked`
+      </td>
+
+      <td>
+        A board view was unlocked.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `board_workspace_id_changed`
+      </td>
+
+      <td>
+        A board’s workspace was set or changed.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `change_column_settings`
+      </td>
+
+      <td>
+        A column’s settings were changed on a board.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `create_column`
+      </td>
+
+      <td>
+        A column was added to a board.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `create_group`
+      </td>
+
+      <td>
+        A group was added to a board.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `create_pulse`
+      </td>
+
+      <td>
+        An item or subitem was created on a board.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `data_validation`
+      </td>
+
+      <td>
+        The data validation rules of a board column, such as required fields, were changed.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `delete_column`
+      </td>
+
+      <td>
+        A column was deleted from a board.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `delete_group`
+      </td>
+
+      <td>
+        A group was deleted from a board.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `delete_group_pulse`
+      </td>
+
+      <td>
+        An item was deleted because its group was deleted.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `delete_pulse`
+      </td>
+
+      <td>
+        An item was deleted.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `move_pulse_from_board`
+      </td>
+
+      <td>
+        An item was moved out of a board to another board.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `move_pulse_from_group`
+      </td>
+
+      <td>
+        An item was moved from one group to another.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `move_pulse_into_board`
+      </td>
+
+      <td>
+        An item was moved into a board from another board.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `move_subitem`
+      </td>
+
+      <td>
+        A subitem was moved to a different parent item.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `remove_owner`
+      </td>
+
+      <td>
+        A user was changed from owner to subscriber of an item or board.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `restore_column`
+      </td>
+
+      <td>
+        A deleted column was restored on a board.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `restore_group`
+      </td>
+
+      <td>
+        An archived or deleted group was restored on a board.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `restore_pulse`
+      </td>
+
+      <td>
+        An item was restored after being deleted or archived.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `set_entity_board_role`
+      </td>
+
+      <td>
+        The board role of a user or team was changed.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `subscribe`
+      </td>
+
+      <td>
+        A user was subscribed to an item or board.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `unsubscribe`
+      </td>
+
+      <td>
+        A user was unsubscribed from an item or board.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `update_board_granular_permissions`
+      </td>
+
+      <td>
+        A specific permission of a board role was turned on or off.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `update_board_name`
+      </td>
+
+      <td>
+        A board’s name was set or changed.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `update_board_nickname`
+      </td>
+
+      <td>
+        A board’s item terminology, the word used for its items, was changed.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `update_board_permissions`
+      </td>
+
+      <td>
+        A board’s default editing permissions were changed.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `update_board_view_permissions`
+      </td>
+
+      <td>
+        A board’s restriction on who can view its items was turned on or off.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `update_column_name`
+      </td>
+
+      <td>
+        A column on a board was renamed.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `update_column_value`
+      </td>
+
+      <td>
+        The value of a column on an item was changed.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `update_group_color`
+      </td>
+
+      <td>
+        A group’s color was changed.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `update_group_name`
+      </td>
+
+      <td>
+        A group on a board was renamed.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `update_name`
+      </td>
+
+      <td>
+        An item was renamed.
       </td>
     </tr>
   </tbody>

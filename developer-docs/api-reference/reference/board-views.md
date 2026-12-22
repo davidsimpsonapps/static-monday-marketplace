@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-12-09T07:14:56.000Z
+updatedAt: 2026-12-21T16:57:20.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -338,6 +338,8 @@ const response = await mondayApiClient.request(query, variables);
 
 Creates a new board view. Returns [`BoardView`](https://developer.monday.com/api-reference/reference/board-views#fields).
 
+* **Required scope: `boards:update` or `boards:write`**
+
 ```graphql GraphQL
 mutation {
   create_view(
@@ -635,6 +637,8 @@ mutation {
 
 Creates a new table board view. Returns [`BoardView`](https://developer.monday.com/api-reference/reference/board-views#fields).
 
+* **Required scope: `boards:update` or `boards:write`**
+
 ```graphql GraphQL
 mutation {
   create_view_table(
@@ -680,6 +684,8 @@ mutation {
 ## Update view
 
 Updates a board view. Returns [`BoardView`](https://developer.monday.com/api-reference/reference/board-views#fields).
+
+* **Required scope: `boards:update` or `boards:write`**
 
 ```graphql GraphQL
 mutation {
@@ -1002,6 +1008,8 @@ mutation {
 
 Updates a table board view. Returns [`BoardView`](https://developer.monday.com/api-reference/reference/board-views#fields).
 
+* **Required scope: `boards:update` or `boards:write`**
+
 ```graphql GraphQL
 mutation {
   update_view_table(
@@ -1044,6 +1052,8 @@ mutation {
 
 Deletes a board view. Returns [`BoardView`](https://developer.monday.com/api-reference/reference/board-views#fields).
 
+* **Required scope: `boards:update` or `boards:write`**
+
 ```graphql GraphQL
 mutation {
   delete_view(
@@ -1077,6 +1087,8 @@ mutation {
 ## Duplicate view
 
 Duplicates an existing board view. Returns [`BoardView`](https://developer.monday.com/api-reference/reference/board-views#fields).
+
+* **Required scope: `boards:update` or `boards:write`**
 
 <Callout icon="🚧" theme="warn">
   **Only available in API versions `2026-10` and later**
@@ -1114,6 +1126,8 @@ const response = await mondayApiClient.request(query, variables);
 ## Restore view
 
 Restores a previously deleted board view. Returns [`BoardView`](https://developer.monday.com/api-reference/reference/board-views#fields).
+
+* **Required scope: `boards:update` or `boards:write`**
 
 <Callout icon="🚧" theme="warn">
   **Only available in API versions `2026-10` and later**

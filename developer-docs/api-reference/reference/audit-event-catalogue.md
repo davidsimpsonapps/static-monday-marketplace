@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-09-06T08:34:23.000Z
+updatedAt: 2026-12-08T11:36:29.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -15,6 +15,7 @@ The [audit logs](https://support.monday.com/hc/en-us/articles/360001259429-The-A
 
 ## Get audit event catalogue
 
+* **Required scope: `audit:api`**
 * 🚧 Only available for **Enterprise plans**
 * Returns an object containing a list of supported audit log events. Used to filter results when querying [`audit_logs`](https://developer.monday.com/api-reference/reference/audit-logs).
 * Can only be queried directly at the root; can't be nested within another query

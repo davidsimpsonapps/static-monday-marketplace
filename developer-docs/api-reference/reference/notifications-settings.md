@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-09-06T08:36:14.000Z
+updatedAt: 2026-12-08T11:03:15.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -15,6 +15,7 @@ monday.com notifications play a key role in alerting users to important account 
 
 ## Get notifications settings
 
+* **Required scope: `notifications:read`**
 * Returns metadata about a user's notification settings
 * Can only be queried at the root; can't be nested within another query
 

@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-09-06T08:36:53.000Z
+updatedAt: 2026-12-21T19:30:49.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -106,11 +106,11 @@ mutation {
 
 ### Arguments
 
-| Argument  | Type                  | Description                                                                                                                                                                                                                                          | Enum Values          |
-| :-------- | :-------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------- |
-| board\_id | `ID!`                 | The board's unique identifier.                                                                                                                                                                                                                       |                      |
-| kind      | `BoardSubscriberKind` | The team's role. If the argument is not used, the team will be added as a *subscriber*.                                                                                                                                                              | `owner` `subscriber` |
-| team\_ids | `[ID!]!`              | The unique identifiers of the teams to add to the board. You can pass `-1` to subscribe everyone in an account to the board (see more [here](https://developer.monday.com/api-reference/changelog/bug-fix-subscribe-everyone-on-a-team-to-a-board)). |                      |
+| Argument  | Type                  | Description                                                                                                                                                                                                                                                   | Enum Values          |
+| :-------- | :-------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :------------------- |
+| board\_id | `ID!`                 | The board's unique identifier.                                                                                                                                                                                                                                |                      |
+| kind      | `BoardSubscriberKind` | The team's role. If the argument is not used, the team will be added as a *subscriber*.                                                                                                                                                                       | `owner` `subscriber` |
+| team\_ids | `[ID!]!`              | The unique identifiers of the teams to add to the board. You can pass `-1` to subscribe everyone in an account to the board (see [the changelog post](https://developer.monday.com/api-reference/changelog/bug-fix-subscribe-everyone-on-a-team-to-a-board)). |                      |
 
 ## Add users to team
 
@@ -127,7 +127,7 @@ mutation {
       654321
       012345
     ]
-	) {
+  ) {
     successful_users {
       name
       email 
@@ -181,6 +181,8 @@ mutation {
 
 Assigns owners to a team. Returns [`AssignTeamOwnersResut`](https://developer.monday.com/api-reference/reference/other-types#assign-team-owners-result).
 
+* **Required scope: `teams:write`**
+
 ```graphql GraphQL
 mutation {
   assign_team_owners(
@@ -211,6 +213,8 @@ mutation {
 ## Remove team owners
 
 Removes owners from a team. Returns [`RemoveTeamOwnersResult`](https://developer.monday.com/api-reference/reference/other-types#remove-team-owners-result).
+
+* **Required scope: `teams:write`**
 
 ```graphql GraphQL
 mutation {

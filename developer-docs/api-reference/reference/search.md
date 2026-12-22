@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-11-04T11:55:41.000Z
+updatedAt: 2026-12-08T07:08:11.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -133,6 +133,52 @@ query {
 }
 ```
 
+### Paging through item results
+
+In versions `2027-04` and later, `search.items` returns a `next_cursor`. Send the same query again with `cursor` set to that value to get the next page. When `next_cursor` is `null`, there are no more results.
+
+```graphql GraphQL
+query ($query: String!, $cursor: String) {
+  search {
+    items(query: $query, limit: 20, cursor: $cursor) {
+      results {
+        id
+      }
+      next_cursor
+    }
+  }
+}
+```
+
+Variables for page 1 (omit `cursor` or set it to `null`):
+
+```json
+{ "query": "launch plan" }
+```
+
+Variables for page 2 (use the `next_cursor` from the previous response):
+
+```json
+{ "query": "launch plan", "cursor": "<next_cursor from page 1>" }
+```
+
+A response with more pages has a non-null `next_cursor`:
+
+```json
+{
+  "data": {
+    "search": {
+      "items": {
+        "results": [{ "id": "1234567890" }],
+        "next_cursor": "<opaque cursor>"
+      }
+    }
+  }
+}
+```
+
+The last page returns `"next_cursor": null`.
+
 ### Arguments
 
 The `search` query itself takes no arguments. Arguments are passed to each entity field on the `SearchNamespace`.
@@ -204,6 +250,11 @@ Search for items. All provided filters must be satisfied (AND).
       <td>creator_ids</td>
       <td>`[ID!]`</td>
       <td>Optional. Filter items created by at least one of the given user IDs. **Only available in versions `2027-01` and later.**</td>
+    </tr>
+    <tr>
+      <td>cursor</td>
+      <td>`String`</td>
+      <td>Optional. Fetches the next page of results. Send exactly the same query with the same arguments, changing only `cursor` to the `next_cursor` value from the previous response. The cursor is opaque: pass it back unchanged. **Only available in versions `2027-04` and later.**</td>
     </tr>
   </tbody>
 </Table>
@@ -486,7 +537,7 @@ Search for items. All provided filters must be satisfied (AND).
 
 ### Fields
 
-Each entity field on `SearchNamespace` returns a result container object with a single `results` field:
+Each entity field on `SearchNamespace` returns a result container object with a `results` field. In versions `2027-04` and later, `search.items` also returns a `next_cursor` field ([`SearchItemResults`](https://developer.monday.com/api-reference/reference/search-other-types#searchitemresults)):
 
 | Field                   | Type                                                                                                                              | Description                                                                       |
 | :---------------------- | :-------------------------------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------------------- |
@@ -527,4 +578,4 @@ Authorization is applied automatically based on the authenticated user context. 
 | Maximum results per entity field | `20`  |
 | Default limit                    | `10`  |
 
-Results are returned ordered by relevance within each entity type. No cursor-based pagination is available — all results are returned up to the specified `limit`.
+Results are returned ordered by relevance within each entity type. Cursor-based pagination is available only for `search.items`, in versions `2027-04` and later: use the `cursor` argument and the `next_cursor` field to page through results. For other entity types, and for `search.items` in earlier versions, no cursor-based pagination is available — all results are returned up to the specified `limit`.

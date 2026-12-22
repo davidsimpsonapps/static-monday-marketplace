@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-11-11T07:34:08.000Z
+updatedAt: 2026-12-21T16:57:20.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -235,6 +235,8 @@ The `content` field will return different information based on the block type. Y
 
 Creates a new doc block. Returns [`DocumentBlock`](https://developer.monday.com/api-reference/docs/blocks#fields).
 
+* **Required scope: `docs:update` or `docs:write`**
+
 Alternatively, you can add a new document block using the [SDK](https://developer.monday.com/apps/docs/mondayexecute#add-document-block).
 
 ```graphql GraphQL
@@ -397,6 +399,8 @@ For text blocks and most other block types, all attributes are optional. You can
 </Callout>
 
 Creates up to 25 doc blocks in bulk. Returns [`[DocumentBlockV2!]`](https://developer.monday.com/api-reference/reference/doc-blocks-other-types#documentblockv2).
+
+* **Required scope: `docs:create` or `docs:write`**
 
 ```graphql GraphQL
 mutation {
@@ -643,6 +647,8 @@ mutation {
 
 Updates a doc block. Returns [`DocumentBlock`](https://developer.monday.com/api-reference/docs/blocks#fields).
 
+* **Required scope: `docs:update` or `docs:write`**
+
 Alternatively, you can update a document block using the [SDK](https://developer.monday.com/apps/docs/mondayexecute#update-document-block).
 
 ```graphql GraphQL
@@ -677,6 +683,8 @@ For text blocks and most other block types, all attributes are optional. You can
 
 Deletes a doc block. Returns [`DocumentBlock`](https://developer.monday.com/api-reference/docs/blocks#fields).
 
+* **Required scope: `docs:update` or `docs:write`**
+
 ```graphql GraphQL
 mutation { 
   delete_doc_block(block_id: "7f8c145-989f-48bb-b7f8-dc8f91690g42") {
@@ -694,6 +702,8 @@ mutation {
 ## Delete doc blocks
 
 Deletes multiple doc blocks in a single operation. Returns an array of [`DeletedDocBlock`](https://developer.monday.com/api-reference/reference/doc-blocks-other-types#deleteddocblock) objects, one for each block that was deleted. You can delete a maximum of 100 blocks per request.
+
+* **Required scope: `docs:update` or `docs:write`**
 
 ```graphql GraphQL
 mutation {

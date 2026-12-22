@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-12-10T08:39:10.000Z
+updatedAt: 2026-12-21T16:57:20.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -1007,6 +1007,8 @@ You can use the following [fields](https://graphql.org/learn/queries/#fields) to
 
 Creates a new board. Returns [`Board`](https://developer.monday.com/api-reference/docs/boards#fields).
 
+* **Required scope: `boards:create` or `boards:write`**
+
 The user who creates the board is automatically added as a board owner when creating a private or shareable board or if `board_owners_ids` is not provided.
 
 <Callout icon="🚧" theme="warn">
@@ -1953,6 +1955,8 @@ const response = await mondayApiClient.request(query, variables);
 
 Duplicates a board with all of its items and groups to a specific workspace or folder. Returns [`Board`](https://developer.monday.com/api-reference/docs/boards#fields).
 
+* **Required scope: `boards:create` or `boards:write`**
+
 An asynchronous duplication process may take some time to complete, so the query may initially return partial data.
 
 <Callout icon="🚧" theme="warn">
@@ -2121,6 +2125,8 @@ const response = await mondayApiClient.request(query, variables);
 
 Updates a board. Returns a JSON object that confirms whether the update was successful and returns the updated board metadata.
 
+* **Required scope: `boards:update` or `boards:write`**
+
 ```graphql GraphQL
 mutation {
   update_board(
@@ -2227,6 +2233,8 @@ const response = await mondayApiClient.request(query, variables);
 
 Updates a board's position, workspace, or product. Returns [`UpdateBoardHierarchyResult`](https://developer.monday.com/api-reference/reference/other-types#update-board-hierarchy-result).
 
+* **Required scope: `boards:update` or `boards:write`**
+
 ```graphql GraphQL
 mutation {
   update_board_hierarchy(
@@ -2258,6 +2266,8 @@ mutation {
 
 Archives a board. Returns [`Board`](https://developer.monday.com/api-reference/docs/boards#fields).
 
+* **Required scope: `boards:delete` or `boards:write`**
+
 ```graphql GraphQL
 mutation {
   archive_board(
@@ -2286,6 +2296,8 @@ const response = await mondayApiClient.request(query, variables);
 ## Delete board
 
 Deletes a board. Returns [`Board`](https://developer.monday.com/api-reference/docs/boards#fields).
+
+* **Required scope: `boards:delete` or `boards:write`**
 
 ```graphql GraphQL
 mutation {

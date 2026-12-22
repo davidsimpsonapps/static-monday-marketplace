@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-09-06T08:35:36.000Z
+updatedAt: 2026-12-21T16:57:20.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -144,6 +144,8 @@ const response = await mondayApiClient.request(query, variables);
 ## Create column
 
 Creates a column. Returns [`Column`](https://developer.monday.com/api-reference/docs/columns#fields).
+
+* **Required scope: `boards:update` or `boards:write`**
 
 ```graphql GraphQL
 mutation {
@@ -316,6 +318,8 @@ const response = await mondayApiClient.request(query, variables);
 
 Changes a column **with a JSON value**. Returns [`Column`](https://developer.monday.com/api-reference/docs/columns#fields).
 
+* **Required scope: `boards:write` or `items:update`**
+
 For multi-level boards, rollup column changes are blocked if the item has at least one subitem.
 
 ```graphql GraphQL
@@ -361,6 +365,8 @@ const response = await mondayApiClient.request(query, variables);
 
 Changes a column **with a string value**. Returns [`Column`](https://developer.monday.com/api-reference/docs/columns#fields).
 
+* **Required scope: `boards:write` or `items:update`**
+
 ```graphql GraphQL
 mutation {
   change_simple_column_value(
@@ -402,6 +408,8 @@ const response = await mondayApiClient.request(query, variables);
 ## Change multiple column values
 
 Changes multiple columns  **with a JSON value**. Returns [`Column`](https://developer.monday.com/api-reference/docs/columns#fields).
+
+* **Required scope: `boards:write` or `items:update`**
 
 Each column has a type, and different column types require different parameter sets to update their values. When sending data in the `column_values` argument, use a string and build it using this sample form: `{\"text\": \"New text\", \"status\": {\"label\": \"Done\"}}`
 
@@ -453,6 +461,8 @@ const response = await mondayApiClient.request(query, variables);
 
 Changes the title of an existing column. Returns [`Column`](https://developer.monday.com/api-reference/docs/columns#fields).
 
+* **Required scope: `boards:update` or `boards:write`**
+
 ```graphql GraphQL
 mutation {
   change_column_title(
@@ -488,6 +498,8 @@ const response = await mondayApiClient.request(query, variables);
 ## Update column
 
 Updates a column. Returns [`Column`](https://developer.monday.com/api-reference/docs/columns#fields).
+
+* **Required scope: `boards:update` or `boards:write`**
 
 The input is validated against the column type's schema before applying changes
 
@@ -667,6 +679,8 @@ mutation {
 
 Updates the title or description of an existing column. Returns [`Column`](https://developer.monday.com/api-reference/docs/columns#fields).
 
+* **Required scope: `boards:update` or `boards:write`**
+
 ```graphql GraphQL
 mutation {
   change_column_metadata(
@@ -706,6 +720,8 @@ const response = await mondayApiClient.request(query, variables);
 ## Delete column
 
 Deletes a single column from a board. Returns [`Column`](https://developer.monday.com/api-reference/docs/columns#fields).
+
+* **Required scope: `boards:delete` or `boards:write`**
 
 ```graphql GraphQL
 mutation {

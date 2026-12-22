@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-09-06T08:34:10.000Z
+updatedAt: 2026-12-21T18:36:19.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -15,6 +15,7 @@ Whenever a monday.com user installs an app, we send the installation information
 
 ## Get app installs
 
+* **Required scope: `apps:read`**
 * Only works for **app collaborators** using a **personal token**
 * Returns an object containing an app's installation details
 * Can only be queried directly at the root; can't be nested within another query
@@ -24,7 +25,7 @@ query {
   app_installs(
     app_id: 123456789
     account_id: 98766543210
-	) {
+  ) {
     app_id
     timestamp
     app_install_account {

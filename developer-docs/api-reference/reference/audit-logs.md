@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-09-06T08:34:35.000Z
+updatedAt: 2026-12-08T11:36:29.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -15,6 +15,7 @@ The [audit logs](https://support.monday.com/hc/en-us/articles/360001259429-The-A
 
 ## Get audit logs
 
+* **Required scope: `audit:api`**
 * 🚧 Only available for **Enterprise plans**
 * **Required permissions: `manage_account_security`**
 * Returns an object containing metadata about audit logs

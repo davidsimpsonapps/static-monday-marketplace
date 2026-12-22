@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-09-06T08:31:48.000Z
+updatedAt: 2026-12-21T19:30:49.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -405,7 +405,7 @@ query {
 
 # Mutations
 
-**Required scope:`boards:write`**
+* **Required scope: `boards:write` or `items:create`**
 
 ## Create subitem
 
@@ -413,7 +413,7 @@ Creates a new subitem via the API. Returns [`Item`](https://developer.monday.com
 
 The data of each subitem is stored in the subitem board columns (same as items), each of which holds a particular piece of information. Each column has a specific type, and different column types expect a different set of parameters to update their values. When sending data to a particular column, use a JSON-formatted string. If you're using JavaScript, you can use `JSON.stringify()` to convert a JSON object into a string.
 
-You can also use simple values in this mutation or combine them with regular values. Read more about sending data for each column in our [column types reference](https://developer.monday.com/api-reference/docs/guide-to-changing-column-data).
+You can also use simple values in this mutation or combine them with regular values. Read more about sending data for each column in our [column types reference](https://developer.monday.com/api-reference/reference/column-types-reference).
 
 ```graphql GraphQL
 mutation {
@@ -421,7 +421,7 @@ mutation {
     parent_item_id: 1234567890, 
     item_name: "New subitem", 
     column_values: "{\"date0\":\"2023-05-25\"}"
-	) {
+  ) {
     id
     board {
       id

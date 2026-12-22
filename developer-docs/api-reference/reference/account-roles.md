@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-09-06T08:34:10.000Z
+updatedAt: 2026-12-21T16:57:20.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -15,7 +15,7 @@ When a user joins a monday.com account, they are assigned a [role](https://suppo
 
 ## Get account roles
 
-* **Required scope:`account:read`**
+* **Required scope: `users:read`**
 * Returns an object containing metadata about all user roles in an account (both default and custom)
 * Can only be queried directly at the root; can't be nested within another query
 

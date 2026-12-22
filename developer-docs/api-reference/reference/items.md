@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-11-06T10:08:02.000Z
+updatedAt: 2026-12-21T16:55:53.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -434,11 +434,11 @@ query {
 
 # Mutations
 
-**Required scope: `boards:write`**
-
 ## Create item
 
 Creates a new item. Returns [`Item`](https://developer.monday.com/api-reference/docs/items#fields).
+
+* **Required scope: `boards:write` or `items:create`**
 
 Item data is stored in columns that hold particular information based on the column type. Each type expects a different set of parameters to update its values. When sending data to a particular column, use a JSON-formatted string. If you're using JavaScript, you can use `JSON.stringify()` to convert a JSON object into a string.
 
@@ -617,6 +617,8 @@ mutation {
 
 Duplicates an item (or subitem) and its nested subitems. Returns [`Item`](https://developer.monday.com/api-reference/docs/items#fields).
 
+* **Required scope: `boards:write` or `items:create`**
+
 **Note:** Updates shouldn't be requested in the response as they're duplicated asynchronously.
 
 ```graphql GraphQL
@@ -663,6 +665,8 @@ mutation {
 ## Change an item's position
 
 Changes an item's position on the **same board**. Returns [`Item`](https://developer.monday.com/api-reference/docs/items#fields).
+
+* **Required scope: `boards:write` or `items:update`**
 
 ```graphql GraphQL
 mutation { 
@@ -804,6 +808,8 @@ mutation {
 
 Updates an item's description using markdown. The provided markdown is converted into document blocks and replaces the item's existing content. Returns [`DocBlocksFromMarkdownResult`](https://developer.monday.com/api-reference/reference/items-other-types#docblocksfrommarkdownresult).
 
+* **Required scope: `docs:update` or `docs:write`**
+
 ```graphql
 mutation {
   set_item_description_content(
@@ -827,6 +833,8 @@ mutation {
 ## Update assets on item
 
 Updates the files in a file column. Returns [`Item`](https://developer.monday.com/api-reference/docs/items#fields).
+
+* **Required scope: `boards:write` or `items:update`**
 
 ```graphql GraphQL
 mutation {
@@ -863,6 +871,8 @@ mutation {
 
 Moves an item (or subitem) and its nested subitems between groups on the same board. Returns [`Item`](https://developer.monday.com/api-reference/docs/items#fields).
 
+* **Required scope: `boards:write` or `items:update`**
+
 <Callout icon="🚧" theme="warning">
 Multi-level board validations
 
@@ -890,6 +900,8 @@ mutation {
 ## Move item to board
 
 Moves an item (or subitem) and its nested subitems to a different board. Returns [`Item`](https://developer.monday.com/api-reference/docs/items#fields).
+
+* **Required scope: `boards:write` or `items:update`**
 
 <Callout icon="🚧" theme="warning">
 Multi-level board validations
@@ -1059,6 +1071,8 @@ A `Columns mapping is not in the expected format` error usually means the value 
 
 Archives an item (or subitem) and its nested subitems. Returns [`Item`](https://developer.monday.com/api-reference/docs/items#fields).
 
+* **Required scope: `boards:write` or `items:delete`**
+
 ```graphql GraphQL
 mutation {
   archive_item(item_id: 1234567890) {
@@ -1076,6 +1090,8 @@ mutation {
 ## Clear item updates
 
 Clears all updates on a specific item, including replies and likes. Returns [`Item`](https://developer.monday.com/api-reference/docs/items#fields).
+
+* **Required scope: `boards:write` or `updates:delete`**
 
 ```graphql GraphQL
 mutation {
@@ -1096,6 +1112,8 @@ mutation {
 ## Delete item
 
 Deletes an item (or subitem) and its nested subitems. Returns [`Item`](https://developer.monday.com/api-reference/docs/items#fields).
+
+* **Required scope: `boards:write` or `items:delete`**
 
 ```graphql GraphQL
 mutation {

@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-09-06T08:36:53.000Z
+updatedAt: 2026-12-21T19:30:19.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -1345,6 +1345,8 @@ mutation {
 
 ## Add users to team
 
+* **Required scope: `teams:write`**
+
 Adds users to a team. Returns [`ChangeTeamMembershipResult`](https://developer.monday.com/api-reference/docs/other-types#change-team-memberships-result).
 
 ```graphql GraphQL
@@ -1392,7 +1394,7 @@ mutation {
       987654
     ] 
     kind: subscriber
-	) {
+  ) {
     id
   }
 }
@@ -1497,6 +1499,8 @@ fetch ("https://api.monday.com/v2", {
 
 ## Activate users
 
+* **Required scope: `users:write`**
+
 Activates or reactivates users in a monday.com account. Returns [`ActivateUsersResult`](https://developer.monday.com/api-reference/docs/other-types#activate-users-result).
 
 ```graphql GraphQL
@@ -1506,7 +1510,7 @@ mutation {
       54321
       12345
     ]
-	) {
+  ) {
     activated_users {
      id
      name
@@ -1544,6 +1548,8 @@ fetch ("https://api.monday.com/v2", {
 | user\_ids | `[ID!]!` | The users' unique identifiers. The maximum is 200. |
 
 ## Invite users
+
+* **Required scope: `users:write`**
 
 Invites users to join a monday.com account. They will remain in a pending status until the invitation is accepted. Returns [`InviteUsersResult`](https://developer.monday.com/api-reference/reference/other-types#invite-users-result).
 
@@ -1677,6 +1683,8 @@ fetch ("https://api.monday.com/v2", {
 
 ## Update multiple users
 
+* **Required scope: `users:write`**
+
 Updates one or multiple users' attributes. Returns [`UpdateUserAttributesResult`](https://developer.monday.com/api-reference/reference/other-types#update-user-attributes-result).
 
 ```graphql GraphQL
@@ -1722,6 +1730,8 @@ mutation {
 
 ## Update email domain
 
+* **Required scope: `users:write`**
+
 Updates a user's email domain. Returns [`UpdateEmailDomainResult`](https://developer.monday.com/api-reference/reference/other-types#update-users-email-domain-result).
 
 ```graphql GraphQL
@@ -1734,7 +1744,7 @@ mutation {
         654321
       ]
     }
-	) {
+  ) {
     updated_users {
       name
       is_admin
@@ -1756,6 +1766,8 @@ mutation {
 
 ## Update user's role
 
+* **Required scope: `users:write`**
+
 Updates a user's role (accepts both custom or default roles). Returns [`UpdateUsersRoleResult`](https://developer.monday.com/api-reference/reference/other-types#update-users-role-result).
 
 Please keep the following in mind:
@@ -1772,7 +1784,7 @@ mutation {
       54321
     ]
     new_role: ADMIN
-	) {
+  ) {
     updated_users {
       name
       is_admin
@@ -1793,7 +1805,7 @@ mutation {
       54321
     ]
     role_id: "5"
-	) {
+  ) {
     updated_users {
       name
     }
@@ -1891,6 +1903,8 @@ mutation {
 
 ## Delete subscribers from a board
 
+* **Required scope: `boards:write`**
+
 Deletes subscribers from a board. Returns [`[User]`](https://developer.monday.com/api-reference/docs/users#fields).
 
 ```graphql GraphQL
@@ -1902,7 +1916,7 @@ mutation {
       87654321
       56789012
     ]
-	) {
+  ) {
     id
   }
 }
@@ -1933,6 +1947,8 @@ fetch ("https://api.monday.com/v2", {
 
 ## Clear users department
 
+* **Required scope: `departments:write`**
+
 <Callout icon="🚧" theme="warn">
   **Only available in API versions [`2026-04`](https://developer.monday.com/api-reference/docs/release-notes#2026-04) and later**
 </Callout>
@@ -1942,7 +1958,7 @@ Clears a user's department. Returns [`ClearUsersDepartmentResult`](https://devel
 ```graphql
 mutation {
   clear_users_department(user_ids: [12345, 54321]) {
-    cleared_users {	
+    cleared_users {
       name
       id
       department
@@ -1959,6 +1975,8 @@ mutation {
 
 ## Remove users from team
 
+* **Required scope: `teams:write`**
+
 Removes users from a team. Returns [`ChangeTeamMembershipResult`](https://developer.monday.com/api-reference/docs/other-types#change-team-memberships-result).
 
 ```graphql GraphQL
@@ -1970,7 +1988,7 @@ mutation {
       654321
       987654
     ]
-	) {
+  ) {
     successful_users {
       name
       email 
@@ -2021,7 +2039,7 @@ mutation {
       654321
       987654
     ]
-	) {
+  ) {
     id
   }
 }
@@ -2052,6 +2070,8 @@ fetch ("https://api.monday.com/v2", {
 
 ## Deactivate users
 
+* **Required scope: `users:write`**
+
 Deactivates users from a monday.com account. Returns [`DeactivateUsersResult`](https://developer.monday.com/api-reference/reference/other-types#deactivate-users-result).
 
 Please keep the following in mind:
@@ -2059,7 +2079,7 @@ Please keep the following in mind:
 * You can't deactivate yourself
 * There's a maximum of 200 users per mutation
 * Only admins can use this mutation
-* Deactivating a user also deactivates the integrations and automations they've created. Read more about deactivating users [here](https://support.monday.com/hc/en-us/articles/360002426980-How-to-manage-users-on-your-account#:~:text=To%20reactivate%20a%20user%20who,side%20and%20press%20Activate%20user.)!
+* Deactivating a user also deactivates the integrations and automations they've created. Read more about deactivating users in [How to manage users on your account](https://support.monday.com/hc/en-us/articles/360002426980-How-to-manage-users-on-your-account#:~:text=To%20reactivate%20a%20user%20who,side%20and%20press%20Activate%20user.)!
 
 ```graphql GraphQL
 mutation {
@@ -2068,7 +2088,7 @@ mutation {
       54321
       12345
     ]
-	) {
+  ) {
     deactivated_users {
      id
      name

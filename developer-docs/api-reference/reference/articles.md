@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-11-25T11:49:16.000Z
+updatedAt: 2026-12-21T16:57:20.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -130,6 +130,8 @@ query {
 
 Creates a new knowledge base article (draft). Returns [`ArticleMetadata`](https://developer.monday.com/api-reference/reference/articles-other-types#articlemetadata).
 
+* **Required scope: `docs:create` or `docs:write`**
+
 ```graphql GraphQL
 mutation {
   create_article(
@@ -157,6 +159,8 @@ mutation {
 ## Publish article
 
 Publishes a draft article and sets visibility and subscribers. Subscriber add/remove arguments apply when `privacy_kind` is `PRIVATE`. Returns [`ArticleMetadata`](https://developer.monday.com/api-reference/reference/articles-other-types#articlemetadata).
+
+* **Required scope: `docs:update` or `docs:write`**
 
 ```graphql GraphQL
 mutation {
@@ -238,6 +242,8 @@ mutation {
 ## Delete article
 
 Deletes an article by object ID. Returns [`ArticleMetadata`](https://developer.monday.com/api-reference/reference/articles-other-types#articlemetadata).
+
+* **Required scope: `docs:delete` or `docs:write`**
 
 ```graphql GraphQL
 mutation {

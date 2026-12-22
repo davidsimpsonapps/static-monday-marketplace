@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-11-05T07:22:35.000Z
+updatedAt: 2026-12-21T18:28:00.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -23,6 +23,7 @@ Both queries take a list of ISO timestamps in `at_timestamps` and return one res
 
 ## Get items history
 
+* **Required scope: `boards:read`**
 * Returns an [`ItemsHistoryResultSet`](https://developer.monday.com/api-reference/docs/board-history-other-types#itemshistoryresultset) object
 * Retrieves historical item data from a board at specific points in time
 * Must be queried directly at the root; can't be nested within another query
@@ -111,6 +112,7 @@ query {
 
 ## Get aggregate history
 
+* **Required scope: `boards:read`**
 * Returns an [`AggregateHistoryResultSet`](https://developer.monday.com/api-reference/docs/board-history-other-types#aggregatehistoryresultset) object
 * Retrieves aggregated board data at specific points in time
 * Must be queried directly at the root; can't be nested within another query

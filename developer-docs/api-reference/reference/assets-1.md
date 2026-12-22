@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-10-30T16:10:46.000Z
+updatedAt: 2026-12-21T16:57:20.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -82,7 +82,7 @@ If you are making direct requests to the API, you have to use the <a href="https
 
 ## Add file to update
 
-**Required scope:`updates:write`**
+* **Required scope: `updates:update` or `updates:write`**
 
 Adds a file to the bottom of an update. Returns [`Asset`](https://developer.monday.com/api-reference/docs/files#fields).
 
@@ -106,7 +106,7 @@ mutation {
 
 ## Add file to column
 
-**Required scope:`boards:write`**
+* **Required scope: `boards:write` or `items:update`**
 
 Adds a file to the file column of a specific item. Returns [`Asset`](https://developer.monday.com/api-reference/docs/files#fields).
 

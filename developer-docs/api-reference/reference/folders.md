@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-09-06T08:36:01.000Z
+updatedAt: 2026-12-21T19:30:49.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -43,33 +43,33 @@ query {
 
 ### Fields
 
-| Field              | Type                                                                            | Description                                                                                                                              |
-| :----------------- | :------------------------------------------------------------------------------ | :--------------------------------------------------------------------------------------------------------------------------------------- |
-| children           | [`[Board]!`](https://developer.monday.com/api-reference/reference/boards)       | The folder's contents, excluding dashboards and subfolders.                                                                              |
-| color              | `FolderColor`                                                                   | The folder's color. See a full list of colors [here](https://asset.cloudinary.com/monday-platform-dev/3e39afb2309b512f4f53cc9173554d48). |
-| created\_at        | `Date!`                                                                         | The folder's creation date.                                                                                                              |
-| id                 | `ID!`                                                                           | The folder's unique identifier.                                                                                                          |
-| name               | `String!`                                                                       | The folder's name.                                                                                                                       |
-| owner\_id          | `ID`                                                                            | The unique identifier of the folder's owner.                                                                                             |
-| parent             | `Folder`                                                                        | The folder's parent folder.                                                                                                              |
-| sub\_folders       | `[Folder]!`                                                                     | The folders inside of the parent folder.                                                                                                 |
-| workspace          | [`Workspace!`](https://developer.monday.com/api-reference/reference/workspaces) | The workspace that contains the folder.                                                                                                  |
-| app\_feature\_slug | `String`                                                                        | The app feature slug associated with this folder (Folders 2.0). **Only available in versions `2026-04` and later.**                      |
+| Field              | Type                                                                            | Description                                                                                                                           |
+| :----------------- | :------------------------------------------------------------------------------ | :------------------------------------------------------------------------------------------------------------------------------------ |
+| children           | [`[Board]!`](https://developer.monday.com/api-reference/reference/boards)       | The folder's contents, excluding dashboards and subfolders.                                                                           |
+| color              | `FolderColor`                                                                   | The folder's color. See the [full list of colors](https://asset.cloudinary.com/monday-platform-dev/3e39afb2309b512f4f53cc9173554d48). |
+| created\_at        | `Date!`                                                                         | The folder's creation date.                                                                                                           |
+| id                 | `ID!`                                                                           | The folder's unique identifier.                                                                                                       |
+| name               | `String!`                                                                       | The folder's name.                                                                                                                    |
+| owner\_id          | `ID`                                                                            | The unique identifier of the folder's owner.                                                                                          |
+| parent             | `Folder`                                                                        | The folder's parent folder.                                                                                                           |
+| sub\_folders       | `[Folder]!`                                                                     | The folders inside of the parent folder.                                                                                              |
+| workspace          | [`Workspace!`](https://developer.monday.com/api-reference/reference/workspaces) | The workspace that contains the folder.                                                                                               |
+| app\_feature\_slug | `String`                                                                        | The app feature slug associated with this folder (Folders 2.0). **Only available in versions `2026-04` and later.**                   |
 
 # Mutations
-
-**Required scope:`workspaces:write`**
 
 ## Create folder
 
 Creates a new folder in a workspace. Returns [`Folder`](https://developer.monday.com/api-reference/docs/folders#fields).
+
+* **Required scope: `workspaces:update` or `workspaces:write`**
 
 ```graphql GraphQL
 mutation {
   create_folder(
     name: "New folder", 
     workspace_id: 1234567890
-	) {
+  ) {
     id
   }
 }
@@ -77,16 +77,18 @@ mutation {
 
 ### Arguments
 
-| Argument           | Type          | Description                                                                                                                              |
-| :----------------- | :------------ | :--------------------------------------------------------------------------------------------------------------------------------------- |
-| color              | `FolderColor` | The folder's color. See a full list of colors [here](https://asset.cloudinary.com/monday-platform-dev/3e39afb2309b512f4f53cc9173554d48). |
-| name               | `String!`     | The folder's name.                                                                                                                       |
-| parent\_folder\_id | `ID`          | The ID of the folder you want to nest the new one under.                                                                                 |
-| workspace\_id      | `ID`          | The unique identifier of the workspace to create the new folder in.                                                                      |
+| Argument           | Type          | Description                                                                                                                           |
+| :----------------- | :------------ | :------------------------------------------------------------------------------------------------------------------------------------ |
+| color              | `FolderColor` | The folder's color. See the [full list of colors](https://asset.cloudinary.com/monday-platform-dev/3e39afb2309b512f4f53cc9173554d48). |
+| name               | `String!`     | The folder's name.                                                                                                                    |
+| parent\_folder\_id | `ID`          | The ID of the folder you want to nest the new one under.                                                                              |
+| workspace\_id      | `ID`          | The unique identifier of the workspace to create the new folder in.                                                                   |
 
 ## Update folder
 
 Updates a folder's color, name, or parent folder. Returns [`Folder`](https://developer.monday.com/api-reference/docs/folders#fields).
+
+* **Required scope: `workspaces:update` or `workspaces:write`**
 
 ```graphql GraphQL
 mutation {
@@ -302,11 +304,13 @@ mutation {
 
 Deletes a folder and all its contents. Returns [`Folder`](https://developer.monday.com/api-reference/docs/folders#fields).
 
+* **Required scope: `workspaces:delete` or `workspaces:write`**
+
 ```graphql GraphQL
 mutation {
   delete_folder(
     folder_id: 1234567890
-	) {
+  ) {
     id
   }
 }

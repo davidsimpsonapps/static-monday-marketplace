@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-11-24T16:16:45.000Z
+updatedAt: 2026-12-08T11:02:52.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -15,6 +15,7 @@ Notifications are a core part of monday.com, helping users and teams stay up to 
 
 ## Get mute board settings
 
+* **Required scope: `notifications:read`**
 * Returns a board's muted notification settings
 * Can only be queried at the root; cannot be nested within another query
 

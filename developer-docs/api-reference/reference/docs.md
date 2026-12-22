@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-10-18T07:15:33.000Z
+updatedAt: 2026-12-21T19:30:49.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -464,7 +464,7 @@ The `settings` field returns document-level settings. You can view a sample payl
     "isEnabled": true, // true or false
     "imageUrl": "", 
     "fromTop": 0
- 	 },
+    },
   "fontFamily": "Serif", // "Serif", "Mono", or "Default"
   "isPageLayout": true, // true or false
   "backgroundColor": "var(--color-sofia_pink-selected)", 
@@ -510,11 +510,11 @@ The query returns [`Document`](https://developer.monday.com/api-reference/docs/d
 
 # Mutations
 
-**Required scope:`docs:write`**
-
 ## Create doc
 
 Creates a new doc in a document column or workspace. Returns [`Document`](https://developer.monday.com/api-reference/docs/docs#fields).
+
+* **Required scope: `docs:create` or `docs:write`**
 
 ```graphql GraphQL
 mutation {
@@ -542,6 +542,8 @@ mutation {
 
 Adds markdown content to an existing monday doc. The markdown will be parsed and converted into the corresponding block types. Returns [`DocBlocksFromMarkdownResult`](https://developer.monday.com/api-reference/reference/docs-other-types#docblocksfrommarkdownresult).
 
+* **Required scope: `docs:update` or `docs:write`**
+
 ```graphql GraphQL
 mutation {
   add_content_to_doc_from_markdown(
@@ -560,11 +562,11 @@ mutation {
     "add_content_to_doc_from_markdown": {
       "success": true,
       "block_ids": [
-				"7fa2d9c4-1b3e-4c67-9f5a-2d9d84e3a912",
-				"c4b6e2f1-59a7-4c12-b3de-8a1d4e0f42ac",
-				"2d3f6b19-83e2-45cd-b9a1-7fe6493b0f56",
-				"9b4d1f22-6c3a-4879-a82d-1e2c3f8d9a77",
-				"e5c8f320-7a14-4d9c-b25e-9f1a2c4d8b33"
+        "7fa2d9c4-1b3e-4c67-9f5a-2d9d84e3a912",
+        "c4b6e2f1-59a7-4c12-b3de-8a1d4e0f42ac",
+        "2d3f6b19-83e2-45cd-b9a1-7fe6493b0f56",
+        "9b4d1f22-6c3a-4879-a82d-1e2c3f8d9a77",
+        "e5c8f320-7a14-4d9c-b25e-9f1a2c4d8b33"
       ],
       "error": null
     }
@@ -586,6 +588,8 @@ mutation {
 ## Import doc from html
 
 Imports HTML content into a new monday doc. The HTML will be parsed and converted into the corresponding block types. We currently support the following block types: style/format text, emoji, quote, table, list, code, divider, and title/header text. Returns [`ImportDocFromHtmlResult`](https://developer.monday.com/api-reference/reference/docs-other-types#importdocfromhtmlresult).
+
+* **Required scope: `docs:create` or `docs:write`**
 
 ```graphql GraphQL
 mutation {
@@ -754,12 +758,14 @@ mutation {
 
 Updates the name/title of an existing document. Returns a JSON object containing the updated name.
 
+* **Required scope: `docs:update` or `docs:write`**
+
 ```graphql GraphQL
 mutation {
   update_doc_name(
     docId: 12345, 
     name: "The new document name."
-	)
+  )
 }
 ```
 
@@ -774,12 +780,14 @@ mutation {
 
 Creates an exact copy of an existing monday.com document (including all its content and structure). Returns a JSON object containing the new document's ID.
 
+* **Required scope: `docs:create` or `docs:write`**
+
 ```graphql GraphQL
 mutation {
   duplicate_doc(
     docId: 12345, 
     duplicateType: duplicate_doc_with_content_and_updates
-	)
+  )
 }
 ```
 
@@ -850,11 +858,13 @@ mutation {
 
 Deletes an existing document. Returns a JSON object confirming whether the deletion was successful and the ID of the deleted document.
 
+* **Required scope: `docs:delete` or `docs:write`**
+
 ```graphql GraphQL
 mutation {
   delete_doc (
     docId: 12345
-	)
+  )
 }
 ```
 
