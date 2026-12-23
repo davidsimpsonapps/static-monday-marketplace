@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-12-04T15:51:26.000Z
+updatedAt: 2026-12-22T10:39:02.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -63,9 +63,58 @@ The current versions are:
 
 The `API-Version` header is required on every API request. Pin the version you built against, for example `2026-10`. A pinned version means a new quarterly release never changes your schema unexpectedly, and you decide when to move.
 
-Today, a call without the header still runs and gets the default version. This is being removed: calls without the `API-Version` header will be rejected in the future with an `API_VERSION_REQUIRED` error (HTTP `400`). The date will be announced.
+Pass a version name such as `2026-10`, or a version type: `current`, `release_candidate`, or `maintenance`. A version name has the form `YYYY-MM`, and the month is always `01`, `04`, `07`, or `10`. Any other value, such as `2024-02`, `2023`, or `default`, is not a valid version and counts as a missing header.
 
-Pass a version name such as `2026-10`, or `current` to explicitly use the newest current version. A missing header or a version string that is not valid will be rejected.
+## Calls without the header are rejected
+
+A call that sends a valid `API-Version` header always gets that version. A call that sends no valid version is handled like this:
+
+* Some existing apps and accounts get version `2026-10` or `2026-07` and the `API_VERSION_REQUIRED_SOON` warning.
+* Every other call is rejected with HTTP `400` and the error code `API_VERSION_REQUIRED`.
+
+The first case is temporary and will end, so don't rely on it. A rejected call returns:
+
+```json
+{
+  "errors": [
+    {
+      "message": "Send the API-Version header on every request. See https://developer.monday.com/api-reference/docs/api-versioning",
+      "extensions": {
+        "code": "API_VERSION_REQUIRED"
+      }
+    }
+  ],
+  "extensions": {
+    "request_id": "..."
+  }
+}
+```
+
+## The `API_VERSION_REQUIRED_SOON` warning
+
+When a call without a valid version still runs, the response adds a warning under `extensions.warnings`. The rest of the response is unchanged:
+
+```json
+{
+  "data": { "...": "..." },
+  "extensions": {
+    "request_id": "...",
+    "warnings": [
+      {
+        "message": "This request sends no valid API-Version. Requests without it will be rejected in the future. Send API-Version on every request. See https://developer.monday.com/api-reference/docs/api-versioning",
+        "extensions": {
+          "code": "API_VERSION_REQUIRED_SOON",
+          "docs": "https://developer.monday.com/api-reference/docs/api-versioning"
+        }
+      }
+    ]
+  }
+}
+```
+
+If you see this warning, add a valid `API-Version` header to that call. Once the call sends a valid version, the warning goes away.
+
+## How to send the header
 
 <Callout icon="🚧" theme="warn">
   **`current` changes every quarter.** `API-Version: current` is not a fixed version. Every quarter, when a new version becomes the default, calls that send `current` move to it automatically. New versions can contain breaking changes, so a flow that works today can break on the next release without any change on your side. For production apps and integrations, pin a dated version such as `2026-10` and move to a newer one when you are ready.
@@ -130,7 +179,7 @@ This guarantees that any given version will be stable for **at least six months*
       <td>
         * Only bug fixes with no breaking changes
         * **Stable** and can be used in production applications
-        * Today, a call without the `API-Version` header gets this version. This is being removed: calls without the header will be rejected in the future, and the date will be announced
+        * A call without the `API-Version` header is rejected, see [API-Version is required](https://developer.monday.com/api-reference/docs/api-versioning#api-version-is-required)
         * Anything built using this won't change for at least six months
         * Previously known as the _Stable version_
       </td>
@@ -191,7 +240,7 @@ You can access different versions of the API using a header in an HTTP request, 
 
 > 👍 Passing the version name in your request
 >
-> You must pass a [version name](https://developer.monday.com/api-reference/docs/api-versioning#important-terms) in each API call. Today, a call without one still gets the *Current version*, but calls without the `API-Version` header will be rejected in the future, and the date will be announced. Passing a version name makes your app less susceptible to breaking changes and gives you more time to migrate to a new version.
+> You must pass a [version name](https://developer.monday.com/api-reference/docs/api-versioning#important-terms) in each API call. A call without a valid version is rejected, see [API-Version is required](https://developer.monday.com/api-reference/docs/api-versioning#api-version-is-required). Passing a version name makes your app less susceptible to breaking changes and gives you more time to migrate to a new version.
 
 ## Using the `API-Version` header in an HTTP request
 
@@ -250,21 +299,21 @@ This will open the version selector where you can test queries and mutations wit
 
 Versioning is a powerful way to improve the API, but understanding which version to request and when can be confusing. We've compiled these hypothetical scenarios to help you better understand the flow!
 
-1. We announce the release of a new API called `new_API` in version `2024-01`. You can access `new_API` as soon as `2024-01` is released as the *RC* by passing `2024-01` in the `API-Version` header. If you don't include the `API-Version` header, today the call goes to the *Current version* and you will get an error stating that the field does not exist. Calls without the header will be rejected in the future, so always pass the header.
+1. We announce the release of a new API called `new_API` in version `2024-01`. You can access `new_API` as soon as `2024-01` is released as the *RC* by passing `2024-01` in the `API-Version` header. If you call `new_API` with the *Current version*, you will get an error stating that the field does not exist. A call without the `API-Version` header is rejected, so always pass the header.
 2. We announce the deprecation of the `example` field in version `2023-07`. You can access the `example` field until January 15th, 2024 when `2023-07` is deprecated. Once you start passing `2024-04` in your request, you will no longer have access to the `example` field.
 
 # Important terms
 
 API versioning differs across the board, so frequently used terms may mean something slightly different in each case. This section walks through some of the most important concepts and terms we use, and more importantly, covers exactly what they mean!
 
-| Term         | Description                                                                                                                                                                                       |
-| :----------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Stable       | Indicates that a version can reliably be used in production. Addresses only non-breaking bug fixes, regressions, and critical bugs that require breaking changes.                                 |
-| Default      | Today, the version that is called when no header or the `default` header is passed in an API call. Calls without the `API-Version` header will be rejected in the future, so pass a version name. |
-| Unstable     | Indicates that a version cannot reliably be used in production. Addresses both breaking and non-breaking changes.                                                                                 |
-| Deprecated   | Indicates that a version is no longer supported. Any calls made to a deprecated version will use the *Maintenance version.*                                                                       |
-| Version name | The version's unique identifier (e.g., `2023-10`). The version name is required in your calls.                                                                                                    |
-| Version type | The type of version:`release_candidate`, `current`, or `maintenance`.                                                                                                                             |
+| Term         | Description                                                                                                                                                                                                     |
+| :----------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Stable       | Indicates that a version can reliably be used in production. Addresses only non-breaking bug fixes, regressions, and critical bugs that require breaking changes.                                               |
+| Default      | The *Current version*. Calls without a valid `API-Version` header don't fall back to it, see [API-Version is required](https://developer.monday.com/api-reference/docs/api-versioning#api-version-is-required). |
+| Unstable     | Indicates that a version cannot reliably be used in production. Addresses both breaking and non-breaking changes.                                                                                               |
+| Deprecated   | Indicates that a version is no longer supported. Any calls made to a deprecated version will use the *Maintenance version.*                                                                                     |
+| Version name | The version's unique identifier (e.g., `2023-10`). The version name is required in your calls.                                                                                                                  |
+| Version type | The type of version:`release_candidate`, `current`, or `maintenance`.                                                                                                                                           |
 
 # Troubleshooting
 
@@ -272,11 +321,11 @@ Have questions about versioning? Have no fear! Keep reading to learn more about 
 
 ## Unsupported versions
 
-* Any request to a version of the API that has been deprecated will get the **Maintenance version**. If you request a version that does not exist (e.g., `2024-02` instead of `2024-01`), you will get the **Current version.**
+* Any request to a version of the API that has been deprecated will get the **Maintenance version**. If you request a value that is not a valid version (e.g., `2024-02` instead of `2024-01`), the call counts as missing the header, see [API-Version is required](https://developer.monday.com/api-reference/docs/api-versioning#api-version-is-required).
 
 ## Invalid requests
 
-* You will get an [InvalidVersionException](https://developer.monday.com/api-reference/docs/errors#invalidversionexception) error if your request is not formatted properly (e.g. `2023` instead of `2023-04`). Refer to our [release schedule](https://developer.monday.com/api-reference/docs/api-versioning#release-schedule) to see all version names and ensure they are properly formatted in your call.
+* A version that is not formatted properly (e.g. `2023` instead of `2023-04`) counts as missing the header, so the call gets the `API_VERSION_REQUIRED` error or the `API_VERSION_REQUIRED_SOON` warning, see [API-Version is required](https://developer.monday.com/api-reference/docs/api-versioning#api-version-is-required). Refer to our [release schedule](https://developer.monday.com/api-reference/docs/api-versioning#release-schedule) to see all version names and ensure they are properly formatted in your call.
 * If you make an API call using a field that doesn't exist in a specific version, you will get an error stating that the field does not exist (see below). Make sure you're accessing the updated version by passing the version name in your call!
 
 ```json

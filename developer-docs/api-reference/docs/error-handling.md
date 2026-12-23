@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-11-05T12:39:26.000Z
+updatedAt: 2026-12-16T16:55:24.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -266,24 +266,6 @@ Here are **some** of the most common errors:
 
     <tr>
       <td>
-        `InvalidVersionException`
-      </td>
-
-      <td>
-        200
-      </td>
-
-      <td>
-        The requested API version is invalid
-      </td>
-
-      <td>
-        Ensure that your request follows the proper [format](https://developer.monday.com/api-reference/docs/api-versioning#selecting-a-version). 
-      </td>
-    </tr>
-
-    <tr>
-      <td>
         `ItemNameTooLongException`
       </td>
 
@@ -439,6 +421,24 @@ Here are **some** of the most common errors:
 
       <td>
         Verify all JSON is valid using a JSON validator (e.g., [JSON lint](https://jsonlint.com/) )
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `API_VERSION_REQUIRED`
+      </td>
+
+      <td>
+        400
+      </td>
+
+      <td>
+        The request sent no `API-Version` header, or a value that is not a valid version
+      </td>
+
+      <td>
+        Send the `API-Version` header on every request, for example `API-Version: 2026-10`. See [API-Version is required](https://developer.monday.com/api-reference/docs/api-versioning#api-version-is-required).
       </td>
     </tr>
 
