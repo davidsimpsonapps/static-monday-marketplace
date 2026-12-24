@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-10-19T12:29:29.000Z
+updatedAt: 2026-12-23T15:06:31.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -53,7 +53,7 @@ The API analytics dashboard contains the widgets below. The data refreshes appro
 
 ## Current API usage
 
-The *Current API usage* widget shows the number of calls made in a given day toward the account's [daily limit](https://developer.monday.com/api-reference/docs/rate-limits#daily-call-limit). This count includes all calls made by individual users and apps. Tracking your API usage helps you understand how many calls are remaining before exceeding the limit.
+The *Current API usage* widget shows the number of calls made in a given day toward the account's [daily limit](https://developer.monday.com/api-reference/docs/rate-limits#daily-call-limit). This count includes all calls made by individual users and apps, including calls through the Platform MCP, external agents, and A2A. Calls from marketplace apps, Vibe apps, and apps developed by monday.com do not count toward the daily limit. See [what counts toward the daily limit](https://developer.monday.com/api-reference/docs/rate-limits#what-counts-toward-the-daily-limit). Tracking your API usage helps you understand how many calls are remaining before exceeding the limit.
 
 ## Daily API usage trends
 

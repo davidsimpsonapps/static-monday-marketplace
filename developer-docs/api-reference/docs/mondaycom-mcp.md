@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-10-08T17:25:18.000Z
+updatedAt: 2026-12-23T14:52:27.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -23,7 +23,7 @@ Connect using the hosted server. No local setup is required:
 }
 ```
 
-> 🚧 MCP tool calls are executed as GraphQL API requests and count toward your account's [daily API call limit](https://developer.monday.com/api-reference/docs/rate-limits#daily-call-limit).
+> 🚧 MCP tool calls are executed as GraphQL API requests and count toward your account's daily API call limit. See [what counts toward the daily limit](https://developer.monday.com/api-reference/docs/rate-limits#what-counts-toward-the-daily-limit).
 
 # Explore the docs
 

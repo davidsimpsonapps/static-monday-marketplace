@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-11-04T13:46:58.000Z
+updatedAt: 2026-12-23T14:52:27.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -531,6 +531,10 @@ await mondayApi(agentApiToken, `
 # Act as the agent via the API
 
 For triggers that carry a target (`assigned`, `mention`) — or any time the agent should *do* something — call the GraphQL API with the agent's **`api_token`** and the `API-Version: dev` header. Actions run under the agent's identity and permissions.
+
+<Callout icon="📘" theme="info">
+  Requests from external agents count toward the account's daily API call limit. See [what counts toward the daily limit](https://developer.monday.com/api-reference/docs/rate-limits#what-counts-toward-the-daily-limit).
+</Callout>
 
 Post an update on an assigned item:
 

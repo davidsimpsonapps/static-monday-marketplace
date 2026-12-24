@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-12-20T08:24:47.000Z
+updatedAt: 2026-12-23T14:52:27.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -70,7 +70,7 @@ The tool set may evolve over time — tools may be added, updated, or deprecated
 
 ## Rate limits
 
-MCP tool calls consume from your account's [daily API call limit](https://developer.monday.com/api-reference/docs/rate-limits), just like direct API requests. Keep this in mind for agent-driven workflows that may issue many calls.
+MCP tool calls consume from your account's daily API call limit, just like direct API requests. See [what counts toward the daily limit](https://developer.monday.com/api-reference/docs/rate-limits#what-counts-toward-the-daily-limit). Keep this in mind for agent-driven workflows that may issue many calls.
 
 ***
 

@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-11-04T13:46:58.000Z
+updatedAt: 2026-12-23T15:06:31.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -130,7 +130,7 @@ monday.com organizes work as: **Workspaces > Boards > Groups > Items > Subitems*
 | **Workspaces**      | Create, list, manage                                                  |
 | **GraphQL**         | Execute arbitrary queries/mutations via `all_monday_api` tool         |
 
-Column values use typed JSON. For unfamiliar types, the `get_column_type_info` tool returns the expected schema and validation rules. See the [column types reference](https://developer.monday.com/api-reference/docs/supported-column-types) for full documentation.
+Column values use typed JSON. For unfamiliar types, the `get_column_type_info` tool returns the expected schema and validation rules. See the [column types reference](https://developer.monday.com/api-reference/docs/column-types-reference) for full documentation.
 
 For the full tool catalog, see <a href="https://support.monday.com/hc/en-us/articles/32364501317906" target="_blank">monday MCP available tools</a>.
 
@@ -151,7 +151,9 @@ monday.com publishes official [Agent Skills](https://agentskills.io) that teach 
 
 Install all skills:
 
-`bash npx skills add mondaycom/skills `
+```bash
+npx skills add mondaycom/skills
+```
 
 Browse the skills and source on [GitHub](https://github.com/mondaycom/skills).
 
@@ -167,7 +169,7 @@ The full specification is published as an agent skill: <a href="https://monday.c
 
 ## Flow overview
 
-```
+```text
 Step 1: POST /signup-logic/agent-captcha/challenge/v1  -> get challengeToken
 Step 2: POST /signup-logic/agent-captcha/verify/v1     -> solve challenge, get verificationToken
 Step 3: POST /signup-logic/agent-signup/account/v1     -> create account, receive api_token
@@ -208,13 +210,13 @@ A structured index of all developer documentation: <a href="https://developer.mo
 
 Append `.md` to any documentation URL to get clean markdown output:
 
-```
+```text
 https://developer.monday.com/api-reference/docs/build-on-monday-with-ai.md
 ```
 
 ## Semantic search via Apps MCP
 
-The `get_development_context` tool provides AI-powered search across all monday.com developer documentation. Covers [app features](https://developer.monday.com/apps/docs/app-features), [OAuth scopes](https://developer.monday.com/apps/docs/oauth), SDK reference, [monday-code](https://developer.monday.com/apps/docs/monday-code-intro), Vibe Design System, [workflow blocks](https://developer.monday.com/apps/docs/workflows-triggers), and troubleshooting patterns.
+The `get_development_context` tool provides AI-powered search across all monday.com developer documentation. Covers [app features](https://developer.monday.com/apps/docs/app-features), [OAuth scopes](https://developer.monday.com/apps/docs/oauth), SDK reference, [monday-code](https://developer.monday.com/apps/docs/hosting-your-app-with-monday-code), Vibe Design System, [workflow blocks](https://developer.monday.com/apps/docs/workflows-triggers), and troubleshooting patterns.
 
 ***
 
@@ -252,7 +254,7 @@ The monday.com platform enforces the following [rate limits](https://developer.m
 | :-------------------- | :------------- | :------------- | :------------- |
 | Complexity            | 5M points/min  | 5M points/min  | 5M points/min  |
 | Complexity for agents | 20M points/min | 20M points/min | 20M points/min |
-| Daily calls           | 1,000          | 10,000         | 25,000         |
+| Daily calls           | 200            | 10,000         | 25,000         |
 | Queries/minute        | 1,000          | 2,500          | 5,000          |
 | Concurrency           | 40             | 100            | 250            |
 | IP rate               | 5,000 req/10s  | 5,000 req/10s  | 5,000 req/10s  |

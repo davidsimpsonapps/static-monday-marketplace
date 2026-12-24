@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-10-19T09:59:40.000Z
+updatedAt: 2026-12-23T14:52:27.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -9,7 +9,7 @@ agentTools:
 
 Learn how to query an account's platform API daily usage
 
-All monday.com accounts are subject to the platform API [daily call limit](https://developer.monday.com/api-reference/docs/rate-limits#daily-call-limit). This limit restricts the number of calls made in a day to prevent excessive load from individual accounts and controls operational costs to continue delivering value to all our users. You can increase the limit by [purchasing the API add-on](https://developer.monday.com/api-reference/docs/api-analytics#how-to-purchase-api-add-on) through the [API analytics dashboard](https://developer.monday.com/api-reference/docs/api-analytics).
+All monday.com accounts are subject to the platform API [daily call limit](https://developer.monday.com/api-reference/docs/rate-limits#daily-call-limit). This limit restricts the number of calls made in a day to prevent excessive load from individual accounts and controls operational costs to continue delivering value to all our users. See [what counts toward the daily limit](https://developer.monday.com/api-reference/docs/rate-limits#what-counts-toward-the-daily-limit). You can increase the limit by [purchasing the API add-on](https://developer.monday.com/api-reference/docs/api-analytics#how-to-purchase-api-add-on) through the [API analytics dashboard](https://developer.monday.com/api-reference/docs/api-analytics).
 
 :construction: Enterprise accounts can retrieve this data through the [API analytics dashboard](https://developer.monday.com/api-reference/docs/api-analytics) or by querying the `platform_api` endpoint.
 

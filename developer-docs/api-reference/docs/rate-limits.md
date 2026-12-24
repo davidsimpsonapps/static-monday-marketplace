@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-11-05T12:39:26.000Z
+updatedAt: 2026-12-23T14:52:27.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -73,10 +73,6 @@ You can avoid hitting the complexity limit by:
 
 The daily call limit helps prevent disruptions caused by excessive load from individual accounts, maintains the API service as a free feature across all plans, and controls operational costs to continue delivering value to all our users.
 
-All API calls made through personal tokens, private applications, and public applications (excluding marketplace apps and those developed by monday.com) count towards this limit.
-
-> 📘 Calls made through the hosted [Platform MCP](https://developer.monday.com/api-reference/docs/mondaycom-mcp) server also count toward this daily limit, since each MCP tool call is executed as a GraphQL API request.
-
 You will receive a `DAILY_LIMIT_EXCEEDED` error if you hit the limit.
 
 The limit varies based on your [monday.com plan](https://monday.com/pricing):
@@ -89,6 +85,12 @@ The limit varies based on your [monday.com plan](https://monday.com/pricing):
 | Enterprise     | 25,000                                    |
 
 You can increase your daily call limit by [purchasing the API add-on](https://developer.monday.com/api-reference/docs/api-analytics#how-to-purchase-api-add-on) through the [API analytics dashboard](https://developer.monday.com/api-reference/docs/api-analytics) if your account exceeds this limit.
+
+### What counts toward the daily limit
+
+> 📘 All API calls made through personal tokens, private applications, and public applications count towards this limit, except calls from marketplace apps, Vibe apps, and apps developed by monday.com.
+>
+> Other monday.com flows also use your daily limit. This includes, but is not limited to, tool calls through the hosted [Platform MCP](https://developer.monday.com/api-reference/docs/mondaycom-mcp) server, requests from external agents, and calls to the Platform Agent over the [A2A protocol](https://developer.monday.com/api-reference/docs/connect-to-the-platform-agent-over-a2a). We may count additional flows toward this limit as the platform evolves. Track your account's usage in the [API analytics dashboard](https://developer.monday.com/api-reference/docs/api-analytics).
 
 ### Exceptions
 

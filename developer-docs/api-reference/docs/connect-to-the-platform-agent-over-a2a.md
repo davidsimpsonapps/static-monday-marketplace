@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-10-28T20:05:10.000Z
+updatedAt: 2026-12-23T14:52:27.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -109,6 +109,7 @@ When the options are applied, the response includes the same `A2A-Extensions` he
 
 * **Blocking responses:** A request returns when the agent finishes. This usually takes a few seconds and can take up to about a minute. Streaming and push notifications are not supported yet.
 * **AI credits:** Each message uses AI credits from the user's monday.com account. The credits used are returned in the `X-Monday-Credits-Used` response header. AI must be enabled on the account.
+* **Daily API call limit:** Calls to the Platform Agent over A2A count toward your account's daily API call limit. See [what counts toward the daily limit](https://developer.monday.com/api-reference/docs/rate-limits#what-counts-toward-the-daily-limit).
 * **Errors:**
   * A missing or invalid token returns HTTP `401`.
   * An account without AI enabled, or a user without the required permission, returns HTTP `403`.
