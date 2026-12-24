@@ -4475,7 +4475,7 @@
     "longDescription": "<p>Partnering with us means working with a team dedicated to your success. We focus on delivering tailored solutions, honest communication, and flexible options to meet your unique business needs.</p><p></p><p>We value honesty. From the very beginning, we assess if we’re the best fit for your company, set realistic expectations about achievable goals, and provide clear timelines—ensuring you’re always informed every step of the way.</p><p><br>Our expertise spans companies of all sizes. With a strategic business mindset and advanced coding skills, we combine best practices with innovative thinking to deliver scalable, effective solutions tailored to your needs.</p>",
     "mondayUserId": null,
     "name": "Straviont",
-    "numOfProjects": 2,
+    "numOfProjects": 3,
     "partnerSince": 2024,
     "price": 2000,
     "productExpertise": [
@@ -4488,7 +4488,7 @@
     "projectsTimeframeMonths": 12,
     "rating": 0,
     "salesforceId": "001av000009UZOAAA4",
-    "salesforceName": "Solo Sap",
+    "salesforceName": "Straviont",
     "services": [
       {
         "description": "Connect monday.com with your existing tools and third-party applications.",
@@ -4601,7 +4601,7 @@
     "supportedCountryCodes": [],
     "tier": "SILVER",
     "type": "PARTNER",
-    "updatedAt": "2026-04-30T12:06:56.765Z",
+    "updatedAt": "2026-12-23T10:40:25.161Z",
     "useCases": [
       {
         "clientLogoUrl": "assets/partners/0e1a7081-f8aa-428a-96b4-68811c9b55d7/usecases/ae8316eb-90fc-4cd6-8bb6-a20ad6a0df77/media/media_1759244524723.jpg",
@@ -4881,7 +4881,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "The CRM Team",
-    "numOfProjects": 7,
+    "numOfProjects": 8,
     "partnerSince": 2023,
     "price": 927,
     "productExpertise": [
@@ -5368,7 +5368,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Provident CRM",
-    "numOfProjects": 3,
+    "numOfProjects": 5,
     "partnerSince": 2020,
     "price": 1100,
     "productExpertise": [
@@ -6669,7 +6669,7 @@
     "longDescription": "Hi! I'm Tara, a certified monday.com expert since 2015. I've helped 300+ companies transform chaos into clarity through strategic workflow implementation and ongoing support. What sets me apart? I design simple yet powerful systems that boost team communication and business success. monday.com can make your life easier and business run smoother - let's make it happen! \n\nWatch: https://youtu.be/NbRTvUXTOPc to learn more about how we can help.",
     "mondayUserId": null,
     "name": "Simpleday",
-    "numOfProjects": 151,
+    "numOfProjects": 164,
     "partnerSince": 2024,
     "price": 1950,
     "productExpertise": [
@@ -7598,7 +7598,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Till Freitag Consulting GmbH",
-    "numOfProjects": 4,
+    "numOfProjects": 5,
     "partnerSince": 2022,
     "price": 1500,
     "productExpertise": [
@@ -8450,7 +8450,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "CloudCache Consulting Pvt Ltd",
-    "numOfProjects": 18,
+    "numOfProjects": 13,
     "partnerSince": 2024,
     "price": 1500,
     "productExpertise": [
@@ -9637,7 +9637,7 @@
     "longDescription": "500+ Project experience and specialisation in CRM, Service Work Management & Dev\n\nIn addition we specialise in API integrations with your ERP and Finance applications\n\nIndustry Expertise:\n- Construction, Manufacturing & Industrial\n- Professional Services & Agencies\n- Healthcare and Government \n- Technology & Financial Services\n\nBook a time to get started: https://calendly.com/fruitionservices/30-min-mondayconsultation \n\nwww.fruitionservices.io",
     "mondayUserId": null,
     "name": "Fruition US",
-    "numOfProjects": 42,
+    "numOfProjects": 43,
     "partnerSince": 2024,
     "price": 1750,
     "productExpertise": [
@@ -10593,7 +10593,7 @@
     "longDescription": "Investing in the right technology sets the stage; implementing it correctly steals the show. At Wikky, we’re your Monday.com partners, helping you design workflows, build tailored boards, automate repetitive tasks, and train your team for long-term success. From advanced integrations to ongoing support, we ensure your systems evolve with you. Book a FREE consultation today: https://calendly.com/omara-wikky/freeconsultation",
     "mondayUserId": null,
     "name": "Wikky",
-    "numOfProjects": 12,
+    "numOfProjects": 31,
     "partnerSince": 2020,
     "price": 115,
     "productExpertise": [
@@ -10606,7 +10606,7 @@
     "projectsTimeframeMonths": 12,
     "rating": 5,
     "salesforceId": "001av00000Guw6YAAR",
-    "salesforceName": null,
+    "salesforceName": "Wikky.io",
     "services": [
       {
         "description": "Connect monday.com with your existing tools and third-party applications.",
@@ -10782,7 +10782,7 @@
     ],
     "tier": "BRONZE",
     "type": "PARTNER",
-    "updatedAt": "2026-07-08T12:10:21.605Z",
+    "updatedAt": "2026-12-23T10:39:59.414Z",
     "useCases": [
       {
         "clientLogoUrl": "https://placehold.co/200",
@@ -11475,7 +11475,7 @@
     "longDescription": "<p><span>CarbonWeb empowers businesses to achieve their full potential through innovative solutions and automation on </span><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"http://monday.com\"><span>monday.com</span></a><span>. </span></p><p></p><p><span>By combining technology and a client-focused approach, we revolutionize how businesses operate in the modern age.  </span></p><p></p><p><span><em>Why us? </em></span></p><p><span>As platform users for more than 5 years, we’ve put our experience to work, creating seamless workflow building blocks.  </span></p>",
     "mondayUserId": null,
     "name": "CarbonWeb",
-    "numOfProjects": 427,
+    "numOfProjects": 495,
     "partnerSince": 2022,
     "price": 200,
     "productExpertise": [
@@ -12104,7 +12104,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Cartagon",
-    "numOfProjects": 2,
+    "numOfProjects": 1,
     "partnerSince": 2019,
     "price": 500,
     "productExpertise": [
@@ -12935,7 +12935,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Thinqloud Solutions",
-    "numOfProjects": 0,
+    "numOfProjects": 6,
     "partnerSince": 2025,
     "price": 1000,
     "productExpertise": [
@@ -13824,7 +13824,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Omnitas UK",
-    "numOfProjects": 51,
+    "numOfProjects": 52,
     "partnerSince": 2024,
     "price": 5000,
     "productExpertise": [
@@ -14536,7 +14536,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Toolstrek",
-    "numOfProjects": 2,
+    "numOfProjects": 3,
     "partnerSince": 2020,
     "price": 200,
     "productExpertise": [
@@ -16481,7 +16481,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Purple Plum Consulting",
-    "numOfProjects": 140,
+    "numOfProjects": 157,
     "partnerSince": 2020,
     "price": 1900,
     "productExpertise": [
@@ -18122,7 +18122,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Adaptavist",
-    "numOfProjects": 26,
+    "numOfProjects": 27,
     "partnerSince": 2022,
     "price": 5000,
     "productExpertise": [
@@ -19581,7 +19581,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "XTIVIA",
-    "numOfProjects": 1,
+    "numOfProjects": 55,
     "partnerSince": 2020,
     "price": 2500,
     "productExpertise": [
@@ -19594,7 +19594,7 @@
     "projectsTimeframeMonths": 12,
     "rating": 0,
     "salesforceId": "0013X00003Dxlp7QAB",
-    "salesforceName": null,
+    "salesforceName": "XTIVIA (aka STONS)",
     "services": [
       {
         "description": "Connect monday.com with your existing tools and third-party applications.",
@@ -19652,7 +19652,7 @@
     ],
     "tier": "PLATINUM",
     "type": "PARTNER",
-    "updatedAt": "2026-10-02T16:02:21.539Z",
+    "updatedAt": "2026-12-23T10:39:30.783Z",
     "useCases": [
       {
         "clientLogoUrl": "https://placehold.co/200",
@@ -19860,7 +19860,7 @@
       {
         "countryCode": "AU",
         "createdAt": "2025-08-15T02:44:28.641Z",
-        "description": "Alex brings strategic vision and deep expertise in digital project management. With a strong background in delivering complex migrations and implementing monday.com & digital solutions, Alex ensures our team consistently exceeds client expectations. His leadership drives innovation, operational excellence, and remarkable results across every project we undertake.\n",
+        "description": "If it can be built in monday.com, chances are Alex has built it. He designs the solution and writes the scope for new upstream clients, so he's usually the first technical voice on an intro call. Alex also built the tooling behind upstream's data centre migrations. It has moved organisations in technology, professional services and employment services onto Australian hosting, Datacom among them. \n\"The best part is when a customer shows me how they work today, spreadsheets and all, and I can show them a simpler way to do it.\"",
         "id": "0efe6936-cf4c-4794-a114-68d041a11e32",
         "imageUrl": "assets/partners/2c0cfd7b-dacc-40bd-8611-ae4ccd2e10dc/members/0efe6936-cf4c-4794-a114-68d041a11e32/profile/profile_1755225869512.png",
         "languages": [
@@ -19868,38 +19868,12 @@
         ],
         "name": "Alex Robinson",
         "title": "Senior Solutions Architect",
-        "updatedAt": "2026-09-29T14:12:07.124Z"
-      },
-      {
-        "countryCode": "AU",
-        "createdAt": "2025-08-15T02:45:10.830Z",
-        "description": "Mitchell is a recognised expert in monday.com apps & integrations. He leads a team of certified developers delivering tailored custom and marketplace apps. With a focus on innovative, client-centric solutions, Mitchell ensures our technology stays ahead of the curve—enhancing digital infrastructure and seeking new opportunities to serve customised solutions to our customers.\n",
-        "id": "b3a35778-afcd-400f-af6d-c95312ea1e79",
-        "imageUrl": "assets/partners/2c0cfd7b-dacc-40bd-8611-ae4ccd2e10dc/members/b3a35778-afcd-400f-af6d-c95312ea1e79/profile/profile_1755225911707.png",
-        "languages": [
-          "en"
-        ],
-        "name": "Mitchell Hudson",
-        "title": "Chief Technology Officer",
-        "updatedAt": "2026-03-05T05:02:07.429Z"
-      },
-      {
-        "countryCode": "AU",
-        "createdAt": "2025-08-18T02:41:02.878Z",
-        "description": "Storm Jenkin leads our Service Delivery team with a focus on excellence, efficiency and client success. With deep experience in service management and operations, Storm drives strategies that optimise processes and elevate the customer experience. Known for a collaborative approach and commitment to continuous improvement, Storm ensures our services deliver real value and strengthen long-term partnerships.",
-        "id": "b066a1f2-e59e-425f-9eb0-0bcb94e75c68",
-        "imageUrl": "assets/partners/2c0cfd7b-dacc-40bd-8611-ae4ccd2e10dc/members/b066a1f2-e59e-425f-9eb0-0bcb94e75c68/profile/profile_1755484863568.png",
-        "languages": [
-          "en"
-        ],
-        "name": "Storm Jenkin",
-        "title": "Director of Service Delivery",
-        "updatedAt": "2026-09-29T14:11:12.703Z"
+        "updatedAt": "2026-12-24T00:20:24.934Z"
       },
       {
         "countryCode": "AU",
         "createdAt": "2025-08-17T05:08:40.850Z",
-        "description": "Renae is a trusted Senior Enterprise Account Manager, dedicated to building strong partnerships and delivering strategic solutions for enterprise clients. With extensive experience in account management and a client-first approach, Renae ensures exceptional service, tailored outcomes and long-term value. Known for professionalism and a commitment to excellence, Renae plays a key role in driving growth and client success.\n",
+        "description": "Renae leads upstream's sales, customer success and marketing teams, and looks after clients from first conversation to renewal. Her seven-plus years in monday.com span professional services, sport and entertainment, quick-service restaurants and manufacturing, and she manages some of upstream's largest enterprise accounts in Australia and New Zealand. She also runs her own sales workflow on AI automations she built herself in monday.com.\n\"I love the moment a client stops describing their spreadsheet and starts describing their business. That's when the real build starts.\"\n",
         "id": "c96376ff-4356-4cba-b871-489bf816c9b5",
         "imageUrl": "assets/partners/2c0cfd7b-dacc-40bd-8611-ae4ccd2e10dc/members/c96376ff-4356-4cba-b871-489bf816c9b5/profile/profile_1755407321823.png",
         "languages": [
@@ -19907,7 +19881,102 @@
         ],
         "name": "Renae Fenwick",
         "title": "Director of Customer",
-        "updatedAt": "2026-09-29T14:12:25.381Z"
+        "updatedAt": "2026-12-24T00:17:53.497Z"
+      },
+      {
+        "countryCode": "AU",
+        "createdAt": "2025-08-15T02:45:10.830Z",
+        "description": "When the answer is \"monday.com can't do that out of the box\", Mitchell's team builds it. He leads upstream's in-house developers, who deliver custom apps, integrations and marketplace apps for clients across manufacturing, retail and e-commerce, and automotive. Every technical design and security question in an upstream proposal goes through him before it reaches a client, so we only sell what we can build securely.\n\"The best part of my job is hearing 'monday.com can't do that' and getting to prove otherwise.\"",
+        "id": "b3a35778-afcd-400f-af6d-c95312ea1e79",
+        "imageUrl": "assets/partners/2c0cfd7b-dacc-40bd-8611-ae4ccd2e10dc/members/b3a35778-afcd-400f-af6d-c95312ea1e79/profile/profile_1755225911707.png",
+        "languages": [
+          "en"
+        ],
+        "name": "Mitchell Hudson",
+        "title": "Chief Technology Officer",
+        "updatedAt": "2026-12-24T00:13:33.830Z"
+      },
+      {
+        "countryCode": "IN",
+        "createdAt": "2026-12-24T00:12:25.394Z",
+        "description": "Never one to miss a good conversation, Nishant leads upstream's sales team in India. With six years in the monday.com ecosystem and monday.com's sales certification, Nishant helps organisations work out the right monday.com set-up for how they actually run. Retail and manufacturing businesses are where Nishant is most at home.\n\"I'm a people person who loves good music, great company, spontaneous conversations with new people, and a fun night out!\"",
+        "id": "0cb5646d-d220-4941-b0fd-a91855fbddea",
+        "imageUrl": "assets/partners/2c0cfd7b-dacc-40bd-8611-ae4ccd2e10dc/members/0cb5646d-d220-4941-b0fd-a91855fbddea/profile/profile_1798071145834.jpg",
+        "languages": [
+          "en",
+          "hi"
+        ],
+        "name": "Nishant Rao",
+        "title": "Head of Sales",
+        "updatedAt": "2026-12-24T00:13:33.830Z"
+      },
+      {
+        "countryCode": "IN",
+        "createdAt": "2026-12-24T00:13:21.908Z",
+        "description": "Equally at home on a cricket pitch or in a scoping session, Rishabh brings five years of monday.com experience to upstream's enterprise clients in India. Rishabh takes them from first conversation through to a scoped, signed project. Rishabh has completed monday.com's sales certification pathway, with badges in outbound sales, inside sales and account management, and has worked most with IT, IT-enabled services, consulting and automotive businesses.\n\"I love playing cricket and volleyball, travelling to new countries, and meeting new people and making friends along the way.\"",
+        "id": "2b9340cf-f92c-4f3b-bec8-e21e9e81cd42",
+        "imageUrl": "assets/partners/2c0cfd7b-dacc-40bd-8611-ae4ccd2e10dc/members/2b9340cf-f92c-4f3b-bec8-e21e9e81cd42/profile/profile_1798071202270.jpg",
+        "languages": [
+          "en",
+          "hi"
+        ],
+        "name": "Rishabh Khunda",
+        "title": "Enterprise Sales Head",
+        "updatedAt": "2026-12-24T00:13:33.830Z"
+      },
+      {
+        "countryCode": "AU",
+        "createdAt": "2026-12-23T23:58:34.195Z",
+        "description": "Shen looks after upstream clients once they're live, making sure their monday.com set-up keeps pace as the business changes. As a former senior project manager, Shen has taken complex builds through go-live and hypercare, including a custom operations system that replaced an automotive business's legacy software.",
+        "id": "c22ce85e-87d3-4d78-b24b-265d048da01a",
+        "imageUrl": "assets/partners/2c0cfd7b-dacc-40bd-8611-ae4ccd2e10dc/members/c22ce85e-87d3-4d78-b24b-265d048da01a/profile/profile_1798070314559.png",
+        "languages": [
+          "en"
+        ],
+        "name": "Shen West",
+        "title": "Customer Success Manager",
+        "updatedAt": "2026-12-24T00:13:33.830Z"
+      },
+      {
+        "countryCode": "AU",
+        "createdAt": "2025-08-18T02:41:02.878Z",
+        "description": "Storm makes sure what upstream promises is what gets delivered. She leads the team that turns scopes into working monday.com systems for clients across professional services, healthcare, manufacturing and hospitality. She also checks the delivery commitments in our proposals before they go out. Her focus is a clean handover at every stage, so nothing a client tells us in discovery gets lost between sales, delivery and customer success.",
+        "id": "b066a1f2-e59e-425f-9eb0-0bcb94e75c68",
+        "imageUrl": "assets/partners/2c0cfd7b-dacc-40bd-8611-ae4ccd2e10dc/members/b066a1f2-e59e-425f-9eb0-0bcb94e75c68/profile/profile_1755484863568.png",
+        "languages": [
+          "en"
+        ],
+        "name": "Storm Jenkin",
+        "title": "Director of Service Delivery",
+        "updatedAt": "2026-12-24T00:13:33.830Z"
+      },
+      {
+        "countryCode": "AU",
+        "createdAt": "2026-12-24T00:00:35.955Z",
+        "description": "Adeesha builds and supports monday.com for upstream clients across professional services, healthcare, manufacturing and construction. Adeesha ran the support desk behind upstream's data centre migrations, working through every request after go-live until each team had everything it needed. Adeesha also runs the training sessions that help client teams get more from what's been built.",
+        "id": "795432ee-49cb-497e-a691-dabc00547189",
+        "imageUrl": "assets/partners/2c0cfd7b-dacc-40bd-8611-ae4ccd2e10dc/members/795432ee-49cb-497e-a691-dabc00547189/profile/profile_1798070436358.png",
+        "languages": [
+          "en"
+        ],
+        "name": "Adeesha Perera",
+        "title": "Senior Consultant",
+        "updatedAt": "2026-12-24T00:13:33.830Z"
+      },
+      {
+        "countryCode": "AU",
+        "createdAt": "2026-12-24T00:01:53.037Z",
+        "description": "Aarush turns scopes into working monday.com systems, from board structure and automations through to integrations and team training. Aarush's builds span professional services, healthcare, events and financial services, from accounting firms and pharmacy groups to event companies and asset advisers.",
+        "id": "7e6c434d-fee9-4dde-8f7a-41a1dcf9c3ea",
+        "imageUrl": "assets/partners/2c0cfd7b-dacc-40bd-8611-ae4ccd2e10dc/members/7e6c434d-fee9-4dde-8f7a-41a1dcf9c3ea/profile/profile_1798070513410.png",
+        "languages": [
+          "en",
+          "gu",
+          "hi"
+        ],
+        "name": "Aarush Chevli",
+        "title": "Senior Consultant",
+        "updatedAt": "2026-12-24T00:13:33.830Z"
       }
     ],
     "expertiseAndFocus": "monday work management, CRM, service and dev, plus monday AI, agents and Vibe apps. In-house developers for custom and marketplace apps, integrations and migrations. Sectors: professional services, construction, local government and franchises.",
@@ -19953,7 +20022,7 @@
     "longDescription": "<p>As APAC's long-standing Platinum Partner and back-to-back Partner of the Year for 2024 and 2023, upstream is the leading expert in unlocking your business's potential with monday.com. <br></p><p>We provide comprehensive services including: </p><p>- Onboarding &amp; Training </p><p>- Account setup </p><p>- Strategic account planning </p><p>- Custom Workflow Building </p><p>- Native &amp; Custom App Integrations </p><p>- Ongoing support </p><p></p><p>Let's chat about how we can help you get the most out of monday.com.</p>",
     "mondayUserId": null,
     "name": "upstream",
-    "numOfProjects": 21,
+    "numOfProjects": 23,
     "partnerSince": 2017,
     "price": 1500,
     "productExpertise": [
@@ -20889,7 +20958,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "TransFunnel",
-    "numOfProjects": 2,
+    "numOfProjects": 9,
     "partnerSince": 2023,
     "price": 500,
     "productExpertise": [
@@ -23443,7 +23512,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Aety",
-    "numOfProjects": 23,
+    "numOfProjects": 26,
     "partnerSince": 2021,
     "price": 4000,
     "productExpertise": [
@@ -24857,7 +24926,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "GRO3",
-    "numOfProjects": 27,
+    "numOfProjects": 29,
     "partnerSince": 2024,
     "price": 3500,
     "productExpertise": [
@@ -25629,7 +25698,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "axa·nexa",
-    "numOfProjects": 59,
+    "numOfProjects": 63,
     "partnerSince": 2022,
     "price": 5000,
     "productExpertise": [
@@ -25790,6 +25859,81 @@
     "updatedAt": "2026-07-29T09:31:23.024Z",
     "useCases": [
       {
+        "clientLogoUrl": "assets/partners/3e02edf8-d4ad-4c4a-b5db-e9e04279c9ed/usecases/08b75440-f7e6-4bd0-81f9-9e0fa47a0f4d/media/media_1763654910730.png",
+        "clientName": "WPP",
+        "createdAt": "2025-11-20T16:07:17.353Z",
+        "description": "<p><strong>THE CHALLENGE </strong></p><p></p><p><span>WPP is one of the largest advertising agencies in the world. Their project management execution is highly client focused and involves functions across the organization to come together for delivery.</span></p><p></p><p><span>There were 300 PMs spread across NA with no centralized PMO, non-standard processes and inconsistent tools.</span></p><p></p><p><span>The data resided in siloed ERP and Sharepoint systems. The project plan templates were not readily available in a central repository. There was low visibility on client portfolio and deliverable status.</span></p><p></p><p><span>WPP needed to connect distributed teams, consolidate data and deliver stronger client work.</span></p><p></p><p><span>The initial monday phase provided a centralized project template repository.</span></p><p></p><p><strong>THE SOLUTION</strong></p><p></p><p><span>The second phase focused on critical data integrations leveraging </span><a rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"http://Make.com\"><span>Make.com</span></a><span> APIs to create an infrastructure for unified data for the teams to plan and manage work. Monday solution established trust in data and made it transparent across the enterprise.</span></p><p></p><p><span>A central top level client board was developed to provide visibility to client tasks.&nbsp; All project intelligence for the client rolled up&nbsp; into 2 boards.</span></p><p></p><p><span>There is now a full client history in one system, all assets are accessible from a central location, visibility into deliverables and due dates are known.</span></p>",
+        "id": "08b75440-f7e6-4bd0-81f9-9e0fa47a0f4d",
+        "impact": "500% Active User Growth, 40K in board actions per month, 1200+ projects across multiple clients",
+        "industries": [
+          {
+            "id": "2c916e3b-6ffd-4b70-bf8a-bf0c35bfa744",
+            "name": "Marketing"
+          }
+        ],
+        "media": [],
+        "mondayProducts": [
+          "MONDAY_WORK_MANAGEMENT"
+        ],
+        "name": "Project Management Execution",
+        "order": 0,
+        "partnerId": "3e02edf8-d4ad-4c4a-b5db-e9e04279c9ed",
+        "price": null,
+        "priceCurrency": "USD",
+        "projectDuration": 12,
+        "projectDurationType": "MONTH",
+        "published": true,
+        "services": [
+          {
+            "description": "Strategic consulting and planning to optimize your processes.",
+            "id": "dc4061d3-57a0-4b07-a499-4849e44ff234",
+            "name": "Strategy & Planning"
+          },
+          {
+            "description": "Full setup of monday.com, tailored by experts to your unique business needs.",
+            "id": "52a46142-7f71-4d69-9770-9aea043980a9",
+            "name": "Setup & Configuration"
+          },
+          {
+            "description": "Automated workflows that reduce manual work and increase efficiency.",
+            "id": "dace6a06-c21d-4e98-853a-70c656dcad4c",
+            "name": "Automations"
+          },
+          {
+            "description": "Comprehensive programs and guidance to ensure your team adopts monday.com effectively.",
+            "id": "fb316229-792d-4dac-9239-437dc8fc6b7d",
+            "name": "Training & Enablement"
+          },
+          {
+            "description": "Optimize and streamline your existing workflows for maximum efficiency.",
+            "id": "ac493459-186f-44c6-bdad-9bfa57384180",
+            "name": "Workflow Optimization"
+          },
+          {
+            "description": "Seamlessly migrate your existing data from other platforms to monday.com.",
+            "id": "83c61fc7-0789-414e-8bf1-6d1f11ab0658",
+            "name": "Data Migration"
+          },
+          {
+            "description": "Connect monday.com with your existing tools and third-party applications.",
+            "id": "045b33ae-2f4a-42f1-b508-129895d0bd75",
+            "name": "Integrations"
+          }
+        ],
+        "testimonials": [
+          {
+            "clientName": "Paul Willie",
+            "clientTitle": "COO, North America, WPP",
+            "createdAt": "2025-11-20T16:22:18.396Z",
+            "id": "0f83c80e-b29b-42b0-96b8-2ecce2918bdd",
+            "quote": "The best metric for us is our client satisfaction. Since monday deployment we have been able to take our client satisfaction scores from 8.0 to 8.9.\n",
+            "updatedAt": "2025-11-20T16:22:18.396Z",
+            "useCaseId": "08b75440-f7e6-4bd0-81f9-9e0fa47a0f4d"
+          }
+        ],
+        "updatedAt": "2025-11-20T16:26:45.801Z"
+      },
+      {
         "clientLogoUrl": "https://placehold.co/200",
         "clientName": "Marcus & Millichap - The Danny Group",
         "createdAt": "2025-08-14T21:13:03.074Z",
@@ -25868,81 +26012,6 @@
         ],
         "testimonials": [],
         "updatedAt": "2026-10-09T15:43:45.270Z"
-      },
-      {
-        "clientLogoUrl": "assets/partners/3e02edf8-d4ad-4c4a-b5db-e9e04279c9ed/usecases/08b75440-f7e6-4bd0-81f9-9e0fa47a0f4d/media/media_1763654910730.png",
-        "clientName": "WPP",
-        "createdAt": "2025-11-20T16:07:17.353Z",
-        "description": "<p><strong>THE CHALLENGE </strong></p><p></p><p><span>WPP is one of the largest advertising agencies in the world. Their project management execution is highly client focused and involves functions across the organization to come together for delivery.</span></p><p></p><p><span>There were 300 PMs spread across NA with no centralized PMO, non-standard processes and inconsistent tools.</span></p><p></p><p><span>The data resided in siloed ERP and Sharepoint systems. The project plan templates were not readily available in a central repository. There was low visibility on client portfolio and deliverable status.</span></p><p></p><p><span>WPP needed to connect distributed teams, consolidate data and deliver stronger client work.</span></p><p></p><p><span>The initial monday phase provided a centralized project template repository.</span></p><p></p><p><strong>THE SOLUTION</strong></p><p></p><p><span>The second phase focused on critical data integrations leveraging </span><a rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"http://Make.com\"><span>Make.com</span></a><span> APIs to create an infrastructure for unified data for the teams to plan and manage work. Monday solution established trust in data and made it transparent across the enterprise.</span></p><p></p><p><span>A central top level client board was developed to provide visibility to client tasks.&nbsp; All project intelligence for the client rolled up&nbsp; into 2 boards.</span></p><p></p><p><span>There is now a full client history in one system, all assets are accessible from a central location, visibility into deliverables and due dates are known.</span></p>",
-        "id": "08b75440-f7e6-4bd0-81f9-9e0fa47a0f4d",
-        "impact": "500% Active User Growth, 40K in board actions per month, 1200+ projects across multiple clients",
-        "industries": [
-          {
-            "id": "2c916e3b-6ffd-4b70-bf8a-bf0c35bfa744",
-            "name": "Marketing"
-          }
-        ],
-        "media": [],
-        "mondayProducts": [
-          "MONDAY_WORK_MANAGEMENT"
-        ],
-        "name": "Project Management Execution",
-        "order": 0,
-        "partnerId": "3e02edf8-d4ad-4c4a-b5db-e9e04279c9ed",
-        "price": null,
-        "priceCurrency": "USD",
-        "projectDuration": 12,
-        "projectDurationType": "MONTH",
-        "published": true,
-        "services": [
-          {
-            "description": "Strategic consulting and planning to optimize your processes.",
-            "id": "dc4061d3-57a0-4b07-a499-4849e44ff234",
-            "name": "Strategy & Planning"
-          },
-          {
-            "description": "Full setup of monday.com, tailored by experts to your unique business needs.",
-            "id": "52a46142-7f71-4d69-9770-9aea043980a9",
-            "name": "Setup & Configuration"
-          },
-          {
-            "description": "Automated workflows that reduce manual work and increase efficiency.",
-            "id": "dace6a06-c21d-4e98-853a-70c656dcad4c",
-            "name": "Automations"
-          },
-          {
-            "description": "Comprehensive programs and guidance to ensure your team adopts monday.com effectively.",
-            "id": "fb316229-792d-4dac-9239-437dc8fc6b7d",
-            "name": "Training & Enablement"
-          },
-          {
-            "description": "Optimize and streamline your existing workflows for maximum efficiency.",
-            "id": "ac493459-186f-44c6-bdad-9bfa57384180",
-            "name": "Workflow Optimization"
-          },
-          {
-            "description": "Seamlessly migrate your existing data from other platforms to monday.com.",
-            "id": "83c61fc7-0789-414e-8bf1-6d1f11ab0658",
-            "name": "Data Migration"
-          },
-          {
-            "description": "Connect monday.com with your existing tools and third-party applications.",
-            "id": "045b33ae-2f4a-42f1-b508-129895d0bd75",
-            "name": "Integrations"
-          }
-        ],
-        "testimonials": [
-          {
-            "clientName": "Paul Willie",
-            "clientTitle": "COO, North America, WPP",
-            "createdAt": "2025-11-20T16:22:18.396Z",
-            "id": "0f83c80e-b29b-42b0-96b8-2ecce2918bdd",
-            "quote": "The best metric for us is our client satisfaction. Since monday deployment we have been able to take our client satisfaction scores from 8.0 to 8.9.\n",
-            "updatedAt": "2025-11-20T16:22:18.396Z",
-            "useCaseId": "08b75440-f7e6-4bd0-81f9-9e0fa47a0f4d"
-          }
-        ],
-        "updatedAt": "2025-11-20T16:26:45.801Z"
       },
       {
         "clientLogoUrl": "assets/partners/3e02edf8-d4ad-4c4a-b5db-e9e04279c9ed/usecases/1934eeb5-4820-47a5-aa7f-791c42c13088/media/media_1763655207567.png",
@@ -26513,28 +26582,28 @@
     ],
     "expertiseAndFocus": "CRM, project mgmt, operations and marketing builds, plus deep workflow automation and monday AI agents. Certified with Make, n8n, and Claude, we go beyond no-code into custom code and native monday app development when off-the-shelf hits its limit.",
     "foundedYear": 2024,
-    "hourlyRate": 65,
+    "hourlyRate": 45,
     "id": "402f1ac4-b046-4a26-9a65-50e876dd62e1",
     "industries": [
-      {
-        "id": "d3b79a4a-5530-4453-9356-4213e130f76d",
-        "name": "Manufacturing & Warehousing"
-      },
-      {
-        "id": "afeedee6-22ed-40f4-b851-c565fca23304",
-        "name": "Real Estate"
-      },
-      {
-        "id": "fde6a817-8e0c-4c6b-8b97-79b03afda88e",
-        "name": "Media & Entertainment"
-      },
       {
         "id": "29680b6c-bd5a-4e2a-8420-fd2f6f7aa4db",
         "name": "Transportation & Logistics"
       },
       {
+        "id": "d3b79a4a-5530-4453-9356-4213e130f76d",
+        "name": "Manufacturing & Warehousing"
+      },
+      {
+        "id": "a6ac4545-2842-40a6-8dc6-f1509a819ccf",
+        "name": "Healthcare"
+      },
+      {
         "id": "66345976-9dc1-4a0c-a656-7848a933cfae",
         "name": "Retail"
+      },
+      {
+        "id": "afeedee6-22ed-40f4-b851-c565fca23304",
+        "name": "Real Estate"
       }
     ],
     "isInMatchmaker": false,
@@ -26552,7 +26621,7 @@
     "name": "Proto IT Consultants",
     "numOfProjects": 3,
     "partnerSince": 2024,
-    "price": 500,
+    "price": 1500,
     "productExpertise": [
       "MONDAY_WORK_MANAGEMENT",
       "MONDAY_SALES_CRM",
@@ -26708,7 +26777,7 @@
     ],
     "tier": "AUTHORIZED",
     "type": "PARTNER",
-    "updatedAt": "2026-08-28T06:30:56.821Z",
+    "updatedAt": "2026-12-23T23:34:54.165Z",
     "useCases": [
       {
         "clientLogoUrl": "assets/partners/402f1ac4-b046-4a26-9a65-50e876dd62e1/usecases/9a4276d2-0792-4704-bc8b-c036cf499f11/media/media_1755862715515.png",
@@ -27169,67 +27238,6 @@
         "updatedAt": "2025-08-22T12:04:37.285Z"
       },
       {
-        "clientLogoUrl": "assets/partners/402f1ac4-b046-4a26-9a65-50e876dd62e1/usecases/d8ff3c83-91a5-4c71-b7c4-17b39a254b5d/media/media_1755864278382.png",
-        "clientName": "All Clean Services",
-        "createdAt": "2025-08-22T12:04:37.822Z",
-        "description": "<p>Designed a <strong>centralized CRM and workflow system in </strong><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"http://Monday.com\"><strong>Monday.com</strong></a> to manage client requests, service scheduling, and staff assignments. Introduced automation for reminders, client communication, and progress tracking. Dashboards provided real-time insights into job statuses, outstanding tasks, and team workload. This use case highlights <strong>field service workflows, client CRM, and task automation</strong> in <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"http://Monday.com\">Monday.com</a></p>",
-        "id": "d8ff3c83-91a5-4c71-b7c4-17b39a254b5d",
-        "impact": "Reduced job assignment time by 60%, improved client tracking accuracy, and enabled the team to manage 30% more service requests.",
-        "industries": [
-          {
-            "id": "c7792e86-4439-4965-b42a-4d8fe8b946fb",
-            "name": "Other"
-          }
-        ],
-        "media": [],
-        "mondayProducts": [
-          "MONDAY_WORK_MANAGEMENT",
-          "MONDAY_SALES_CRM"
-        ],
-        "name": "Operations Workflow & CRM Setup for Cleaning Services",
-        "order": 7,
-        "partnerId": "402f1ac4-b046-4a26-9a65-50e876dd62e1",
-        "price": null,
-        "priceCurrency": "USD",
-        "projectDuration": 1,
-        "projectDurationType": "MONTH",
-        "published": true,
-        "services": [
-          {
-            "description": "Comprehensive programs and guidance to ensure your team adopts monday.com effectively.",
-            "id": "fb316229-792d-4dac-9239-437dc8fc6b7d",
-            "name": "Training & Enablement"
-          },
-          {
-            "description": "Automated workflows that reduce manual work and increase efficiency.",
-            "id": "dace6a06-c21d-4e98-853a-70c656dcad4c",
-            "name": "Automations"
-          },
-          {
-            "description": "Optimize and streamline your existing workflows for maximum efficiency.",
-            "id": "ac493459-186f-44c6-bdad-9bfa57384180",
-            "name": "Workflow Optimization"
-          },
-          {
-            "description": "Solutions for data organization, analytics, and reporting that enable better decisions.",
-            "id": "8ef29f7a-3945-4c70-9704-01fabc9e5f5b",
-            "name": "Data Services"
-          },
-          {
-            "description": "Seamlessly migrate your existing data from other platforms to monday.com.",
-            "id": "83c61fc7-0789-414e-8bf1-6d1f11ab0658",
-            "name": "Data Migration"
-          },
-          {
-            "description": "Full setup of monday.com, tailored by experts to your unique business needs.",
-            "id": "52a46142-7f71-4d69-9770-9aea043980a9",
-            "name": "Setup & Configuration"
-          }
-        ],
-        "testimonials": [],
-        "updatedAt": "2025-08-22T12:04:39.526Z"
-      },
-      {
         "clientLogoUrl": "assets/partners/402f1ac4-b046-4a26-9a65-50e876dd62e1/usecases/7a5fbece-59be-4173-9f35-f35453b314bd/media/media_1755864466618.jpeg",
         "clientName": "Elevated Angels LLC",
         "createdAt": "2025-08-22T12:07:45.939Z",
@@ -27248,7 +27256,7 @@
           "MONDAY_WORK_MANAGEMENT"
         ],
         "name": "Media Production Project Management System",
-        "order": 8,
+        "order": 7,
         "partnerId": "402f1ac4-b046-4a26-9a65-50e876dd62e1",
         "price": 1350,
         "priceCurrency": "USD",
@@ -27298,7 +27306,7 @@
             "useCaseId": "7a5fbece-59be-4173-9f35-f35453b314bd"
           }
         ],
-        "updatedAt": "2025-08-22T12:08:33.820Z"
+        "updatedAt": "2026-12-23T23:35:37.254Z"
       },
       {
         "clientLogoUrl": "assets/partners/402f1ac4-b046-4a26-9a65-50e876dd62e1/usecases/370cb27d-53f9-4ff7-a991-a53659c5e6c7/media/media_1755864734126.jpeg",
@@ -27318,7 +27326,7 @@
           "MONDAY_WORK_MANAGEMENT"
         ],
         "name": "Document Scanning & AI Data Extraction Workflow",
-        "order": 9,
+        "order": 8,
         "partnerId": "402f1ac4-b046-4a26-9a65-50e876dd62e1",
         "price": null,
         "priceCurrency": "USD",
@@ -27363,7 +27371,7 @@
             "useCaseId": "370cb27d-53f9-4ff7-a991-a53659c5e6c7"
           }
         ],
-        "updatedAt": "2025-08-22T12:12:22.064Z"
+        "updatedAt": "2026-12-23T23:35:37.255Z"
       },
       {
         "clientLogoUrl": "https://placehold.co/200",
@@ -27384,7 +27392,7 @@
           "MONDAY_SALES_CRM"
         ],
         "name": "Vehicle Repair & Field Operations System",
-        "order": 10,
+        "order": 9,
         "partnerId": "402f1ac4-b046-4a26-9a65-50e876dd62e1",
         "price": 2550,
         "priceCurrency": "USD",
@@ -27439,7 +27447,7 @@
             "useCaseId": "9309f4ca-a434-4e76-a700-8412b7f35b76"
           }
         ],
-        "updatedAt": "2025-08-22T12:14:43.814Z"
+        "updatedAt": "2026-12-23T23:35:37.255Z"
       },
       {
         "clientLogoUrl": "assets/partners/402f1ac4-b046-4a26-9a65-50e876dd62e1/usecases/27fbae52-fc9f-443b-b687-7eada913a924/media/media_1755865067104.jpg",
@@ -27460,7 +27468,7 @@
           "MONDAY_WORK_MANAGEMENT"
         ],
         "name": "End-to-End Sales CRM & Internal Operations Setup",
-        "order": 11,
+        "order": 10,
         "partnerId": "402f1ac4-b046-4a26-9a65-50e876dd62e1",
         "price": null,
         "priceCurrency": "USD",
@@ -27505,7 +27513,7 @@
           }
         ],
         "testimonials": [],
-        "updatedAt": "2025-08-22T12:17:49.322Z"
+        "updatedAt": "2026-12-23T23:35:37.256Z"
       },
       {
         "clientLogoUrl": "assets/partners/402f1ac4-b046-4a26-9a65-50e876dd62e1/usecases/e9a7f894-87bf-4826-b984-a621cc3fd6a6/media/media_1755865249512.svg",
@@ -27525,7 +27533,7 @@
           "MONDAY_SALES_CRM"
         ],
         "name": "Real Estate Lending & Investment CRM",
-        "order": 12,
+        "order": 11,
         "partnerId": "402f1ac4-b046-4a26-9a65-50e876dd62e1",
         "price": null,
         "priceCurrency": "USD",
@@ -27575,7 +27583,7 @@
           }
         ],
         "testimonials": [],
-        "updatedAt": "2025-08-22T12:20:51.466Z"
+        "updatedAt": "2026-12-23T23:35:37.256Z"
       },
       {
         "clientLogoUrl": "assets/partners/402f1ac4-b046-4a26-9a65-50e876dd62e1/usecases/13025bbb-c2ee-4972-a251-4fe10fc2cdee/media/media_1755865460336.webp",
@@ -27595,7 +27603,7 @@
           "MONDAY_SALES_CRM"
         ],
         "name": "Modular Data Center CRM Implementation",
-        "order": 13,
+        "order": 12,
         "partnerId": "402f1ac4-b046-4a26-9a65-50e876dd62e1",
         "price": null,
         "priceCurrency": "USD",
@@ -27650,7 +27658,7 @@
             "useCaseId": "13025bbb-c2ee-4972-a251-4fe10fc2cdee"
           }
         ],
-        "updatedAt": "2025-08-22T12:24:22.304Z"
+        "updatedAt": "2026-12-23T23:35:37.256Z"
       },
       {
         "clientLogoUrl": "assets/partners/402f1ac4-b046-4a26-9a65-50e876dd62e1/usecases/f7136e2a-6b27-41de-ae19-5a047bc65719/media/media_1755866076358.webp",
@@ -27670,7 +27678,7 @@
           "MONDAY_SALES_CRM"
         ],
         "name": "Sales & Client Relationship CRM for Partnerships",
-        "order": 14,
+        "order": 13,
         "partnerId": "402f1ac4-b046-4a26-9a65-50e876dd62e1",
         "price": null,
         "priceCurrency": "USD",
@@ -27720,7 +27728,7 @@
             "useCaseId": "f7136e2a-6b27-41de-ae19-5a047bc65719"
           }
         ],
-        "updatedAt": "2025-08-22T12:34:38.068Z"
+        "updatedAt": "2026-12-23T23:35:37.256Z"
       }
     ],
     "videos": [],
@@ -28089,7 +28097,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Cloud Concept (Pty) Ltd",
-    "numOfProjects": 0,
+    "numOfProjects": 4,
     "partnerSince": 2026,
     "price": 900,
     "productExpertise": [
@@ -30081,7 +30089,7 @@
     "longDescription": "Utilizing the monday.com platform, we will help build a fully connected end-to-end system that your herd will be excited to use! Seriously!\n\nWe dig into the things that are meaningful for your business to help you track your customers, your people and your projects, build analytics and KPIs that help you to make better business and people decisions.\n\nBest of all, we want you to own it! Let us get control of your herd of projects and give you the tools to manage it moving forward.",
     "mondayUserId": null,
     "name": "Green Llamas",
-    "numOfProjects": 27,
+    "numOfProjects": 72,
     "partnerSince": 2019,
     "price": 150,
     "productExpertise": [
@@ -30094,7 +30102,7 @@
     "projectsTimeframeMonths": 12,
     "rating": 0,
     "salesforceId": "001av00000AE67sAAD",
-    "salesforceName": null,
+    "salesforceName": "Green Llamas",
     "services": [
       {
         "description": "Connect monday.com with your existing tools and third-party applications.",
@@ -30268,7 +30276,7 @@
     ],
     "tier": "SILVER",
     "type": "PARTNER",
-    "updatedAt": "2026-10-05T15:37:37.306Z",
+    "updatedAt": "2026-12-23T10:39:14.999Z",
     "useCases": [],
     "videos": [],
     "websiteUrl": "",
@@ -35148,7 +35156,7 @@
     "longDescription": "¡Hola! Soy Juan José Zevallos, Head of Sales LATAM en Carbon Web y consultor experto en monday.com. Con una trayectoria sólida en gestión de proyectos y ventas, estoy aquí para ayudarte a transformar la eficiencia y efectividad de tu equipo utilizando las poderosas herramientas de monday.com.",
     "mondayUserId": null,
     "name": "CarbonWeb LATAM",
-    "numOfProjects": 212,
+    "numOfProjects": 219,
     "partnerSince": 2024,
     "price": 120,
     "productExpertise": [
@@ -35610,7 +35618,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Deviniti",
-    "numOfProjects": 10,
+    "numOfProjects": 11,
     "partnerSince": 2021,
     "price": 5000,
     "productExpertise": [
@@ -36451,7 +36459,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Agence Gro",
-    "numOfProjects": 12,
+    "numOfProjects": 14,
     "partnerSince": 2020,
     "price": 2000,
     "productExpertise": [
@@ -37169,7 +37177,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Omnidea",
-    "numOfProjects": 18,
+    "numOfProjects": 19,
     "partnerSince": 2017,
     "price": 1500,
     "productExpertise": [
@@ -38971,7 +38979,7 @@
     "longDescription": "Meet Tanner Nelson, the driving force behind Elevate Operations. With over 9 years of hands-on experience in business operations, Tanner knows a thing or two about what it takes to succeed in today's fast-paced world. From evaluating the most effective software tools to streamlining processes across a wide range of industries, Tanner's expertise knows no bounds. He’s an expert at streamlining processes for maximum efficiency and effectiveness through creating simple and user-friendly solutions.",
     "mondayUserId": null,
     "name": "Elevate Operations",
-    "numOfProjects": 98,
+    "numOfProjects": 113,
     "partnerSince": 2023,
     "price": 150,
     "productExpertise": [
@@ -40957,7 +40965,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Polished Geek",
-    "numOfProjects": 37,
+    "numOfProjects": 79,
     "partnerSince": 2022,
     "price": 6500,
     "productExpertise": [
@@ -44581,7 +44589,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Fruition UK",
-    "numOfProjects": 0,
+    "numOfProjects": 4,
     "partnerSince": 2025,
     "price": 2000,
     "productExpertise": [
@@ -47107,7 +47115,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Mutherboard",
-    "numOfProjects": 24,
+    "numOfProjects": 37,
     "partnerSince": 2022,
     "price": 1000,
     "productExpertise": [
@@ -48535,7 +48543,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "boost IL",
-    "numOfProjects": 45,
+    "numOfProjects": 46,
     "partnerSince": 2021,
     "price": 1500,
     "productExpertise": [
@@ -49781,7 +49789,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Tryve",
-    "numOfProjects": 22,
+    "numOfProjects": 27,
     "partnerSince": 2020,
     "price": 3000,
     "productExpertise": [
@@ -51100,7 +51108,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Meta Lean",
-    "numOfProjects": 3,
+    "numOfProjects": 6,
     "partnerSince": 2022,
     "price": 150,
     "productExpertise": [
@@ -54382,7 +54390,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "iNet Process",
-    "numOfProjects": 62,
+    "numOfProjects": 80,
     "partnerSince": 2021,
     "price": 1000,
     "productExpertise": [
@@ -57064,7 +57072,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "MakeITSimple",
-    "numOfProjects": 26,
+    "numOfProjects": 27,
     "partnerSince": 2022,
     "price": 80,
     "productExpertise": [
@@ -57477,7 +57485,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Omnitas Consulting",
-    "numOfProjects": 4,
+    "numOfProjects": 7,
     "partnerSince": 2018,
     "price": 5000,
     "productExpertise": [
@@ -58853,7 +58861,7 @@
     "longDescription": "Unlock your business potential with our expert monday.com solutions. As a trusted partner for 6+ years, we’ve helped 1000+ companies boost productivity and efficiency. Our 25+ specialists deliver tailored setups, seamless Make.com & Zapier integrations, and custom apps like Templify. We empower you through live buildout sessions and clear workflow diagrams. \n\nBook your free 30-min consultation today:\nhttps://calendly.com/ruan_jonker/ruan-strategy-consultation",
     "mondayUserId": null,
     "name": "Workiflow",
-    "numOfProjects": 62,
+    "numOfProjects": 71,
     "partnerSince": 2023,
     "price": 1850,
     "productExpertise": [
@@ -64655,7 +64663,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Fruition APAC",
-    "numOfProjects": 110,
+    "numOfProjects": 115,
     "partnerSince": 2025,
     "price": 1500,
     "productExpertise": [
@@ -68213,7 +68221,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Cloud Concept",
-    "numOfProjects": 16,
+    "numOfProjects": 17,
     "partnerSince": 2019,
     "price": 1500,
     "productExpertise": [
@@ -71410,7 +71418,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Xebia",
-    "numOfProjects": 79,
+    "numOfProjects": 81,
     "partnerSince": 2018,
     "price": 1500,
     "productExpertise": [
@@ -72911,7 +72919,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Ability Ops",
-    "numOfProjects": 195,
+    "numOfProjects": 226,
     "partnerSince": 2022,
     "price": 160,
     "productExpertise": [
@@ -73271,7 +73279,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Wild 6",
-    "numOfProjects": 4,
+    "numOfProjects": 5,
     "partnerSince": 2026,
     "price": 1750,
     "productExpertise": [
@@ -73284,7 +73292,7 @@
     "projectsTimeframeMonths": 12,
     "rating": 0,
     "salesforceId": null,
-    "salesforceName": null,
+    "salesforceName": "Wild 6",
     "services": [
       {
         "description": "Connect monday.com with your existing tools and third-party applications.",
@@ -73347,7 +73355,7 @@
     ],
     "tier": "SILVER",
     "type": "PARTNER",
-    "updatedAt": "2026-11-03T15:50:33.575Z",
+    "updatedAt": "2026-12-23T10:40:13.411Z",
     "useCases": [
       {
         "clientLogoUrl": "assets/partners/bced93d2-6a1a-40cd-ba3b-27186dc5cea4/usecases/e606917e-e8ed-4c80-9d28-1282e081ae1b/media/media_1778261636322.jpeg",
@@ -75038,7 +75046,7 @@
     "longDescription": "<p>Our team of growth consultants is here to help! How? 1. We’re experienced; proper monday engineers. 2. We’re more than monday experts. Each team member brings knowledge from decades in IT, data analysis, business and management consulting. 3. We do more than set up your workspace. Whether you’re an SMB or F100, you're in good company. We've provided teams like you value and keep walking together toward YOUR Consistent Success! Get in touch now for a Free 30-minute Strategy Call.</p>",
     "mondayUserId": null,
     "name": "thespelas.com",
-    "numOfProjects": 6,
+    "numOfProjects": 43,
     "partnerSince": 2018,
     "price": 3000,
     "productExpertise": [
@@ -75050,7 +75058,7 @@
     "projectsTimeframeMonths": 12,
     "rating": 0,
     "salesforceId": "0017T00000hYP57QAG",
-    "salesforceName": null,
+    "salesforceName": "thespelas.com",
     "services": [
       {
         "description": "Connect monday.com with your existing tools and third-party applications.",
@@ -75222,7 +75230,7 @@
     "supportedCountryCodes": [],
     "tier": "PLATINUM",
     "type": "PARTNER",
-    "updatedAt": "2026-08-20T01:06:47.995Z",
+    "updatedAt": "2026-12-23T10:39:42.522Z",
     "useCases": [
       {
         "clientLogoUrl": "https://placehold.co/200",
@@ -76223,7 +76231,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Kick Consulting",
-    "numOfProjects": 1,
+    "numOfProjects": 5,
     "partnerSince": 2022,
     "price": 3000,
     "productExpertise": [
@@ -76988,7 +76996,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Blinno",
-    "numOfProjects": 56,
+    "numOfProjects": 63,
     "partnerSince": 2019,
     "price": 5000,
     "productExpertise": [
@@ -79766,7 +79774,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "boost UK",
-    "numOfProjects": 63,
+    "numOfProjects": 70,
     "partnerSince": 2023,
     "price": 3000,
     "productExpertise": [
@@ -80296,7 +80304,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Work Perfect Pty Ltd",
-    "numOfProjects": 12,
+    "numOfProjects": 15,
     "partnerSince": 2020,
     "price": 500,
     "productExpertise": [
@@ -82601,7 +82609,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "eligeo ai",
-    "numOfProjects": 40,
+    "numOfProjects": 46,
     "partnerSince": 2018,
     "price": 2500,
     "productExpertise": [
@@ -84223,7 +84231,7 @@
     "longDescription": "<p>We’re a Platinum Channel Partner &amp; Advanced Delivery Partner specializing in <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"http://monday.com\">monday.com</a> implementations. Our expert team helps clients boost efficiency in project management, CRM &amp; marketing. We also integrate with third-party apps using <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"http://Make.com\">Make.com</a> &amp; Zapier. From strategy &amp; training to managed services, we provide tailored solutions, starting with a free 30-minute consultation, to help businesses achieve their goals.</p>",
     "mondayUserId": null,
     "name": "Workflow Magic",
-    "numOfProjects": 258,
+    "numOfProjects": 359,
     "partnerSince": 2023,
     "price": 2500,
     "productExpertise": [
@@ -88204,7 +88212,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "CapabilitySource",
-    "numOfProjects": 1,
+    "numOfProjects": 10,
     "partnerSince": 2022,
     "price": 5000,
     "productExpertise": [
@@ -88879,7 +88887,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "tiilt.io",
-    "numOfProjects": 81,
+    "numOfProjects": 85,
     "partnerSince": 2021,
     "price": 1000,
     "productExpertise": [
@@ -89154,6 +89162,92 @@
         "updatedAt": "2026-10-16T23:49:06.092Z"
       },
       {
+        "clientLogoUrl": "assets/partners/e857e1ca-3402-4220-a2ad-72ef8da4ab76/usecases/16c4423c-4289-44d8-9397-3d683bec501a/media/media_1763653881812.png",
+        "clientName": "TSG",
+        "createdAt": "2025-11-20T15:51:21.544Z",
+        "description": "<h2><span><strong>Overview</strong></span></h2><p><span>TSG partnered with </span><a rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"http://tiilt.io\"><span>tiilt.io</span></a><span> to unify dispersed workflows and create a central operational hub on </span><a rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"http://monday.com\"><span>monday.com</span></a><span>. With hundreds of users relying on consistent processes, the need for a structured, scalable environment was essential.</span></p><ul><li><p><span>Large industrial context</span></p></li><li><p><span>Multiple teams requiring standardized processes</span></p></li><li><p><span>Need for a unified platform<br><br></span></p></li></ul><h2><span><strong>Challenges</strong></span></h2><p><span>TSG faced siloed processes and a lack of shared visibility across teams. This created inconsistencies and slowed down operational coordination.</span></p><ul><li><p><span>Fragmented workflows and tools</span></p></li><li><p><span>Limited cross-team visibility</span></p></li><li><p><span>Lack of standardisation across operational units<br><br></span></p></li></ul><h2><span><strong>Objectives</strong></span></h2><p><span>The company aimed to consolidate workflows and create a consistent operational experience for all users.</span></p><ul><li><p><span>Centralize workflows onto </span><a rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"http://monday.com\"><span>monday.com</span></a></p></li><li><p><span>Standardize processes and governance</span></p></li><li><p><span>Improve real-time visibility for management teams<br><br></span></p></li></ul><h2><span><strong>Solution with </strong></span><a rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"http://monday.com\"><span><strong>monday.com</strong></span></a></h2><p><a rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"http://tiilt.io\"><span>tiilt.io</span></a><span> deployed a structured multi-team environment including linked boards, dashboards, automations, and integrations tailored to TSG’s industrial workflows.</span></p><ul><li><p><span>Unified workflow hub</span></p></li><li><p><span>Automated operational processes</span></p></li><li><p><span>Dashboards for performance and workflow monitoring<br><br></span></p></li></ul><h2><span><strong>Key Results</strong></span></h2><p><span>TSG now benefits from clear, predictable workflows aligned across users, strengthening collaboration and execution capabilities.</span></p><ul><li><p><span>Improved internal coordination</span></p></li><li><p><span>Strong governance across teams</span></p></li><li><p><span>Fully consolidated operational environment</span></p></li></ul><p><br></p><h2><span><strong>Why </strong></span><a rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"http://tiilt.io\"><span><strong>tiilt.io</strong></span></a></h2><ul><li><p><span>Ability to structure large-scale </span><a rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"http://monday.com\"><span>monday.com</span></a><span> deployments</span></p></li><li><p><span>Expertise in industrial and operational use cases</span></p></li><li><p><span>Proven method ensuring coherence across all teams</span></p></li></ul><p><span><strong>To explore the complete version of this client story, visit the </strong></span><a rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"https://www.tiilt.io/cas-client-tsg/\"><span><strong><u>dedicated page</u></strong></span></a><span><strong> on our website.</strong><br></span></p>",
+        "id": "16c4423c-4289-44d8-9397-3d683bec501a",
+        "impact": "Consistent processes adopted across large industrial teams",
+        "industries": [
+          {
+            "id": "c7792e86-4439-4965-b42a-4d8fe8b946fb",
+            "name": "Other"
+          }
+        ],
+        "media": [],
+        "mondayProducts": [
+          "MONDAY_WORK_MANAGEMENT",
+          "MONDAY_DEV"
+        ],
+        "name": "Unified Workflows & Operational Visibility at Scale",
+        "order": 1,
+        "partnerId": "e857e1ca-3402-4220-a2ad-72ef8da4ab76",
+        "price": null,
+        "priceCurrency": "USD",
+        "projectDuration": 1,
+        "projectDurationType": "MONTH",
+        "published": true,
+        "services": [
+          {
+            "description": "Comprehensive programs and guidance to ensure your team adopts monday.com effectively.",
+            "id": "fb316229-792d-4dac-9239-437dc8fc6b7d",
+            "name": "Training & Enablement"
+          },
+          {
+            "description": "Leverage AI to enhance your workflows and automate complex processes.",
+            "id": "e1411071-77bd-4f8b-9ebe-cd624f5dfe7d",
+            "name": "AI Enhancement"
+          },
+          {
+            "description": "Strategic consulting and planning to optimize your processes.",
+            "id": "dc4061d3-57a0-4b07-a499-4849e44ff234",
+            "name": "Strategy & Planning"
+          },
+          {
+            "description": "Automated workflows that reduce manual work and increase efficiency.",
+            "id": "dace6a06-c21d-4e98-853a-70c656dcad4c",
+            "name": "Automations"
+          },
+          {
+            "description": "Optimize and streamline your existing workflows for maximum efficiency.",
+            "id": "ac493459-186f-44c6-bdad-9bfa57384180",
+            "name": "Workflow Optimization"
+          },
+          {
+            "description": "Solutions for data organization, analytics, and reporting that enable better decisions.",
+            "id": "8ef29f7a-3945-4c70-9704-01fabc9e5f5b",
+            "name": "Data Services"
+          },
+          {
+            "description": "Seamlessly migrate your existing data from other platforms to monday.com.",
+            "id": "83c61fc7-0789-414e-8bf1-6d1f11ab0658",
+            "name": "Data Migration"
+          },
+          {
+            "description": "Full setup of monday.com, tailored by experts to your unique business needs.",
+            "id": "52a46142-7f71-4d69-9770-9aea043980a9",
+            "name": "Setup & Configuration"
+          },
+          {
+            "description": "Connect monday.com with your existing tools and third-party applications.",
+            "id": "045b33ae-2f4a-42f1-b508-129895d0bd75",
+            "name": "Integrations"
+          }
+        ],
+        "testimonials": [
+          {
+            "clientName": "Pierre Machet",
+            "clientTitle": "Project Manager",
+            "createdAt": "2025-11-20T15:51:21.544Z",
+            "id": "87f52e31-d9ca-4e26-a533-58ea1e2abd24",
+            "quote": "“We now have continuous visibility and improved responsiveness across our activities. It has become an everyday tool for us, and we know we can keep evolving it.”",
+            "updatedAt": "2025-11-20T15:51:21.544Z",
+            "useCaseId": "16c4423c-4289-44d8-9397-3d683bec501a"
+          }
+        ],
+        "updatedAt": "2026-10-16T19:50:04.833Z"
+      },
+      {
         "clientLogoUrl": "assets/partners/e857e1ca-3402-4220-a2ad-72ef8da4ab76/usecases/8a5306c0-10d1-49f0-a941-c87f5bd17731/media/media_1763653972108.png",
         "clientName": "NowBrains",
         "createdAt": "2025-11-20T15:52:51.842Z",
@@ -89293,92 +89387,6 @@
           }
         ],
         "updatedAt": "2025-11-27T10:41:27.600Z"
-      },
-      {
-        "clientLogoUrl": "assets/partners/e857e1ca-3402-4220-a2ad-72ef8da4ab76/usecases/16c4423c-4289-44d8-9397-3d683bec501a/media/media_1763653881812.png",
-        "clientName": "TSG",
-        "createdAt": "2025-11-20T15:51:21.544Z",
-        "description": "<h2><span><strong>Overview</strong></span></h2><p><span>TSG partnered with </span><a rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"http://tiilt.io\"><span>tiilt.io</span></a><span> to unify dispersed workflows and create a central operational hub on </span><a rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"http://monday.com\"><span>monday.com</span></a><span>. With hundreds of users relying on consistent processes, the need for a structured, scalable environment was essential.</span></p><ul><li><p><span>Large industrial context</span></p></li><li><p><span>Multiple teams requiring standardized processes</span></p></li><li><p><span>Need for a unified platform<br><br></span></p></li></ul><h2><span><strong>Challenges</strong></span></h2><p><span>TSG faced siloed processes and a lack of shared visibility across teams. This created inconsistencies and slowed down operational coordination.</span></p><ul><li><p><span>Fragmented workflows and tools</span></p></li><li><p><span>Limited cross-team visibility</span></p></li><li><p><span>Lack of standardisation across operational units<br><br></span></p></li></ul><h2><span><strong>Objectives</strong></span></h2><p><span>The company aimed to consolidate workflows and create a consistent operational experience for all users.</span></p><ul><li><p><span>Centralize workflows onto </span><a rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"http://monday.com\"><span>monday.com</span></a></p></li><li><p><span>Standardize processes and governance</span></p></li><li><p><span>Improve real-time visibility for management teams<br><br></span></p></li></ul><h2><span><strong>Solution with </strong></span><a rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"http://monday.com\"><span><strong>monday.com</strong></span></a></h2><p><a rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"http://tiilt.io\"><span>tiilt.io</span></a><span> deployed a structured multi-team environment including linked boards, dashboards, automations, and integrations tailored to TSG’s industrial workflows.</span></p><ul><li><p><span>Unified workflow hub</span></p></li><li><p><span>Automated operational processes</span></p></li><li><p><span>Dashboards for performance and workflow monitoring<br><br></span></p></li></ul><h2><span><strong>Key Results</strong></span></h2><p><span>TSG now benefits from clear, predictable workflows aligned across users, strengthening collaboration and execution capabilities.</span></p><ul><li><p><span>Improved internal coordination</span></p></li><li><p><span>Strong governance across teams</span></p></li><li><p><span>Fully consolidated operational environment</span></p></li></ul><p><br></p><h2><span><strong>Why </strong></span><a rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"http://tiilt.io\"><span><strong>tiilt.io</strong></span></a></h2><ul><li><p><span>Ability to structure large-scale </span><a rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"http://monday.com\"><span>monday.com</span></a><span> deployments</span></p></li><li><p><span>Expertise in industrial and operational use cases</span></p></li><li><p><span>Proven method ensuring coherence across all teams</span></p></li></ul><p><span><strong>To explore the complete version of this client story, visit the </strong></span><a rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"https://www.tiilt.io/cas-client-tsg/\"><span><strong><u>dedicated page</u></strong></span></a><span><strong> on our website.</strong><br></span></p>",
-        "id": "16c4423c-4289-44d8-9397-3d683bec501a",
-        "impact": "Consistent processes adopted across large industrial teams",
-        "industries": [
-          {
-            "id": "c7792e86-4439-4965-b42a-4d8fe8b946fb",
-            "name": "Other"
-          }
-        ],
-        "media": [],
-        "mondayProducts": [
-          "MONDAY_WORK_MANAGEMENT",
-          "MONDAY_DEV"
-        ],
-        "name": "Unified Workflows & Operational Visibility at Scale",
-        "order": 1,
-        "partnerId": "e857e1ca-3402-4220-a2ad-72ef8da4ab76",
-        "price": null,
-        "priceCurrency": "USD",
-        "projectDuration": 1,
-        "projectDurationType": "MONTH",
-        "published": true,
-        "services": [
-          {
-            "description": "Comprehensive programs and guidance to ensure your team adopts monday.com effectively.",
-            "id": "fb316229-792d-4dac-9239-437dc8fc6b7d",
-            "name": "Training & Enablement"
-          },
-          {
-            "description": "Leverage AI to enhance your workflows and automate complex processes.",
-            "id": "e1411071-77bd-4f8b-9ebe-cd624f5dfe7d",
-            "name": "AI Enhancement"
-          },
-          {
-            "description": "Strategic consulting and planning to optimize your processes.",
-            "id": "dc4061d3-57a0-4b07-a499-4849e44ff234",
-            "name": "Strategy & Planning"
-          },
-          {
-            "description": "Automated workflows that reduce manual work and increase efficiency.",
-            "id": "dace6a06-c21d-4e98-853a-70c656dcad4c",
-            "name": "Automations"
-          },
-          {
-            "description": "Optimize and streamline your existing workflows for maximum efficiency.",
-            "id": "ac493459-186f-44c6-bdad-9bfa57384180",
-            "name": "Workflow Optimization"
-          },
-          {
-            "description": "Solutions for data organization, analytics, and reporting that enable better decisions.",
-            "id": "8ef29f7a-3945-4c70-9704-01fabc9e5f5b",
-            "name": "Data Services"
-          },
-          {
-            "description": "Seamlessly migrate your existing data from other platforms to monday.com.",
-            "id": "83c61fc7-0789-414e-8bf1-6d1f11ab0658",
-            "name": "Data Migration"
-          },
-          {
-            "description": "Full setup of monday.com, tailored by experts to your unique business needs.",
-            "id": "52a46142-7f71-4d69-9770-9aea043980a9",
-            "name": "Setup & Configuration"
-          },
-          {
-            "description": "Connect monday.com with your existing tools and third-party applications.",
-            "id": "045b33ae-2f4a-42f1-b508-129895d0bd75",
-            "name": "Integrations"
-          }
-        ],
-        "testimonials": [
-          {
-            "clientName": "Pierre Machet",
-            "clientTitle": "Project Manager",
-            "createdAt": "2025-11-20T15:51:21.544Z",
-            "id": "87f52e31-d9ca-4e26-a533-58ea1e2abd24",
-            "quote": "“We now have continuous visibility and improved responsiveness across our activities. It has become an everyday tool for us, and we know we can keep evolving it.”",
-            "updatedAt": "2025-11-20T15:51:21.544Z",
-            "useCaseId": "16c4423c-4289-44d8-9397-3d683bec501a"
-          }
-        ],
-        "updatedAt": "2026-10-16T19:50:04.833Z"
       }
     ],
     "videos": [],
@@ -89911,7 +89919,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "OrangeDot",
-    "numOfProjects": 52,
+    "numOfProjects": 56,
     "partnerSince": 2020,
     "price": 2000,
     "productExpertise": [
@@ -90705,7 +90713,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "CopperHill",
-    "numOfProjects": 21,
+    "numOfProjects": 28,
     "partnerSince": 2024,
     "price": 0,
     "productExpertise": [
@@ -93616,7 +93624,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Wisely",
-    "numOfProjects": 7,
+    "numOfProjects": 18,
     "partnerSince": 2022,
     "price": 2000,
     "productExpertise": [
@@ -94142,7 +94150,7 @@
     "longDescription": "At The SaaSy People, whether you're looking to use monday.com for the first time and want to ensure it's fully configured to meet your specific needs, or you're already using the platform and want to optimise your setup to get the best ROI.\n\nWherever you are in your journey, we can help.\n",
     "mondayUserId": null,
     "name": "The SaaSy People",
-    "numOfProjects": 20,
+    "numOfProjects": 27,
     "partnerSince": 2021,
     "price": 1295,
     "productExpertise": [
@@ -95546,7 +95554,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Solo Network",
-    "numOfProjects": 8,
+    "numOfProjects": 41,
     "partnerSince": 2022,
     "price": 100,
     "productExpertise": [
@@ -97294,7 +97302,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Takúm Soluciones",
-    "numOfProjects": 22,
+    "numOfProjects": 26,
     "partnerSince": 2018,
     "price": 100,
     "productExpertise": [
@@ -97752,7 +97760,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Unitask",
-    "numOfProjects": 4,
+    "numOfProjects": 26,
     "partnerSince": 2017,
     "price": 140,
     "productExpertise": [
