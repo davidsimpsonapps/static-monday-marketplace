@@ -24,7 +24,7 @@
     "notify:daily-report": "node scripts/notify-slack-daily-report.js"
   },
   "dependencies": {
-    "@11ty/eleventy": "^3.0.0",
+    "@11ty/eleventy": "^3.2.0",
     "@11ty/eleventy-img": "^7.0.0",
     "@anthropic-ai/sdk": "^0.131.0",
     "@cospired/i18n-iso-languages": "^4.2.0",
