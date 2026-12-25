@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-11-18T09:51:23.000Z
+updatedAt: 2026-12-24T09:53:13.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -113,7 +113,7 @@ Each column type supports specific rollup functions:
   <tbody>
     <tr>
       <td>`numbers`</td>
-      <td>`SUM`, `MIN`, `MAX`, `NONE`</td>
+      <td>`SUM`, `MIN`, `MAX`, `AVERAGE` (`2027-01` and later), `NONE`</td>
       <td>`SUM`</td>
     </tr>
 
@@ -155,6 +155,12 @@ The `NONE` function disables rollup calculation on the column, while still keepi
   The `UNIQUE_VALUES` function is available in API version `2027-01` and later. It does not exist in earlier versions.
 </Callout>
 
+The `AVERAGE` function on `numbers` columns returns the average of all leaf subitem values (empty values ignored).
+
+<Callout icon="📘" theme="info">
+  The `AVERAGE` function is available in API version `2027-01` and later. Earlier versions read a column that uses `AVERAGE` as `SUM`.
+</Callout>
+
 ### How dropdown and people rollup work
 
 Dropdown and people rollup collect the **distinct** values of all the **leaf** items below a parent item, at every level.
@@ -162,6 +168,26 @@ Dropdown and people rollup collect the **distinct** values of all the **leaf** i
 * Only leaf items are counted. The value in the parent's own cell and the values of middle-level parents are ignored.
 * Duplicate values are removed. Values follow the order of the leaf items (by item ID), not alphabetical order.
 * Dropdown and people rollup are **opt-in**. A new dropdown or people column on a multi-level board does **not** get a rollup by default. Pass `capabilities: { calculated: { function: UNIQUE_VALUES } }` when you create or update the column.
+
+### How AVERAGE is calculated
+
+`AVERAGE` returns the average of all the **leaf** subitems below a parent item, at every level. It is not an average of the child items' own averages.
+
+* Only leaf items count. The value in the parent's own cell and the values of middle-level parents are not averaged in.
+* Zero is a value: leaves `0` and `10` give `5`.
+* Empty leaves are ignored: leaves `10`, `20` and an empty leaf give `15`.
+* If there are no leaves, or every leaf is empty, the result is empty, the same as `SUM`.
+* Archived and deleted subitems are excluded.
+
+For example, take this board:
+
+* Parent
+  * A1 (`40`)
+  * A2
+    * A2a (`20`)
+    * A2b (`30`)
+
+A2 is `25`. Parent is `(40 + 20 + 30) / 3 = 30`, not the average of A1 and A2 (`(40 + 25) / 2 = 32.5`).
 
 ## Estimated timeline
 
@@ -789,7 +815,7 @@ query {
 }
 ```
 
-The `function` field returns the active rollup function (e.g., `SUM`, `MIN`, `MAX`, `MIN_MAX`, `COUNT_KEYS`, `NONE`). The `calculated_type` indicates what type the calculated value resolves to (e.g., `"numbers"`, `"date"`, `"timeline"`, or `null` for status).
+The `function` field returns the active rollup function (e.g., `SUM`, `MIN`, `MAX`, `AVERAGE`, `MIN_MAX`, `COUNT_KEYS`, `NONE`). The `calculated_type` indicates what type the calculated value resolves to (e.g., `"numbers"`, `"date"`, `"timeline"`, or `null` for status).
 
 ## Creating columns with rollup capabilities
 
@@ -804,6 +830,24 @@ mutation {
     title: "Budget"
     column_type: numbers
     capabilities: { calculated: { function: SUM } }
+  ) {
+    id
+    title
+  }
+}
+```
+
+### Create a number column with AVERAGE rollup
+
+`AVERAGE` is available in API version `2027-01` and later:
+
+```graphql GraphQL
+mutation {
+  create_column(
+    board_id: 1234567890
+    title: "Average estimate"
+    column_type: numbers
+    capabilities: { calculated: { function: AVERAGE } }
   ) {
     id
     title
