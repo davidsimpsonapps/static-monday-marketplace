@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-11-04T14:23:08.000Z
+updatedAt: 2026-12-24T11:36:44.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -36,13 +36,12 @@ You can still pass any supported **direct** Claude or OpenAI ID from the tables 
 | `gpt-4.1`           | OpenAI    |
 | `gpt-4.1-mini`      | OpenAI    |
 | `gpt-4.1-nano`      | OpenAI    |
-| `gpt-5`             | OpenAI    |
-| `gpt-5-mini`        | OpenAI    |
-| `gpt-5-nano`        | OpenAI    |
 | `gpt-5.6-sol`       | OpenAI    |
 | `gpt-5.6-luna`      | OpenAI    |
 | `gpt-6-astra`       | OpenAI    |
 | `gpt-6.1-sol`       | OpenAI    |
+| `gpt-6.1-terra`     | OpenAI    |
+| `gpt-6.2-sol`       | OpenAI    |
 | `gpt-6-luna`        | OpenAI    |
 | `claude-fable-5`    | Anthropic |
 | `claude-opus-5-5`   | Anthropic |
