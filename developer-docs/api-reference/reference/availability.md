@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-12-01T14:02:28.000Z
+updatedAt: 2026-12-28T12:35:17.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -431,7 +431,7 @@ mutation {
 }
 ```
 
-You cannot delete a schedule that still has users or teams assigned to it. Unassign those resources first. The account default schedule cannot be deleted.
+Users and teams assigned to a deleted schedule are unassigned automatically and fall back to the account default schedule. The account default schedule cannot be deleted.
 
 ### Arguments
 
@@ -639,7 +639,7 @@ mutation {
 }
 ```
 
-You cannot delete a schedule that still has users or teams assigned to it. The account default schedule cannot be deleted.
+Users and teams assigned to a deleted schedule are unassigned automatically and fall back to the account default schedule. The account default schedule cannot be deleted.
 
 ### Arguments
 
@@ -942,17 +942,16 @@ Mutation results include `success: Boolean!` and an optional `error` of type [`E
 
 Queries that are not enabled for the account throw a GraphQL error with code `FEATURE_NOT_ENABLED` instead of returning per-item errors.
 
-| Code                    | Meaning                                                                     |
-| :---------------------- | :-------------------------------------------------------------------------- |
-| `FEATURE_NOT_ENABLED`   | Availability 2.0 is not enabled for this account.                           |
-| `NOT_FOUND`             | The ID does not exist or belongs to a different account.                    |
-| `HAS_ASSIGNED_USERS`    | Cannot delete the schedule because users or teams are still assigned to it. |
-| `CANNOT_DELETE_DEFAULT` | The account default schedule cannot be deleted.                             |
-| `NOT_AUTHORIZED`        | The caller does not have the required permission.                           |
-| `LIMIT_EXCEEDED`        | The account has reached the maximum number of active work schedules.        |
-| `INVALID_INPUT`         | Input validation failed (for example, `end` is before `start`).             |
-| `USER_NOT_FOUND`        | The specified user does not exist.                                          |
-| `INTERNAL_ERROR`        | An unexpected server error occurred. Retry with exponential backoff.        |
+| Code                    | Meaning                                                              |
+| :---------------------- | :------------------------------------------------------------------- |
+| `FEATURE_NOT_ENABLED`   | Availability 2.0 is not enabled for this account.                    |
+| `NOT_FOUND`             | The ID does not exist or belongs to a different account.             |
+| `CANNOT_DELETE_DEFAULT` | The account default schedule cannot be deleted.                      |
+| `NOT_AUTHORIZED`        | The caller does not have the required permission.                    |
+| `LIMIT_EXCEEDED`        | The account has reached the maximum number of active work schedules. |
+| `INVALID_INPUT`         | Input validation failed (for example, `end` is before `start`).      |
+| `USER_NOT_FOUND`        | The specified user does not exist.                                   |
+| `INTERNAL_ERROR`        | An unexpected server error occurred. Retry with exponential backoff. |
 
 Authorization failures on mutations that use a GraphQL `authorize` check (work schedules, company time off, and assignments) can also surface as a top-level `USER_UNAUTHORIZED` GraphQL error instead of a per-item `NOT_AUTHORIZED` result.
 

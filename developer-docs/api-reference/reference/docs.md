@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-12-21T19:30:49.000Z
+updatedAt: 2026-12-24T07:23:38.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -921,11 +921,12 @@ query {
 
 ### Fields (`DocRestoringPoint`)
 
-| Field     | Type       | Description                                                                            |
-| :-------- | :--------- | :------------------------------------------------------------------------------------- |
-| date      | `String`   | The ISO 8601 timestamp of the restoring point.                                         |
-| user\_ids | `[String]` | The unique identifiers of users who made changes in this snapshot interval.            |
-| type      | `String`   | The type of restoring point. Returns `"publish"` for publish events, otherwise `null`. |
+| Field                            | Type                                | Description                                                                            |
+| :------------------------------- | :---------------------------------- | :------------------------------------------------------------------------------------- |
+| date                             | `String`                            | The ISO 8601 timestamp of the restoring point.                                         |
+| user\_ids                        | `[String]`                          | The unique identifiers of users who made changes in this snapshot interval.            |
+| type                             | `String`                            | The type of restoring point. Returns `"publish"` for publish events, otherwise `null`. |
+| agent\_attributions (DEPRECATED) | `[RestoringPointAgentAttribution!]` | Deprecated. Always returns an empty array.                                             |
 
 ## Get doc version diff
 

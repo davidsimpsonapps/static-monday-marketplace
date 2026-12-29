@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-12-23T14:52:27.000Z
+updatedAt: 2026-12-28T14:10:30.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -88,9 +88,9 @@ You can increase your daily call limit by [purchasing the API add-on](https://de
 
 ### What counts toward the daily limit
 
-> 📘 All API calls made through personal tokens, private applications, and public applications count towards this limit, except calls from marketplace apps, Vibe apps, and apps developed by monday.com.
->
-> Other monday.com flows also use your daily limit. This includes, but is not limited to, tool calls through the hosted [Platform MCP](https://developer.monday.com/api-reference/docs/mondaycom-mcp) server, requests from external agents, and calls to the Platform Agent over the [A2A protocol](https://developer.monday.com/api-reference/docs/connect-to-the-platform-agent-over-a2a). We may count additional flows toward this limit as the platform evolves. Track your account's usage in the [API analytics dashboard](https://developer.monday.com/api-reference/docs/api-analytics).
+All API calls made through personal tokens, private applications, and public applications count towards this limit, except calls from marketplace apps, Vibe apps, and apps developed by monday.com.
+
+Other monday.com flows also use your daily limit. This includes, but is not limited to, tool calls through the hosted [Platform MCP](https://developer.monday.com/api-reference/docs/mondaycom-mcp) server, requests from external agents, and calls to the Platform Agent over the [A2A protocol](https://developer.monday.com/api-reference/docs/connect-to-the-platform-agent-over-a2a). We may count additional flows toward this limit as the platform evolves. Track your account's usage in the [API analytics dashboard](https://developer.monday.com/api-reference/docs/api-analytics).
 
 ### Exceptions
 
