@@ -855,22 +855,8 @@
           "en"
         ],
         "name": "Raymon Sinnaiah",
-        "title": "Consultant",
-        "updatedAt": "2026-02-04T10:17:49.755Z"
-      },
-      {
-        "countryCode": "NL",
-        "createdAt": "2025-09-22T07:07:44.912Z",
-        "description": "",
-        "id": "b2906aea-10a0-4008-9fb8-294de11081aa",
-        "imageUrl": "assets/partners/024675e0-a5be-4aef-8275-3cf4a6abcbdc/members/b2906aea-10a0-4008-9fb8-294de11081aa/profile/profile_1758524865465.jpg",
-        "languages": [
-          "nl",
-          "en"
-        ],
-        "name": "Anouk",
-        "title": "Head of Customer Happiness monday.com",
-        "updatedAt": "2026-02-04T10:15:17.922Z"
+        "title": "Teamlead Consultancy",
+        "updatedAt": "2026-12-28T12:30:42.927Z"
       },
       {
         "countryCode": "NL",
@@ -884,7 +870,7 @@
         ],
         "name": "Chauncey Baarh",
         "title": "Sr. Account Manager",
-        "updatedAt": "2026-02-04T10:30:28.107Z"
+        "updatedAt": "2026-12-28T12:29:48.788Z"
       },
       {
         "countryCode": "NL",
@@ -898,7 +884,7 @@
         ],
         "name": "Stefan Evers",
         "title": "Sr. Account Executive",
-        "updatedAt": "2026-02-04T10:18:38.632Z"
+        "updatedAt": "2026-12-28T12:29:48.788Z"
       },
       {
         "countryCode": "NL",
@@ -911,8 +897,8 @@
           "en"
         ],
         "name": "Milo Schouten",
-        "title": "Account Manager",
-        "updatedAt": "2026-02-04T10:19:19.899Z"
+        "title": "Consultant",
+        "updatedAt": "2026-12-28T12:30:54.980Z"
       },
       {
         "countryCode": "NL",
@@ -926,7 +912,7 @@
         ],
         "name": "Yannick Pirard",
         "title": "CCO",
-        "updatedAt": "2026-02-04T10:20:30.617Z"
+        "updatedAt": "2026-12-28T12:29:48.790Z"
       }
     ],
     "expertiseAndFocus": "We help teams design, optimize and future-proof their monday.com setup tailored to their goals.",
@@ -6669,7 +6655,7 @@
     "longDescription": "Hi! I'm Tara, a certified monday.com expert since 2015. I've helped 300+ companies transform chaos into clarity through strategic workflow implementation and ongoing support. What sets me apart? I design simple yet powerful systems that boost team communication and business success. monday.com can make your life easier and business run smoother - let's make it happen! \n\nWatch: https://youtu.be/NbRTvUXTOPc to learn more about how we can help.",
     "mondayUserId": null,
     "name": "Simpleday",
-    "numOfProjects": 164,
+    "numOfProjects": 163,
     "partnerSince": 2024,
     "price": 1950,
     "productExpertise": [
@@ -11475,7 +11461,7 @@
     "longDescription": "<p><span>CarbonWeb empowers businesses to achieve their full potential through innovative solutions and automation on </span><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"http://monday.com\"><span>monday.com</span></a><span>. </span></p><p></p><p><span>By combining technology and a client-focused approach, we revolutionize how businesses operate in the modern age.  </span></p><p></p><p><span><em>Why us? </em></span></p><p><span>As platform users for more than 5 years, we’ve put our experience to work, creating seamless workflow building blocks.  </span></p>",
     "mondayUserId": null,
     "name": "CarbonWeb",
-    "numOfProjects": 495,
+    "numOfProjects": 486,
     "partnerSince": 2022,
     "price": 200,
     "productExpertise": [
@@ -16481,7 +16467,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Purple Plum Consulting",
-    "numOfProjects": 157,
+    "numOfProjects": 156,
     "partnerSince": 2020,
     "price": 1900,
     "productExpertise": [
@@ -19581,7 +19567,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "XTIVIA",
-    "numOfProjects": 55,
+    "numOfProjects": 54,
     "partnerSince": 2020,
     "price": 2500,
     "productExpertise": [
@@ -36039,7 +36025,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Workise",
-    "numOfProjects": 19,
+    "numOfProjects": 14,
     "partnerSince": 2018,
     "price": 200,
     "productExpertise": [
@@ -41264,7 +41250,7 @@
     ],
     "profilePictureUrl": "assets/partners/65967756-dc5d-402d-a8e6-04a04e431bc4/profile/profile_1764748971471.jpg",
     "projectsTimeframeMonths": 12,
-    "rating": 4.721666666666667,
+    "rating": 4.761428571428572,
     "salesforceId": null,
     "salesforceName": null,
     "services": [
@@ -57072,7 +57058,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "MakeITSimple",
-    "numOfProjects": 27,
+    "numOfProjects": 16,
     "partnerSince": 2022,
     "price": 80,
     "productExpertise": [
@@ -59359,7 +59345,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "simplifica.biz",
-    "numOfProjects": 4,
+    "numOfProjects": 3,
     "partnerSince": 2017,
     "price": 500,
     "productExpertise": [
@@ -65637,7 +65623,7 @@
     ],
     "profilePictureUrl": "assets/partners/a37ba3ee-253b-4708-b642-764237a091c9/profile/profile_1762273835192.jpg",
     "projectsTimeframeMonths": 12,
-    "rating": 4.9421739130434785,
+    "rating": 4.944583333333333,
     "salesforceId": "001av00000FvlUdAAJ",
     "salesforceName": null,
     "services": [
@@ -71418,7 +71404,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Xebia",
-    "numOfProjects": 81,
+    "numOfProjects": 68,
     "partnerSince": 2018,
     "price": 1500,
     "productExpertise": [
@@ -72919,7 +72905,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Ability Ops",
-    "numOfProjects": 226,
+    "numOfProjects": 222,
     "partnerSince": 2022,
     "price": 160,
     "productExpertise": [
@@ -79774,7 +79760,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "boost UK",
-    "numOfProjects": 70,
+    "numOfProjects": 69,
     "partnerSince": 2023,
     "price": 3000,
     "productExpertise": [
@@ -84231,7 +84217,7 @@
     "longDescription": "<p>We’re a Platinum Channel Partner &amp; Advanced Delivery Partner specializing in <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"http://monday.com\">monday.com</a> implementations. Our expert team helps clients boost efficiency in project management, CRM &amp; marketing. We also integrate with third-party apps using <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"http://Make.com\">Make.com</a> &amp; Zapier. From strategy &amp; training to managed services, we provide tailored solutions, starting with a free 30-minute consultation, to help businesses achieve their goals.</p>",
     "mondayUserId": null,
     "name": "Workflow Magic",
-    "numOfProjects": 358,
+    "numOfProjects": 351,
     "partnerSince": 2023,
     "price": 2500,
     "productExpertise": [
@@ -89919,7 +89905,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "OrangeDot",
-    "numOfProjects": 56,
+    "numOfProjects": 41,
     "partnerSince": 2020,
     "price": 2000,
     "productExpertise": [
