@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-12-21T16:57:20.000Z
+updatedAt: 2026-12-29T08:10:16.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -91,6 +91,24 @@ const response = await mondayApiClient.request(query, variables);
       <td>
         `edit`  
         `view`
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        conditional_formatting_settings
+      </td>
+
+      <td>
+        [`[BoardViewConditionalFormattingCondition!]`](https://developer.monday.com/api-reference/reference/board-views-other-types#boardviewconditionalformattingcondition)
+      </td>
+
+      <td>
+        Conditional formatting rules that highlight rows or cells based on column values. **Only available in API versions [`2027-04`](https://developer.monday.com/api-reference/docs/release-notes#2027-04) and later.**
+      </td>
+
+      <td>
+
       </td>
     </tr>
 
@@ -267,6 +285,24 @@ const response = await mondayApiClient.request(query, variables);
 
       <td>
         The unique identifier of the original view this was duplicated from (if applicable).
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        subitems_sort
+      </td>
+
+      <td>
+        [`[BoardViewOrderBy!]`](https://developer.monday.com/api-reference/reference/board-views-other-types#boardvieworderby)
+      </td>
+
+      <td>
+        The sort order applied to the subitems of the board view. **Only available in API versions [`2027-04`](https://developer.monday.com/api-reference/docs/release-notes#2027-04) and later.**
       </td>
 
       <td>

@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-09-06T08:34:23.000Z
+updatedAt: 2026-12-14T13:39:02.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -23,6 +23,7 @@ Aggregation functions define how data is calculated (e.g., `AVERAGE` for average
 
 ## Get aggregate
 
+* **Required scope: `boards:read`**
 * Returns an array of aggregated results; returned values are pre-processed (no client-side data handling needed)
 * Must be queried directly at the root; can't be nested within another query
 

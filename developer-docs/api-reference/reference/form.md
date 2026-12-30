@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-09-06T08:35:49.000Z
+updatedAt: 2026-12-16T14:58:58.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -15,6 +15,7 @@ monday.com [Workforms](https://support.monday.com/hc/en-us/articles/360000358700
 
 ## Get form
 
+* **Required scope: `forms:read`**
 * You must have **access to the board associated with the form** to run this query
 * Returns metadata for a given form
 * Can only be queried at the root; cannot be nested within another query
@@ -83,9 +84,10 @@ query {
 #### **Unshortened URL**
 
 1. Open your form and click **Share form** in the top-right corner.
+
 2. This opens a pop-up with your form's shareable URL.
 
-Sample URL: <https://forms.monday.com/forms/abc123def456ghi789?r=use1>
+   Sample URL: <https://forms.monday.com/forms/abc123def456ghi789?r=use1>
 
 3. The token is the alphanumeric string that appears right after `/forms/` and before the `?`. In the sample above, the token is `abc123def456ghi789`.
 
@@ -94,12 +96,15 @@ Sample URL: <https://forms.monday.com/forms/abc123def456ghi789?r=use1>
 #### **Shortened URL**
 
 1. Open your form and click **Share form** in the top-right corner.
+
 2. This opens a pop-up with your form's shortened URL.
 
-<Image align="center" alt="Shortened Form URL" border={true} width="500px" src="https://files.readme.io/3ef8bbced8082f5e45602b455848830332ceac9be89a337aee1375e14f20feca-Screenshot_2025-11-13_at_12.59.50_PM.png" className="border" />
+   <Image align="center" alt="Shortened Form URL" border={true} width="500px" src="https://files.readme.io/3ef8bbced8082f5e45602b455848830332ceac9be89a337aee1375e14f20feca-Screenshot_2025-11-13_at_12.59.50_PM.png" className="border" />
 
 3. Click **Copy link** and paste it in a new tab.
+
 4. When the form opens, it will display the form's full shareable URL.
+
 5. The token is the alphanumeric string that appears right after `/forms/` and before the `?`.
 
 ### Fields
@@ -123,6 +128,8 @@ Sample URL: <https://forms.monday.com/forms/abc123def456ghi789?r=use1>
 
 # Mutations
 
+**Required scope: `forms:write`**
+
 Requires **edit access to the form** to perform these mutations.
 
 > ❗️ Breaking change in `2026-10`
@@ -143,7 +150,7 @@ mutation {
     destination_workspace_id: 9876543210
   ) {
     boardId
-		token
+    token
   }
 }
 ```

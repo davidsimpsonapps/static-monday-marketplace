@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-09-06T08:37:05.000Z
+updatedAt: 2026-12-24T11:37:43.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -22,7 +22,7 @@ The [Emails & Activities](https://support.monday.com/hc/en-us/articles/360019213
 query {
   timeline_item(
     id: 1234567890
-	) {
+  ) {
     board {
       id
     }
@@ -60,17 +60,17 @@ const response = await mondayApiClient.request(query, variables);
 
 ### Fields
 
-| Field                | Type                                                                   | Description                                                                                                                           |
-| :------------------- | :--------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------ |
-| board                | [`Board`](https://developer.monday.com/api-reference/reference/boards) | The board on which the timeline item is located.                                                                                      |
-| content              | `String`                                                               | The timeline item's content.                                                                                                          |
-| created\_at          | `Date!`                                                                | The timeline item's creation date.                                                                                                    |
-| custom\_activity\_id | `String`                                                               | The unique identifier of the timeline item's [custom activity](https://developer.monday.com/api-reference/reference/custom-activity). |
-| id                   | `ID`                                                                   | The timeline item's unique identifier.                                                                                                |
-| item                 | [`Item`](https://developer.monday.com/api-reference/reference/items)   | The item that the timeline item is on.                                                                                                |
-| title                | `String`                                                               | The title of the timeline item.                                                                                                       |
-| type                 | `String`                                                               | The type of timeline item. Always returns `"activity"`.                                                                               |
-| user                 | [`User`](https://developer.monday.com/api-reference/reference/users)   | The user who created the timeline item.                                                                                               |
+| Field                | Type                                                                   | Description                                                                                                                                                                                                                                                                |
+| :------------------- | :--------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| board                | [`Board`](https://developer.monday.com/api-reference/reference/boards) | The board on which the timeline item is located.                                                                                                                                                                                                                           |
+| content              | `String`                                                               | The timeline item's content.                                                                                                                                                                                                                                               |
+| created\_at          | `Date!`                                                                | The timeline item's creation date.                                                                                                                                                                                                                                         |
+| custom\_activity\_id | `String`                                                               | The unique identifier of the timeline item's [custom activity](https://developer.monday.com/api-reference/reference/custom-activity). For `customInternalApp` items, this holds the internal app definition ID (for example, `serviceAIConversation` or `serviceAIReply`). |
+| id                   | `ID`                                                                   | The timeline item's unique identifier.                                                                                                                                                                                                                                     |
+| item                 | [`Item`](https://developer.monday.com/api-reference/reference/items)   | The item that the timeline item is on.                                                                                                                                                                                                                                     |
+| title                | `String`                                                               | The title of the timeline item.                                                                                                                                                                                                                                            |
+| type                 | `String`                                                               | The type of timeline item. Always returns `"activity"`.                                                                                                                                                                                                                    |
+| user                 | [`User`](https://developer.monday.com/api-reference/reference/users)   | The user who created the timeline item.                                                                                                                                                                                                                                    |
 
 # Mutations
 
@@ -86,7 +86,7 @@ Currently, the only way to retrieve a timeline’s ID is to query it back. It ca
 
 ```graphql GraphQL
 mutation {
-	create_timeline_item (
+  create_timeline_item (
     item_id: 9876543210,
     custom_activity_id: "8ca12626-7aeb-3ca7-7z1a-8ebdda488cd2",
     title: "Migrated Email",
@@ -116,7 +116,7 @@ const variables = {
   title: "Migrated Email",
   summary: "internal company email",
   content: "From: saarar@monday.com <br> To: asi@monday.com [Asi Monday], yoni@monday.com [Yoni Monday] <br> Subject: Deploy our first alpha version <br><br>Hey guys, <br>We are ready to deploy our first alpha version and enable<br>our clients to migrate into E&A!<br><br>Best regards,<br> Saar",
-	timestamp: "2024-06-06T18:00:30Z",
+  timestamp: "2024-06-06T18:00:30Z",
   time_range: {
     start_timestamp: "2024-05-06T18:00:30Z", 
     end_timestamp: "2024-05-06T19:00:30Z"

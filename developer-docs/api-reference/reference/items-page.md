@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-10-29T09:46:08.000Z
+updatedAt: 2026-12-14T13:39:02.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -180,6 +180,7 @@ query {
   **Only available in API versions [`2027-01`](https://developer.monday.com/api-reference/docs/release-notes#2027-01) and later**
 </Callout>
 
+* **Required scope: `boards:read`**
 * Retrieves a paginated page of items from a board. Provide `input` for the first page, or `cursor` for subsequent pages
 * Queried directly at the root, not nested within a `boards` or `groups` query
 * Returns [`ItemsPageResult`](https://developer.monday.com/api-reference/reference/items-page-other-types#itemspageresult) rather than the nested `items_page` object described above

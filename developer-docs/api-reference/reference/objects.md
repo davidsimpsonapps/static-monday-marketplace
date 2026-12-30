@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-09-06T08:36:28.000Z
+updatedAt: 2026-12-24T07:25:37.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -15,6 +15,7 @@ Objects are a core component of the platform API that represent a generic item w
 
 ## Get objects
 
+* **Required scope: `objects:read`**
 * Returns an array containing metadata about a collection of objects
 * Can only be queried directly at the root; can't be nested within another query
 
@@ -260,6 +261,8 @@ query {
 | relations     | [`[ObjectRelation!]`](https://developer.monday.com/api-reference/reference/object-relations) | Relations for this object (alias or dependency), filterable by `kind` (`ALIAS`, `DEPENDENCY`) and `direction` (`OUTGOING`, `INCOMING`). **Only available in versions `2026-04` and later.** |
 
 # Mutations
+
+**Required scope: `objects:write`**
 
 ## Create object
 
@@ -608,7 +611,7 @@ mutation {
   <tbody>
     <tr>
       <td>
-        id 
+        id
       </td>
 
       <td>
@@ -656,7 +659,7 @@ mutation {
     id: 12345, 
     user_ids: [1234567890, 9876543210], 
     kind: SUBSCRIBER
-	) {
+  ) {
     subscribers {
       id
       name
@@ -677,7 +680,7 @@ mutation {
           "id": "9876543210",
           "name": "Owner 2"
         },
-				{
+        {
           "id": "123459876",
           "name": "Owner 3"
         }

@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-11-24T12:56:17.000Z
+updatedAt: 2026-12-01T13:29:32.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -353,7 +353,7 @@ For MLS file format and hierarchy rules, see the Multi-level subitems boards sec
 
 The `job_status` query polls the status of a general-purpose async job by its external job ID. Unlike [`fetch_job_status`](#fetch-job-status) (which is specific to bulk import jobs), `job_status` is a generic polling endpoint for any async operation that returns a job ID.
 
-* **Required scope: `boards:read`**
+* **Required scope: `boards:read` or `boards:write`**
 * Returns [`AsyncJobStatus!`](https://developer.monday.com/api-reference/reference/bulk-import-other-types#asyncjobstatus)
 * Can only be queried directly at the root
 

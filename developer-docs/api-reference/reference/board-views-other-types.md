@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-12-09T07:14:56.000Z
+updatedAt: 2026-12-29T08:10:16.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -610,6 +610,106 @@ The formatting a conditional formatting condition applies, referenced by [`Condi
 | Field            | Type        | Description                                                                              |
 | :--------------- | :---------- | :--------------------------------------------------------------------------------------- |
 | highlight\_color | `[String!]` | The color names to highlight with, such as `["orange"]` or `["dark_red", "done-green"]`. |
+
+***
+
+# BoardViewConditionalFormattingCondition
+
+<Callout icon="🚧" theme="warn">
+  **Only available in API versions [`2027-04`](https://developer.monday.com/api-reference/docs/release-notes#2027-04) and later**
+</Callout>
+
+A conditional formatting condition on a view, returned by the [`conditional_formatting_settings`](https://developer.monday.com/api-reference/reference/board-views#get-views) field of a view. Each condition pairs a set of rules with a target and a highlight color.
+
+| Field      | Type                                                                                                                                                                   | Description                                        |
+| :--------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------- |
+| formatting | [`BoardViewConditionalFormattingFormatting`](https://developer.monday.com/api-reference/reference/board-views-other-types#boardviewconditionalformattingformatting)    | The formatting applied when the condition matches. |
+| id         | `ID`                                                                                                                                                                   | The condition's unique identifier.                 |
+| rules      | [`[BoardViewConditionalFormattingRuleBucket!]`](https://developer.monday.com/api-reference/reference/board-views-other-types#boardviewconditionalformattingrulebucket) | The rules that trigger the condition.              |
+| target     | [`BoardViewConditionalFormattingTarget`](https://developer.monday.com/api-reference/reference/board-views-other-types#boardviewconditionalformattingtarget)            | What is highlighted when the condition matches.    |
+
+## BoardViewConditionalFormattingRuleBucket
+
+<Callout icon="🚧" theme="warn">
+  **Only available in API versions [`2027-04`](https://developer.monday.com/api-reference/docs/release-notes#2027-04) and later**
+</Callout>
+
+A bucket of conditional formatting rules, referenced by [`BoardViewConditionalFormattingCondition`](#boardviewconditionalformattingcondition).
+
+| Field    | Type                                                                                                                                                    | Description                                         |
+| :------- | :------------------------------------------------------------------------------------------------------------------------------------------------------ | :-------------------------------------------------- |
+| operator | `String`                                                                                                                                                | The logical operator, such as `ANY_OF` or `ALL_OF`. |
+| rule     | [`BoardViewConditionalFormattingRule`](https://developer.monday.com/api-reference/reference/board-views-other-types#boardviewconditionalformattingrule) | The rule definition.                                |
+| type     | `String`                                                                                                                                                | The bucket type, such as `RULE`.                    |
+
+### BoardViewConditionalFormattingRule
+
+<Callout icon="🚧" theme="warn">
+  **Only available in API versions [`2027-04`](https://developer.monday.com/api-reference/docs/release-notes#2027-04) and later**
+</Callout>
+
+A conditional formatting rule, referenced by [`BoardViewConditionalFormattingRuleBucket`](#boardviewconditionalformattingrulebucket).
+
+| Field          | Type                                                                                                                                                                  | Description                            |
+| :------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------- |
+| compare\_value | `CompareValue`                                                                                                                                                        | The values to match against.           |
+| context        | [`BoardViewConditionalFormattingRuleContext`](https://developer.monday.com/api-reference/reference/board-views-other-types#boardviewconditionalformattingrulecontext) | The column the rule evaluates.         |
+| type           | `String`                                                                                                                                                              | The rule type, such as `BOARD_COLUMN`. |
+
+#### BoardViewConditionalFormattingRuleContext
+
+<Callout icon="🚧" theme="warn">
+  **Only available in API versions [`2027-04`](https://developer.monday.com/api-reference/docs/release-notes#2027-04) and later**
+</Callout>
+
+The column a conditional formatting rule evaluates, referenced by [`BoardViewConditionalFormattingRule`](#boardviewconditionalformattingrule).
+
+| Field              | Type     | Description                                               |
+| :----------------- | :------- | :-------------------------------------------------------- |
+| board\_id          | `ID`     | The unique identifier of the board the column belongs to. |
+| column\_id         | `ID`     | The unique identifier of the column to evaluate.          |
+| column\_type       | `String` | The column's type, such as `color`, `text`, or `date`.    |
+| compare\_attribute | `String` | The column attribute to compare against.                  |
+
+## BoardViewConditionalFormattingTarget
+
+<Callout icon="🚧" theme="warn">
+  **Only available in API versions [`2027-04`](https://developer.monday.com/api-reference/docs/release-notes#2027-04) and later**
+</Callout>
+
+What a conditional formatting condition highlights, referenced by [`BoardViewConditionalFormattingCondition`](#boardviewconditionalformattingcondition).
+
+| Field       | Type      | Description                                         |
+| :---------- | :-------- | :-------------------------------------------------- |
+| column\_ids | `[ID!]`   | The unique identifiers of the columns to highlight. |
+| entire\_row | `Boolean` | Whether the entire row is highlighted.              |
+
+## BoardViewConditionalFormattingFormatting
+
+<Callout icon="🚧" theme="warn">
+  **Only available in API versions [`2027-04`](https://developer.monday.com/api-reference/docs/release-notes#2027-04) and later**
+</Callout>
+
+The formatting a conditional formatting condition applies, referenced by [`BoardViewConditionalFormattingCondition`](#boardviewconditionalformattingcondition).
+
+| Field            | Type        | Description                        |
+| :--------------- | :---------- | :--------------------------------- |
+| highlight\_color | `[String!]` | The color names to highlight with. |
+
+***
+
+# BoardViewOrderBy
+
+<Callout icon="🚧" theme="warn">
+  **Only available in API versions [`2027-04`](https://developer.monday.com/api-reference/docs/release-notes#2027-04) and later**
+</Callout>
+
+A sort rule on a view, returned by the [`subitems_sort`](https://developer.monday.com/api-reference/reference/board-views#get-views) field of a view.
+
+| Field      | Type                    | Description                                     | Enum Values   |
+| :--------- | :---------------------- | :---------------------------------------------- | :------------ |
+| column\_id | `ID!`                   | The unique identifier of the column to sort by. |               |
+| direction  | `ItemsOrderByDirection` | The direction to sort in.                       | `asc`  `desc` |
 
 ***
 

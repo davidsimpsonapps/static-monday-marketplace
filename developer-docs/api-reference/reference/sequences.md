@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-09-06T08:36:41.000Z
+updatedAt: 2026-12-14T15:56:53.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -20,6 +20,8 @@ Email sequences allow teams to automate multi-step email outreach workflows for 
 # Queries
 
 ## `allowed_sequences_to_enroll`
+
+* **Required scope: `crm:read`**
 
 Returns sequences available for enrollment on a board.
 
@@ -55,6 +57,8 @@ query {
 ***
 
 # Mutations
+
+**Required scope: `crm:write`**
 
 ## `enroll_items_to_sequence`
 

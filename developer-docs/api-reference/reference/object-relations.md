@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-09-06T08:36:28.000Z
+updatedAt: 2026-12-01T11:56:41.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -23,6 +23,7 @@ Object relations allow you to define relationships between objects in monday.com
 
 Fetch relations for an object.
 
+* **Required scope: `objects:read`**
 * Returns [`[ObjectRelation!]`](https://developer.monday.com/api-reference/reference/object-relations-other-types#objectrelation)
 
 ### Arguments
@@ -64,6 +65,8 @@ query {
 ***
 
 # Mutations
+
+**Required scope: `objects:write`**
 
 ## create\_object\_relations
 
