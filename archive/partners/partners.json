@@ -5603,7 +5603,7 @@
     "baseMatchmakerScore": 0,
     "calendlyUrl": "https://calendly.com/james-slattery-moveoboost/30min?month=2026-07",
     "certificates": [],
-    "companySize": 50,
+    "companySize": 75,
     "countryCode": "US",
     "createdAt": "2026-07-28T05:18:04.104Z",
     "crmId": null,
@@ -6130,12 +6130,16 @@
     "id": "0f45b1b8-ab48-4227-bc7c-56f498d0cabe",
     "industries": [
       {
-        "id": "b4ef7924-9a07-4815-ba2b-608d8948eb46",
-        "name": "Financial Services"
+        "id": "d3b79a4a-5530-4453-9356-4213e130f76d",
+        "name": "Manufacturing & Warehousing"
       },
       {
         "id": "c596e008-8455-419f-aa60-4f54765d15b1",
         "name": "Construction"
+      },
+      {
+        "id": "b4ef7924-9a07-4815-ba2b-608d8948eb46",
+        "name": "Financial Services"
       },
       {
         "id": "66345976-9dc1-4a0c-a656-7848a933cfae",
@@ -6144,10 +6148,6 @@
       {
         "id": "f2ce3ff5-9795-417b-a48c-c5ecc1b349f5",
         "name": "Professional Services / Agency"
-      },
-      {
-        "id": "d3b79a4a-5530-4453-9356-4213e130f76d",
-        "name": "Manufacturing & Warehousing"
       }
     ],
     "isInMatchmaker": false,
@@ -6240,7 +6240,7 @@
     ],
     "tier": "SILVER",
     "type": "PARTNER",
-    "updatedAt": "2026-10-06T13:28:46.671Z",
+    "updatedAt": "2026-12-29T13:41:34.974Z",
     "useCases": [],
     "videos": [],
     "websiteUrl": "https://example.com",
@@ -30075,7 +30075,7 @@
     "longDescription": "Utilizing the monday.com platform, we will help build a fully connected end-to-end system that your herd will be excited to use! Seriously!\n\nWe dig into the things that are meaningful for your business to help you track your customers, your people and your projects, build analytics and KPIs that help you to make better business and people decisions.\n\nBest of all, we want you to own it! Let us get control of your herd of projects and give you the tools to manage it moving forward.",
     "mondayUserId": null,
     "name": "Green Llamas",
-    "numOfProjects": 72,
+    "numOfProjects": 71,
     "partnerSince": 2019,
     "price": 150,
     "productExpertise": [
@@ -36025,7 +36025,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Workise",
-    "numOfProjects": 14,
+    "numOfProjects": 8,
     "partnerSince": 2018,
     "price": 200,
     "productExpertise": [
@@ -38965,7 +38965,7 @@
     "longDescription": "Meet Tanner Nelson, the driving force behind Elevate Operations. With over 9 years of hands-on experience in business operations, Tanner knows a thing or two about what it takes to succeed in today's fast-paced world. From evaluating the most effective software tools to streamlining processes across a wide range of industries, Tanner's expertise knows no bounds. He’s an expert at streamlining processes for maximum efficiency and effectiveness through creating simple and user-friendly solutions.",
     "mondayUserId": null,
     "name": "Elevate Operations",
-    "numOfProjects": 113,
+    "numOfProjects": 112,
     "partnerSince": 2023,
     "price": 150,
     "productExpertise": [
@@ -57058,7 +57058,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "MakeITSimple",
-    "numOfProjects": 16,
+    "numOfProjects": 5,
     "partnerSince": 2022,
     "price": 80,
     "productExpertise": [
@@ -65612,7 +65612,7 @@
     "longDescription": "<p>Hey there, I’m Hezi :)</p><p></p><p>As a seasoned agency specializing in <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"http://monday.com\">monday.com</a> implementation and consultancy, we're dedicated to helping businesses like yours thrive. With over 7 years of experience in workflow building, we bring a wealth of knowledge and expertise to the table. </p><p></p><p>But don't just take our word for it—here's what some of our satisfied clients have to say: </p><p>- \"Within just 30 days of implementation, we saw a remarkable 27% increase in our conversion rate - it's been brilliant!\" </p><p>- \"The new ticketing solution has slashed our time to resolution in half—truly game-changing!\" </p><p>- \"I'm blown away by the dashboard you've created for us - it's the first time I've had such clear visibility into what's happening in my department. </p><p></p><p>At Kinda agency, we're not just focused on technical board building or integration—we're focused on delivering business solutions that drive real results to your team. From customizing <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"http://monday.com\">monday.com</a> to fit your specific needs to support 3rd party integrations and custom development, we'll find the best and most cost-effective solution for you. </p><p></p><p>But our support doesn't stop after the implementation is over. We'll be with you every step of the way, ensuring you get the full potential of <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"http://monday.com\">monday.com</a> and serving as your <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"http://monday.com\">monday.com</a> champion as an integral part of your team. </p><p></p><p>So if you’re interested in taking your business to the next level with <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"http://monday.com\">monday.com</a>, click the contact button, and let’s talk!</p>",
     "mondayUserId": null,
     "name": "Kindaa",
-    "numOfProjects": 32,
+    "numOfProjects": 28,
     "partnerSince": 2023,
     "price": 133,
     "productExpertise": [
@@ -71404,7 +71404,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Xebia",
-    "numOfProjects": 68,
+    "numOfProjects": 63,
     "partnerSince": 2018,
     "price": 1500,
     "productExpertise": [
@@ -72905,7 +72905,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Ability Ops",
-    "numOfProjects": 222,
+    "numOfProjects": 221,
     "partnerSince": 2022,
     "price": 160,
     "productExpertise": [
@@ -73171,7 +73171,7 @@
         ],
         "name": "Eric Darling",
         "title": "CEO & CO-Founder",
-        "updatedAt": "2026-07-10T19:43:47.631Z"
+        "updatedAt": "2026-12-29T21:37:43.689Z"
       },
       {
         "countryCode": "US",
@@ -73184,20 +73184,21 @@
         ],
         "name": "Krystal Darling",
         "title": "COO & CO-Founder",
-        "updatedAt": "2026-07-10T19:44:06.587Z"
+        "updatedAt": "2026-12-29T21:37:43.689Z"
       },
       {
-        "countryCode": "US",
-        "createdAt": "2026-05-08T16:25:37.305Z",
-        "description": "Matt Moffat specializes in IT infrastructure, systems administration, integrations, data management, real estate workflows, and platform reliability. With experience supporting enterprise environments at companies like ONEOK and DaVita, he helps Wild 6 build secure, scalable monday.com systems.\n",
-        "id": "708c2610-c2bc-4bcd-ae3a-52f2eea6bc59",
-        "imageUrl": "assets/partners/bced93d2-6a1a-40cd-ba3b-27186dc5cea4/members/708c2610-c2bc-4bcd-ae3a-52f2eea6bc59/profile/profile_1778257537495.jpeg",
+        "countryCode": "AE",
+        "createdAt": "2026-12-29T21:36:53.919Z",
+        "description": "I'm a programmer and monday.com consultant with 4+ years of experience designing workflows, automations and custom apps for teams across 25+ industries. I handle projects end to end, from mapping the process to building the boards, writing the code and training the team.\n\nSome of what I've built:\n\n• An operations app inside monday.com that runs three sister companies from one place, with a CEO dashboard, task emails and project file storage\n• A scheduling app that replaces a pool construction company's Excel master schedule\n• A full migration into monday.com of 5,000+ projects and 65,000+ tasks, using a custom Python script\n• An automated timesheet system that reads daily activity and prepares timesheets for a team of about 30\n• A client and project sync between monday.com and three QuickBooks companies\n• An AI tool for a business loan broker that turns a deal submission into a lender-ready credit memo\n• CRM and project management setups with lead conversion, approvals, and status tracking across multiple boards and workspaces\n\nBecause I write code as well as configure monday.com, I can build what the standard features don't cover. My focus is on systems that are simple to use and that teams actually stick with.",
+        "id": "2203bcb5-f46c-488f-82d9-95e54b863135",
+        "imageUrl": "assets/partners/bced93d2-6a1a-40cd-ba3b-27186dc5cea4/members/2203bcb5-f46c-488f-82d9-95e54b863135/profile/profile_1798580214174.png",
         "languages": [
-          "en"
+          "en",
+          "ar"
         ],
-        "name": "Matt Moffat",
-        "title": "Implementation manager",
-        "updatedAt": "2026-07-10T19:44:24.974Z"
+        "name": "Bilal Khan",
+        "title": "Developer",
+        "updatedAt": "2026-12-29T21:37:43.689Z"
       },
       {
         "countryCode": "NG",
@@ -73210,20 +73211,33 @@
         ],
         "name": "Debbie Ray",
         "title": "Implementation manager",
-        "updatedAt": "2026-07-10T19:44:38.434Z"
+        "updatedAt": "2026-12-29T21:37:43.689Z"
+      },
+      {
+        "countryCode": "US",
+        "createdAt": "2026-05-08T16:25:37.305Z",
+        "description": "Matt Moffat specializes in IT infrastructure, systems administration, integrations, data management, real estate workflows, and platform reliability. With experience supporting enterprise environments at companies like ONEOK and DaVita, he helps Wild 6 build secure, scalable monday.com systems.\n",
+        "id": "708c2610-c2bc-4bcd-ae3a-52f2eea6bc59",
+        "imageUrl": "assets/partners/bced93d2-6a1a-40cd-ba3b-27186dc5cea4/members/708c2610-c2bc-4bcd-ae3a-52f2eea6bc59/profile/profile_1778257537495.jpeg",
+        "languages": [
+          "en"
+        ],
+        "name": "Matt Moffat",
+        "title": "Implementation manager",
+        "updatedAt": "2026-12-29T21:37:43.689Z"
       },
       {
         "countryCode": "US",
         "createdAt": "2026-05-08T16:55:35.964Z",
-        "description": "Sean Page is a Developer at Wild 6, specializing in APIs, integrations, Make.com, Zapier, and n8n. He helps connect monday.com with other business tools, automate data flow, reduce manual work, and build scalable technical solutions for complex workflows.",
+        "description": "A consultant with Wild 6, focused on bringing your team the monday systems they need!",
         "id": "d635895e-a281-4c89-99e7-d2b4725d93f2",
-        "imageUrl": "assets/partners/bced93d2-6a1a-40cd-ba3b-27186dc5cea4/members/d635895e-a281-4c89-99e7-d2b4725d93f2/profile/profile_1778259336218.jpg",
+        "imageUrl": "assets/partners/bced93d2-6a1a-40cd-ba3b-27186dc5cea4/members/d635895e-a281-4c89-99e7-d2b4725d93f2/profile/profile_1798580078853.png",
         "languages": [
           "en"
         ],
-        "name": "Sean Page",
-        "title": "Full Stack Developer",
-        "updatedAt": "2026-07-10T19:46:16.446Z"
+        "name": "George Baker",
+        "title": "Implementation Manager",
+        "updatedAt": "2026-12-29T21:37:43.689Z"
       }
     ],
     "expertiseAndFocus": "Wild 6 builds monday.com systems for nonprofits, churches and houses of worship, mortgage and lending, financial services, real estate, construction, engineering and warehouse teams. Focused on CRM, pipelines, automations, dashboards and training.",
@@ -78016,7 +78030,7 @@
     "longDescription": "Our main commitment is to ensure customer satisfaction through a fully personalized consulting service. We firmly believe that a system should adapt to the clients' needs, not the other way around.\n\nBy setting clear goals and thoroughly understanding each phase of the client's process, we develop workflows that seamlessly integrate all aspects of their company operations into one centralized platform, resulting in a remarkable improvement in productivity and efficiency.\n\n",
     "mondayUserId": null,
     "name": "IKONA",
-    "numOfProjects": 25,
+    "numOfProjects": 5,
     "partnerSince": 2022,
     "price": 1000,
     "productExpertise": [
@@ -84217,7 +84231,7 @@
     "longDescription": "<p>We’re a Platinum Channel Partner &amp; Advanced Delivery Partner specializing in <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"http://monday.com\">monday.com</a> implementations. Our expert team helps clients boost efficiency in project management, CRM &amp; marketing. We also integrate with third-party apps using <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"http://Make.com\">Make.com</a> &amp; Zapier. From strategy &amp; training to managed services, we provide tailored solutions, starting with a free 30-minute consultation, to help businesses achieve their goals.</p>",
     "mondayUserId": null,
     "name": "Workflow Magic",
-    "numOfProjects": 351,
+    "numOfProjects": 313,
     "partnerSince": 2023,
     "price": 2500,
     "productExpertise": [
@@ -84955,7 +84969,7 @@
     "longDescription": "🚀 Welcome to Omni Factors! We help businesses unlock the full potential of Monday.com by streamlining workflows, enhancing collaboration, and optimizing project management. From Work Management to CRM, Dev, and Service, we support both small teams and enterprises with scalable, efficient solutions. As trusted Monday.com Experts, we’re here to build, refine, and scale your workflows—turning ideas into action seamlessly.",
     "mondayUserId": null,
     "name": "Omni Factors",
-    "numOfProjects": 6,
+    "numOfProjects": 2,
     "partnerSince": 2020,
     "price": 1200,
     "productExpertise": [
@@ -90699,7 +90713,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "CopperHill",
-    "numOfProjects": 28,
+    "numOfProjects": 27,
     "partnerSince": 2024,
     "price": 0,
     "productExpertise": [

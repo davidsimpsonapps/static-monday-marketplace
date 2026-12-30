@@ -2552,6 +2552,14 @@
     {
       "date": "2026-12-29",
       "marketplace_category_ids": []
+    },
+    {
+      "date": "2026-12-30",
+      "marketplace_category_ids": [
+        10000011,
+        10000001,
+        6
+      ]
     }
   ]
 }
