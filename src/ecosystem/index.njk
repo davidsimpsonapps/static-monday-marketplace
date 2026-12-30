@@ -10,8 +10,8 @@ permalink: /ecosystem/
 
 {% macro bar(value, label) %}
   <div class="flex items-center gap-2" title="{{ label }}">
-    <div class="flex-1 bg-gray-100 rounded-sm h-2 min-w-[4rem]">
-      <div class="h-2 rounded-r" style="width: {{ value }}%; background: {{ accent }};"></div>
+    <div class="flex-1 bg-gray-100 rounded h-2 min-w-[4rem]">
+      <div class="h-2 rounded" style="width: {{ value }}%; background: {{ accent }};"></div>
     </div>
     <span class="tabular-nums text-right w-12">{{ value | percent }}%</span>
   </div>

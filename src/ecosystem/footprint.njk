@@ -12,8 +12,8 @@ permalink: /ecosystem/footprint/
 {# A single horizontal bar, sized as a percentage of its column. #}
 {% macro bar(value, max, label) %}
   <div class="flex items-center gap-2" title="{{ label }}">
-    <div class="flex-1 bg-gray-100 rounded-sm h-2 min-w-[4rem]">
-      <div class="h-2 rounded-r" style="width: {{ (100 * value / max) if max else 0 }}%; background: {{ accent }};"></div>
+    <div class="flex-1 bg-gray-100 rounded h-2 min-w-[4rem]">
+      <div class="h-2 rounded" style="width: {{ (100 * value / max) if max else 0 }}%; background: {{ accent }};"></div>
     </div>
     <span class="tabular-nums text-right w-12">{{ (100 * value / max) | percent(0) if max else 0 }}%</span>
   </div>
