@@ -25642,5 +25642,62 @@
     "notes": "Make (formerly Integromat) is part of Celonis. Make's privacy notice names Celonis Inc. (One World Trade Center, 87th Floor, New York, NY 10007) as controller, \"and/or the Celonis subsidiary\" responsible, and refers to Celonis SE as headquarters. The terms page footer reads \"© 2026 Celonis, Inc.\" The contracting entity is in the Master Services Agreement, which wasn't read. Celonis SE is registered in Munich (HRB 225439). The Czech register (ARES) also lists Celonis s.r.o. (IČO 29152861, Menclova 2538/2, Praha 8), but no source links it to Make, so it isn't recorded. The vendor account uses a personal make.com email; no contact is named. OpenCorporates (searched 2026-12-10) shows CELONIS, INC. as a Delaware corporation (6068566); its foreign branches in other states weren't recorded.",
     "lastVerified": "2026-12-10",
     "registrationsCheckedAt": "2026-12-10"
+  },
+  {
+    "vendorId": 100000148,
+    "name": "TestDino",
+    "tier": null,
+    "partnerIds": [],
+    "legalName": "Alphabin Technology LLP",
+    "contactName": "Pratik Patel",
+    "contactTitle": "Designated Partner",
+    "alternativeContacts": [],
+    "address": {
+      "street": "1100 Silver Business Point, VIP Circle, Utran",
+      "city": "Surat",
+      "region": "Gujarat",
+      "postalCode": "394105",
+      "country": "India",
+      "countryCode": "IN"
+    },
+    "alternativeAddresses": [],
+    "registrations": [
+      {
+        "register": "MCA company master data (via Falconebiz)",
+        "jurisdiction": "India",
+        "kind": "domestic",
+        "id": "ADD-6847",
+        "name": "ALPHABIN TECHNOLOGY LLP",
+        "companyType": "Limited Liability Partnership",
+        "status": "Active",
+        "registeredAgent": null,
+        "registeredAddress": "1100 Silver Businesspoint, Nr. VIP Circle, Utran, Chorasi, Surat, Gujarat, India 394105",
+        "url": "https://www.falconebiz.com/LLP/ALPHABIN-TECHNOLOGY-LLP-ADD-6847"
+      }
+    ],
+    "sources": [
+      {
+        "type": "website",
+        "url": "https://testdino.com/"
+      },
+      {
+        "type": "legal",
+        "url": "https://testdino.com/terms"
+      },
+      {
+        "type": "legal",
+        "url": "https://testdino.com/privacy"
+      },
+      {
+        "type": "business-register",
+        "url": "https://www.falconebiz.com/LLP/ALPHABIN-TECHNOLOGY-LLP-ADD-6847",
+        "id": "ADD-6847",
+        "label": "LLPIN ADD-6847 (MCA)"
+      }
+    ],
+    "locationFlag": null,
+    "notes": "TestDino is a product of Alphabin, a test-automation company in Surat, India. Its terms and privacy policy name \"Alphabin Technology Consulting\" at 1100 Silver Business Point, VIP Circle, Utran, Surat, Gujarat 394105, with Indian law and the courts of Gujarat, and name Pratik Patel as designated copyright agent and grievance officer. MCA has no company of that exact name, but lists ALPHABIN TECHNOLOGY LLP (LLPIN ADD-6847, active) at the same address, with Pratik Kanjibhai Patel as a designated partner, so \"Alphabin Technology Consulting\" is taken as the trading name of that LLP. The vendor account name starts with \"Test\" and was missed by the earlier research rounds, which skipped test accounts.",
+    "lastVerified": "2026-12-11",
+    "registrationsCheckedAt": "2026-12-11"
   }
 ]
