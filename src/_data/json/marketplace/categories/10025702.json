@@ -3344,6 +3344,10 @@
     {
       "date": "2026-12-30",
       "marketplace_category_ids": []
+    },
+    {
+      "date": "2026-12-31",
+      "marketplace_category_ids": []
     }
   ]
 }

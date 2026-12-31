@@ -3467,7 +3467,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Worktables",
-    "numOfProjects": 21,
+    "numOfProjects": 20,
     "partnerSince": 2024,
     "price": 450,
     "productExpertise": [
@@ -11461,7 +11461,7 @@
     "longDescription": "<p><span>CarbonWeb empowers businesses to achieve their full potential through innovative solutions and automation on </span><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" class=\"text-blue-link cursor-pointer hover:underline\" href=\"http://monday.com\"><span>monday.com</span></a><span>. </span></p><p></p><p><span>By combining technology and a client-focused approach, we revolutionize how businesses operate in the modern age.  </span></p><p></p><p><span><em>Why us? </em></span></p><p><span>As platform users for more than 5 years, we’ve put our experience to work, creating seamless workflow building blocks.  </span></p>",
     "mondayUserId": null,
     "name": "CarbonWeb",
-    "numOfProjects": 486,
+    "numOfProjects": 485,
     "partnerSince": 2022,
     "price": 200,
     "productExpertise": [
@@ -15862,7 +15862,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Abra-it",
-    "numOfProjects": 20,
+    "numOfProjects": 16,
     "partnerSince": 2025,
     "price": 2000,
     "productExpertise": [
@@ -19567,7 +19567,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "XTIVIA",
-    "numOfProjects": 54,
+    "numOfProjects": 52,
     "partnerSince": 2020,
     "price": 2500,
     "productExpertise": [
@@ -26407,7 +26407,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Twyst",
-    "numOfProjects": 1,
+    "numOfProjects": 0,
     "partnerSince": 2025,
     "price": 5000,
     "productExpertise": [
@@ -36025,7 +36025,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "Workise",
-    "numOfProjects": 8,
+    "numOfProjects": 0,
     "partnerSince": 2018,
     "price": 200,
     "productExpertise": [
@@ -57058,7 +57058,7 @@
     "longDescription": "",
     "mondayUserId": null,
     "name": "MakeITSimple",
-    "numOfProjects": 5,
+    "numOfProjects": 3,
     "partnerSince": 2022,
     "price": 80,
     "productExpertise": [
@@ -58847,7 +58847,7 @@
     "longDescription": "Unlock your business potential with our expert monday.com solutions. As a trusted partner for 6+ years, we’ve helped 1000+ companies boost productivity and efficiency. Our 25+ specialists deliver tailored setups, seamless Make.com & Zapier integrations, and custom apps like Templify. We empower you through live buildout sessions and clear workflow diagrams. \n\nBook your free 30-min consultation today:\nhttps://calendly.com/ruan_jonker/ruan-strategy-consultation",
     "mondayUserId": null,
     "name": "Workiflow",
-    "numOfProjects": 71,
+    "numOfProjects": 66,
     "partnerSince": 2023,
     "price": 1850,
     "productExpertise": [
@@ -73165,13 +73165,13 @@
         "createdAt": "2026-05-08T16:19:26.511Z",
         "description": "Eric Darling is the Co-founder & CEO of Wild 6 and a monday.com workflow consultant helping real estate, mortgage, faith-based, warehouse, and inventory-driven teams build smarter CRMs, automations, dashboards, and scalable operational systems.",
         "id": "88e9d28c-66a9-47a9-af28-7d46da5b0119",
-        "imageUrl": "assets/partners/bced93d2-6a1a-40cd-ba3b-27186dc5cea4/members/88e9d28c-66a9-47a9-af28-7d46da5b0119/profile/profile_1783006688680.png",
+        "imageUrl": "assets/partners/bced93d2-6a1a-40cd-ba3b-27186dc5cea4/members/88e9d28c-66a9-47a9-af28-7d46da5b0119/profile/profile_1798647112750.png",
         "languages": [
           "en"
         ],
         "name": "Eric Darling",
         "title": "CEO & CO-Founder",
-        "updatedAt": "2026-12-29T21:37:43.689Z"
+        "updatedAt": "2026-12-30T16:11:53.780Z"
       },
       {
         "countryCode": "US",
@@ -73197,8 +73197,8 @@
           "ar"
         ],
         "name": "Bilal Khan",
-        "title": "Developer",
-        "updatedAt": "2026-12-29T21:37:43.689Z"
+        "title": "AI Master Implementation & Developer",
+        "updatedAt": "2026-12-30T23:12:34.689Z"
       },
       {
         "countryCode": "NG",
@@ -73210,8 +73210,8 @@
           "en"
         ],
         "name": "Debbie Ray",
-        "title": "Implementation manager",
-        "updatedAt": "2026-12-29T21:37:43.689Z"
+        "title": "AI Implementation Manager",
+        "updatedAt": "2026-12-30T23:12:11.465Z"
       },
       {
         "countryCode": "US",
@@ -73223,8 +73223,8 @@
           "en"
         ],
         "name": "Matt Moffat",
-        "title": "Implementation manager",
-        "updatedAt": "2026-12-29T21:37:43.689Z"
+        "title": "AI Implementation Manager",
+        "updatedAt": "2026-12-30T23:12:04.851Z"
       },
       {
         "countryCode": "US",
@@ -73236,8 +73236,23 @@
           "en"
         ],
         "name": "George Baker",
-        "title": "Implementation Manager",
-        "updatedAt": "2026-12-29T21:37:43.689Z"
+        "title": "AI Implementation Manager",
+        "updatedAt": "2026-12-30T23:11:53.728Z"
+      },
+      {
+        "countryCode": "CO",
+        "createdAt": "2026-12-30T23:11:34.524Z",
+        "description": "I am a Project Management and Business Process Improvement Consultant with over 10 years of experience leading projects, optimizing business processes, and implementing technology-driven solutions across organizations.\n\nI am a PMP®-certified Project Manager, Lean Six Sigma Black Belt, PROSCI Change Management Practitioner, and Monday.com Certified Developer. \n\nI have extensive experience implementing and managing solutions across Monday.com, and Smartsheet primarily,  helping organizations streamline operations, strengthen project governance, and achieve measurable business results.\n\nSide Note: Also speak fluent Portuguese",
+        "id": "8cc20f9d-bc4e-45a9-b297-2a2bc2af0e47",
+        "imageUrl": "assets/partners/bced93d2-6a1a-40cd-ba3b-27186dc5cea4/members/8cc20f9d-bc4e-45a9-b297-2a2bc2af0e47/profile/profile_1798672294786.jpg",
+        "languages": [
+          "en",
+          "pt",
+          "es"
+        ],
+        "name": "Laura Melisa Leal",
+        "title": "AI Implementation Manager",
+        "updatedAt": "2026-12-30T23:11:35.627Z"
       }
     ],
     "expertiseAndFocus": "Wild 6 builds monday.com systems for nonprofits, churches and houses of worship, mortgage and lending, financial services, real estate, construction, engineering and warehouse teams. Focused on CRM, pipelines, automations, dashboards and training.",
@@ -78939,7 +78954,7 @@
       {
         "countryCode": "FR",
         "createdAt": "2026-08-02T12:36:41.781Z",
-        "description": "Samuel has 5+ years monday experience, is a certified delivery expert and leads the production by turning complex business needs into structured monday.com solutions focused on clarity, usability and workflows teams enjoy using daily. \nOutside of work, Samuel is father of 7 and use his project management skills in all aspects of his life. ",
+        "description": "Samuel has 5+ years monday experience, is a certified delivery expert and leads the production by turning complex business needs into structured monday.com solutions focused on clarity, usability and workflows teams enjoy using daily. ",
         "id": "61f252ee-6839-408b-8b4a-de6ed495ff9a",
         "imageUrl": "assets/partners/ca5c3a1f-1a0f-4117-9a5b-b8fc56a3ceb5/members/61f252ee-6839-408b-8b4a-de6ed495ff9a/profile/profile_1785674202062.jpeg",
         "languages": [
@@ -78947,7 +78962,7 @@
         ],
         "name": "Samuel Tordjman",
         "title": "Implementation Consultant",
-        "updatedAt": "2026-08-02T12:43:15.678Z"
+        "updatedAt": "2026-12-30T09:46:16.661Z"
       }
     ],
     "expertiseAndFocus": "AI-first Monday.com deployments: integrations with ERP, data architecture, security, and scale for IT leaders. \nFrom Strategy to an AI-workflow: Process mapping, design, automation, and adoption for department heads. \nBuilt to last, not just launch.",
@@ -79069,7 +79084,375 @@
     "tier": "SILVER",
     "type": "PARTNER",
     "updatedAt": "2026-08-11T15:09:16.376Z",
-    "useCases": [],
+    "useCases": [
+      {
+        "clientLogoUrl": "https://placehold.co/200",
+        "clientName": "",
+        "createdAt": "2026-12-30T10:22:18.348Z",
+        "description": "<p>La DSI devait suivre au même endroit le run, les petites évolutions et les projets. Nous avons construit un tableau unique des demandes, relié à une fiche par projet et à un portefeuille, avec des rôles clairs pour chaque demande.</p>",
+        "id": "917298b7-84cd-4887-b34d-7604782a1ef0",
+        "impact": "+30 % de projets, aucun retard, vision complète",
+        "industries": [
+          {
+            "id": "b4ef7924-9a07-4815-ba2b-608d8948eb46",
+            "name": "Financial Services"
+          }
+        ],
+        "media": [],
+        "mondayProducts": [
+          "MONDAY_WORK_MANAGEMENT"
+        ],
+        "name": "Pilotage du portefeuille projets d'une DSI",
+        "order": 0,
+        "partnerId": "ca5c3a1f-1a0f-4117-9a5b-b8fc56a3ceb5",
+        "price": null,
+        "priceCurrency": "USD",
+        "projectDuration": 2,
+        "projectDurationType": "MONTH",
+        "published": true,
+        "services": [
+          {
+            "description": "Optimize and streamline your existing workflows for maximum efficiency.",
+            "id": "ac493459-186f-44c6-bdad-9bfa57384180",
+            "name": "Workflow Optimization"
+          },
+          {
+            "description": "Full setup of monday.com, tailored by experts to your unique business needs.",
+            "id": "52a46142-7f71-4d69-9770-9aea043980a9",
+            "name": "Setup & Configuration"
+          }
+        ],
+        "testimonials": [],
+        "updatedAt": "2026-12-30T10:42:35.867Z"
+      },
+      {
+        "clientLogoUrl": "https://placehold.co/200",
+        "clientName": null,
+        "createdAt": "2026-12-30T10:22:57.206Z",
+        "description": "<p>Les données étaient réparties dans des tableaux séparés par équipe. Nous avons audité les processus de +10 équipes, défini une architecture cible, migré et dédoublonné les données, créé des espaces par secteur, unifié les formulaires, formé les équipes et intégré un agent IA.</p>",
+        "id": "86b89b9a-8a26-418a-bc9e-cf07da95b807",
+        "impact": "Une base nationale unique conçue pour remplacer 28 tableaux",
+        "industries": [
+          {
+            "id": "37882bf0-a74c-4fdf-ba03-c316d7f771d4",
+            "name": "Non profit"
+          }
+        ],
+        "media": [],
+        "mondayProducts": [
+          "MONDAY_WORK_MANAGEMENT",
+          "MONDAY_SALES_CRM"
+        ],
+        "name": "Refonte complète de l'environnement d'une organisation associative",
+        "order": 1,
+        "partnerId": "ca5c3a1f-1a0f-4117-9a5b-b8fc56a3ceb5",
+        "price": null,
+        "priceCurrency": "USD",
+        "projectDuration": 12,
+        "projectDurationType": "MONTH",
+        "published": true,
+        "services": [
+          {
+            "description": "Leverage AI to enhance your workflows and automate complex processes.",
+            "id": "e1411071-77bd-4f8b-9ebe-cd624f5dfe7d",
+            "name": "AI Enhancement"
+          },
+          {
+            "description": "Optimize and streamline your existing workflows for maximum efficiency.",
+            "id": "ac493459-186f-44c6-bdad-9bfa57384180",
+            "name": "Workflow Optimization"
+          },
+          {
+            "description": "Seamlessly migrate your existing data from other platforms to monday.com.",
+            "id": "83c61fc7-0789-414e-8bf1-6d1f11ab0658",
+            "name": "Data Migration"
+          }
+        ],
+        "testimonials": [],
+        "updatedAt": "2026-12-30T10:41:30.764Z"
+      },
+      {
+        "clientLogoUrl": "https://placehold.co/200",
+        "clientName": "",
+        "createdAt": "2026-12-30T10:23:29.895Z",
+        "description": "<p>CRM commercial pour les équipes Europe et US, tableaux de bord de direction par zone, demandes de prix au niveau de la référence et passage du projet commercial au suivi produit avec Gantt. Équipes formées. Mission en cours.</p>",
+        "id": "84f1021b-c771-4971-a259-ac370678c453",
+        "impact": "Un projet activé dans le CRM ouvre son planning produit",
+        "industries": [
+          {
+            "id": "d3b79a4a-5530-4453-9356-4213e130f76d",
+            "name": "Manufacturing & Warehousing"
+          }
+        ],
+        "media": [],
+        "mondayProducts": [
+          "MONDAY_SALES_CRM",
+          "MONDAY_WORK_MANAGEMENT"
+        ],
+        "name": "Du CRM au cycle de vie produit, fabricant cosmétique",
+        "order": 2,
+        "partnerId": "ca5c3a1f-1a0f-4117-9a5b-b8fc56a3ceb5",
+        "price": null,
+        "priceCurrency": "USD",
+        "projectDuration": 4,
+        "projectDurationType": "MONTH",
+        "published": true,
+        "services": [
+          {
+            "description": "Automated workflows that reduce manual work and increase efficiency.",
+            "id": "dace6a06-c21d-4e98-853a-70c656dcad4c",
+            "name": "Automations"
+          },
+          {
+            "description": "Full setup of monday.com, tailored by experts to your unique business needs.",
+            "id": "52a46142-7f71-4d69-9770-9aea043980a9",
+            "name": "Setup & Configuration"
+          }
+        ],
+        "testimonials": [],
+        "updatedAt": "2026-12-30T10:45:51.402Z"
+      },
+      {
+        "clientLogoUrl": "https://placehold.co/200",
+        "clientName": null,
+        "createdAt": "2026-12-30T10:24:00.220Z",
+        "description": "<p>Accompagnement sur la stratégie commerciale et la mise en place du CRM. Prospection organisée par département, historique des échanges sur chaque fiche, création automatique du contact et de l'opportunité à la qualification, ce qui supprime la source des doublons. Tableau de bord de prospection, puis accompagnement mensuel.</p>",
+        "id": "f42e7e16-0f6a-4fa1-a344-da9a440e18e6",
+        "impact": "Pilotage 360 des commerciaux ",
+        "industries": [
+          {
+            "id": "66345976-9dc1-4a0c-a656-7848a933cfae",
+            "name": "Retail"
+          }
+        ],
+        "media": [],
+        "mondayProducts": [
+          "MONDAY_SALES_CRM"
+        ],
+        "name": "CRM de prospection, négoce de céramique",
+        "order": 3,
+        "partnerId": "ca5c3a1f-1a0f-4117-9a5b-b8fc56a3ceb5",
+        "price": null,
+        "priceCurrency": "USD",
+        "projectDuration": 3,
+        "projectDurationType": "MONTH",
+        "published": true,
+        "services": [
+          {
+            "description": "Full setup of monday.com, tailored by experts to your unique business needs.",
+            "id": "52a46142-7f71-4d69-9770-9aea043980a9",
+            "name": "Setup & Configuration"
+          },
+          {
+            "description": "Automated workflows that reduce manual work and increase efficiency.",
+            "id": "dace6a06-c21d-4e98-853a-70c656dcad4c",
+            "name": "Automations"
+          }
+        ],
+        "testimonials": [],
+        "updatedAt": "2026-12-30T10:50:31.544Z"
+      },
+      {
+        "clientLogoUrl": "https://placehold.co/200",
+        "clientName": "",
+        "createdAt": "2026-12-30T10:24:33.566Z",
+        "description": "<p>Mission en cours pour remplacer un outil jugé trop lourd. Périmètre prévu : portefeuille programmes et projets, reprise de 13 à 15 projets, reporting et formation.</p>",
+        "id": "ede335a3-c309-40b6-a79e-acd12f8ca2c0",
+        "impact": "Mission en cours : portefeuille programmes et projets pour le PMO",
+        "industries": [
+          {
+            "id": "f2ce3ff5-9795-417b-a48c-c5ecc1b349f5",
+            "name": "Professional Services / Agency"
+          }
+        ],
+        "media": [],
+        "mondayProducts": [
+          "MONDAY_WORK_MANAGEMENT"
+        ],
+        "name": "Portefeuille PMO d'une instance professionnelle nationale",
+        "order": 4,
+        "partnerId": "ca5c3a1f-1a0f-4117-9a5b-b8fc56a3ceb5",
+        "price": null,
+        "priceCurrency": "USD",
+        "projectDuration": null,
+        "projectDurationType": "MONTH",
+        "published": true,
+        "services": [
+          {
+            "description": "Seamlessly migrate your existing data from other platforms to monday.com.",
+            "id": "83c61fc7-0789-414e-8bf1-6d1f11ab0658",
+            "name": "Data Migration"
+          },
+          {
+            "description": "Full setup of monday.com, tailored by experts to your unique business needs.",
+            "id": "52a46142-7f71-4d69-9770-9aea043980a9",
+            "name": "Setup & Configuration"
+          }
+        ],
+        "testimonials": [],
+        "updatedAt": "2026-12-30T10:50:40.829Z"
+      },
+      {
+        "clientLogoUrl": "https://placehold.co/200",
+        "clientName": "",
+        "createdAt": "2026-12-30T10:25:01.988Z",
+        "description": "<p>Migration des fichiers de suivi, tableaux de projet reliés au portefeuille, plans de charge, suivi des échéances, automatisations et formation.</p>",
+        "id": "e1077d11-097f-4911-ba09-897053a35fa0",
+        "impact": "Historique Excel réuni dans un portefeuille unique des opérations",
+        "industries": [
+          {
+            "id": "5b4bb299-0e1e-4eb7-8969-9b024dc50404",
+            "name": "Government"
+          }
+        ],
+        "media": [],
+        "mondayProducts": [
+          "MONDAY_WORK_MANAGEMENT"
+        ],
+        "name": "Opérations immobilières d'un organisme public",
+        "order": 5,
+        "partnerId": "ca5c3a1f-1a0f-4117-9a5b-b8fc56a3ceb5",
+        "price": null,
+        "priceCurrency": "USD",
+        "projectDuration": 3,
+        "projectDurationType": "MONTH",
+        "published": true,
+        "services": [
+          {
+            "description": "Automated workflows that reduce manual work and increase efficiency.",
+            "id": "dace6a06-c21d-4e98-853a-70c656dcad4c",
+            "name": "Automations"
+          },
+          {
+            "description": "Seamlessly migrate your existing data from other platforms to monday.com.",
+            "id": "83c61fc7-0789-414e-8bf1-6d1f11ab0658",
+            "name": "Data Migration"
+          }
+        ],
+        "testimonials": [],
+        "updatedAt": "2026-12-30T10:50:50.244Z"
+      },
+      {
+        "clientLogoUrl": "https://placehold.co/200",
+        "clientName": "",
+        "createdAt": "2026-12-30T10:25:30.456Z",
+        "description": "<p>Formulaire de demande, tableaux de suivi des dossiers de subvention, reprise de données Excel.</p>",
+        "id": "b4cceae7-b914-4e58-a727-43938d7edf37",
+        "impact": "Demandes reçues par formulaire et suivies dans monday",
+        "industries": [
+          {
+            "id": "37882bf0-a74c-4fdf-ba03-c316d7f771d4",
+            "name": "Non profit"
+          }
+        ],
+        "media": [],
+        "mondayProducts": [
+          "MONDAY_WORK_MANAGEMENT"
+        ],
+        "name": "Demandes de subvention d'une fondation",
+        "order": 6,
+        "partnerId": "ca5c3a1f-1a0f-4117-9a5b-b8fc56a3ceb5",
+        "price": null,
+        "priceCurrency": "USD",
+        "projectDuration": 5,
+        "projectDurationType": "MONTH",
+        "published": true,
+        "services": [
+          {
+            "description": "Solutions for data organization, analytics, and reporting that enable better decisions.",
+            "id": "8ef29f7a-3945-4c70-9704-01fabc9e5f5b",
+            "name": "Data Services"
+          },
+          {
+            "description": "Full setup of monday.com, tailored by experts to your unique business needs.",
+            "id": "52a46142-7f71-4d69-9770-9aea043980a9",
+            "name": "Setup & Configuration"
+          }
+        ],
+        "testimonials": [],
+        "updatedAt": "2026-12-30T10:50:59.341Z"
+      },
+      {
+        "clientLogoUrl": "https://placehold.co/200",
+        "clientName": "",
+        "createdAt": "2026-12-30T10:25:57.827Z",
+        "description": "<p>Portefeuille projets, tableaux de bord et formations des relais PMO.</p>",
+        "id": "4b9a7c9a-d5b0-456c-b7f6-28f5fb08cb6a",
+        "impact": "Relais PMO formés sur un portefeuille commun",
+        "industries": [
+          {
+            "id": "c7792e86-4439-4965-b42a-4d8fe8b946fb",
+            "name": "Other"
+          }
+        ],
+        "media": [],
+        "mondayProducts": [
+          "MONDAY_WORK_MANAGEMENT"
+        ],
+        "name": "Portefeuille projets d'un acteur de l'énergie",
+        "order": 7,
+        "partnerId": "ca5c3a1f-1a0f-4117-9a5b-b8fc56a3ceb5",
+        "price": null,
+        "priceCurrency": "USD",
+        "projectDuration": 6,
+        "projectDurationType": "MONTH",
+        "published": true,
+        "services": [
+          {
+            "description": "Strategic consulting and planning to optimize your processes.",
+            "id": "dc4061d3-57a0-4b07-a499-4849e44ff234",
+            "name": "Strategy & Planning"
+          },
+          {
+            "description": "Full setup of monday.com, tailored by experts to your unique business needs.",
+            "id": "52a46142-7f71-4d69-9770-9aea043980a9",
+            "name": "Setup & Configuration"
+          }
+        ],
+        "testimonials": [],
+        "updatedAt": "2026-12-30T10:51:04.255Z"
+      },
+      {
+        "clientLogoUrl": "https://placehold.co/200",
+        "clientName": null,
+        "createdAt": "2026-12-30T10:26:23.607Z",
+        "description": "<p>Portefeuille des demandes créatives, qualification des briefs produit, règles de notification et formation des équipes.</p>",
+        "id": "122b70e7-ac05-4f60-97f9-3111ee7230fe",
+        "impact": "Un circuit clair : qui reçoit, qui qualifie, qui produit",
+        "industries": [
+          {
+            "id": "2c916e3b-6ffd-4b70-bf8a-bf0c35bfa744",
+            "name": "Marketing"
+          }
+        ],
+        "media": [],
+        "mondayProducts": [
+          "MONDAY_WORK_MANAGEMENT"
+        ],
+        "name": "Demandes de création d'une équipe marketing",
+        "order": 8,
+        "partnerId": "ca5c3a1f-1a0f-4117-9a5b-b8fc56a3ceb5",
+        "price": null,
+        "priceCurrency": "USD",
+        "projectDuration": 3,
+        "projectDurationType": "MONTH",
+        "published": true,
+        "services": [
+          {
+            "description": "Full setup of monday.com, tailored by experts to your unique business needs.",
+            "id": "52a46142-7f71-4d69-9770-9aea043980a9",
+            "name": "Setup & Configuration"
+          },
+          {
+            "description": "Automated workflows that reduce manual work and increase efficiency.",
+            "id": "dace6a06-c21d-4e98-853a-70c656dcad4c",
+            "name": "Automations"
+          }
+        ],
+        "testimonials": [],
+        "updatedAt": "2026-12-30T10:51:49.591Z"
+      }
+    ],
     "videos": [],
     "websiteUrl": "https://example.com",
     "whyWorkWithUs": "Most partners sell the solution first. We map your process and roles before touching monday.com, so the build fits how you actually work. Deliverables are built for autonomy: if it needs us to function, it's not done."
