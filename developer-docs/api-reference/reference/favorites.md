@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-09-06T08:35:49.000Z
+updatedAt: 2026-12-10T12:27:20.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -17,6 +17,7 @@ On the monday.com platform, you can create [favorites](https://support.monday.co
 
 ## Get favorites
 
+* **Required scope: `favorites:read`**
 * Returns metadata for a list of favorites
 * Can only be queried at the root; cannot be nested within another query
 
@@ -98,6 +99,8 @@ query {
 | updatedAt         | `Date`                                                                                                              | The timestamp when the favorite object was last updated.                       |
 
 # Mutations
+
+**Required scope: `favorites:write`**
 
 ## Create favorite
 

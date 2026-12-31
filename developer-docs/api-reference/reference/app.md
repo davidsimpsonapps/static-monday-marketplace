@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-12-01T14:14:26.000Z
+updatedAt: 2026-12-21T15:39:52.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -522,7 +522,7 @@ This example uses the `2027-01` and later input. Before `2027-01`, pass enum val
 
 ## Update app
 
-Updates an app. Returns [`App`](https://developer.monday.com/api-reference/docs/app#fields).
+Updates an app. If the app's latest version is live, a new draft version is created and updated, unless `collaborators` is the only field in `input`. Returns [`App`](https://developer.monday.com/api-reference/docs/app#fields).
 
 :construction: Only works for **app collaborators**
 

@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-11-06T10:09:27.000Z
+updatedAt: 2026-12-21T15:39:52.000Z
 agentTools:
   siteIndex: https://developer.monday.com/llms.txt
   projectIndex: https://developer.monday.com/api-reference/llms.txt
@@ -199,7 +199,7 @@ An object containing the new app's configuration data.
   **Only available in API versions before [`2027-01`](https://developer.monday.com/api-reference/docs/release-notes#2027-01).** In `2027-01` and later, use [`UpdateAppInputV2`](#updateappinputv2).
 </Callout>
 
-An object containing the app's updated configuration data.
+An object containing the app's updated configuration data. If the app's latest version is live, a new draft version is created and updated, unless `collaborators` is the only field in `input`.
 
 <Table align={["left","left","left","left"]}>
   <thead>
@@ -380,7 +380,7 @@ An object containing the new app's configuration data and its permission scopes 
   **Only available in API versions [`2027-01`](https://developer.monday.com/api-reference/docs/release-notes#2027-01) and later**
 </Callout>
 
-An object containing the app's updated configuration data and its permission scopes as strings. Used by the [`update_app`](https://developer.monday.com/api-reference/reference/app#update-app) mutation. If the app's latest version is live, a new draft version is created and updated. In versions before `2027-01`, the mutation takes [`UpdateAppInput`](#updateappinput).
+An object containing the app's updated configuration data and its permission scopes as strings. Used by the [`update_app`](https://developer.monday.com/api-reference/reference/app#update-app) mutation. If the app's latest version is live, a new draft version is created and updated, unless `collaborators` is the only field in `input`. In versions before `2027-01`, the mutation takes [`UpdateAppInput`](#updateappinput).
 
 | Field         | Type        | Description                                                                                                                                                                                                                                                                                                       | Enum Values             |
 | :------------ | :---------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------- |
