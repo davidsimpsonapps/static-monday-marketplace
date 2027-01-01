@@ -20891,17 +20891,17 @@
       },
       {
         "countryCode": "IN",
-        "createdAt": "2026-04-02T13:41:29.116Z",
-        "description": "With over 14 years of extensive experience in IT development, system architecture, and engineering leadership, Dharmendra drives end-to-end solution design and delivery for global clients for monday. Specializing in custom integrations, monday migrations and  account consolidations, he solves for custom requirements by enhancing the functionality of monday platform by creating custom apps and solutions (which are not natively available in monday.)",
-        "id": "b36eb1cb-f95c-400b-b3c8-58c0b8451c8f",
-        "imageUrl": "assets/partners/2ef4b1b7-abd5-4574-8889-bfad8e63be6d/members/b36eb1cb-f95c-400b-b3c8-58c0b8451c8f/profile/profile_1775137289642.jpeg",
+        "createdAt": "2026-12-31T09:38:35.360Z",
+        "description": "Parveez Ali is a technology leader and solution architect with 16+ years of experience in software engineering, cloud infrastructure, and AI engineering. He brings a hands-on approach to leveraging monday.com, integrating business systems, and designing scalable technology solutions that streamline workflows, strengthen operational efficiency, and help businesses get more value from their technology investments.",
+        "id": "088931de-c5d0-4515-9cf8-099d37f5849a",
+        "imageUrl": "assets/partners/2ef4b1b7-abd5-4574-8889-bfad8e63be6d/members/088931de-c5d0-4515-9cf8-099d37f5849a/profile/profile_1798709915841.jpg",
         "languages": [
           "en",
           "hi"
         ],
-        "name": "Dharmendra",
-        "title": "Tech Lead, Solutions Architect",
-        "updatedAt": "2026-12-03T11:26:43.107Z"
+        "name": "Parveez Ali",
+        "title": "Tech Lead",
+        "updatedAt": "2026-12-31T09:38:44.429Z"
       }
     ],
     "expertiseAndFocus": "Functional, technical, certified experts building scalable monday.com systems, from correct licensing to process setup & optimisation, workflow automation, custom integrations, migrations, reporting & dashboards; ensuring user adoption & ease of use",
@@ -85129,7 +85129,7 @@
   },
   {
     "advancedDelivery": true,
-    "available": true,
+    "available": false,
     "awards": [],
     "baseMatchmakerScore": 0,
     "calendlyUrl": "https://calendly.com/rifat-tufekci-omnifactors/monday-com-go-to-partners",
@@ -85525,7 +85525,7 @@
     "supportedCountryCodes": [],
     "tier": "GOLD",
     "type": "PARTNER",
-    "updatedAt": "2026-07-16T09:55:39.982Z",
+    "updatedAt": "2026-12-31T11:00:01.120Z",
     "useCases": [],
     "videos": [],
     "websiteUrl": "",
@@ -91289,7 +91289,7 @@
   },
   {
     "advancedDelivery": true,
-    "available": true,
+    "available": false,
     "awards": [
       {
         "createdAt": "2026-02-24T07:59:24.413Z",
@@ -91575,7 +91575,7 @@
     ],
     "tier": "GOLD",
     "type": "PARTNER",
-    "updatedAt": "2026-07-16T09:55:49.088Z",
+    "updatedAt": "2026-12-31T11:00:14.349Z",
     "useCases": [],
     "videos": [],
     "websiteUrl": "https://example.com",
