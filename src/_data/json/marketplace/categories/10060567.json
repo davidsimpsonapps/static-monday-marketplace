@@ -3123,6 +3123,10 @@
     {
       "date": "2027-01-01",
       "marketplace_category_ids": []
+    },
+    {
+      "date": "2027-01-02",
+      "marketplace_category_ids": []
     }
   ]
 }
